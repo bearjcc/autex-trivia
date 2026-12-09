@@ -1,0 +1,39 @@
+# Ideas bank
+
+One file per **category**. Bear and assistants add prompts here before assigning them to an event.
+
+## Clue fields
+
+Each clue is a table row (or equivalent list) with:
+
+| Field | Meaning |
+|-------|---------|
+| **ID** | Stable id: `category-slug-NN` (e.g. `superlative-animals-03`) |
+| **Prompt** | Short Jeopardy-style prompt (not a full sentence) |
+| **Answer** | What scores; include acceptable variants in **Notes** if needed |
+| **Diff** | Difficulty rank within the category: `1` = easiest in that set, higher = harder |
+| **Used** | Empty until played; then event id (e.g. `event1`) or `—` if dropped |
+| **Notes** | Wording caveats, accepted answers, sources, host asides |
+
+## Adding a category
+
+1. Create `ideas/your-category-slug.md` (lowercase, hyphens).
+2. Copy the table header from an existing category file.
+3. Link the category from the event file when it is assigned.
+
+## Marking clues as used
+
+When an event lineup is **final**:
+
+1. Open the category file(s) listed in [`events/`](../events/).
+2. Set **Used** to that event's id for every clue on the board.
+3. In the event file, set **Status** to `final` and tick any checklist items.
+
+If an event is still tentative (e.g. "pick 5 of 7"), leave **Used** blank for unchosen clues and note the gap in the event file.
+
+## Category index
+
+| File | Category | Notes |
+|------|----------|-------|
+| [superlative-animals.md](superlative-animals.md) | Superlative animals (not extinct) | Round 1 candidate |
+| [nz-animals.md](nz-animals.md) | NZ animals | Round 2 twist on superlatives; 7 clues, usually pick 5 |

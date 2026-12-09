@@ -1,0 +1,57 @@
+# Game format
+
+Autex design team trivia uses a **Jeopardy-style board**: categories as columns, clues as cells with **escalating point values**. Players **choose** which clue to attempt and at what value within a category.
+
+## What we do not do
+
+- No **answer-as-question** inversion (no "What is…?" framing required).
+- Answers are given in normal spoken form.
+
+## Rounds
+
+### Round 1
+
+- Several categories (typically five).
+- Each category has clues ranked **easiest → hardest** (e.g. 100 → 500 points, or 1 → 5 if you prefer small numbers on the night).
+- **Player-chosen difficulty:** the team picks category and value before the clue is read.
+
+### Round 2
+
+- **Double the difficulty and the points** for equivalent ranks (e.g. 200 → 1000).
+- **Ideal twist:** reuse a Round 1 category with a thematic shift (e.g. *Superlative animals* → *NZ animals*).
+- Same board mechanics; values are just scaled up.
+
+## Clues
+
+- **Short prompts**, not full sentences (e.g. `Heaviest parrot`, not "Which bird is the heaviest parrot?").
+- Optional host notes in the ideas bank cover wording caveats, accepted alternates, and sources.
+
+## Audience and tone
+
+Mostly Kiwi women under 30 with design degrees, plus some older members, men, overseas staff, and experienced designers without degrees.
+
+- Lean on knowledge a **New Zealander** is likely to have; avoid US-centric defaults.
+- Still aim to be **challenging**, not parochial trivia for its own sake.
+- Prefer **NZ English** spelling and correct **macrons** in written materials (e.g. kākāpō, Māui).
+
+## Point scale (suggested)
+
+| Rank in category | Round 1 | Round 2 |
+|------------------|---------|---------|
+| 1 (easiest)      | 100     | 200     |
+| 2                | 200     | 400     |
+| 3                | 300     | 600     |
+| 4                | 400     | 800     |
+| 5                | 500     | 1000    |
+
+Adjust on the night if the room wants faster play; the **rank order** matters more than the exact numbers.
+
+## Files in this repo
+
+| Location | Purpose |
+|----------|---------|
+| [`ideas/`](../ideas/) | Question bank, one Markdown file per category |
+| [`events/`](../events/) | One file per trivia night: which categories and clues are on the board |
+| [`docs/format.md`](format.md) | This document |
+
+See [`ideas/README.md`](../ideas/README.md) for how each clue is recorded and how **Used** is updated after an event is finalised.
