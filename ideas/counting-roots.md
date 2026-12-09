@@ -2,11 +2,13 @@
 
 **Family:** [Stage 1](#stage-1-set--mono) **Mono** (one word) → [Stage 2](#stage-2-set--bi--di) **Bi / Di** (two words) → [Stage 3](#stage-3-set--poly-triple) **Poly** (three words). [Hidden category word](../docs/format.md#category-type-hidden-category-word) each stage.
 
-**Word-count rule:** Scored answers use **exactly as many words as the stage number**; each word must carry the stage’s genuine root (**mono-**, **bi-** / **di-**, or **poly-**). Compounds like **carbon dioxide** or **carbon monoxide** do **not** qualify for Bi/Di stage (only one morpheme word among common names).
+**Word-count rule:** Scored answers use **exactly as many words as the stage number**; each word must carry the stage’s genuine root (**mono-**, **bi-** / **di-**, or **poly-**). Compounds like **carbon dioxide** or **carbon monoxide** are **not** Bi/Di answers (only one morpheme among the everyday name).
 
-**Scoring:** [1 point per correct word](../docs/format.md#counting-roots-scoring) — Stage 1 max **1**, Stage 2 max **2**, Stage 3 max **3** per clue. Accept reasonable word order unless the host pins one.
+**Coherent-phrase rule (Stages 2–3):** All words in the answer form **one drawable noun phrase** — modifier(s) + **head noun** naming a **single** thing (object, person, creature, scene). Reject lists of unrelated words (e.g. ~~bilingual binoculars~~). Clues describe **that thing**; **Image idea** notes what to show. See [format.md](../docs/format.md#counting-roots-coherent-phrases).
 
-**Paper answers:** Write each word in English; separators (spaces, commas) up to the host.
+**Scoring:** [1 point per correct word](../docs/format.md#counting-roots-scoring) — Stage 1 max **1**, Stage 2 max **2**, Stage 3 max **3** per clue. Word order: modifiers before head unless host announces otherwise.
+
+**Paper answers:** Write each word in English (spaces between words).
 
 **Event assignment:** none yet.
 
@@ -39,52 +41,53 @@
 
 ## Stage 2 set — Bi / Di
 
-**Two words** per answer; **both** must be genuine **bi-** (Latin) or **di-** (Greek) morpheme words. **No word repeats** across this stage board.
+**Two-word** noun phrases; **both** words genuine **bi-** or **di-** morphemes. **No word repeats** on the board.
 
-| ID | Prompt | Answer (two words) | Diff | Used | Notes |
-|----|--------|-------------------|------|------|-------|
-| counting-roots-s2-01 | Two languages; two eyepieces | **Bilingual** **Binoculars** | 1 | | |
-| counting-roots-s2-02 | Two wheels; both sides of the aisle | **Bicycle** **Bipartisan** | 2 | | |
-| counting-roots-s2-03 | Two-point tooth; cut in half | **Bicuspid** **Bisect** | 3 | | |
-| counting-roots-s2-04 | Every two years; two spouses | **Biennial** **Bigamy** | 4 | | **Biennial** ≠ **biannual** |
-| counting-roots-s2-05 | Two camps; double-bind puzzle | **Dichotomy** **Dilemma** | 5 | | **Di-** + **di-** |
-| counting-roots-s2-06 | Vowel glide; two body forms | **Diphthong** **Dimorphism** | 6 | | |
-| counting-roots-s2-07 | Two-panel art; two oxygen atoms (word) | **Diptych** **Dioxide** | 7 | | **Dioxide** names the morpheme; not **carbon dioxide** as an answer |
-| counting-roots-s2-08 | Two feet; dual-focus lenses | **Bipedal** **Bifocal** | 8 | | |
+| ID | Prompt (the thing) | Answer (phrase) | Image idea | Diff | Used | Notes |
+|----|-------------------|-----------------|------------|------|------|-------|
+| counting-roots-s2-01 | Dual-prescription field glasses | **Bifocal** **binoculars** | Binoculars with two distinct lens rings | 1 | | **Bifocal** + **binoculars** |
+| counting-roots-s2-02 | Vowel slide shared by two languages | **Bilingual** **diphthong** | Speech diagram or **oi** / **ao** on two flags | 2 | | Head noun **diphthong** |
+| counting-roots-s2-03 | Cartoon snack walking on two legs | **Bipedal** **biscuit** | Gingerbread-style biscuit with legs (*bis coctus* curve) | 3 | | |
+| counting-roots-s2-04 | Kids’ bike with double-cusp tooth wheels (silly) | **Bicuspid** **bicycle** | Stylised bicycle; cusp-shaped wheel motifs | 4 | | |
+| counting-roots-s2-05 | Altarpiece showing two body forms | **Dimorphic** **diptych** | Two-panel artwork; male/female or larva/adult | 5 | | |
+| counting-roots-s2-06 | Exhibition racer that returns every two years | **Biennial** **bicycle** | Road bike + “every two years” banner | 6 | | **Biennial** ≠ **biannual** |
+| counting-roots-s2-07 | Satirical figure wearing two party rosettes and two rings | **Bipartisan** **bigamist** | Light cartoon; no real people | 7 | | |
+| counting-roots-s2-08 | Ethics poster person split between two bad choices | **Dichotomy** **dilemma** | Forked path or “heads vs tails” moral cartoon | 8 | | |
 
-**Host traps (Stage 2):** **biology** (*bios*), **biopic**, **bin**, **bird**, **bible**, **digital**, **dinosaur**, **diet**, **dial**, **biscuit** (one word; use spare pair if needed).
+**Host traps (Stage 2):** **biology** (*bios*), **biopic**, **bin**, **bird**, **bible**, **digital**, **dinosaur**, **diet**, **dial**.
 
-### Stage 2 hard spares (two words each)
+### Stage 2 hard spares (two-word phrases)
 
-| Prompt | Answer (two words) | Notes |
-|--------|-------------------|-------|
-| Twice a year trap; every two years | **Biannual** **Biennial** | Teaching pair — not both correct |
-| Two-way attraction; two cultures | **Bisexual** **Bicultural** | |
-| Split in two branches; two-footed + lenses | **Bifurcate** **Bipedal** | **Bipedal** on board — swap spare wording |
+| Prompt (the thing) | Answer (phrase) | Image idea | Notes |
+|--------------------|-----------------|------------|-------|
+| Forked-path bike (silly) | **Bifurcate** **bicycle** | Bike with Y-shaped frame | |
+| Climate cartoon: CO₂ and a puzzle | **Dioxide** **dilemma** | Planet + question mark | Not **carbon dioxide** phrasing |
+| Twice-a-year vs every-two-years poster | **Biannual** **biennial** | Calendar trap — teaching spare only | |
+
+Accept **Bifocal binoculars** capitalisation either way on paper.
 
 ## Stage 3 set — Poly (triple)
 
-**Optional** (host may take 4–6). **Three poly- morpheme words** per clue. **No word repeats** across the Stage 3 board.
+**Optional** (host may take 4–6). **Three-word** noun phrases; all words genuine **poly-** morphemes. **No word repeats** on the board.
 
-| ID | Prompt | Answer (three words) | Diff | Image | Used | Notes |
-|----|--------|----------------------|------|-------|------|-------|
-| counting-roots-s3-01 | Fleece; chain molecule; cup plastic | **Polyester** **Polymer** **Polystyrene** | 1 | | | |
-| counting-roots-s3-02 | Many-lovers adj.; network noun; many-sided shape | **Polyamorous** **Polycule** **Polygon** | 2 | | | |
-| counting-roots-s3-03 | Many-islands heritage; NZ tech institute; algebra curve | **Polynesian** **Polytechnic** **Polynomial** | 3 | | | |
-| counting-roots-s3-04 | Many-coloured shapes; different beats (animated) | **Polychromic** **Polyrhythmic** **Polygons** | 4 | `assets/poly/polyrhythmic-polygons.gif` | | [GIF spec](../assets/poly/SOURCES.md) — **polychromic** = many-coloured |
-| counting-roots-s3-05 | Many tongues; many-faced solid; lie detector | **Polyglot** **Polyhedron** **Polygraph** | 5 | | | |
-| counting-roots-s3-06 | Many-voice choir; coral creature; many-double-bond fat type | **Polyphonic** **Polyp** **Polyunsaturated** | 6 | | | *Polyp* ← *polypous*; not **polyphony** (same root echo as **polyphonic**) |
-| counting-roots-s3-07 | Long words; many gods; many medicines | **Polysyllabic** **Polytheist** **Polypharmacy** | 7 | | | |
-| counting-roots-s3-08 | Renaissance genius; Odyssey giant; two-monomer plastic | **Polymath** **Polyphemus** **Copolymer** | 8 | | | **Co-** + **poly-** in last word |
+| ID | Prompt (the thing) | Answer (phrase) | Image idea | Diff | Image | Used | Notes |
+|----|-------------------|-----------------|------------|------|-------|------|-------|
+| counting-roots-s3-01 | Pacific person fluent in many tongues with an open relationship | **Polynesian** **polyamorous** **polyglot** | Light **cartoon** portrait; respectful — many Pacific staff at Autex; avoid stereotypes or roast | 1 | | | Not a caricature of a real colleague |
+| counting-roots-s3-02 | Lab sample: stretchy fibre and foam beads | **Polyunsaturated** **polyester** **polymer** | Petri dish / fibre bundle / packing peanut still-life | 2 | | | |
+| counting-roots-s3-03 | Multicoloured many-sided sea creature | **Polychrome** **polygonal** **polyp** | Coral-polyp illustration, stained-glass colours | 3 | | | |
+| counting-roots-s3-04 | Shapes pulsing different colours and beats | **Polychromic** **polyrhythmic** **polygons** | [GIF](../assets/poly/SOURCES.md) multicolour polygons | 4 | `assets/poly/polyrhythmic-polygons.gif` | | |
+| counting-roots-s3-05 | Singing reef animal | **Polyphonic** **polyp** **polyphone** | Coral polyp with cartoon sound waves | 5 | | | *Polyphone* = multiple sounds |
+| counting-roots-s3-06 | Foam molecular model with two monomer types | **Polystyrene** **polyhedral** **copolymer** | 3D ball-and-stick / packing peanuts | 6 | | | **Co-** + **poly-** in **copolymer** |
+| counting-roots-s3-07 | Scholar statue with many long labels | **Polysyllabic** **polytheist** **polymath** | Bust covered in word tags / deity icons | 7 | | | |
+| counting-roots-s3-08 | Cheat sheet meets lie detector at polytech | **Polynomial** **polytechnic** **polygraph** | Classroom desk: equation sheet + polygraph doodle | 8 | | | |
 
-### Stage 3 hard spares (three words each)
+### Stage 3 hard spares (three-word phrases)
 
-| Prompt | Answer (three words) | Notes |
-|--------|---------------------|-------|
-| Many grains; many chains; many spouses | **Polycrystalline** **Polymer** **Polygamy** | |
-| Expert; many tongues; Odyssey giant | **Polymath** **Polyglot** **Polyphemus** | Bear’s example triple; words may overlap board — tie-break only |
-| Many colours; many rhythms; many angles | **Polychrome** **Polyrhythmic** **Polygons** | Verbal fallback if GIF absent |
-| Many-voice texture; coral; many spouses | **Polyphony** **Polyp** **Polygamy** | Spare only; **polyphony** off main board |
+| Prompt (the thing) | Answer (phrase) | Image idea | Notes |
+|--------------------|-----------------|------------|-------|
+| Crystal grain under a microscope | **Polycrystalline** **polymer** **polyhedron** | SEM-style graphic | Tie-break; words may overlap board |
+| Many-lovers network diagram | **Polyamorous** **polycule** **polygon** | Venn / network graph | |
+| GIF verbal fallback | **Polychromic** **polyrhythmic** **polygons** | Same as **s3-04** | If GIF missing |
 
 ## Retired / spare single poly words
 

@@ -31,6 +31,15 @@ In [`counting-roots.md`](../ideas/counting-roots.md), each stage fixes how many 
 
 Mark each word right or wrong; do not require all words for any partial credit.
 
+### Counting roots coherent phrases
+
+Stages **2** and **3** of [counting roots](../ideas/counting-roots.md) use **multi-word answers that name one thing**:
+
+- Words form a single **noun phrase** (modifiers + **head noun**), not a shopping list.
+- The clue describes **that thing**; the bank’s **Image idea** column is what you could project.
+- Reject combinations where the head noun cannot take the modifiers (e.g. binoculars cannot be *bilingual*).
+- **People** clues (e.g. Pacific **polyglot**): use **light cartoon** art; respectful toward Autex’s Pacific workforce — see row notes in the bank.
+
 Accept **reasonable spelling** unless the category says otherwise; macrons optional on paper if the English answer is clear.
 
 Each category file notes anything **awkward on paper** under **Paper answers** (see [`ideas/README.md`](../ideas/README.md)).
@@ -115,7 +124,7 @@ Some families keep the **theme word secret** until players spot the pattern. The
 
 **Curve balls:** Real dictionary words only; mark in the bank (pronunciation hide, buried root, hidden Latin like **biscuit** ← *bis coctus*).
 
-**Counting roots** runs **Mono → Bi/Di → Poly** in one family ([`counting-roots.md`](../ideas/counting-roots.md)): answer length matches the stage (1 / 2 / 3 words); [per-word scoring](#counting-roots-scoring).
+**Counting roots** runs **Mono → Bi/Di → Poly** in one family ([`counting-roots.md`](../ideas/counting-roots.md)): answer length matches the stage (1 / 2 / 3 words); Stages 2–3 follow [coherent noun phrases](#counting-roots-coherent-phrases); [per-word scoring](#counting-roots-scoring).
 
 ## Spares (ideas bank)
 
