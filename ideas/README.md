@@ -9,11 +9,14 @@ Each clue is a table row (or equivalent list) with:
 | Field | Meaning |
 |-------|---------|
 | **ID** | Stable id: `category-slug-NN` (e.g. `superlative-animals-03`) |
-| **Prompt** | Short Jeopardy-style prompt (not a full sentence) |
+| **Prompt** | Short Jeopardy-style prompt (not a full sentence); **image-clued** categories may use a brief host line while the picture is on screen |
 | **Answer** | What scores; include acceptable variants in **Notes** if needed |
 | **Diff** | Difficulty rank within the category: `1` = easiest in that set, higher = harder |
 | **Used** | Empty until played; then event id (e.g. `event1`) or `—` if dropped |
 | **Notes** | Wording caveats, accepted answers, sources, host asides |
+| **Image** | For [image-clued](../docs/format.md#category-type-image-clued) categories: repo path under `assets/` |
+
+Record **source** and **licence** per image in the category file or [`assets/<category>/SOURCES.md`](../assets/flags/SOURCES.md).
 
 ## People categories (gender balance)
 
@@ -61,3 +64,5 @@ Hard spares count toward the [30% gender rule](../docs/format.md#people-in-categ
 | [hyper.md](hyper.md) | Hyper (hidden category word) | 7 board; **Hyperion** pronunciation curve; **Hypergolic** hard spare; morpheme rule |
 | [iso.md](iso.md) | Iso (hidden category word) | 8 board; **ISO** optional; **Anisotropic** closer; hard: anisocoria, diisocyanate |
 | [tongue-twisters.md](tongue-twisters.md) | Tongue twisters | **R1** host reads (8) + **R2** team reader or lip-sync twist (8); logic/math in the twister |
+| [flags.md](flags.md) | Flags | **Image-clued**; `assets/flags/`; **R1** nations/groups (8) + **R2** NZ referendum designs or outlines |
+| [geometry-diagrams.md](geometry-diagrams.md) | Geometry diagrams | Placeholder; Bear-supplied solve-for-**x** images; pairs with geometry |
