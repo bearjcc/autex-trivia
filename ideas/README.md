@@ -40,3 +40,4 @@ If an event is still tentative (e.g. "pick 5 of 7"), leave **Used** blank for un
 | [world-leaders.md](world-leaders.md) | World leaders | Leader→country or country+role→leader; verify before each event |
 | [sci-fi-fantasy.md](sci-fi-fantasy.md) | Sci-fi & fantasy | **Round 1** pair — see [made-in-nz.md](made-in-nz.md); not assigned |
 | [made-in-nz.md](made-in-nz.md) | Made in NZ | **Round 2** twist on sci-fi & fantasy; not assigned |
+| [geometry.md](geometry.md) | Geometry | Round 1; possible R2 twist: Geometry in design (idea only) |
