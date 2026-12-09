@@ -8,6 +8,8 @@ Pop and NZ hits for the Autex design team (mostly Kiwi women under 30, plus some
 
 **Lyrics:** One short quoted line per clue (~fair dealing). **Verify** against Genius (or label text) before play. Blank is **not** the song title word.
 
+**R2 lyric audit (Dec 2026):** Lines checked against mirrored lyric corpora on GitHub (Genius blocked from Cloud Agent egress). Full source lines recorded in the [R2 verification table](#r2-lyric-verification-full-source-lines) below.
+
 **Gender balance (lead vocalist, each round):** count **male-fronted** vs **female-fronted** (solo or dominant lead; mixed bands noted). Target **≥30%** each per round.
 
 **Event assignment:** none yet.
@@ -37,14 +39,35 @@ Eight clues · **4 male-fronted / 4 female-fronted** · difficulty = how likely 
 
 | ID | Prompt (one line) | Answer | Song (not on R1) | Lead | Diff | Used | Notes | Source |
 |----|-------------------|--------|------------------|------|------|------|-------|--------|
-| music-r2-01 | If you liked it then you should have put a ___ on it | ring | *Single Ladies (Put a Ring on It)* — Beyoncé | f | 1 | | Choreography meme line | [Genius](https://genius.com/Beyonce-single-ladies-put-a-ring-on-it-lyrics) |
-| music-r2-02 | You can dance, you can jive, having the time of your ___ | life | *Dancing Queen* — ABBA | f | 2 | | Hooks older players | [Genius](https://genius.com/Abba-dancing-queen-lyrics) |
-| music-r2-03 | Now bring my boys in, their skin in craters like the ___ | moon | *Team* — Lorde | f | 3 | | NZ; album track | [Genius](https://genius.com/Lorde-team-lyrics) |
-| music-r2-04 | You don't have to be cool to rule my ___ | world | *Kiss* — Prince | m | 4 | | | [Genius](https://genius.com/Prince-kiss-lyrics) |
-| music-r2-05 | I got you, and you got ___ | me | *I Got You* — Split Enz | m | 5 | | NZ; Phil Judd/Finn era hit | [Genius](https://genius.com/Split-enz-i-got-you-lyrics) · [AudioCulture](https://www.audioculture.co.nz/artists/split-enz) |
-| music-r2-06 | Gonna take you on a funky ___ | ride | *Slice of Heaven* — Dave Dobbyn (with Herbs) | m | 6 | | NZ 80s; film *Footrot Flats* | [Genius](https://genius.com/Dave-dobbyn-slice-of-heaven-lyrics) · [AudioCulture](https://www.audioculture.co.nz/artists/dave-dobbyn) |
-| music-r2-07 | Heathcliff, it's me, I'm Cathy, I've come home, I'm so ___ | cold | *Wuthering Heights* — Kate Bush | f | 7 | | Word order varies slightly in some transcripts — **verify** before play | [Genius](https://genius.com/Kate-bush-wuthering-heights-lyrics) |
-| music-r2-08 | I'm covered in glitter and ___ | gloss | *Glitter* — Benee | f | 8 | | **FLAG:** some lyric sites give alternate second noun; confirm on [Genius](https://genius.com/Benee-glitter-lyrics) or official audio |
+| music-r2-01 | If you liked it then you should have put a ___ on it | ring | *Single Ladies (Put a Ring on It)* — Beyoncé | f | 1 | | Also sung as "shoulda" on some releases | [Genius](https://genius.com/Beyonce-single-ladies-put-a-ring-on-it-lyrics) · [corpus](https://github.com/coelho-cassi/AVA/blob/master/Text2Emotion/Lyrics/SingleLadies.txt) |
+| music-r2-02 | You can dance, you can jive, having the time of your ___ | life | *Dancing Queen* — ABBA | f | 2 | | Hooks older players | [Genius](https://genius.com/Abba-dancing-queen-lyrics) · [corpus](https://github.com/NickLargey/TextMiningAssignment3/blob/main/Training%20Songs/Pop/Dancing%20Queen.txt) |
+| music-r2-03 | Now bring my boys in, their skin in craters like the ___ | moon | *Team* — Lorde | f | 3 | | NZ; second verse, not the "on each other's team" hook | [Genius](https://genius.com/Lorde-team-lyrics) · [corpus](https://github.com/MatheusFreitag/lyrics-exploration-lorde/blob/master/data/Lorde.tsv) |
+| music-r2-04 | You don't have to be cool to rule my ___ | world | *Kiss* — Prince | m | 4 | | Chorus | [Genius](https://genius.com/Prince-kiss-lyrics) · [corpus](https://github.com/francois-codes/happikaraoke/blob/master/songs-library/Prince-kiss.txt) |
+| music-r2-05 | I got you, and that's all I ___ | want | *I Got You* — Split Enz | m | 5 | | NZ; opens the song (not "you got me") | [Genius](https://genius.com/Split-enz-i-got-you-lyrics) · [corpus](https://github.com/NickLargey/TextMiningAssignment3/blob/main/Training%20Songs/Rock/I%20Got%20You.txt) · [AudioCulture](https://www.audioculture.co.nz/artists/split-enz) |
+| music-r2-06 | Everywhere you go, you always take the weather with ___ | you | *Weather With You* — Crowded House | m | 6 | | NZ; replaces unverified *Slice of Heaven* "funky ride" line | [Genius](https://genius.com/Crowded-house-weather-with-you-lyrics) · [corpus](https://github.com/ChrVas/MYE003-Information-Retrieval/blob/master/data/28429.txt) · [AudioCulture](https://www.audioculture.co.nz/artists/crowded-house) |
+| music-r2-07 | Heathcliff, it's me, I'm Cathy, I've come home, I'm so ___ | cold | *Wuthering Heights* — Kate Bush | f | 7 | | Host may merge chorus onto one line; some transcripts split before "cold" | [Genius](https://genius.com/Kate-bush-wuthering-heights-lyrics) · [corpus](https://github.com/ChrVas/MYE003-Information-Retrieval/blob/master/data/15494.txt) |
+| music-r2-08 | I'm waiting for it, that green light, I want ___ | it | *Green Light* — Lorde | f | 8 | | NZ; different song from *Team*; not on R1 | [Genius](https://genius.com/Lorde-green-light-lyrics) · [corpus](https://github.com/MatheusFreitag/lyrics-exploration-lorde/blob/master/data/Lorde.tsv) |
+
+### R2 lyric verification (full source lines)
+
+Fetched Dec 2026 (Genius/AZLyrics not reachable from agent VM; GitHub lyric mirrors used).
+
+| ID | Artist | Song | Full source line used for clue | Verified via |
+|----|--------|------|----------------------------------|--------------|
+| music-r2-01 | Beyoncé | *Single Ladies* | If you liked it then you should have put a ring on it | [SingleLadies.txt](https://raw.githubusercontent.com/coelho-cassi/AVA/master/Text2Emotion/Lyrics/SingleLadies.txt) |
+| music-r2-02 | ABBA | *Dancing Queen* | You can dance, you can jive, having the time of your life | [Dancing Queen.txt](https://raw.githubusercontent.com/NickLargey/TextMiningAssignment3/main/Training%20Songs/Pop/Dancing%20Queen.txt) |
+| music-r2-03 | Lorde | *Team* | Now bring my boys in, their skin in craters like the moon | [Lorde.tsv](https://raw.githubusercontent.com/MatheusFreitag/lyrics-exploration-lorde/master/data/Lorde.tsv) (*Team* row) |
+| music-r2-04 | Prince | *Kiss* | You don't have to be cool to rule my world | [Prince-kiss.txt](https://raw.githubusercontent.com/francois-codes/happikaraoke/master/songs-library/Prince-kiss.txt) |
+| music-r2-05 | Split Enz | *I Got You* | I got you, and that's all I want | [I Got You.txt](https://raw.githubusercontent.com/NickLargey/TextMiningAssignment3/main/Training%20Songs/Rock/I%20Got%20You.txt) |
+| music-r2-06 | Crowded House | *Weather With You* | Everywhere you go, you always take the weather with you | [28429.txt](https://raw.githubusercontent.com/ChrVas/MYE003-Information-Retrieval/master/data/28429.txt) |
+| music-r2-07 | Kate Bush | *Wuthering Heights* | Heathcliff, it's me, I'm cathy, I've come home / I'm - so cold, let me in your window | [15494.txt](https://raw.githubusercontent.com/ChrVas/MYE003-Information-Retrieval/master/data/15494.txt) (lowercase "cathy" in file) |
+| music-r2-08 | Lorde | *Green Light* | I'm waiting for it, that green light, I want it | [Lorde.tsv](https://raw.githubusercontent.com/MatheusFreitag/lyrics-exploration-lorde/master/data/Lorde.tsv) (*Green Light* row) |
+
+**Removed after audit (could not confirm from fetched text):**
+
+- *I Got You* — "I got you, and you got me" (wrong; hook is **that's all I want**).
+- *Slice of Heaven* — "Gonna take you on a funky ride" (no matching line in reachable corpora).
+- *Glitter* — "covered in glitter and gloss" (not found in reachable corpora).
 
 ## Optional extras (off board)
 
@@ -54,3 +77,6 @@ Eight clues · **4 male-fronted / 4 female-fronted** · difficulty = how likely 
 | *Moonshine* (2005) | Savage | NZ; distinct from Warriors victory chant |
 | *Pony* (1996) | Ginuwine | 90s R&B — older/global |
 | *Running Up That Hill* (1985) | Kate Bush | *Stranger Things* revival |
+| *Slice of Heaven* (1986) | Dave Dobbyn (with Herbs) | Revisit lyric line before boarding |
+| *Glitter* (2019) | Benee | Confirm chorus on Genius before use |
+| *Green Light* spare (Lorde) | Lorde | Second Lorde in R2; swap for another NZ f if you want only one Lorde |
