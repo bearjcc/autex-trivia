@@ -9,6 +9,8 @@ One Markdown file per trivia night: `event1.md`, `event2.md`, …
 3. **Round 2** — categories, twist notes, doubled point scale (see [format.md](../docs/format.md)).
 4. **Checklist** — copy to the ideas bank when finalised.
 
+For categories where answers are **people**, confirm the clues on **this** board meet the ≥30% male / ≥30% female rule ([format.md](../docs/format.md)).
+
 ## Status meanings
 
 | Status | Meaning |

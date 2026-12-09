@@ -15,6 +15,10 @@ Each clue is a table row (or equivalent list) with:
 | **Used** | Empty until played; then event id (e.g. `event1`) or `—` if dropped |
 | **Notes** | Wording caveats, accepted answers, sources, host asides |
 
+## People categories (gender balance)
+
+If clues or scored answers are **people** (real or fictional), the full category in the bank and every **event board** subset must include at least **30% male** and at least **30% female** (count only person rows). See [docs/format.md](../docs/format.md).
+
 ## Adding a category
 
 1. Create `ideas/your-category-slug.md` (lowercase, hyphens).
@@ -37,7 +41,7 @@ If an event is still tentative (e.g. "pick 5 of 7"), leave **Used** blank for un
 |------|----------|-------|
 | [superlative-animals.md](superlative-animals.md) | Superlative animals (not extinct) | Round 1 candidate |
 | [nz-animals.md](nz-animals.md) | NZ animals | Round 2 twist on superlatives; 7 clues, usually pick 5 |
-| [world-leaders.md](world-leaders.md) | World leaders | Leader→country or country+role→leader; verify before each event |
-| [sci-fi-fantasy.md](sci-fi-fantasy.md) | Sci-fi & fantasy | **Round 1** pair — see [made-in-nz.md](made-in-nz.md); not assigned |
-| [made-in-nz.md](made-in-nz.md) | Made in NZ | **Round 2** twist on sci-fi & fantasy; not assigned |
+| [world-leaders.md](world-leaders.md) | World leaders | 9 slots, L→C / C→L; verified Dec 2026; gender-balanced |
+| [sci-fi-fantasy.md](sci-fi-fantasy.md) | Sci-fi & fantasy | **Round 1** pair — [made-in-nz.md](made-in-nz.md); person-balance on board |
+| [made-in-nz.md](made-in-nz.md) | Made in NZ | **Round 2** twist; 7 clues incl. Galadriel |
 | [geometry.md](geometry.md) | Geometry | Round 1; possible R2 twist: Geometry in design (idea only) |

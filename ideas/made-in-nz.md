@@ -14,6 +14,6 @@ Round 2-style twist on [Sci-fi & fantasy](sci-fi-fantasy.md): same genre, produc
 | made-in-nz-02 | Town that's home to the Hobbiton set | Matamata | 2 | | |
 | made-in-nz-03 | Elf queen played by Cate Blanchett | Galadriel | 3 | | *Lord of the Rings* |
 | made-in-nz-04 | Kiwi vampire flatmate mockumentary | *What We Do in the Shadows* | 4 | | 2014 film |
-| made-in-nz-05 | Wellington company behind *Avatar*'s effects | Wētā FX | 4 | | Accept **Weta Digital** (former name) |
-| made-in-nz-06 | Volcano that played Mount Doom | Mount Ngauruhoe | 5 | | Tongariro National Park |
-| made-in-nz-07 | Coromandel sea arch in *Narnia: Prince Caspian* | Cathedral Cove | 6 | | Accept **Te Whanganui-A-Hei** |
+| made-in-nz-05 | Wellington company behind *Avatar*'s effects | Wētā FX | 5 | | Accept **Weta Digital** (former name) |
+| made-in-nz-06 | Volcano that played Mount Doom | Mount Ngauruhoe | 6 | | Tongariro National Park |
+| made-in-nz-07 | Coromandel sea arch in *Narnia: Prince Caspian* | Cathedral Cove | 7 | | Accept **Te Whanganui-A-Hei** |
