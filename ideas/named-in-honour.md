@@ -41,5 +41,5 @@ Ten **different** clues (not drawn from the Round 1 set). **6 women / 4 men** am
 | named-in-honour-r2-06 | NZ's largest city | Lord Auckland | m | 6 | | **George Eden**, Earl of Auckland |
 | named-in-honour-r2-07 | 1850s women's trousers worn under a skirt | Amelia Bloomer | f | 7 | | **Bloomers** |
 | named-in-honour-r2-08 | Addictive chemical in tobacco | Jean Nicot | m | 8 | | **Nicotine** |
-| named-in-honour-r2-09 | NASA's newest flagship space telescope | Nancy Grace Roman | f | 9 | | Nancy Grace Roman Space Telescope launched 30 August 2026 on Falcon Heavy (verified 10 December 2026). Roman was NASA's first chief of astronomy, called the "mother of Hubble". Do **not** phrase as high resolution — strength is wide field; Webb is sharper |
+| named-in-honour-r2-09 | NASA's newest flagship space telescope | Nancy Grace Roman | f | 9 | | Nancy Grace Roman Space Telescope launched 30 August 2026 on Falcon Heavy (verified 10 December 2026). Roman was NASA's first chief of astronomy, called the "mother of Hubble". Alt prompt: **NASA's latest high-resolution orbiting telescope**. First seven images released 7 December 2026 (US time) at AGU26, including Carina Nebula, Orion Nebula, Milky Way core; largest image over 10 billion pixels |
 | named-in-honour-r2-10 | European Space Agency's Mars rover | Rosalind Franklin | f | 10 | | |
