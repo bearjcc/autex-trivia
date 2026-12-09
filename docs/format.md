@@ -17,6 +17,7 @@ Each category file notes anything **awkward on paper** under **Paper answers** (
 
 - **Answers** must be writable in **English** (words, proper names, numerals). Non-Latin script may appear **on screen as the clue only** (e.g. place-name endonyms); players still write the **English** country or place name.
 - **Lyric blanks** and **tongue-twister** puzzles: scored answers are **short words or numbers** — fine on paper.
+- **Two-word answers** are fine when the category defines them (e.g. [Double Poly](../ideas/poly.md#double-poly-bonus--variant)); see **per-word scoring** below.
 - Avoid boarding answers that are **only** symbols, yes/no without a written word, or **very long official titles** unless the host accepts a **short labelled form** (noted in the category file).
 
 ## Cultural nods (country-based categories)
@@ -54,7 +55,7 @@ Do not replace hard cells with freebies; tuck nods at a **fairly easy** rung and
 
 - **Short prompts**, not full sentences (e.g. `Heaviest parrot`, not "Which bird is the heaviest parrot?").
 - Optional host notes in the ideas bank cover wording caveats, accepted alternates, and sources.
-- **Image-clued categories** are an exception: the on-screen image is the clue; the ideas file may store a longer host line (see below).
+- **Image-clued** and **animated (GIF)** clues are exceptions: the on-screen asset is the clue; the ideas file may store a longer host line (see below).
 
 ## Category type: image-clued
 
@@ -70,6 +71,14 @@ The **image is shown on screen** (projector / slide). Players answer from what t
   - **Licence / usage** — licence text or a link, plus any **non-CC** restrictions (Indigenous flags, government symbols, etc.)
 
 **Populate assets:** Cloud Agent VMs may not reach Wikimedia; run [`assets/flags/fetch-from-commons.sh`](../assets/flags/fetch-from-commons.sh) on a machine with open egress before the event, then commit binaries if your repo policy allows.
+
+### Animated (GIF) clues
+
+Same rules as **image-clued**, but the file is a **looped GIF** (or short silent video treated like a GIF on slides). The motion carries information (timing, before/after, rhythm).
+
+- Store under **`assets/<category-slug>/`** (e.g. [`assets/poly/polyrhythmic-polygons.gif`](../assets/poly/SOURCES.md)).
+- In the bank row, set **Image** to the repo path and **Notes** to what players should infer from the loop (hosts still avoid giving away the answer in speech).
+- Prefer **small file size** and **high contrast** for projectors; loop seamlessly.
 
 **Private office trivia:** Indigenous and cultural flags often have **copyright or protocol conditions** beyond generic Creative Commons. Record them in the bank and use only for internal Autex nights unless you obtain wider permission.
 
@@ -91,6 +100,14 @@ Some categories keep the **column title secret** until someone solves it. The ho
 **Acronyms:** Allowed only when the letters **stand for a name that derives from the morpheme** (e.g. camera **ISO** from the International Organization for Standardization, whose short name was chosen from Greek *isos* "equal"). Note the link in **Notes**; treat as optional if pronunciation is "eye-ess-oh".
 
 **Round 2 twist (idea):** Paired category with the **opposite** prefix (e.g. *Hypo* after *Hyper*). Fresh clues only; same morpheme rule; watch **traps** (e.g. *hypodermic* is **hypo**, not hyper).
+
+### Double Poly (bonus / variant)
+
+One prompt; scored answer is **two words**, each a genuine **poly-** morpheme word (see [`ideas/poly.md`](../ideas/poly.md#double-poly-bonus--variant)).
+
+**Per-word scoring (optional on paper):** Players write both words. Award **1 point per correct word** (0, 1, or 2 per clue). If you still use the Jeopardy ladder, each word can count as **half the cell value** (host rounds or keeps halves — note on the night). Do **not** double the ladder values; one clue, two partial marks max.
+
+**R1 overlap:** Avoid double-poly pairs that repeat **both** Round 1 board answers unless the night uses Double Poly **instead of** standard Poly R1; the bank marks conflicts.
 
 ## Spares (ideas bank)
 

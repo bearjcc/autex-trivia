@@ -2,9 +2,9 @@
 
 **Category type:** [Hidden category word](../docs/format.md#category-type-hidden-category-word) — column title stays secret; each answer embeds Greek **πολύς** (*polys*, **many**) as a real **poly-** morpheme ([morpheme rule](../docs/format.md#category-type-hidden-category-word)).
 
-**Proposed use:** Round 1 (**eight** on board: six prefix **poly-** answers + **Copolymer** mid-word curve + **Polyp** spelling curve at top value) + Round 2 twist [**Mono**](#round-2-set--mono-twist) (fresh **mono-** clues; same point ladder; [format.md](../docs/format.md)).
+**Proposed use:** Round 1 (**eight** on board: six prefix **poly-** answers + **Copolymer** mid-word curve + **Polyp** spelling curve at top value) + Round 2 twist [**Mono**](#round-2-set--mono-twist) (fresh **mono-** clues; same point ladder; [format.md](../docs/format.md)). Optional [**Double Poly**](#double-poly-bonus--variant) bonus column, tie-break set, or mini-board (seven rungs; same ladder ranks, no doubling).
 
-**Paper answers:** All board answers are single English words or **carbon monoxide** (two words) — fine on paper ([format.md](../docs/format.md#paper-answer-rules-bank-wide)).
+**Paper answers:** Round 1 / Mono: single words or **carbon monoxide** (two words). **Double Poly:** two **poly-** words per clue — write both; **per-word scoring** (0–2 marks per clue) in [format.md](../docs/format.md#double-poly-bonus--variant).
 
 **Event assignment:** none yet.
 
@@ -70,11 +70,38 @@
 | Single large stone monument | Monolith | **Mono-** + *lithos* (stone). [Wikipedia – Monolith](https://en.wikipedia.org/wiki/Monolith) |
 | Where monks live | Monastery | Same *monachos* root as **mono-r2-08**; use as spare swap if **monk** feels too cryptic |
 
+## Double Poly (bonus / variant)
+
+**Format:** One short prompt per cell; answer is **two words**, both genuine **poly-** morphemes (not a single compound hyphenation unless both parts stand alone as dictionary words). Same difficulty **ranks 1→7**; do **not** double point values — use [per-word scoring](../docs/format.md#double-poly-bonus--variant) on paper.
+
+**When to use:** After standard **Poly R1** as a speed round; as **hard spares / tie-breakers** (pick any row); or as a standalone variant if you skip the hidden single-word Poly board.
+
+| ID | Prompt | Answer | Diff | Image | Used | Notes |
+|----|--------|--------|------|-------|------|-------|
+| dpoly-01 | Fleece fabric; long-chain macromolecule class | **Polyester** **Polymer** | 1 | | | **R1 overlap:** **Polyester** is **poly-03** — second word is fresh. Accept either order if both words present. [Wikipedia – Polymer](https://en.wikipedia.org/wiki/Polymer) |
+| dpoly-02 | Many-lovers adjective; many-lovers network noun | **Polyamorous** **Polycule** | 2 | | | **R1 overlap:** **poly-06** / polycule spare — phrase telegraphs R1 to veterans. |
+| dpoly-03 | Pacific many-islands region; NZ tech institute (legacy name) | **Polynesian** **Polytechnic** | 3 | | | **R1 overlap:** **both words** are **poly-01** + **poly-02** answers — **do not** use on the same night as standard Poly R1 unless intentional gimme. *Polynesian* adjective form of **Polynesia**. |
+| dpoly-04 | Triangle pulsing in 3; square pulsing in 4 (animated) | **Polyrhythmic** **Polygons** | 4 | `assets/poly/polyrhythmic-polygons.gif` | | **GIF clue** — see [`assets/poly/SOURCES.md`](../assets/poly/SOURCES.md). **R1 overlap:** **poly-05** + **Polygon** hard spare. |
+| dpoly-05 | Samoan, Tongan, and Fijian speaker; many-islands person | **Polyglot** **Polynesian** | 5 | | | **R1 overlap:** **Polynesia** + **Polyglot** spare — clue is the joke pairing, not a census definition. Accept word order either way. |
+| dpoly-06 | Coral choir; mucous-membrane growth (biology sense) | **Polyphonic** **Polyp** | 6 | | | **R1 overlap:** **Polyp** is **poly-08** — lean on *singing* / *coral* in host chat. [Wikipedia – Polyphony](https://en.wikipedia.org/wiki/Polyphony) · [Coral polyp](https://en.wikipedia.org/wiki/Polyp_(coral)) |
+| dpoly-07 | Expert in every field; Odyssey Cyclops | **Polymath** **Polyphemus** | 7 | | | No R1 board overlap (both **hard spares** only). Person name + concept — not a [30/30](../docs/format.md#people-in-categories-gender-balance) category row alone. |
+
+**Board tip:** Easiest fabric/chemistry pair first; save mythology/math giant for rank 7. Run **dpoly-04** only when the GIF is on screen (silent loop).
+
+### Double Poly hard spares (tie-breakers / head-to-head)
+
+| Prompt | Answer | Notes / source |
+|--------|--------|----------------|
+| Many crystal grains in a metal; plastic built from repeated units | **Polycrystalline** **Polymer** | Materials nerd pair; **polymer** recurs from **dpoly-01**. [Wikipedia – Polycrystal](https://en.wikipedia.org/wiki/Polycrystal) |
+| Many-sided solid; many-term algebra expression | **Polyhedron** **Polynomial** | **R1 overlap:** **Polynomial** is **poly-04**; **polyhedron** off board. Geometry link. [Wikipedia – Polyhedron](https://en.wikipedia.org/wiki/Polyhedron) |
+
 ## Morpheme audit (Dec 2026)
 
 **Round 1 (poly-):** **Polynesia**, **Polytechnic**, **Polyester**, **Polynomial**, **Polyrhythmic**, **Polyamorous**, **Copolymer**, **Polyp** (*polypous*).
 
 **Round 2 (mono-):** **Monochrome**, **Monogamy**, **Monologue**, **Monorail**, **Monotonous**, **Monopoly**, **Carbon monoxide**, **Monk** (*monachos* ← *monos*).
+
+**Double Poly (pairs):** each row is two **poly-** morphemes (see table above).
 
 ## Sources (fact-check Dec 2026)
 
