@@ -8,7 +8,7 @@ Short prompts; plane and solid geometry.
 
 | ID | Prompt | Answer | Diff | Used | Notes |
 |----|--------|--------|------|------|-------|
-| geometry-01 | Two lines in a plane that never meet | Parallel | 1 | | |
+| geometry-01 | Lines in a flat plane that never meet | Parallel | 1 | | If two infinite lines that share a plane never intersect in Euclidean geometry, they must be parallel. (Euclidean rules out spherical/hyperbolic objections; sharing a plane rules out skew lines.) |
 | geometry-02 | Most influential geometry textbook ever | *Euclid's Elements* | 2 | | Not strictly the first; earlier *Elements* (e.g. Hippocrates of Chios) are lost |
 | geometry-03 | Number of Platonic solids | 5 | 3 | | |
 | geometry-04 | Degrees of freedom of an object free to move and rotate in 3D | 6 | 4 | | Must say **3D**; in 2D it is 3 |
