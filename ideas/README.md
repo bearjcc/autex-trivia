@@ -38,3 +38,4 @@ If an event is still tentative (e.g. "pick 5 of 7"), leave **Used** blank for un
 | [superlative-animals.md](superlative-animals.md) | Superlative animals (not extinct) | Round 1 candidate |
 | [nz-animals.md](nz-animals.md) | NZ animals | Round 2 twist on superlatives; 7 clues, usually pick 5 |
 | [world-leaders.md](world-leaders.md) | World leaders | Leader→country or country+role→leader; verify before each event |
+| [sci-fi-fantasy.md](sci-fi-fantasy.md) | Sci-fi & fantasy | Possible R2 twist: Made in NZ (idea only, no clues yet) |
