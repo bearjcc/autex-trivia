@@ -40,6 +40,25 @@ Twist: **women's team** (history, return, 2026 form). Eight **new** clues. **Dif
 | warriors-r2-07 | Warriors NRLW top point-scorer in 2026 | Patricia Maliepo | 7 | | **38** points. [RLP NRLW 2026 summary](https://www.rugbyleagueproject.org/seasons/nrlw-2026/warriors-w/summary.html) |
 | warriors-r2-08 | Warriors NRLW ladder finish in 2026 | 7th | 8 | | [Wikipedia — NZ Warriors Women](https://en.wikipedia.org/wiki/New_Zealand_Warriors_Women) |
 
+## Complete the lyrics — home victory song
+
+Post–home-win crowd chant. **Verify wording against the stadium screen** before play; lyrics below are **fan-posted** and may differ slightly on the night.
+
+Full text (reference):
+
+> We are the power, we are the speed, we are the skill, that's all we gonna need! Get out and shout and say it 'til the end, we are the Warriors, 100%!
+
+Written by **Peter Urlich** (dressing-room chant; commissioned by former CEO **Mick Watson**). Crowd version from **2023** with intro video led by **Savage**. [Urlich tribute](https://www.warriors.kiwi/news/2023/08/21/the-echo-of-the-our-iconic-chant-a-tribute-to-peter-urlich/) · [fan transcript](https://forums.leagueunlimited.com/threads/warriors-song.490415/)
+
+Not assigned to an event by default — pick blanks as a fun column or inserts.
+
+| ID | Prompt (fill the blank) | Answer | Diff | Used | Notes |
+|----|-------------------------|--------|------|------|-------|
+| warriors-lyrics-01 | We are the Warriors, ___ | 100% | 1 | | Accept **100 percent** |
+| warriors-lyrics-02 | That's all we gonna ___ | need | 2 | | |
+| warriors-lyrics-03 | We are the power, we are the ___ | speed | 3 | | |
+| warriors-lyrics-04 | We are the power, we are the speed, we are the ___ | skill | 4 | | |
+
 ## Optional extras (off board)
 
 | Prompt | Answer | Notes |
@@ -49,3 +68,5 @@ Twist: **women's team** (history, return, 2026 form). Eight **new** clues. **Dif
 | 2026 NRL regular-season finish | 2nd | Lost qualifying final to **Dolphins** 16–26 at Mt Smart. [Wikipedia — NZ Warriors](https://en.wikipedia.org/wiki/New_Zealand_Warriors) |
 | 2025 NRL co-captain alongside Fisher-Harris | Mitchell Barnett | |
 | Telco in the club's commercial branding | One New Zealand Warriors | Accept **One NZ Warriors** |
+| Songwriter of the Warriors victory song | Peter Urlich | [warriors.kiwi tribute](https://www.warriors.kiwi/news/2023/08/21/the-echo-of-the-our-iconic-chant-a-tribute-to-peter-urlich/) |
+| Kiwi rapper behind 2025 anthem *Warrior Nation* | Savage | [The Post](https://www.thepost.co.nz/culture/361048088/savage-brings-his-full-arc-wellingtons-great-sounds-great) |
