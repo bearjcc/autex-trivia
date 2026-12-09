@@ -10,18 +10,19 @@
 
 ## Round 1 set — national or group flag
 
-Eight clues · puzzle **Diff** ranked for a **Kiwi** room (Pacific + Australia neighbours first).
+Eight clues · puzzle **Diff** ranked for **Autex** (cafeteria flags are not free points — **Samoa** and **Tonga** off board).
 
 | ID | Host prompt (optional) | Answer | Image | Diff | Used | Source / licence | Notes |
 |----|------------------------|--------|-------|------|------|------------------|-------|
-| flags-r1-01 | Name the country | Fiji | `assets/flags/fiji.svg` | 1 | | [Commons](https://commons.wikimedia.org/wiki/File:Flag_of_Fiji.svg) · [SOURCES.md](../assets/flags/SOURCES.md) | |
-| flags-r1-02 | Name the country | Samoa | `assets/flags/samoa.svg` | 2 | | [Commons](https://commons.wikimedia.org/wiki/File:Flag_of_Samoa.svg) | |
-| flags-r1-03 | Name the country | Tonga | `assets/flags/tonga.svg` | 3 | | [Commons](https://commons.wikimedia.org/wiki/File:Flag_of_Tonga.svg) | |
-| flags-r1-04 | Name the country | Brazil | `assets/flags/brazil.svg` | 4 | | [Commons](https://commons.wikimedia.org/wiki/File:Flag_of_Brazil.svg) | |
-| flags-r1-05 | Name the country or territory | Cook Islands | `assets/flags/cook-islands.svg` | 5 | | [Commons](https://commons.wikimedia.org/wiki/File:Flag_of_the_Cook_Islands.svg) | NZ realm |
-| flags-r1-06 | Name the people or movement this flag represents | Tino Rangatiratanga | `assets/flags/tino-rangatiratanga.svg` | 6 | | [Commons](https://commons.wikimedia.org/wiki/File:Flag_of_Tino_Rangatiratanga.svg) | Accept **Māori flag** / **national Māori flag** if you cue "not a country". [Te Ara context](https://nzhistory.govt.nz/culture/maori-flag) |
-| flags-r1-07 | Name the people this flag represents | Torres Strait Islander peoples | `assets/flags/torres-strait.svg` | 7 | | [Commons](https://commons.wikimedia.org/wiki/File:Flag_of_the_Torres_Strait_Islanders.svg) · copyright — [SOURCES.md](../assets/flags/SOURCES.md) | Official flag proclaimed **14 July 1995**; designed **Bernard Namok** (1992). Accept **Torres Strait Islanders** / **Torres Strait Islander people**. A **flag of Australia** for that peoples; not the national ensign alone. [NIAA – Torres Strait Islander Flag](https://www.niaa.gov.au/indigenous-affairs/flags/torres-strait-islander-flag) |
-| flags-r1-08 | Name the country | Bhutan | `assets/flags/bhutan.svg` | 8 | | [Commons](https://commons.wikimedia.org/wiki/File:Flag_of_Bhutan.svg) | Dragon distinguishes from Wales / Wales is wrong |
+| flags-r1-01 | Name the country | Fiji | `assets/flags/fiji.svg` | 1 | | [Commons](https://commons.wikimedia.org/wiki/File:Flag_of_Fiji.svg) · [SOURCES.md](../assets/flags/SOURCES.md) | Sole Pacific **warm-up** (still flown on site) |
+| flags-r1-02 | Name the country | Brazil | `assets/flags/brazil.svg` | 2 | | [Commons](https://commons.wikimedia.org/wiki/File:Flag_of_Brazil.svg) | |
+| flags-r1-03 | Name the country or territory | Cook Islands | `assets/flags/cook-islands.svg` | 3 | | [Commons](https://commons.wikimedia.org/wiki/File:Flag_of_the_Cook_Islands.svg) | NZ realm |
+| flags-r1-04 | Name the country | Niue | `assets/flags/niue.svg` | 4 | | [Commons](https://commons.wikimedia.org/wiki/File:Flag_of_Niue.svg) | NZ realm; yellow field unlike Cook Islands |
+| flags-r1-05 | Name the country | Tuvalu | `assets/flags/tuvalu.svg` | 5 | | [Commons](https://commons.wikimedia.org/wiki/File:Flag_of_Tuvalu.svg) | Nine stars = nine islands |
+| flags-r1-06 | Name the country | Vanuatu | `assets/flags/vanuatu.svg` | 6 | | [Commons](https://commons.wikimedia.org/wiki/File:Flag_of_Vanuatu.svg) | Boar tusk / custom layout |
+| flags-r1-07 | Name the country | Solomon Islands | `assets/flags/solomon-islands.svg` | 7 | | [Commons](https://commons.wikimedia.org/wiki/File:Flag_of_the_Solomon_Islands.svg) | Five stars in saltire |
+| flags-r1-08 | Name this flag (official name) | Tino Rangatiratanga | `assets/flags/tino-rangatiratanga.svg` | 8 | | [Commons](https://commons.wikimedia.org/wiki/File:Flag_of_Tino_Rangatiratanga.svg) | Accept **the Tino Rangatiratanga flag**. **Do not** accept **Māori** or **Māori flag** — host: *we need the flag's name*. |
+| flags-r1-spare-board | Name the country | Papua New Guinea | `assets/flags/papua-new-guinea.svg` | ~7 | | [Commons](https://commons.wikimedia.org/wiki/File:Flag_of_Papua_New_Guinea.svg) | **Swap-in** for `flags-r1-07` if Solomon Islands feels too easy; bird-of-paradise side |
 
 ## Round 2 twist (pick one per night)
 
@@ -57,15 +58,19 @@ Facts checked against [2015–16 New Zealand flag referendums](https://en.wikipe
 | Name the country | Mozambique | `assets/flags/mozambique.svg` | AK-47 on flag |
 | Name the country | Kiribati | `assets/flags/kiribati.svg` | Pacific; sun above frigatebird |
 | Name the territory | Tokelau | `assets/flags/tokelau.svg` | NZ territory |
-| Name the country | Niue | `assets/flags/niue.svg` | NZ realm |
-| Name the country (**host trap**) | Republic of the Congo | `assets/flags/congo-republic.svg` | **Not** Democratic Republic of the Congo — that flag is sky blue with diagonal stripe ([DRC spare image](../assets/flags/dr-congo.svg)). Say **Republic of the Congo** or **Congo-Brazzaville**; reject **DRC** / **Congo-Kinshasa** |
-| Name the people | Australian Aboriginal peoples | `assets/flags/aboriginal.svg` | Harold Thomas design; **2022** free licence — [SOURCES.md](../assets/flags/SOURCES.md) |
+| Name the country | Papua New Guinea | `assets/flags/papua-new-guinea.svg` | Use when not on board |
+| Name the country | Bhutan | `assets/flags/bhutan.svg` | Dragon flag |
+| Name the people | Torres Strait Islander peoples | `assets/flags/torres-strait.svg` | **Bernard Namok**; official **14 July 1995** — [SOURCES.md](../assets/flags/SOURCES.md) |
+| Name the country (**host trap**) | Republic of the Congo | `assets/flags/congo-republic.svg` | **Not** DRC — companion `dr-congo.svg` |
+| Name the people | Australian Aboriginal peoples | `assets/flags/aboriginal.svg` | [SOURCES.md](../assets/flags/SOURCES.md) |
 
-## Easy or medium spares (off board)
+## Easy spares (off board)
 
-| Host prompt | Answer | Image |
-|-------------|--------|-------|
-| DRC trap companion | Democratic Republic of the Congo | `assets/flags/dr-congo.svg` |
+| Host prompt | Answer | Image | Notes |
+|-------------|--------|-------|-------|
+| Name the country | Samoa | `assets/flags/samoa.svg` | Flown in Autex cafeteria — too easy for default board |
+| Name the country | Tonga | `assets/flags/tonga.svg` | Same |
+| DRC trap companion | Democratic Republic of the Congo | `assets/flags/dr-congo.svg` | Pairs Congo hard spare |
 
 ## Asset checklist
 
