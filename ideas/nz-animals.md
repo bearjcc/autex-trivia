@@ -2,7 +2,7 @@
 
 Round 2-style twist on [Superlative animals](superlative-animals.md): same "extreme / distinctive" vibe, Aotearoa focus.
 
-**Proposed use:** Round 2 (double points).  
+**Proposed use:** Round 2 twist on [Superlative animals](superlative-animals.md) (same point ladder as Round 1).  
 **Event1:** Bear to **choose five** of the seven clues below.
 
 | ID | Prompt | Answer | Diff | Used | Notes |

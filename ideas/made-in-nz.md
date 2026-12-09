@@ -2,7 +2,7 @@
 
 Round 2-style twist on [Sci-fi & fantasy](sci-fi-fantasy.md): same genre, productions or locations tied to Aotearoa.
 
-**Proposed use:** Round 2 (double points).
+**Proposed use:** Round 2 twist on [Sci-fi & fantasy](sci-fi-fantasy.md) (same point ladder as Round 1).
 
 **Gender balance (default board):** person answers — Gollum (male), Galadriel (female); meets ≥30% among person clues.
 

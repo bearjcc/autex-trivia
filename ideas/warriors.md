@@ -27,7 +27,7 @@ Eight clues. **Diff** easiest first.
 
 ## Round 2 set — Warriors NRLW
 
-Twist: **women's team** (history, return, 2026 form). Eight **new** clues. **Diff** easiest first; points ×2 on the night.
+Twist: **women's team** (history, return, 2026 form). Eight **new** clues. **Diff** easiest first (same ladder as Round 1).
 
 | ID | Prompt | Answer | Diff | Used | Notes / source |
 |----|--------|--------|------|------|----------------|

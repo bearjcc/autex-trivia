@@ -19,4 +19,4 @@ Plain Markdown workspace for **Autex** design team trivia nights. No app, no bui
 
 ## Format in brief
 
-Jeopardy-style **categories** and **player-chosen** escalating values; **short prompts**; **no** answer-as-question inversion. Round 2 **doubles** difficulty and points and ideally **reuses a Round 1 theme with a twist**. People categories: ≥30% male and ≥30% female on the bank and each board. Details: [docs/format.md](docs/format.md).
+Jeopardy-style **categories** and **player-chosen** escalating values; **short prompts**; **no** answer-as-question inversion. Round 2 uses the **same points and difficulty ladder** as Round 1, with a **category twist** (fresh clues, same theme shift). People categories: ≥30% male and ≥30% female on the bank and each board. Details: [docs/format.md](docs/format.md).

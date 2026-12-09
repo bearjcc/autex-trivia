@@ -18,12 +18,11 @@
 
 **Board tip:** Play **hyper-01**–**hyper-06** first; save **hyper-07** for the top cell as the reveal curve ball.
 
-## Spares (off board)
+## Spare (off board)
 
 | Prompt | Answer | Notes |
 |--------|--------|-------|
-| Won't take no for an answer (two words) | Pushy person | **Letter-span** curve ball: `hy` + `per` in **pus**`hy` **`per`**`son`; NZ-friendly alt if you want a second twist |
-| UK high-street fashion brand | Dorothy Perkins | **Letter-span** curve ball: `hyper` letters across **Dorot**`hy` **`Per`**`kins`; weaker in NZ |
+| Rocket fuels that ignite on contact | Hypergolic | [Wikipedia – Hypergolic propellant](https://en.wikipedia.org/wiki/Hypergolic_propellant) |
 
 ## Round 2 twist idea (not built yet)
 
@@ -45,6 +44,7 @@ No separate clue table yet; add `ideas/hypo.md` when the twist is commissioned.
 |--------|--------|
 | Hyperbole | [Britannica – hyperbole](https://www.britannica.com/art/hyperbole) |
 | Hyperbolic (Pringle) | [Wikipedia – hyperbolic paraboloid](https://en.wikipedia.org/wiki/Hyperbolic_paraboloid) (Pringle chip cited as informal example) |
+| Hypergolic | [Wikipedia – Hypergolic propellant](https://en.wikipedia.org/wiki/Hypergolic_propellant) |
 | Hyperion (tree) | [Wikipedia – Hyperion (tree)](https://en.wikipedia.org/wiki/Hyperion_(tree)) (~115.92 m, tallest known living tree as of wiki's last update) |
 | Hyperion (name / etymology) | [Wikipedia – Hyperion (Titan)](https://en.wikipedia.org/wiki/Hyperion_(Titan)); [Wiktionary – ὑπέρ](https://en.wiktionary.org/wiki/%E1%BC%91%CF%80%CE%AD%CF%81) ("above") |
 | Hypertension / hyperthermia | Standard medical usage ([WHO hypertension](https://www.who.int/news-room/fact-sheets/detail/hypertension)) |

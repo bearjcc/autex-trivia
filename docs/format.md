@@ -17,10 +17,10 @@ Autex design team trivia uses a **Jeopardy-style board**: categories as columns,
 
 ### Round 2
 
-- **Double the difficulty and the points** for equivalent ranks (e.g. 200 → 1000).
-- **Ideal twist:** echo a Round 1 **theme** with a shift (e.g. *Superlative animals* → *NZ animals*).
+- **Same point values and difficulty ladder** as Round 1 for equivalent ranks (see [Point scale](#point-scale-suggested)).
+- **Category twist:** echo a Round 1 **theme** with a shift (e.g. *Superlative animals* → *NZ animals*), or a paired category mode (e.g. name the thing → name the person).
 - **Never reuse Round 1 items:** on a given night, Round 2 must use **fresh clues** — not the same facts, eponyms, leaders, or cells as Round 1, including flipped or rephrased versions of the same item.
-- Same board mechanics; values are just scaled up.
+- Same board mechanics otherwise (player-chosen category and value).
 
 ## Clues
 
@@ -33,10 +33,7 @@ Some categories keep the **column title secret** until someone solves it. The ho
 
 **Rule:** Each scored **answer** contains the category word **`hyper`** (or the Round 2 opposite, e.g. **`hypo`**) as a **contiguous substring**, usually at the **start** of one word (`Hyperactive`, `Hyperbole`, `Hyperlink`, …), and usually **heard** when the answer is spoken.
 
-**Curve balls (one per board, optional spares):** The category link is fair on the page but **not** obvious out loud or across a space. Mark them in the bank. Types:
-
-1. **Pronunciation** — spelling matches the prefix, but speech does not (e.g. **Hyperion** hy-PEER-ee-ən, not "HY-per-ion"; Greek **ὑπέρ**, "above"). Host frames: spelling counts for the game; etymology backs the link if challenged ([`ideas/hyper.md`](../ideas/hyper.md)).
-2. **Letter-span** — **`h-y-p-e-r`** in order but **not** as one word prefix, e.g. across a word break (`pushy person` → …`hy` … `per`…). Keep as spares unless you want a second twist.
+**Curve ball (one per board, optional spare):** Spelling matches the prefix, but **speech does not** (e.g. **Hyperion** hy-PEER-ee-ən, not "HY-per-ion"; Greek **ὑπέρ**, "above"). Host frames: spelling counts for the game; etymology backs the link if challenged ([`ideas/hyper.md`](../ideas/hyper.md)).
 
 **Round 2 twist (idea):** Paired category with the **opposite** prefix (e.g. *Hypo* after *Hyper*). Fresh clues only; watch **traps** (e.g. *hypodermic* is **hypo**, not hyper).
 
@@ -61,15 +58,17 @@ Mostly Kiwi women under 30 with design degrees, plus some older members, men, ov
 
 ## Point scale (suggested)
 
-| Rank in category | Round 1 | Round 2 |
-|------------------|---------|---------|
-| 1 (easiest)      | 100     | 200     |
-| 2                | 200     | 400     |
-| 3                | 300     | 600     |
-| 4                | 400     | 800     |
-| 5                | 500     | 1000    |
+Same scale **both rounds** (adjust on the night if the room wants faster play; **rank order** matters more than the exact numbers).
 
-Adjust on the night if the room wants faster play; the **rank order** matters more than the exact numbers.
+| Rank in category | Points |
+|------------------|--------|
+| 1 (easiest)      | 100    |
+| 2                | 200    |
+| 3                | 300    |
+| 4                | 400    |
+| 5                | 500    |
+
+Categories with more than five cells extend the ladder (e.g. 600 …) using the same step.
 
 ## Files in this repo
 

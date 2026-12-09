@@ -8,17 +8,17 @@
 
 ## Round 1
 
-| Category | Source file | Clues | Points (×1) |
-|----------|-------------|-------|-------------|
+| Category | Source file | Clues | Points (by rank) |
+|----------|-------------|-------|------------------|
 | Superlative animals (not extinct) | [ideas/superlative-animals.md](../ideas/superlative-animals.md) | `superlative-animals-01` … `superlative-animals-05` (all five) | 100–500 |
 
 ## Round 2
 
-Double difficulty and points (see [docs/format.md](../docs/format.md)).
+Same point scale as Round 1; **twist** only (see [docs/format.md](../docs/format.md)).
 
-| Category | Source file | Clues | Points (×2) |
-|----------|-------------|-------|-------------|
-| NZ animals (twist on Superlative animals) | [ideas/nz-animals.md](../ideas/nz-animals.md) | **Bear to choose 5 of 7** — see checklist below | 200–1000 (by rank) |
+| Category | Source file | Clues | Points (by rank) |
+|----------|-------------|-------|------------------|
+| NZ animals (twist on Superlative animals) | [ideas/nz-animals.md](../ideas/nz-animals.md) | **Bear to choose 5 of 7** — see checklist below | 100–500 |
 
 ### Twist
 
