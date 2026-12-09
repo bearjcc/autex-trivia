@@ -44,9 +44,9 @@ Each category file notes anything **awkward on paper** under **Paper answers** (
 | **Warriors** | Men's NRL | NRLW | *TBD* | [`warriors.md`](../ideas/warriors.md) |
 | **Music** | Name artist | Lyric blank | *TBD* | [`music.md`](../ideas/music.md) |
 | **Hyper** | hyper- words | *TBD* (hypo-) | *TBD* | [`hyper.md`](../ideas/hyper.md) |
-| **Iso** | iso- words | *TBD* | *TBD* | [`iso.md`](../ideas/iso.md) |
+| **Iso** | iso- words | *TBD* | Buried **iso** (optional) | [`iso.md`](../ideas/iso.md) |
 | **Tongue twisters** | Host reads | Team reader twist | *TBD* | [`tongue-twisters.md`](../ideas/tongue-twisters.md) |
-| **World leaders** | Leader → country | Country + role → leader | Hard leaders | [`world-leaders.md`](../ideas/world-leaders.md) |
+| **World leaders** | Leader → country | Country + role → leader | Hard leaders | [`world-leaders.md`](../ideas/world-leaders.md) (Stage 3 in file) |
 
 Stage 3 **TBD** rows are intentional gaps; the ideas file holds a one-line suggestion until Bear commissions a full set.
 

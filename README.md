@@ -6,17 +6,17 @@ Plain Markdown workspace for **Autex** design team trivia nights. No app, no bui
 
 | What | Where |
 |------|-------|
-| Game rules and rounds | [docs/format.md](docs/format.md) |
-| Question ideas (by category) | [ideas/](ideas/) |
+| Game format (families & stages) | [docs/format.md](docs/format.md) |
+| Question bank | [ideas/](ideas/) |
 | Nights and lineups | [events/](events/) |
 | First night (draft) | [events/event1.md](events/event1.md) |
 
 ## Workflow
 
-1. **Collect** — add rows to a category under [`ideas/`](ideas/) (or start a new category file; see [ideas/README.md](ideas/README.md)).
-2. **Assign** — create or edit an file under [`events/`](events/) (e.g. `event2.md`) linking categories and clue IDs for Round 1 and Round 2.
-3. **Lock** — when the board is final, set **Used** on each played clue and set the event **Status** to `final`.
+1. **Collect** — add rows under [`ideas/`](ideas/) (see [ideas/README.md](ideas/README.md)).
+2. **Assign** — edit [`events/eventN.md`](events/) with **families** and clue IDs for each **stage**.
+3. **Lock** — set **Used** on played clues; set event **Status** to `final`.
 
 ## Format in brief
 
-Jeopardy-style **categories** and **player-chosen** escalating values; **short prompts**; **no** answer-as-question inversion. Round 2 uses the **same points and difficulty ladder** as Round 1, with a **category twist** (fresh clues, same theme shift). People categories: ≥30% male and ≥30% female on the bank and each board. Details: [docs/format.md](docs/format.md).
+**Families** of **three stages** (easy → harder → optional very hard). Host reads clues **in order**; everyone writes on paper (solo or pairs). **1 point** per correct answer by default (per-word for Double Poly). Not a player-picked grid. Broadcast **Jeopardy!** uses three TV rounds with a buzzer; Autex nights do not. People categories: ≥30% male and ≥30% female. Details: [docs/format.md](docs/format.md).

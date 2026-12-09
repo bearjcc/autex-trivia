@@ -1,11 +1,12 @@
 # NZ animals
 
-Round 2-style twist on [Superlative animals](superlative-animals.md): same "extreme / distinctive" vibe, Aotearoa focus.
+**Family:** [Superlative animals](superlative-animals.md) — **Stage 2** (Aotearoa). **Stage 3** *TBD* on parent file.
 
-**Proposed use:** Round 2 twist on [Superlative animals](superlative-animals.md) (same point ladder as Round 1).  
-**Event1:** Bear to **choose five** of the seven clues below.
+**Proposed use:** Stage 2 of superlatives family. **Event1:** Bear to **choose five** of the seven clues below.
 
 **Paper answers:** Animal names; macrons optional on paper ([format.md](../docs/format.md#paper-answer-rules-bank-wide)).
+
+## Stage 2 set
 
 | ID | Prompt | Answer | Diff | Used | Notes |
 |----|--------|--------|------|------|-------|

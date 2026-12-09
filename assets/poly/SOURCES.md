@@ -1,6 +1,6 @@
 # Poly category assets
 
-## `polyrhythmic-polygons.gif` (Poly R1 **poly-r1-04**)
+## `polyrhythmic-polygons.gif` (Counting roots S3 **counting-roots-s3-04**)
 
 **Purpose:** Animated clue for the pair **Polyrhythmic** **Polygons** — players see two shapes pulsing on different beat subdivisions.
 

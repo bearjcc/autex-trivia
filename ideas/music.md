@@ -2,21 +2,21 @@
 
 Pop and NZ hits for the Autex design team (mostly Kiwi women under 30, plus some older, male, or overseas players).
 
-**Proposed use:** Round 1 [**Name the artist**](#round-1-set--name-the-artist) + Round 2 twist [**Complete the lyrics**](#round-2-set--complete-the-lyrics) (fresh songs only; [format.md](../docs/format.md)).
+**Family:** Music — **Stage 1** [name the artist](#stage-1-set--name-the-artist) · **Stage 2** [lyric blank](#stage-2-set--complete-the-lyrics) · **Stage 3** *TBD*.
 
 **Not duplicated:** Warriors crowd victory chant lives in [warriors.md](warriors.md) — do not reuse here.
 
 **Lyrics:** One short quoted line per clue (~fair dealing). **Verify** against Genius (or label text) before play. Blank is **not** the song title word.
 
-**R2 lyric audit (Dec 2026):** Lines checked against mirrored lyric corpora on GitHub (Genius blocked from Cloud Agent egress). Full source lines in the [R2 verification table](#r2-lyric-verification-full-source-lines).
+**Stage 2 lyric audit (Dec 2026):** Lines checked against mirrored lyric corpora on GitHub (Genius blocked from Cloud Agent egress). Full source lines in the [R2 verification table](#r2-lyric-verification-full-source-lines).
 
 **Gender balance (lead vocalist, each round):** count **male-fronted** vs **female-fronted** (solo or dominant lead; mixed bands noted). Target **≥30%** each per round. **Lorde** appears **once** on the R1 board only.
 
-**Paper answers:** Round 1 artist names and Round 2 **single-word lyric blanks** are writable English ([format.md](../docs/format.md#paper-answer-rules-bank-wide)).
+**Paper answers:** Stage 1 artist names and Stage 2 **single-word lyric blanks** — writable English ([format.md](../docs/format.md#paper-answer-rules-bank-wide)).
 
 **Event assignment:** none yet.
 
-## Round 1 set — name the artist
+## Stage 1 set — name the artist
 
 Prompt = **song title** (year optional). Answer = **artist** (accept featured artists only where noted).
 
@@ -33,9 +33,9 @@ Eight clues · ~half **NZ** / half **global** · **4 male-fronted / 4 female-fro
 | music-r1-07 | *Don't Dream It's Over* (1986) | Crowded House | m | 7 | | NZ heritage + global; Neil Finn lead | [Genius](https://genius.com/Crowded-house-dont-dream-its-over-lyrics) · [AudioCulture](https://www.audioculture.co.nz/artists/crowded-house) |
 | music-r1-08 | *Sway* (1997) | Bic Runga | f | 8 | | Strong NZ recognition; slightly less instant than *Royals* for under-30s | [Genius](https://genius.com/Bic-runga-sway-lyrics) · [AudioCulture](https://www.audioculture.co.nz/artists/bic-runga) |
 
-## Round 2 set — complete the lyrics
+## Stage 2 set — complete the lyrics
 
-**Different songs** from Round 1. Prompt = one line with **___**; answer = missing word(s). Song named in notes only (host can say "from *[title]*").
+**Different songs** from Stage 1. Prompt = one line with **___**; answer = missing word(s). Song named in notes only (host can say "from *[title]*").
 
 Eight clues · **4 male-fronted / 4 female-fronted** · difficulty = how likely this room finishes the line.
 
@@ -50,7 +50,7 @@ Eight clues · **4 male-fronted / 4 female-fronted** · difficulty = how likely 
 | music-r2-07 | Thunder only happens when it's ___ | raining | *Dreams* — Fleetwood Mac | f | 7 | | Stevie Nicks lead single | [Genius](https://genius.com/Fleetwood-mac-dreams-lyrics) · [corpus](https://raw.githubusercontent.com/mathigatti/pop-lyrics-dataset/master/lyrics/fleetwood-mac/14972.txt) |
 | music-r2-08 | When I was a broken ___ | soul | *Sway* — Bic Runga | f | 8 | | NZ; verse (not title hook "sway") | [Genius](https://genius.com/Bic-runga-sway-lyrics) · [corpus](https://raw.githubusercontent.com/NickLargey/TextMiningAssignment3/main/Training%20Songs/Pop/Sway.txt) |
 
-### R2 lyric verification (full source lines)
+### Stage 2 lyric verification (full source lines)
 
 Fetched Dec 2026 (Genius/AZLyrics not reachable from agent VM; GitHub lyric mirrors used).
 
@@ -66,6 +66,10 @@ Fetched Dec 2026 (Genius/AZLyrics not reachable from agent VM; GitHub lyric mirr
 | music-r2-08 | Bic Runga | *Sway* | When I was a broken soul | [Sway.txt](https://raw.githubusercontent.com/NickLargey/TextMiningAssignment3/main/Training%20Songs/Pop/Sway.txt) |
 
 **Board moves (Dec 2026):** **music-r2-03** *Team* / moon, **music-r2-07** *Wuthering Heights*, **music-r2-08** *Green Light* / it → [hard spares](#hard-spares-tie-breakers--head-to-head) (too hard or too guessable). Backfilled with Gotye, *Dreams*, Bic *Sway* verse.
+
+## Stage 3 — TBD
+
+**Suggestion:** Optional **hard lyric spares** (*Team*, *Wuthering Heights*, *Green Light*) or **album title** from artist (new clues, no reuse).
 
 ## Hard spares (tie-breakers / head-to-head)
 

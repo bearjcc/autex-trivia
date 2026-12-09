@@ -4,12 +4,12 @@
 
 ## Two play modes (same nine slots)
 
-Use one column on the board; pick **one mode per round** (or split across Round 1 and Round 2).
+**Family:** World leaders — **Stage 1** leader → country · **Stage 2** country + role → leader · **Stage 3** [hard leaders](#stage-3-set--hard-leaders) (optional).
 
-| Mode | Host gives | Players answer |
-|------|------------|----------------|
-| **Leader → country** | Leader's name | Country (role optional bonus; L→C answer column includes role for clarity) |
-| **Country + role → leader** | Country **and** role (e.g. `UK prime minister`) | Leader's name |
+| Stage | Host gives | Players answer |
+|-------|------------|----------------|
+| **Stage 1 — L→C** | Leader's name | Country (role in notes; optional bonus) |
+| **Stage 2 — C→L** | Country **and** role (e.g. `UK prime minister`) | Leader's name |
 
 **Country + role → leader:** always state the **role** in the C→L prompt. Australia, Sweden, and the UK have a **monarch** as head of state; without the role, the country alone is ambiguous.
 
@@ -20,6 +20,10 @@ Use one column on the board; pick **one mode per round** (or split across Round 
 **Paper answers:** Leader and country names in English — fine on paper ([format.md](../docs/format.md#paper-answer-rules-bank-wide)). No dedicated roster nod beyond general board mix.
 
 **Event assignment:** none yet.
+
+## Stage 1 set — leader → country
+
+Use **L→C** columns. **Stage 2** uses the same rows with **C→L** prompts (see [format.md](../docs/format.md#category-families-bank)).
 
 | ID | L→C prompt | L→C answer | C→L prompt | C→L answer | Diff | Used | Notes |
 |----|------------|------------|------------|------------|------|------|-------|
@@ -33,10 +37,20 @@ Use one column on the board; pick **one mode per round** (or split across Round 
 | world-leaders-08 | Ulf Kristersson | Sweden (Prime Minister) | Sweden prime minister | Ulf Kristersson | 8 | | Second term began 4 December 2026 |
 | world-leaders-09 | Claudia Sheinbaum | Mexico (President) | Mexico president | Claudia Sheinbaum | 9 | | Mexico's first female president; hardest for this crowd |
 
+## Stage 3 set — hard leaders
+
+Optional **4–6** if the room did well. Use **both** L→C and C→L as for Stages 1–2.
+
+| ID | L→C prompt | L→C answer | C→L prompt | C→L answer | Diff | Used | Notes |
+|----|------------|------------|------------|------------|------|------|-------|
+| world-leaders-s3-01 | Nayib Bukele | El Salvador (President) | El Salvador president | Nayib Bukele | 1 | | [Wikipedia – Nayib Bukele](https://en.wikipedia.org/wiki/Nayib_Bukele) |
+| world-leaders-s3-02 | Mette Frederiksen | Denmark (Prime Minister) | Denmark prime minister | Mette Frederiksen | 2 | | f |
+| world-leaders-s3-03 | Justin Trudeau | Canada (Prime Minister) | Canada prime minister | Justin Trudeau | 3 | | Recheck incumbent before play |
+
 ## Hard spares (tie-breakers / head-to-head)
 
 | L→C prompt | L→C answer | C→L prompt | C→L answer | Notes / source |
 |------------|------------|------------|------------|----------------|
-| Nayib Bukele | El Salvador (President) | El Salvador president | Nayib Bukele | m | [Wikipedia – Nayib Bukele](https://en.wikipedia.org/wiki/Nayib_Bukele) |
-| Mette Frederiksen | Denmark (Prime Minister) | Denmark prime minister | Mette Frederiksen | f | [Wikipedia – Mette Frederiksen](https://en.wikipedia.org/wiki/Mette_Frederiksen) |
-| Justin Trudeau | Canada (Prime Minister) | Canada prime minister | Justin Trudeau | m | Recheck incumbent before play | [Wikipedia – Prime Minister of Canada](https://en.wikipedia.org/wiki/Prime_Minister_of_Canada) |
+| Nayib Bukele | El Salvador (President) | El Salvador president | Nayib Bukele | m | Also **Stage 3** `world-leaders-s3-01` |
+| Mette Frederiksen | Denmark (Prime Minister) | Denmark prime minister | Mette Frederiksen | f | Also **s3-02** |
+| Justin Trudeau | Canada (Prime Minister) | Canada prime minister | Justin Trudeau | m | Also **s3-03** |

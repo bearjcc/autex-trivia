@@ -1,14 +1,16 @@
 # Made in NZ
 
-Round 2-style twist on [Sci-fi & fantasy](sci-fi-fantasy.md): same genre, productions or locations tied to Aotearoa.
+**Family:** [Sci-fi & fantasy](sci-fi-fantasy.md) — **Stage 2** (NZ locations & genre on screen).
 
-**Proposed use:** Round 2 twist on [Sci-fi & fantasy](sci-fi-fantasy.md) (same point ladder as Round 1).
+**Proposed use:** Stage 2 of sci-fi family.
 
 **Gender balance (default board):** person answers — Gollum (male), Galadriel (female); meets ≥30% among person clues.
 
 **Paper answers:** Mostly plain names; **`made-in-nz-03`** — accept title **without** italics: `What We Do in the Shadows` written as **What We Do in the Shadows** (or **WWDITS** only if host pre-announces shorthand).
 
 **Event assignment:** none yet.
+
+## Stage 2 set
 
 | ID | Prompt | Answer | Diff | Used | Notes |
 |----|--------|--------|------|------|-------|
@@ -21,7 +23,7 @@ Round 2-style twist on [Sci-fi & fantasy](sci-fi-fantasy.md): same genre, produc
 | made-in-nz-07 | Volcano that played Mount Doom | Mount Ngauruhoe | 7 | | Tongariro National Park |
 | made-in-nz-08 | Wairarapa pinnacles in *Return of the King* (Paths of the Dead) | Putangirua Pinnacles | 8 | | Was **Cathedral Cove** at top rank (easier). [DOC – Putangirua Pinnacles](https://www.doc.govt.nz/parks-and-recreation/places-to-go/wellington-kapiti/places/putangirua-pinnacles/) |
 
-**Rebalance (Dec 2026):** Raised upper rungs vs Round 1 sci-fi; **Matamata** / **Cathedral Cove** → medium spares.
+**Rebalance (Dec 2026):** Raised upper rungs vs Stage 1 sci-fi; **Matamata** / **Cathedral Cove** → medium spares.
 
 ## Hard spares (tie-breakers / head-to-head)
 

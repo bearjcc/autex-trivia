@@ -2,11 +2,13 @@
 
 **Category type:** [Hidden category word](../docs/format.md#category-type-hidden-category-word) — column title stays secret; each answer embeds Greek **ὑπέρ** (*hyper*, **over, beyond**) as a real morpheme (see [morpheme rule](../docs/format.md#category-type-hidden-category-word)).
 
-**Proposed use:** Round 1 (**seven** on board: six spoken **hyper-** answers + **Hyperion** as the pronunciation curve ball at the highest value).
+**Family:** Hyper — **Stage 1** (**seven** clues: six **hyper-** answers + **Hyperion** curve) · **Stage 2** *TBD* · **Stage 3** *TBD*.
 
 **Paper answers:** Single-word answers — fine on paper ([format.md](../docs/format.md#paper-answer-rules-bank-wide)).
 
 **Event assignment:** none yet.
+
+## Stage 1 set
 
 | ID | Prompt | Answer | Diff | Used | Notes |
 |----|--------|--------|------|------|-------|
@@ -32,19 +34,13 @@
 |--------|--------|-------|
 | (none yet) | | Add only **hyper-** morpheme words |
 
-## Round 2 twist idea (not built yet)
+## Stage 2 — TBD
 
-**Hypo** — same hidden-word mechanic with **`hypo`** instead of **`hyper`**. Seed answers (verify before play):
+**Suggestion:** **Hypo-** mirror (opposite prefix): **Hypothermia**, **Hypodermic**, **Hypothesis**, **Hypotenuse**, **Hypochondriac** — verify etymology before boarding.
 
-| Prompt (seed) | Answer (seed) | Trap / note |
-|---------------|---------------|-------------|
-| Dangerously low body temperature | Hypothermia | Opposite of hyper-05 |
-| Needle under the skin | Hypodermic | **Hypo**, not hyper — good misfire if players assume the R1 theme |
-| Educated guess in science | Hypothesis | |
-| Longest side of a right triangle | Hypotenuse | Geometry tie-in |
-| Chronic worry about illness | Hypochondriac | |
+## Stage 3 — TBD
 
-No separate clue table yet; add `ideas/hypo.md` when the twist is commissioned.
+**Suggestion:** Optional single **Hypergolic** plus mixed **hyper-/hypo-** curve-ball round (one cell each) if the room aces Stages 1–2.
 
 ## Morpheme audit (board, Dec 2026)
 

@@ -2,12 +2,11 @@
 
 **Category type:** [Image-clued](../docs/format.md#category-type-image-clued) — Bear will supply **2D diagrams** (solve-for-**x** style). Assets will live under `assets/geometry-diagrams/` once artwork is added.
 
-**Proposed use:**
-
-- **Round 1 twist or paired category** with [geometry.md](geometry.md) (definitions, vocabulary), **or**
-- **Round 2 twist** for *Geometry in design* (angles, ratios from [geometry.md](geometry.md) seed ideas).
+**Family:** [Geometry](geometry.md) — placeholder for **Stage 2** diagrams and/or **Stage 3** solve-for-**x** images (Bear-supplied).
 
 **Status:** stub only — no ranked clues yet.
+
+**Paper answers:** When live, numeric **x** or short expressions — note any symbol-heavy answers here ([format.md](../docs/format.md#paper-answer-rules-bank-wide)).
 
 ## When clues are added
 

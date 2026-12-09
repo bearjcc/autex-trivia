@@ -2,11 +2,13 @@
 
 **Category type:** [Hidden category word](../docs/format.md#category-type-hidden-category-word) — column title stays secret; each answer embeds Greek **ἴσος** (*isos*, **equal**) as a real **iso-** morpheme ([morpheme rule](../docs/format.md#category-type-hidden-category-word)).
 
-**Proposed use:** Round 1 (**eight** on board: seven prefix **iso-** answers, optional **iso-07** + **Anisotropic** curve at top value). Same point ladder both rounds ([format.md](../docs/format.md)).
+**Family:** Iso — **Stage 1** (eight clues) · **Stage 2** *TBD* · **Stage 3** *TBD* (optional mini-set possible).
 
 **Paper answers:** Single-word answers (plus optional **ISO** letters) — fine on paper ([format.md](../docs/format.md#paper-answer-rules-bank-wide)).
 
 **Event assignment:** none yet.
+
+## Stage 1 set
 
 | ID | Prompt | Answer | Diff | Used | Notes |
 |----|--------|--------|------|------|-------|
@@ -22,6 +24,19 @@
 **Board tip:** Play **iso-01**–**iso-06** to build the prefix theme; **iso-07** optional; save **iso-08** for the reveal (equal vs *unequal* directions).
 
 **Host traps (do not use):** **Isolation** / COVID **iso** (Latin *insula*, not *isos*). **Ischaemic** / **ischemic** (no *iso-* morpheme: *is* + *ch* + *emic*). Letter-coincidence words (**poison**, **Edison**, etc.) — see [format.md](../docs/format.md#category-type-hidden-category-word).
+
+## Stage 2 — TBD
+
+**Suggestion:** **An- / anti-** paired with **iso-** (e.g. **Anisotropic** moved to Stage 2 only) or a fresh **iso-** extension set (**Isotherm**, **Isopod**).
+
+## Stage 3 set — buried iso (optional)
+
+Host may run **4–6** if the room did well. Mid-word **iso-** morphemes.
+
+| Prompt | Answer | Notes |
+|--------|--------|-------|
+| Pupils of unequal size | Anisocoria | *An-* + **iso-** + *korē* |
+| Foam plastic precursor (e.g. MDI) | Diisocyanate | *Di-* + **iso-**cyanate group |
 
 ## Hard spares (tie-breakers / head-to-head)
 

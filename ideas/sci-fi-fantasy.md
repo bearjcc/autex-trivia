@@ -2,14 +2,15 @@
 
 Short prompts; mix of film, TV, and literature.
 
-**Proposed use:** Round 1.  
-**See also:** [Made in NZ](made-in-nz.md) for Round 2 twist.
+**Family:** Sci-fi on screen — **Stage 1** (this file) · **Stage 2** [Made in NZ](made-in-nz.md) · **Stage 3** *TBD* (see below).
 
 **Gender balance (default board):** person answers — Chewbacca, Bucky Barnes (male), Selina Kyle (female); meets ≥30% rule.
 
 **Paper answers:** Names and terms in English — fine on paper ([format.md](../docs/format.md#paper-answer-rules-bank-wide)).
 
 **Event assignment:** none yet.
+
+## Stage 1 set
 
 | ID | Prompt | Answer | Diff | Used | Notes |
 |----|--------|--------|------|------|-------|
@@ -18,6 +19,10 @@ Short prompts; mix of film, TV, and literature.
 | sci-fi-fantasy-03 | Catwoman's real name | Selina Kyle | 3 | | |
 | sci-fi-fantasy-04 | Desert planet in *Dune* | Arrakis | 4 | | Accept **Dune** |
 | sci-fi-fantasy-05 | Would fail a Voight-Kampff test | Replicant | 5 | | *Blade Runner*; accept **android** (the novel's term) |
+
+## Stage 3 — TBD
+
+**Suggestion:** Board 4–6 **hard spares** below (*Spice*, rings count, **HAL**), or **"before they were NZ"** global films with a Kiwi cast cameo (new clues).
 
 ## Hard spares (tie-breakers / head-to-head)
 

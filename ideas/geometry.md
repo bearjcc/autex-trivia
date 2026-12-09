@@ -2,11 +2,15 @@
 
 Short prompts; plane and solid geometry.
 
-**Proposed use:** Round 1.
+**Family:** Geometry — **Stage 1** (this file) · **Stage 2** *TBD* · **Stage 3** *TBD*.
+
+**Proposed use:** Stage 1 vocabulary.
 
 **Paper answers:** Words and numerals — fine on paper ([format.md](../docs/format.md#paper-answer-rules-bank-wide)).
 
 **Event assignment:** none yet.
+
+## Stage 1 set
 
 | ID | Prompt | Answer | Diff | Used | Notes |
 |----|--------|--------|------|------|-------|
@@ -24,12 +28,10 @@ Short prompts; plane and solid geometry.
 | Platonic solid with triangular faces only | Tetrahedron | Four faces | [Wikipedia – Platonic solid](https://en.wikipedia.org/wiki/Platonic_solid) |
 | Curve traced by a circle rolling on a line | Cycloid | Design / mechanics link | [Wikipedia – Cycloid](https://en.wikipedia.org/wiki/Cycloid) |
 
-## Round 2 twist idea (not built yet)
+## Stage 2 — TBD
 
-**Geometry in design** — same discipline, angles and ratios designers meet at work. Seed facts for a future category file:
+**Suggestion:** **Geometry in design** — golden ratio ≈ **1.618**; A-series aspect **√2**; hexagons tile the plane, pentagons do not. Add [`geometry-diagrams.md`](geometry-diagrams.md) solve-for-**x** images later.
 
-- Golden ratio ≈ **1.618**
-- A-series paper aspect ratio is **√2** (≈ **1.414**)
-- Regular **hexagons** tile the plane; regular **pentagons** do not
+## Stage 3 — TBD
 
-No clues in the bank for this twist yet.
+**Suggestion:** Promote **hard spares** (triangle angle sum, **tetrahedron**, **cycloid**) as a 3–4 clue optional stage, or pair with diagram images.

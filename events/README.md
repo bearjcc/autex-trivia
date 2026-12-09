@@ -5,11 +5,11 @@ One Markdown file per trivia night: `event1.md`, `event2.md`, …
 ## Event file sections
 
 1. **Metadata** — date (when known), status (`draft` / `final`), hosts.
-2. **Round 1** — category files and clue IDs (or "all" if the full column is used).
-3. **Round 2** — categories, twist notes, same point scale as Round 1 (see [format.md](../docs/format.md)).
-4. **Checklist** — copy to the ideas bank when finalised.
+2. **Families on the night** — for each family, list **Stage 1**, **Stage 2**, and whether **Stage 3** will run if the room scores well.
+3. **Clue IDs** — from [`ideas/`](../ideas/) (or `all` for a full stage table).
+4. **Checklist** — mark **Used** in the bank when final.
 
-For categories where answers are **people**, confirm the clues on **this** board meet the ≥30% male / ≥30% female rule ([format.md](../docs/format.md)).
+For categories where answers are **people**, confirm the lineup meets ≥30% male / ≥30% female ([format.md](../docs/format.md)).
 
 ## Status meanings
 

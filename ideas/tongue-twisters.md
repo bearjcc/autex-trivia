@@ -10,24 +10,24 @@ The **presenter reads the full clue aloud** (exception to the usual short-prompt
 
 **Measures:** US **peck** / **bushel** where used — 1 peck = ¼ bushel = 8 US dry quarts ([NIST – peck](https://www.nist.gov/pml/owm/si-metric-si/si-units-mass), [Wikipedia – Peck](https://en.wikipedia.org/wiki/Peck)). State **US dry** if challenged.
 
-**Proposed use:** Round 1 (eight board clues) + Round 2 twist (eight **new** twisters; same point ladder as Round 1; [format.md](../docs/format.md)).
+**Family:** Tongue twisters — **Stage 1** host reads · **Stage 2** team reader twist · **Stage 3** *TBD* ([format.md](../docs/format.md)).
 
 **Paper answers:** Scored answers are **numerals or short words** — fine on paper ([format.md](../docs/format.md#paper-answer-rules-bank-wide)).
 
 **Event assignment:** none yet.
 
-## Round 1 twist (default)
+## Stage 1 twist (default)
 
 Host or designated reader reads the twister aloud to the room (may repeat once on request).
 
-## Round 2 twist (pick one per night)
+## Stage 2 twist (pick one per night)
 
 | Option | Mechanics |
 |--------|-----------|
-| **Bear's pick (suggested)** | After the category and value are chosen, **one player on the answering team** reads the twister aloud **to their own team only** (card on screen or handed to them). Host timer starts when they begin; team may ask for **one** repeat read by the same player. **2-person teams:** one reads, **both** write the same answer on one sheet. **Solo** at a pair table: that player reads to themselves OR host does a **single** public read (room agreement). Kiwi reader on a Kiwi team: accent clash flips — still funny. |
-| **Alternative: lip-sync lock** | Host reads aloud **once** to the room, but the answering team must submit the answer in writing **before** discussing aloud (30 s). Reduces table-echo advantage; keeps pronunciation chaos for everyone else. |
+| **Bear's pick (suggested)** | Before each clue, **one player on the team** reads the twister aloud **to their own team only**. Host timer starts when they begin; **one** repeat allowed. **2-person teams:** one reads, **both** write on one sheet. |
+| **Alternative: lip-sync lock** | Host reads **once** to the room; team submits in writing **before** discussing aloud (30 s). |
 
-## Round 1 set
+## Stage 1 set
 
 Eight clues · puzzle **Diff** 1 = easiest.
 
@@ -42,9 +42,9 @@ Eight clues · puzzle **Diff** 1 = easiest.
 | tongue-twisters-r1-07 | How much wood would a woodchuck chuck on a rural **route** if a woodchuck could chuck wood? Five logs at dawn, five at dusk, four full days. How many logs for one woodchuck? | 40 | 7 | | (5 + 5) × 4 = 40 | **route** (rowt vs root), classic **wood** | Hypothetical rates; one woodchuck. |
 | tongue-twisters-r1-08 | Peter Piper picked a peck of pickled peppers from the herb patch — fresh **herbs**, not dried. A bushel holds four pecks. How many pecks fill half a bushel? | 2 | 8 | | 4 × ½ = 2 | **herbs** (silent H in US), **peck** / **bushel** (US dry) | Not asking quarts here; herb patch is flavour. |
 
-## Round 2 set
+## Stage 2 set
 
-Eight **new** twisters (no shared puzzle with Round 1). Same **Diff** ladder.
+Eight **new** twisters (no shared puzzle with Stage 1).
 
 | ID | Read-aloud question | Answer | Diff | Used | Working | Heckle bait (host) | Pitfalls / notes |
 |----|---------------------|--------|------|------|---------|-------------------|------------------|
@@ -56,6 +56,10 @@ Eight **new** twisters (no shared puzzle with Round 1). Same **Diff** ladder.
 | tongue-twisters-r2-06 | Betty Botter's brother bought six bitter butter batches at four bucks, returned two, and bought **aluminium** foil (not butter) with the change — ignore the foil. Bucks spent on butter kept? | 16 | 6 | | (6 − 2) × 4 = 16 | **aluminum** vs **aluminium** | Foil line is distraction; spend = **kept** batches only. |
 | tongue-twisters-r2-07 | Peter Piper's peck is one quarter of a bushel. Peck-picker Piper picks two full bushels of peppers. How many pecks? | 8 | 7 | | 4 × 2 = 8 | **peck**, US measure vs metric room | 4 pecks per bushel. |
 | tongue-twisters-r2-08 | Twenty-six zoo floats file past; zebras graze only at the **zed** float, with zucchini and zero tomatoes. How many floats feed the zebras? | 1 | 8 | | Only the **zed** / Z float | **zed** vs **zee**, **zucchini**, **zebra**, **tomato** (zero tomatoes named to tease) | Answer is **1** float, not 26. Accept **1** / **one** / **zed float**. |
+
+## Stage 3 — TBD
+
+**Suggestion:** Run 4–6 **hard spares** below (snail rate, canning rate, tooter count) without Stage 2 reader twist.
 
 ## Hard spares (tie-breakers / head-to-head)
 

@@ -2,17 +2,17 @@
 
 NRL rugby league club. Autex and the Warriors share payroll, parties, marketing, and clinicians; audience has **some** insider context but is not mostly hardcore league.
 
-**Proposed use:** Round 1 (men's club + Autex) + Round 2 twist [**Warriors NRLW**](#round-2-set--warriors-nrlw). Fresh clues in Round 2 only ([format.md](../docs/format.md)).
+**Family:** Warriors — **Stage 1** men's club · **Stage 2** [NRLW](#stage-2-set--warriors-nrlw) · **Stage 3** *TBD*.
 
 **Verified as of:** 10 December 2026. Club news: [warriors.kiwi](https://www.warriors.kiwi/). NRL/NRLW historical matches also cross-checked via [uselessnrlstats](https://github.com/uselessnrlstats/uselessnrlstats) (Rugby League Project mirror, through **2025**).
 
-**Gender balance (person answers, R1 + R2 boards):** men — Andrew Webster, James Fisher-Harris, Ron Griffiths; women — Laura Mariu, Luisa Avaiki, Apii Nicholls-Pualau, Patricia Maliepo (**≥30%** each). Optional person spares (Urlich, Savage) are off-board unless you add them to a night.
+**Gender balance (person answers, Stages 1–2):** men — Andrew Webster, James Fisher-Harris, Ron Griffiths; women — Laura Mariu, Luisa Avaiki, Apii Nicholls-Pualau, Patricia Maliepo (**≥30%** each). Optional person spares (Urlich, Savage) are off-board unless you add them to a night.
 
 **Paper answers:** Names, years, and short numerals — fine on paper ([format.md](../docs/format.md#paper-answer-rules-bank-wide)).
 
 **Event assignment:** none yet.
 
-## Round 1 set — men's club
+## Stage 1 set — men's club
 
 Eight clues. **Diff** easiest first.
 
@@ -27,9 +27,9 @@ Eight clues. **Diff** easiest first.
 | warriors-r1-07 | Men's head coach from 2023 | Andrew Webster | 7 | | [coach_match_data.csv](https://github.com/uselessnrlstats/uselessnrlstats/blob/main/cleaned_data/nrl/coach_match_data.csv) |
 | warriors-r1-08 | Warriors and Kiwis captain, 2026 Dally M Captain of the Year | James Fisher-Harris | 8 | | 2025 NRL: co-captains with **Mitchell Barnett**; 2027 squad lists Fisher-Harris as **(c)**. Club's first haka **2026**. [Cultural leadership award](https://www.warriors.kiwi/news/2026/12/08/fisher-harris-honoured-with-top-cultural-leadership-award/) |
 
-## Round 2 set — Warriors NRLW
+## Stage 2 set — Warriors NRLW
 
-Twist: **women's team** (history, return, 2026 form). Eight **new** clues. **Diff** easiest first (same ladder as Round 1).
+**Women's team** (history, return, 2026 form). Eight **new** clues vs Stage 1. **Diff** easiest first.
 
 | ID | Prompt | Answer | Diff | Used | Notes / source |
 |----|--------|--------|------|------|----------------|
@@ -41,6 +41,10 @@ Twist: **women's team** (history, return, 2026 form). Eight **new** clues. **Dif
 | warriors-r2-06 | Sponsored home ground shared with men's NRL team | Go Media Stadium | 6 | | Accept **Mt Smart Stadium**. [venue_data.csv](https://github.com/uselessnrlstats/uselessnrlstats/blob/main/cleaned_data/nrl/venue_data.csv) |
 | warriors-r2-07 | Competition acronym for the Warriors women's team | NRLW | 7 | | National Rugby League Women's. [NRLW](https://www.nrl.com/women/) |
 | warriors-r2-08 | Warriors NRLW ladder finish in 2026 | 7th | 8 | | [Wikipedia — NZ Warriors Women](https://en.wikipedia.org/wiki/New_Zealand_Warriors_Women) |
+
+## Stage 3 — TBD
+
+**Suggestion:** **Victory chant** lyric blanks ([below](#complete-the-lyrics--home-victory-song)) or **hard spares** (NRLW hiatus count, **Patricia Maliepo** scorer).
 
 ## Complete the lyrics — home victory song
 
