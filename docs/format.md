@@ -27,6 +27,16 @@ Autex design team trivia uses a **Jeopardy-style board**: categories as columns,
 - **Short prompts**, not full sentences (e.g. `Heaviest parrot`, not "Which bird is the heaviest parrot?").
 - Optional host notes in the ideas bank cover wording caveats, accepted alternates, and sources.
 
+## Category type: hidden category word
+
+Some categories keep the **column title secret** until someone solves it. The host reads only the **prompt**; players infer the theme from answers.
+
+**Rule:** Each scored **answer** contains the category word **`hyper`** (or the Round 2 opposite, e.g. **`hypo`**) as a **contiguous substring**, usually at the **start** of one word (`Hyperactive`, `Hyperbole`, `Hyperlink`, …).
+
+**Curve balls (one per board, optional spare):** The letters **`h-y-p-e-r`** still appear **in order** in the answer text, but **not** as a single word prefix — they can **span a word boundary** (e.g. `pushy person` → …`hy` … `per`…). Mark these in the bank; use the more familiar curve ball for NZ rooms (see [`ideas/hyper.md`](../ideas/hyper.md)).
+
+**Round 2 twist (idea):** Paired category with the **opposite** prefix (e.g. *Hypo* after *Hyper*). Fresh clues only; watch **traps** (e.g. *hypodermic* is **hypo**, not hyper).
+
 ## People in categories (gender balance)
 
 Any category whose clues or answers are **people** (real or fictional) must meet **both**:
