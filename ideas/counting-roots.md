@@ -45,22 +45,23 @@
 
 | ID | Prompt (the thing) | Answer (phrase) | Image idea | Diff | Used | Notes |
 |----|-------------------|-----------------|------------|------|------|-------|
-| counting-roots-s2-01 | Dual-prescription field glasses | **Bifocal** **binoculars** | Binoculars with two distinct lens rings | 1 | | **Bifocal** + **binoculars** |
+| counting-roots-s2-01 | Dual-prescription field glasses | **Bifocal** **binoculars** | Binoculars with two distinct lens rings | 1 | | |
 | counting-roots-s2-02 | Vowel slide shared by two languages | **Bilingual** **diphthong** | Speech diagram or **oi** / **ao** on two flags | 2 | | Head noun **diphthong** |
-| counting-roots-s2-03 | Cartoon snack walking on two legs | **Bipedal** **biscuit** | Gingerbread-style biscuit with legs (*bis coctus* curve) | 3 | | |
-| counting-roots-s2-04 | Kids’ bike with double-cusp tooth wheels (silly) | **Bicuspid** **bicycle** | Stylised bicycle; cusp-shaped wheel motifs | 4 | | |
-| counting-roots-s2-05 | Altarpiece showing two body forms | **Dimorphic** **diptych** | Two-panel artwork; male/female or larva/adult | 5 | | |
-| counting-roots-s2-06 | Exhibition racer that returns every two years | **Biennial** **bicycle** | Road bike + “every two years” banner | 6 | | **Biennial** ≠ **biannual** |
-| counting-roots-s2-07 | Satirical figure wearing two party rosettes and two rings | **Bipartisan** **bigamist** | Light cartoon; no real people | 7 | | |
-| counting-roots-s2-08 | Ethics poster person split between two bad choices | **Dichotomy** **dilemma** | Forked path or “heads vs tails” moral cartoon | 8 | | |
+| counting-roots-s2-03 | Two-pointed shellfish | **Bicuspid** **bivalve** | Clam / mussel with pointed shell tips | 3 | | **Bivalve** = **bi-** + *valva* |
+| counting-roots-s2-04 | Two-headed arm muscle (anatomy diagram) | **Bilateral** **biceps** | Arm flex; label both heads | 4 | | **Biceps** = **bi-** + *caput* |
+| counting-roots-s2-05 | Altarpiece showing two body forms | **Dimorphic** **diptych** | Two-panel artwork; larva/adult or similar | 5 | | |
+| counting-roots-s2-06 | Ethics poster split between two bad choices | **Dichotomy** **dilemma** | Forked path / two-horned puzzle cartoon | 6 | | |
+| counting-roots-s2-07 | Satirical figure with two party rosettes and two rings | **Bipartisan** **bigamist** | Light cartoon; no real people | 7 | | |
+| counting-roots-s2-08 | Cartoon snack walking on two legs (hidden *bis-*) | **Bipedal** **biscuit** | Gingerbread person biscuit | 8 | | **Curve ball:** *bis coctus*; not **bi-** prefix on **biscuit** alone |
 
-**Host traps (Stage 2):** **biology** (*bios*), **biopic**, **bin**, **bird**, **bible**, **digital**, **dinosaur**, **diet**, **dial**.
+**Host traps (Stage 2):** **biology** (*bios*), **biopic**, **bin**, **bird**, **bible**, **digital**, **dinosaur**, **diet**, **dial**, **bikini** (Bikini Atoll — not **bi-** two).
 
 ### Stage 2 hard spares (two-word phrases)
 
 | Prompt (the thing) | Answer (phrase) | Image idea | Notes |
 |--------------------|-----------------|------------|-------|
-| Forked-path bike (silly) | **Bifurcate** **bicycle** | Bike with Y-shaped frame | |
+| Plane towing two-language banner | **Bilingual** **biplane** | Vintage biplane + dual flags | |
+| Commemorative two-century bike | **Bicentennial** **bicycle** | Decorative vintage bicycle | |
 | Climate cartoon: CO₂ and a puzzle | **Dioxide** **dilemma** | Planet + question mark | Not **carbon dioxide** phrasing |
 | Twice-a-year vs every-two-years poster | **Biannual** **biennial** | Calendar trap — teaching spare only | |
 
@@ -72,22 +73,22 @@ Accept **Bifocal binoculars** capitalisation either way on paper.
 
 | ID | Prompt (the thing) | Answer (phrase) | Image idea | Diff | Image | Used | Notes |
 |----|-------------------|-----------------|------------|------|-------|------|-------|
-| counting-roots-s3-01 | Pacific person fluent in many tongues with an open relationship | **Polynesian** **polyamorous** **polyglot** | Light **cartoon** portrait; respectful — many Pacific staff at Autex; avoid stereotypes or roast | 1 | | | Not a caricature of a real colleague |
-| counting-roots-s3-02 | Lab sample: stretchy fibre and foam beads | **Polyunsaturated** **polyester** **polymer** | Petri dish / fibre bundle / packing peanut still-life | 2 | | | |
-| counting-roots-s3-03 | Multicoloured many-sided sea creature | **Polychrome** **polygonal** **polyp** | Coral-polyp illustration, stained-glass colours | 3 | | | |
-| counting-roots-s3-04 | Shapes pulsing different colours and beats | **Polychromic** **polyrhythmic** **polygons** | [GIF](../assets/poly/SOURCES.md) multicolour polygons | 4 | `assets/poly/polyrhythmic-polygons.gif` | | |
-| counting-roots-s3-05 | Singing reef animal | **Polyphonic** **polyp** **polyphone** | Coral polyp with cartoon sound waves | 5 | | | *Polyphone* = multiple sounds |
-| counting-roots-s3-06 | Foam molecular model with two monomer types | **Polystyrene** **polyhedral** **copolymer** | 3D ball-and-stick / packing peanuts | 6 | | | **Co-** + **poly-** in **copolymer** |
-| counting-roots-s3-07 | Scholar statue with many long labels | **Polysyllabic** **polytheist** **polymath** | Bust covered in word tags / deity icons | 7 | | | |
-| counting-roots-s3-08 | Cheat sheet meets lie detector at polytech | **Polynomial** **polytechnic** **polygraph** | Classroom desk: equation sheet + polygraph doodle | 8 | | | |
+| counting-roots-s3-01 | Pacific person fluent in many tongues with an open relationship | **Polynesian** **polyamorous** **polyglot** | Light **cartoon** portrait; respectful — many Pacific staff at Autex | 1 | | | Not a caricature of a real colleague |
+| counting-roots-s3-02 | Colonial cnidarian with life-stage shape change | **Polymorphic** **polygonal** **polyp** | Coral polyp / medusa stages; angular silhouette | 2 | | | Not **polychrome** (avoids clash with **polychromic** on board) |
+| counting-roots-s3-03 | Strip of laminated synthetics (lab swatch) | **Polyester** **polypropylene** **polyamide** | Woven / layered fabric chips on one card | 3 | | | One physical sample strip |
+| counting-roots-s3-04 | Packing-peanut icosahedron | **Polystyrene** **polyhedron** **polymer** | Foam beads glued into one 3D solid | 4 | | | |
+| counting-roots-s3-05 | Shapes pulsing different colours and beats | **Polychromic** **polyrhythmic** **polygons** | [GIF](../assets/poly/SOURCES.md) multicolour polygons | 5 | `assets/poly/polyrhythmic-polygons.gif` | | |
+| counting-roots-s3-06 | Desk scene: polytech exam plus lie detector | **Polytechnic** **polynomial** **polygraph** | Test paper, equation, and polygraph sketch as **one** prop photo | 6 | | | |
+| counting-roots-s3-07 | Scholar bust tagged with long words and pantheon | **Polysyllabic** **polytheist** **polymath** | Statue covered in labels / deity icons | 7 | | | |
+| counting-roots-s3-08 | Faceted polycarbonate speaker sculpture | **Polyphonic** **polyhedral** **polycarbonate** | Angular transparent speaker / art object | 8 | | | One audio-art object; not a raw material pile |
 
 ### Stage 3 hard spares (three-word phrases)
 
 | Prompt (the thing) | Answer (phrase) | Image idea | Notes |
 |--------------------|-----------------|------------|-------|
-| Crystal grain under a microscope | **Polycrystalline** **polymer** **polyhedron** | SEM-style graphic | Tie-break; words may overlap board |
-| Many-lovers network diagram | **Polyamorous** **polycule** **polygon** | Venn / network graph | |
-| GIF verbal fallback | **Polychromic** **polyrhythmic** **polygons** | Same as **s3-04** | If GIF missing |
+| Crystal grain under a microscope | **Polycrystalline** **polymer** **polyhedron** | SEM-style graphic | Tie-break |
+| Many-lovers network on a dice-shaped graph | **Polygamous** **polycule** **polyhedron** | Foam Venn on one solid | |
+| GIF verbal fallback | **Polychromic** **polyrhythmic** **polygons** | Same as **s3-05** | If GIF missing |
 
 ## Retired / spare single poly words
 
