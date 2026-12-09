@@ -69,26 +69,41 @@ Accept **Bifocal binoculars** capitalisation either way on paper.
 
 ## Stage 3 set — Poly (triple)
 
-**Optional** (host may take 4–6). **Three-word** noun phrases; all words genuine **poly-** morphemes. **No word repeats** on the board.
+**Optional** — **five** clues on the default board ([format.md](../docs/format.md#how-a-family-runs) allows a shorter Stage 3). **Three-word** noun phrases; genuine **poly-** morphemes; **no word repeats** on the board.
 
 | ID | Prompt (the thing) | Answer (phrase) | Image idea | Diff | Image | Used | Notes |
 |----|-------------------|-----------------|------------|------|-------|------|-------|
 | counting-roots-s3-01 | Pacific person fluent in many tongues with an open relationship | **Polynesian** **polyamorous** **polyglot** | Light **cartoon** portrait; respectful — many Pacific staff at Autex | 1 | | | Not a caricature of a real colleague |
-| counting-roots-s3-02 | Colonial cnidarian with life-stage shape change | **Polymorphic** **polygonal** **polyp** | Coral polyp / medusa stages; angular silhouette | 2 | | | Not **polychrome** (avoids clash with **polychromic** on board) |
-| counting-roots-s3-03 | Strip of laminated synthetics (lab swatch) | **Polyester** **polypropylene** **polyamide** | Woven / layered fabric chips on one card | 3 | | | One physical sample strip |
-| counting-roots-s3-04 | Packing-peanut icosahedron | **Polystyrene** **polyhedron** **polymer** | Foam beads glued into one 3D solid | 4 | | | |
-| counting-roots-s3-05 | Shapes pulsing different colours and beats | **Polychromic** **polyrhythmic** **polygons** | [GIF](../assets/poly/SOURCES.md) multicolour polygons | 5 | `assets/poly/polyrhythmic-polygons.gif` | | |
-| counting-roots-s3-06 | Desk scene: polytech exam plus lie detector | **Polytechnic** **polynomial** **polygraph** | Test paper, equation, and polygraph sketch as **one** prop photo | 6 | | | |
-| counting-roots-s3-07 | Scholar bust tagged with long words and pantheon | **Polysyllabic** **polytheist** **polymath** | Statue covered in labels / deity icons | 7 | | | |
-| counting-roots-s3-08 | Faceted polycarbonate speaker sculpture | **Polyphonic** **polyhedral** **polycarbonate** | Angular transparent speaker / art object | 8 | | | One audio-art object; not a raw material pile |
+| counting-roots-s3-02 | Colonial cnidarian with life-stage shape change | **Polymorphic** **polygonal** **polyp** | Coral polyp / medusa stages; angular silhouette | 2 | | | |
+| counting-roots-s3-03 | Shapes pulsing different colours and beats | **Polychromic** **polyrhythmic** **polygons** | [GIF](../assets/poly/SOURCES.md) multicolour polygons | 3 | `assets/poly/polyrhythmic-polygons.gif` | | |
+| counting-roots-s3-04 | Scholar bust tagged with long words and pantheon | **Polysyllabic** **polytheist** **polymath** | Statue covered in labels / deity icons | 4 | | | |
+| counting-roots-s3-05 | Singing Cyclops with many wives (myth cartoon) | **Polyphonic** **polygamous** **Polyphemus** | One-eyed giant with choir notes + multiple wedding rings; comic, not grotesque | 5 | | | **Closer**; Odysseus foe; all roots genuine |
 
 ### Stage 3 hard spares (three-word phrases)
 
 | Prompt (the thing) | Answer (phrase) | Image idea | Notes |
 |--------------------|-----------------|------------|-------|
 | Crystal grain under a microscope | **Polycrystalline** **polymer** **polyhedron** | SEM-style graphic | Tie-break |
-| Many-lovers network on a dice-shaped graph | **Polygamous** **polycule** **polyhedron** | Foam Venn on one solid | |
-| GIF verbal fallback | **Polychromic** **polyrhythmic** **polygons** | Same as **s3-05** | If GIF missing |
+| Many-lovers network on a dice-shaped graph | **Polyamorous** **polycule** **polygon** | Venn / network graph | |
+| GIF verbal fallback | **Polychromic** **polyrhythmic** **polygons** | Same as **s3-03** | If GIF missing |
+
+### Loose poly words (off board — not triples)
+
+Single **poly-** morpheme words culled from rejected triples; tie-break **one-word** answers or host mashups only.
+
+| Word | Notes |
+|------|-------|
+| Polyester | Fabric |
+| Polypropylene | Plastic |
+| Polyamide | Nylon family |
+| Polystyrene | Foam cups |
+| Polyhedron | Solid geometry |
+| Polymer | Macromolecule |
+| Polytechnic | NZ institute legacy name |
+| Polynomial | Algebra |
+| Polygraph | Lie detector |
+| Polyhedral | Adjective of **polyhedron** |
+| Polycarbonate | Clear plastic |
 
 ## Retired / spare single poly words
 
@@ -106,7 +121,7 @@ One-word **poly-** tie-breakers only (not Stage 3 format).
 
 **S2 (×2):** sixteen unique **bi-** / **di-** words as table (no repeats).
 
-**S3 (×3):** twenty-four unique **poly-** words as table (no repeats).
+**S3 (×3):** fifteen **poly-** words on the five-clue board (no repeats across rows).
 
 ## Legacy IDs
 
