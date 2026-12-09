@@ -2,7 +2,7 @@
 
 **Family:** [Stage 1](#stage-1-set--everyday-words) everyday words → [Stage 2](#stage-2-set--place-names) te reo place names → [Stage 3](#stage-3-set--place-name-meanings) literal meanings (optional). Not part of the [Countries](countries.md) family.
 
-**Verified as of:** 9 December 2026. Words and place names cross-checked against [Te Aka Māori Dictionary](https://maoridictionary.co.nz/) and the [NZ Gazetteer](https://www.linz.govt.nz/guidance/placenames/find-names-by/new-zealand-gazetteer-official-geographic-names) where applicable.
+**Verified as of:** 9 December 2026 (Stage 3 glosses rechecked 9 December 2026). Words and place names cross-checked against [Te Aka Māori Dictionary](https://maoridictionary.co.nz/) and the [NZ Gazetteer](https://www.linz.govt.nz/guidance/placenames/find-names-by/new-zealand-gazetteer-official-geographic-names) where applicable.
 
 **Gender balance:** not applicable.
 
@@ -72,11 +72,11 @@ Te reo **place name** → **English** name (city, island, country). **Diff** eas
 
 | ID | Prompt (place name) | Answer (gloss) | Diff | Used | Notes / source |
 |----|---------------------|----------------|------|------|----------------|
-| te-reo-s3-01 | Rotorua | second lake | 1 | | [Te Aka — Rotorua](https://maoridictionary.co.nz/word/rotorua) |
-| te-reo-s3-02 | Taupō | great shoulder | 2 | | [Te Aka — Taupō](https://maoridictionary.co.nz/word/taupō) |
-| te-reo-s3-03 | Whakatāne | like a man / act like a man | 3 | | Accept **like a man**. [Te Aka — Whakatāne](https://maoridictionary.co.nz/word/whakatāne) |
-| te-reo-s3-04 | Waitematā | sparkling water / obsidian waters | 4 | | Accept **sparkling water**. [Te Aka — Waitematā](https://maoridictionary.co.nz/word/waitematā) |
-| te-reo-s3-05 | Aotearoa | land of the long white cloud | 5 | | Host: accept this phrase only. [Te Aka — Aotearoa](https://maoridictionary.co.nz/word/aotearoa) |
+| te-reo-s3-01 | Rotorua | second lake | 1 | | *Roto* (lake) + *rua* (two). Accept **two lakes**. Full lake name: **Te Rotorua-nui-a-Kahumatamomoe**. [Te Aka — Rotorua](https://maoridictionary.co.nz/word/rotorua) |
+| te-reo-s3-02 | Taupō-nui-a-Tia | the great cloak of Tia | 2 | | Lake **Taupō** / town **Taupō**; not *shoulder* (that was a bad gloss). Accept **great cloak of Tia**. Explorer **Tia** named the lake. [Te Aka — Taupō](https://maoridictionary.co.nz/word/taupō) · [Wikipedia – Taupō](https://en.wikipedia.org/wiki/Taup%C5%8D) (literary gloss of **Taupō-nui-a-Tia**) |
+| te-reo-s3-03 | Whakatāne | act like a man | 3 | | From Wairaka: *Kia whakatāne au i ahau* (“I will act like a man”). Accept **like a man** / **I will act like a man**. [Te Aka — Whakatāne](https://maoridictionary.co.nz/word/whakatāne) · [Wikipedia – Whakatāne](https://en.wikipedia.org/wiki/Whakat%C4%81ne) |
+| te-reo-s3-04 | Waitematā | obsidian waters | 4 | | *Wai* (water) + *matā* (obsidian). Accept **the obsidian waters**. “Sparkling water” is a common folk gloss; host: score **obsidian** only unless you warn the room. [Te Aka — Waitematā](https://maoridictionary.co.nz/word/waitematā) · [Wikipedia – Waitematā Harbour](https://en.wikipedia.org/wiki/Waitemat%C4%81_Harbour) |
+| te-reo-s3-05 | Aotearoa | land of the long white cloud | 5 | | **Contested** etymology; host: accept this phrase only. [Te Aka — Aotearoa](https://maoridictionary.co.nz/word/aotearoa) · [NZHistory — Origins of Aotearoa](https://nzhistory.govt.nz/culture/maori-new-zealanders/origins-of-aotearoa) |
 
 ### Stage 3 hard spares (tie-breakers / head-to-head)
 
@@ -86,6 +86,8 @@ Te reo **place name** → **English** name (city, island, country). **Diff** eas
 | Te Ika-a-Māui | the fish of Māui | **Also Stage 2** → **North Island**. [Te Aka — Te Ika-a-Māui](https://maoridictionary.co.nz/word/te-ika-a-māui) |
 | Rakiura | glowing skies | **Also Stage 2** → **Stewart Island**. [Te Aka — Rakiura](https://maoridictionary.co.nz/word/rakiura) |
 | Paraparaumu | scraps at a fire / embers at a fire | Was **s3-05** |
+| Taupō | great shoulder | **Rejected gloss** — do not use; lake is **Taupō-nui-a-Tia** = cloak of **Tia** |
+| Taupō | great cloak of Tia | Use prompt **Taupō-nui-a-Tia** on board (**s3-02**) |
 
 ## Legacy IDs
 
