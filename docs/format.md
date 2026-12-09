@@ -26,6 +26,26 @@ Autex design team trivia uses a **Jeopardy-style board**: categories as columns,
 
 - **Short prompts**, not full sentences (e.g. `Heaviest parrot`, not "Which bird is the heaviest parrot?").
 - Optional host notes in the ideas bank cover wording caveats, accepted alternates, and sources.
+- **Image-clued categories** are an exception: the on-screen image is the clue; the ideas file may store a longer host line (see below).
+
+## Category type: image-clued
+
+The **image is shown on screen** (projector / slide). Players answer from what they see; the host may add a short verbal prompt listed in the bank.
+
+**Assets:**
+
+- Store files under **`assets/<category-slug>/`** (e.g. [`assets/flags/`](../assets/flags/)).
+- Prefer **SVG**; **PNG** acceptable when SVG is unavailable.
+- In the category Markdown, each clue row records:
+  - **Image** — repo path (e.g. `assets/flags/samoa.svg`)
+  - **Source** — where the file came from (e.g. Wikimedia Commons file page URL)
+  - **Licence / usage** — licence text or a link, plus any **non-CC** restrictions (Indigenous flags, government symbols, etc.)
+
+**Populate assets:** Cloud Agent VMs may not reach Wikimedia; run [`assets/flags/fetch-from-commons.sh`](../assets/flags/fetch-from-commons.sh) on a machine with open egress before the event, then commit binaries if your repo policy allows.
+
+**Private office trivia:** Indigenous and cultural flags often have **copyright or protocol conditions** beyond generic Creative Commons. Record them in the bank and use only for internal Autex nights unless you obtain wider permission.
+
+**People / gender:** If the category asks for **designer or leader names** (not only places or design titles), apply the [30/30 gender rule](#people-in-categories-gender-balance). Prefer twists that name **designs, nations, or groups** when balance is awkward.
 
 ## Category type: hidden category word
 
@@ -93,6 +113,7 @@ Categories with more than five cells extend the ladder (e.g. 600 …) using the 
 | Location | Purpose |
 |----------|---------|
 | [`ideas/`](../ideas/) | Question bank, one Markdown file per category (incl. [hidden category word](format.md#category-type-hidden-category-word) types) |
+| [`assets/`](../assets/) | Images for [image-clued](format.md#category-type-image-clued) categories |
 | [`events/`](../events/) | One file per trivia night: which categories and clues are on the board |
 | [`docs/format.md`](format.md) | This document |
 
