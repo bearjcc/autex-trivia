@@ -37,4 +37,5 @@ Add rows here when you assign Round 2 — **do not** only flip Round 1 rows. Lea
 
 | ID | R2 prompt (thing) | R2 answer (person) | Honouree gender | Diff | Used | Notes |
 |----|-------------------|--------------------|-----------------|------|------|-------|
-| | | | | | | |
+
+_No Round 2-only rows yet._
