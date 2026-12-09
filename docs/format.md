@@ -15,9 +15,21 @@ Everyone writes on **paper** (pens; no phones), **solo** or in **2-person teams*
 
 ### Scoring (default)
 
-- **1 point per correct answer** (adjustable on the night).
-- **Double clues** (e.g. [Double Poly](../ideas/counting-roots.md#stage-3-set--double-poly)): **1 point per correct word** (0, 1, or 2 per clue) unless the host sets a different rule.
+- **1 point per correct answer** for ordinary one-word clues (adjustable on the night).
+- **[Counting roots](#counting-roots-scoring)** and other multi-word morpheme clues: **1 point per correct word** (partial credit).
 - Rank order in the bank is for **host pacing**, not Jeopardy dollar values.
+
+### Counting roots scoring
+
+In [`counting-roots.md`](../ideas/counting-roots.md), each stage fixes how many words players write:
+
+| Stage | Root | Words per answer | Max points per clue |
+|-------|------|------------------|---------------------|
+| 1 | Mono | **1** | 1 |
+| 2 | Bi / Di | **2** (both genuine **bi-** or **di-** words) | 2 |
+| 3 | Poly | **3** (all genuine **poly-** words) | 3 |
+
+Mark each word right or wrong; do not require all words for any partial credit.
 
 Accept **reasonable spelling** unless the category says otherwise; macrons optional on paper if the English answer is clear.
 
@@ -27,14 +39,14 @@ Each category file notes anything **awkward on paper** under **Paper answers** (
 
 - **Answers** must be writable in **English** (words, proper names, numerals). Non-Latin script may appear **on screen as the clue only** (e.g. endonyms); players still write the **English** country or place name.
 - **Lyric blanks** and **tongue-twister** puzzles: scored answers are **short words or numbers** — fine on paper.
-- **Two-word answers** when the category defines them (e.g. Double Poly); see **per-word scoring** above.
+- **Multi-word answers** when the category defines them (e.g. [Counting roots](#counting-roots-scoring)); see **per-word scoring** above.
 - Avoid clues whose only scored answer is **symbols**, bare yes/no, or **very long official titles** unless the host accepts a **short labelled form** (noted in the category file).
 
 ## Category families (bank)
 
 | Family | Stage 1 | Stage 2 | Stage 3 | Bank |
 |--------|---------|---------|---------|------|
-| **Counting roots** | Mono | Bi / Di | Double Poly | [`counting-roots.md`](../ideas/counting-roots.md) |
+| **Counting roots** | Mono (1 word) | Bi / Di (2 words) | Poly (3 words) | [`counting-roots.md`](../ideas/counting-roots.md) |
 | **Countries** | Flag | Outline map | Endonym | [`countries.md`](../ideas/countries.md) |
 | **Te reo** | Everyday words | Place names → English | Place-name meanings | [`te-reo.md`](../ideas/te-reo.md) |
 | **Superlative animals** | Global extremes | NZ animals | *TBD* | [`superlative-animals.md`](../ideas/superlative-animals.md), [`nz-animals.md`](../ideas/nz-animals.md) |
@@ -89,7 +101,7 @@ The **image is shown on screen** (projector / slide). Players answer from what t
 
 Same as image-clued, but the file is a **looped GIF** (or short silent video). Motion carries information (timing, rhythm).
 
-- Example: [`assets/poly/polyrhythmic-polygons.gif`](../assets/poly/SOURCES.md) (Counting roots Stage 3).
+- Example: [`assets/poly/polyrhythmic-polygons.gif`](../assets/poly/SOURCES.md) (Counting roots Stage 3 — **Polychromic Polyrhythmic Polygons**).
 
 **Private office trivia:** Indigenous and cultural flags often have **copyright or protocol conditions** beyond generic Creative Commons. Record them in the bank; internal Autex nights only unless wider permission.
 
@@ -103,9 +115,7 @@ Some families keep the **theme word secret** until players spot the pattern. The
 
 **Curve balls:** Real dictionary words only; mark in the bank (pronunciation hide, buried root, hidden Latin like **biscuit** ← *bis coctus*).
 
-**Double Poly (Stage 3):** Two **poly-** words per clue; [per-word scoring](#scoring-default) on paper.
-
-**Counting roots** runs **Mono → Bi/Di → Double Poly** in one family ([`counting-roots.md`](../ideas/counting-roots.md)).
+**Counting roots** runs **Mono → Bi/Di → Poly** in one family ([`counting-roots.md`](../ideas/counting-roots.md)): answer length matches the stage (1 / 2 / 3 words); [per-word scoring](#counting-roots-scoring).
 
 ## Spares (ideas bank)
 

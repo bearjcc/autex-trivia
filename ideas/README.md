@@ -63,7 +63,7 @@ See [docs/format.md](../docs/format.md#category-families-bank). **Stage 1 → 2 
 |------|-------------------|--------|
 | [te-reo.md](te-reo.md) | **Te reo** | S1 everyday · S2 place names · S3 meanings |
 | [countries.md](countries.md) | **Countries** | S1 flag · S2 outline · S3 endonym |
-| [counting-roots.md](counting-roots.md) | **Counting roots** | S1 Mono · S2 Bi/Di · S3 Double Poly |
+| [counting-roots.md](counting-roots.md) | **Counting roots** | S1 one word · S2 two bi/di words · S3 three poly words |
 | [poly.md](poly.md) | Legacy redirect | → [counting-roots.md](counting-roots.md) |
 | [flags.md](flags.md) · [place-names.md](place-names.md) | Legacy redirects | → [countries.md](countries.md) / [te-reo.md](te-reo.md) |
 | [superlative-animals.md](superlative-animals.md) · [nz-animals.md](nz-animals.md) | Superlatives | S1 · S2 |
