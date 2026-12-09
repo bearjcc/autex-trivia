@@ -18,6 +18,10 @@ Each clue is a table row (or equivalent list) with:
 
 Record **source** and **licence** per image in the category file or [`assets/<category>/SOURCES.md`](../assets/flags/SOURCES.md).
 
+## Pub night and paper answers
+
+Scoring is **written** on paper (solo or **2-person teams**); see [docs/format.md](../docs/format.md#pub-night-scoring). Each category file has a **Paper answers** line; awkward cells are called out there (e.g. film italics in made-in-nz).
+
 ## People categories (gender balance)
 
 If clues or scored answers are **people** (real or fictional), the full category in the bank and every **event board** subset must include at least **30% male** and at least **30% female** (count only person rows). See [docs/format.md](../docs/format.md).
@@ -65,5 +69,5 @@ Hard spares count toward the [30% gender rule](../docs/format.md#people-in-categ
 | [iso.md](iso.md) | Iso (hidden category word) | 8 board; **ISO** optional; **Anisotropic** closer; hard: anisocoria, diisocyanate |
 | [poly.md](poly.md) | Poly (hidden category word) | **R1** poly (8) + **R2** **Mono** twist (8); curves: copolymer/polyp, CO/monoxide, monk; unassigned |
 | [tongue-twisters.md](tongue-twisters.md) | Tongue twisters | **R1** host reads (8) + **R2** team reader or lip-sync twist (8); logic/math in the twister |
-| [flags.md](flags.md) | Flags | **Image-clued**; `assets/flags/`; **R1** nations/groups (8) + **R2** NZ referendum designs or outlines |
+| [flags.md](flags.md) | Flags | **Image-clued**; **R1** flags (8) + **R2** outline maps (8); `assets/flags/` + `outlines/` |
 | [geometry-diagrams.md](geometry-diagrams.md) | Geometry diagrams | Placeholder; Bear-supplied solve-for-**x** images; pairs with geometry |

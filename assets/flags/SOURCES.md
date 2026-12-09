@@ -26,14 +26,20 @@ Files are produced by [`fetch-from-commons.sh`](fetch-from-commons.sh). **Dec 20
 | `papua-new-guinea.svg` | [Flag of Papua New Guinea](https://commons.wikimedia.org/wiki/File:Flag_of_Papua_New_Guinea.svg) | Pacific |
 | `solomon-islands.svg` | [Flag of the Solomon Islands](https://commons.wikimedia.org/wiki/File:Flag_of_the_Solomon_Islands.svg) | Pacific hard spare / swap |
 
-## NZ flag referendum artwork (Round 2)
+## Outline maps (Round 2)
 
-Fetch separately if needed; many are **© Crown / NZ Government** or designer CC-BY on Commons:
+Produced by [`fetch-outlines.sh`](fetch-outlines.sh) into `assets/flags/outlines/`. Prefer **neutral silhouette** slides (hide city labels if the Commons map is busy). Alternative source: [Natural Earth 110m countries](https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/) (public domain).
 
-| Design | Reference |
-|--------|-----------|
-| Silver Fern (Black, White and Blue) — Kyle Lockwood | [2015–16 flag referendums](https://en.wikipedia.org/wiki/2015%E2%80%9316_New_Zealand_flag_referendums) |
-| Red Peak — Aaron Dustin | same |
-| Koru — Studio Kāterama variant among long-list | verify image before boarding |
-
-Store under `assets/flags/referendum/` when cleared for display.
+| File | Commons source | Licence / notes |
+|------|----------------|-----------------|
+| `outlines/italy.svg` | [Italy location map](https://commons.wikimedia.org/wiki/File:Italy_location_map.svg) | Check Commons licence tag on file page |
+| `outlines/japan.svg` | [Japan location map](https://commons.wikimedia.org/wiki/File:Japan_location_map.svg) | |
+| `outlines/tasmania.svg` | [Tasmania location map](https://commons.wikimedia.org/wiki/File:Tasmania_location_map.svg) | **Tasmania** only, not whole Australia |
+| `outlines/samoa.svg` | [Samoa location map](https://commons.wikimedia.org/wiki/File:Samoa_location_map.svg) | Not on R1 **flag** board |
+| `outlines/cuba.svg` | [Cuba location map](https://commons.wikimedia.org/wiki/File:Cuba_location_map.svg) | |
+| `outlines/chile.svg` | [Chile location map](https://commons.wikimedia.org/wiki/File:Chile_location_map.svg) | |
+| `outlines/iceland.svg` | [Iceland location map](https://commons.wikimedia.org/wiki/File:Iceland_location_map.svg) | |
+| `outlines/sri-lanka.svg` | [Sri Lanka location map](https://commons.wikimedia.org/wiki/File:Sri_Lanka_location_map.svg) | |
+| `outlines/malta.svg` | [Malta location map](https://commons.wikimedia.org/wiki/File:Malta_location_map.svg) | R2 hard spare |
+| `outlines/bahrain.svg` | [Bahrain location map](https://commons.wikimedia.org/wiki/File:Bahrain_location_map.svg) | R2 hard spare |
+| `outlines/bhutan.svg` | [Bhutan location map](https://commons.wikimedia.org/wiki/File:Bhutan_location_map.svg) | R2 hard spare; flag on R1 hard spare only |

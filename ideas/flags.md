@@ -1,6 +1,9 @@
 # Flags
 
-**Category type:** [Image-clued](../docs/format.md#category-type-image-clued) — show the flag on screen; host may say *Name the nation or group this flag represents.*
+**Category type:** [Image-clued](../docs/format.md#category-type-image-clued) — show the image on screen.
+
+- **Round 1:** flag → nation or group.
+- **Round 2 twist:** [country / territory **outline**](#round-2-set--outline-maps) (silhouette map; name in English).
 
 **Not all answers are UN member states:** accept **peoples / territories** where noted. Spell **macrons** on answers that use them in the bank.
 
@@ -8,7 +11,7 @@
 
 **Cultural nod:** [`flags-r1-03`](#round-1-set--national-or-group-flag) **Malaysia** (Malaysian player). China nod is [`place-names-r2-01`](place-names.md).
 
-**Paper answers:** Round 1 country/group names are fine on paper. Round 2 referendum rows with long **design titles** accept a **short written label** if unambiguous (e.g. **Silver Fern BWB** for *Silver Fern (Black, White and Blue)*; **Yes** / **No** for the keep-flag question). See [format.md](../docs/format.md#paper-answer-rules-bank-wide).
+**Paper answers:** Round 1 and Round 2 **country/territory names in English** — fine on paper ([format.md](../docs/format.md#paper-answer-rules-bank-wide)).
 
 **Event assignment:** none yet.
 
@@ -27,33 +30,32 @@ Eight clues · puzzle **Diff** ranked for **Autex** (cafeteria flags are not fre
 | flags-r1-07 | Name the country | Papua New Guinea | `assets/flags/papua-new-guinea.svg` | 7 | | [Commons](https://commons.wikimedia.org/wiki/File:Flag_of_Papua_New_Guinea.svg) | Bird-of-paradise / southern-cross side |
 | flags-r1-08 | Name this flag (official name) | Tino Rangatiratanga | `assets/flags/tino-rangatiratanga.svg` | 8 | | [Commons](https://commons.wikimedia.org/wiki/File:Flag_of_Tino_Rangatiratanga.svg) | Accept **the Tino Rangatiratanga flag**. **Do not** accept **Māori** or **Māori flag** — host: *we need the flag's name*. |
 
-## Round 2 twist (pick one per night)
+## Round 2 set — outline maps
 
-Same point ladder; **fresh images** only (no Round 1 flags).
+**Twist:** silhouette / locator map on screen. Host: *Name the country or territory*. **Fresh answers** — no overlap with Round 1 flag answers (no **Fiji**, **Brazil**, **Malaysia**, **Niue**, **Tuvalu**, **Vanuatu**, **Papua New Guinea**, or Tino). Same eight-rung ladder as Round 1.
 
-| Option | Mechanics | Gender note |
-|--------|-----------|-------------|
-| **A — 2015–16 NZ flag referendum designs (recommended)** | Show **alternative flag artwork** on screen. Ask for the **official design name** (e.g. **Silver Fern (Black, White and Blue)**), or a **fact** (see table). Do **not** require designer surnames on the default board. | Avoid a people column; facts are about designs / votes. |
-| **B — Map / outline** | Show a **country silhouette** or island chain; name the country. Separate asset set `assets/flags/outlines/` (future). | N/A |
+| ID | Host prompt | Answer | Image | Diff | Used | Notes |
+|----|-------------|--------|-------|------|------|-------|
+| flags-r2-01 | Name the country (outline) | Italy | `assets/flags/outlines/italy.svg` | 1 | | Boot shape; [SOURCES.md](../assets/flags/SOURCES.md) |
+| flags-r2-02 | Name the country (outline) | Japan | `assets/flags/outlines/japan.svg` | 2 | | Archipelago chain |
+| flags-r2-03 | Name the state / island (outline) | Tasmania | `assets/flags/outlines/tasmania.svg` | 3 | | Accept **Tasmania** only; reject **Australia** |
+| flags-r2-04 | Name the country (outline) | Samoa | `assets/flags/outlines/samoa.svg` | 4 | | Pacific; flag is easy spare — shape OK |
+| flags-r2-05 | Name the country (outline) | Cuba | `assets/flags/outlines/cuba.svg` | 5 | | Caribbean island |
+| flags-r2-06 | Name the country (outline) | Chile | `assets/flags/outlines/chile.svg` | 6 | | Long narrow strip |
+| flags-r2-07 | Name the country (outline) | Iceland | `assets/flags/outlines/iceland.svg` | 7 | | North Atlantic island |
+| flags-r2-08 | Name the country (outline) | Sri Lanka | `assets/flags/outlines/sri-lanka.svg` | 8 | | Teardrop island |
 
-### Round 2 set — NZ flag referendum (Option A)
+### Round 2 hard spares (outline maps)
 
-Facts checked against [2015–16 New Zealand flag referendums](https://en.wikipedia.org/wiki/2015%E2%80%9316_New_Zealand_flag_referendums) and [Electoral Commission results](https://www.electionresults.govt.nz/) archives.
+| Host prompt | Answer | Image | Notes |
+|-------------|--------|-------|-------|
+| Name the country (outline) | Malta | `assets/flags/outlines/malta.svg` | Small Mediterranean island |
+| Name the country (outline) | Bahrain | `assets/flags/outlines/bahrain.svg` | Island archipelago / causeway nation |
+| Name the country (outline) | Bhutan | `assets/flags/outlines/bhutan.svg` | Landlocked; flag not on R1 board |
 
-| ID | Host prompt | Answer | Image (when added) | Diff | Used | Notes |
-|----|-------------|--------|--------------------|------|------|-------|
-| flags-r2-01 | Name this shortlisted design | Silver Fern (Black, White and Blue) | `assets/flags/referendum/lockwood-bwb.svg` | 1 | | By **Kyle Lockwood**; fetch art + licence before play. **Paper:** accept **Silver Fern BWB** |
-| flags-r2-02 | Name this shortlisted design | Red Peak | `assets/flags/referendum/red-peak.svg` | 2 | | **Aaron Dustin** design |
-| flags-r2-03 | Name this shortlisted design | Koru | `assets/flags/referendum/koru.svg` | 3 | | Koru option from long-list; confirm exact SVG against NZ flag panel docs |
-| flags-r2-04 | Which alternative design won the **first** referendum (2015)? | Silver Fern (Black, White and Blue) | (none — text or winning art) | 4 | | Nov–Dec **2015** binding vote among alternatives |
-| flags-r2-05 | In the **second** referendum (March **2016**), did NZ keep the existing flag? | Yes | (optional: current NZ flag image) | 5 | | **56.6%** for existing flag, **43.2%** for Lockwood alternative ([results summary](https://en.wikipedia.org/wiki/2015%E2%80%9316_New_Zealand_flag_referendums#Second_referendum)) |
-| flags-r2-06 | Second referendum: round the **existing-flag** vote to one decimal place (percent) | 56.6 | — | 6 | | Accept **56.6%**; accept **56.7** only if using a different published rounding |
-| flags-r2-07 | Name this design (Lockwood red-white-blue variant) | Silver Fern (Red, White and Blue) | `assets/flags/referendum/lockwood-rwb.svg` | 7 | | Distinct from winning **Black, White and Blue**. **Paper:** accept **Silver Fern RWB** |
-| flags-r2-08 | How many binding national referendums in this process? | 2 | — | 8 | | First chose alternative; second chose between alternative and incumbent |
+**Optional R2 swap-in:** **Tonga** outline (flag is easy spare; not **Fiji** — on R1 flags). Add `outlines/tonga.svg` via Commons when needed.
 
-**Optional people sub-mode (off board):** designer names — poor gender balance (mostly men); use only with swaps from [hard spares](#hard-spares-tie-breakers--head-to-head) if you want a quick single cell.
-
-## Hard spares (tie-breakers / head-to-head)
+## Round 1 hard spares (tie-breakers / head-to-head)
 
 | Host prompt | Answer | Image | Notes / source |
 |-------------|--------|-------|----------------|
@@ -67,7 +69,7 @@ Facts checked against [2015–16 New Zealand flag referendums](https://en.wikipe
 | Name the country (**host trap**) | Republic of the Congo | `assets/flags/congo-republic.svg` | **Not** DRC — companion `dr-congo.svg` |
 | Name the people | Australian Aboriginal peoples | `assets/flags/aboriginal.svg` | [SOURCES.md](../assets/flags/SOURCES.md) |
 
-## Easy spares (off board)
+## Easy spares (off board — flags)
 
 | Host prompt | Answer | Image | Notes |
 |-------------|--------|-------|-------|
@@ -78,6 +80,6 @@ Facts checked against [2015–16 New Zealand flag referendums](https://en.wikipe
 
 ## Asset checklist
 
-1. Run [`assets/flags/fetch-from-commons.sh`](../assets/flags/fetch-from-commons.sh) (Wikimedia reachable).
-2. Add referendum SVGs under `assets/flags/referendum/` with entries in [SOURCES.md](../assets/flags/SOURCES.md).
-3. On the night: full-screen image; do not crop colours that identify the flag.
+1. Run [`assets/flags/fetch-from-commons.sh`](../assets/flags/fetch-from-commons.sh) for **Round 1** flags.
+2. Run [`assets/flags/fetch-outlines.sh`](../assets/flags/fetch-outlines.sh) for **Round 2** outlines.
+3. On the night: full-screen image; crop to silhouette if the map file includes labels.
