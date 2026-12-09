@@ -18,7 +18,8 @@ Autex design team trivia uses a **Jeopardy-style board**: categories as columns,
 ### Round 2
 
 - **Double the difficulty and the points** for equivalent ranks (e.g. 200 → 1000).
-- **Ideal twist:** reuse a Round 1 category with a thematic shift (e.g. *Superlative animals* → *NZ animals*).
+- **Ideal twist:** echo a Round 1 **theme** with a shift (e.g. *Superlative animals* → *NZ animals*).
+- **Never reuse Round 1 items:** on a given night, Round 2 must use **fresh clues** — not the same facts, eponyms, leaders, or cells as Round 1, including flipped or rephrased versions of the same item.
 - Same board mechanics; values are just scaled up.
 
 ## Clues

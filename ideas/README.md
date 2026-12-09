@@ -45,4 +45,4 @@ If an event is still tentative (e.g. "pick 5 of 7"), leave **Used** blank for un
 | [sci-fi-fantasy.md](sci-fi-fantasy.md) | Sci-fi & fantasy | **Round 1** pair — [made-in-nz.md](made-in-nz.md); person-balance on board |
 | [made-in-nz.md](made-in-nz.md) | Made in NZ | **Round 2** twist; 7 clues incl. Galadriel |
 | [geometry.md](geometry.md) | Geometry | Round 1; possible R2 twist: Geometry in design (idea only) |
-| [named-in-honour.md](named-in-honour.md) | Named in honour | R1 name thing / R2 name person; 9 R1 clues; 4M/5F honourees |
+| [named-in-honour.md](named-in-honour.md) | Named in honour | **R1** name thing (9) + **R2** name person (9); separate items |
