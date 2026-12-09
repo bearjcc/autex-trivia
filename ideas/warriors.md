@@ -6,7 +6,7 @@ NRL rugby league club. Autex and the Warriors share payroll, parties, marketing,
 
 **Verified as of:** 10 December 2026. Club news: [warriors.kiwi](https://www.warriors.kiwi/). NRL/NRLW historical matches also cross-checked via [uselessnrlstats](https://github.com/uselessnrlstats/uselessnrlstats) (Rugby League Project mirror, through **2025**).
 
-**Gender balance (person answers, whole file):** men — Andrew Webster, James Fisher-Harris, Ron Griffiths; women — Laura Mariu, Luisa Avaiki, Apii Nicholls-Pualau, Patricia Maliepo (**≥30%** each).
+**Gender balance (person answers, R1 + R2 boards):** men — Andrew Webster, James Fisher-Harris, Ron Griffiths; women — Laura Mariu, Luisa Avaiki, Apii Nicholls-Pualau, Patricia Maliepo (**≥30%** each). Optional person spares (Urlich, Savage) are off-board unless you add them to a night.
 
 **Event assignment:** none yet.
 
