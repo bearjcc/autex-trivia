@@ -29,7 +29,7 @@ Nine clues, **4 men / 5 women** among honourees. **Diff** easiest first.
 
 ## Round 2 set — name the person
 
-Nine **different** clues (not drawn from the Round 1 set). **5 women / 4 men** among answers. **Diff** easiest first.
+Ten **different** clues (not drawn from the Round 1 set). **6 women / 4 men** among answers. **Diff** easiest first.
 
 | ID | R2 prompt | R2 answer (person) | Gender | Diff | Used | Notes |
 |----|-----------|--------------------|--------|------|------|-------|
