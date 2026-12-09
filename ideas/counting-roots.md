@@ -54,7 +54,7 @@
 | counting-roots-s2-07 | Satirical figure with two party rosettes and two rings | **Bipartisan** **bigamist** | Light cartoon; no real people | 7 | | |
 | counting-roots-s2-08 | Cartoon snack walking on two legs (hidden *bis-*) | **Bipedal** **biscuit** | Gingerbread person biscuit | 8 | | **Curve ball:** *bis coctus*; not **bi-** prefix on **biscuit** alone |
 
-**Host traps (Stage 2):** **biology** (*bios*), **biopic**, **bin**, **bird**, **bible**, **digital**, **dinosaur**, **diet**, **dial**, **bikini** (Bikini Atoll — not **bi-** two).
+**Host traps (Stage 2):** **biology** (*bios*), **biopic**, **bin**, **bird**, **bible**, **digital**, **dinosaur**, **diet**, **dial**, **bikini** (Bikini Atoll — not **bi-** two), **disaster** (Latin **dis-** ill + **astrum** star, not **di-**), **diorama** and **diagram** (Greek **dia-** through/across, not **di-** two).
 
 ### Stage 2 hard spares (two-word phrases)
 
