@@ -67,7 +67,7 @@ Hard spares count toward the [30% gender rule](../docs/format.md#people-in-categ
 | [music.md](music.md) | Music | **R1** name artist (8) + **R2** lyric blanks (8); NZ/global mix |
 | [hyper.md](hyper.md) | Hyper (hidden category word) | 7 board; **Hyperion** pronunciation curve; **Hypergolic** hard spare; morpheme rule |
 | [iso.md](iso.md) | Iso (hidden category word) | 8 board; **ISO** optional; **Anisotropic** closer; hard: anisocoria, diisocyanate |
-| [poly.md](poly.md) | Poly (hidden category word) | **R1** poly (8) + **R2** **Mono** (8) + optional **Double Poly** (7); GIF `assets/poly/`; unassigned |
+| [poly.md](poly.md) | Poly (hidden category word) | **R1** Double Poly pairs (8, per-word scoring) + **R2** **Mono** (8); GIF `assets/poly/`; singles retired to spares |
 | [tongue-twisters.md](tongue-twisters.md) | Tongue twisters | **R1** host reads (8) + **R2** team reader or lip-sync twist (8); logic/math in the twister |
 | [flags.md](flags.md) | Flags | **Image-clued**; **R1** flags (8) + **R2** outline maps (8); `assets/flags/` + `outlines/` |
 | [geometry-diagrams.md](geometry-diagrams.md) | Geometry diagrams | Placeholder; Bear-supplied solve-for-**x** images; pairs with geometry |

@@ -17,7 +17,7 @@ Each category file notes anything **awkward on paper** under **Paper answers** (
 
 - **Answers** must be writable in **English** (words, proper names, numerals). Non-Latin script may appear **on screen as the clue only** (e.g. place-name endonyms); players still write the **English** country or place name.
 - **Lyric blanks** and **tongue-twister** puzzles: scored answers are **short words or numbers** — fine on paper.
-- **Two-word answers** are fine when the category defines them (e.g. [Double Poly](../ideas/poly.md#double-poly-bonus--variant)); see **per-word scoring** below.
+- **Two-word answers** are fine when the category defines them (e.g. [Poly Round 1](../ideas/poly.md#round-1-set--double-poly)); see **per-word scoring** below.
 - Avoid boarding answers that are **only** symbols, yes/no without a written word, or **very long official titles** unless the host accepts a **short labelled form** (noted in the category file).
 
 ## Cultural nods (country-based categories)
@@ -101,13 +101,11 @@ Some categories keep the **column title secret** until someone solves it. The ho
 
 **Round 2 twist (idea):** Paired category with the **opposite** prefix (e.g. *Hypo* after *Hyper*). Fresh clues only; same morpheme rule; watch **traps** (e.g. *hypodermic* is **hypo**, not hyper).
 
-### Double Poly (bonus / variant)
+### Double Poly (Round 1 format)
 
-One prompt; scored answer is **two words**, each a genuine **poly-** morpheme word (see [`ideas/poly.md`](../ideas/poly.md#double-poly-bonus--variant)).
+In [`ideas/poly.md`](../ideas/poly.md), **Poly Round 1** is **Double Poly**: one prompt; scored answer is **two words**, each a genuine **poly-** morpheme word ([Round 1 set](../ideas/poly.md#round-1-set--double-poly)). Round 2 **Mono** uses single-word answers as the paired opposite-prefix twist.
 
-**Per-word scoring (optional on paper):** Players write both words. Award **1 point per correct word** (0, 1, or 2 per clue). If you still use the Jeopardy ladder, each word can count as **half the cell value** (host rounds or keeps halves — note on the night). Do **not** double the ladder values; one clue, two partial marks max.
-
-**R1 overlap:** Avoid double-poly pairs that repeat **both** Round 1 board answers unless the night uses Double Poly **instead of** standard Poly R1; the bank marks conflicts.
+**Per-word scoring (paper):** Players write both words. Award **1 point per correct word** (0, 1, or 2 per clue). If you map to the Jeopardy ladder, each word can count as **half the cell value** (host rounds or keeps halves — note on the night). Do **not** double the ladder values; one clue, two partial marks max.
 
 ## Spares (ideas bank)
 
