@@ -73,7 +73,7 @@
 | counting-roots-s3-03 | Many-islands heritage; NZ tech institute; algebra curve | **Polynesian** **Polytechnic** **Polynomial** | 3 | | | |
 | counting-roots-s3-04 | Many-coloured shapes; different beats (animated) | **Polychromic** **Polyrhythmic** **Polygons** | 4 | `assets/poly/polyrhythmic-polygons.gif` | | [GIF spec](../assets/poly/SOURCES.md) — **polychromic** = many-coloured |
 | counting-roots-s3-05 | Many tongues; many-faced solid; lie detector | **Polyglot** **Polyhedron** **Polygraph** | 5 | | | |
-| counting-roots-s3-06 | Many-voice choir; coral creature; many-voice texture | **Polyphonic** **Polyp** **Polyphony** | 6 | | | *Polyp* ← *polypous* |
+| counting-roots-s3-06 | Many-voice choir; coral creature; many-double-bond fat type | **Polyphonic** **Polyp** **Polyunsaturated** | 6 | | | *Polyp* ← *polypous*; not **polyphony** (same root echo as **polyphonic**) |
 | counting-roots-s3-07 | Long words; many gods; many medicines | **Polysyllabic** **Polytheist** **Polypharmacy** | 7 | | | |
 | counting-roots-s3-08 | Renaissance genius; Odyssey giant; two-monomer plastic | **Polymath** **Polyphemus** **Copolymer** | 8 | | | **Co-** + **poly-** in last word |
 
@@ -84,6 +84,7 @@
 | Many grains; many chains; many spouses | **Polycrystalline** **Polymer** **Polygamy** | |
 | Expert; many tongues; Odyssey giant | **Polymath** **Polyglot** **Polyphemus** | Bear’s example triple; words may overlap board — tie-break only |
 | Many colours; many rhythms; many angles | **Polychrome** **Polyrhythmic** **Polygons** | Verbal fallback if GIF absent |
+| Many-voice texture; coral; many spouses | **Polyphony** **Polyp** **Polygamy** | Spare only; **polyphony** off main board |
 
 ## Retired / spare single poly words
 

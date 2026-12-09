@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Download country/territory outline SVGs for Flags Round 2 (silhouette maps).
+# Download country/territory outline SVGs for Countries family Stage 2 (silhouette maps).
 # Run where upload.wikimedia.org is reachable. Natural Earth 110m is PD alternative:
 # https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/
 set -euo pipefail
