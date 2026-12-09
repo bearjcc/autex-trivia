@@ -7,9 +7,11 @@ Autex design team trivia uses **category families**: each family has **three sta
 ## How a family runs
 
 1. Host introduces the family (column title may stay secret for [hidden-word](#category-type-hidden-category-word) types).
-2. **Stage 1** — ~**8** clues, easiest in the family; host reads **in order** (no picking from a grid).
-3. **Stage 2** — ~**8** harder clues; same family theme or twist; **fresh answers** (no repeated scored answer from Stage 1 in that family).
-4. **Stage 3** — **optional:** ~**4–6** (sometimes up to 8 in the bank) **really hard** clues. Host plays Stage 3 **only if the room did well** on Stages 1–2; otherwise skip and move on.
+2. **Stage 1** — **up to 5** clues, easiest first; host reads **in order** (no picking from a grid).
+3. **Stage 2** — **up to 5** harder clues; same family theme or twist; **fresh answers** (no repeated scored answer from Stage 1 in that family).
+4. **Stage 3** — **optional**, **up to 5** really hard clues. Host plays Stage 3 **only if the room did well** on Stages 1–2; otherwise skip. Extra rungs stay in the bank as **spares**.
+
+**Board cap:** Every stage of every family keeps a **maximum of five** clues on the default board (see [`ideas/`](ideas/) — cut rows move to that family's spares, not deleted).
 
 Everyone writes on **paper** (pens; no phones), **solo** or in **2-person teams** (one combined score per pair). Host collects or marks sheets after each stage (or each family).
 

@@ -19,13 +19,10 @@
 | ID | Host prompt (optional) | Answer | Image | Diff | Used | Notes |
 |----|------------------------|--------|-------|------|------|-------|
 | countries-s1-01 | Name the country | Fiji | `assets/flags/fiji.svg` | 1 | | Pacific warm-up |
-| countries-s1-02 | Name the country | Brazil | `assets/flags/brazil.svg` | 2 | | |
-| countries-s1-03 | Name the country | Malaysia | `assets/flags/malaysia.svg` | 3 | | **Cultural nod** — **Malaysia** only; stripe/canton trap vs US |
-| countries-s1-04 | Name the country | Niue | `assets/flags/niue.svg` | 4 | | NZ realm |
-| countries-s1-05 | Name the country | Tuvalu | `assets/flags/tuvalu.svg` | 5 | | |
-| countries-s1-06 | Name the country | Vanuatu | `assets/flags/vanuatu.svg` | 6 | | |
-| countries-s1-07 | Name the country | Papua New Guinea | `assets/flags/papua-new-guinea.svg` | 7 | | |
-| countries-s1-08 | Name this flag (official name) | Tino Rangatiratanga | `assets/flags/tino-rangatiratanga.svg` | 8 | | Not a UN state; flag's official name only |
+| countries-s1-02 | Name the country | Malaysia | `assets/flags/malaysia.svg` | 2 | | **Cultural nod** |
+| countries-s1-03 | Name the country | Tuvalu | `assets/flags/tuvalu.svg` | 3 | | |
+| countries-s1-04 | Name the country | Papua New Guinea | `assets/flags/papua-new-guinea.svg` | 4 | | |
+| countries-s1-05 | Name this flag (official name) | Tino Rangatiratanga | `assets/flags/tino-rangatiratanga.svg` | 5 | | **Curve ball** — not a UN state |
 
 ### Stage 1 hard spares (flags)
 
@@ -48,6 +45,9 @@
 | Name the country | Samoa | Cafeteria flag — too easy for Stage 1 default |
 | Name the country | Tonga | Same |
 | Name the country or territory | Cook Islands | | |
+| Name the country | Brazil | `assets/flags/brazil.svg` | Was **s1-02** |
+| Name the country | Niue | `assets/flags/niue.svg` | Was **s1-04** |
+| Name the country | Vanuatu | `assets/flags/vanuatu.svg` | Was **s1-06** |
 
 ## Stage 2 set — outline map
 
@@ -56,13 +56,10 @@ Silhouette on screen; **English** country/territory name. **No overlap** with St
 | ID | Host prompt | Answer | Image | Diff | Used | Notes |
 |----|-------------|--------|-------|------|------|-------|
 | countries-s2-01 | Name the country (outline) | Italy | `assets/flags/outlines/italy.svg` | 1 | | Boot shape |
-| countries-s2-02 | Name the country (outline) | Madagascar | `assets/flags/outlines/madagascar.svg` | 2 | | **Not Japan** — **日本** reserved for Stage 3 endonym |
-| countries-s2-03 | Name the state / island (outline) | Tasmania | `assets/flags/outlines/tasmania.svg` | 3 | | **Tasmania** only |
-| countries-s2-04 | Name the country (outline) | Samoa | `assets/flags/outlines/samoa.svg` | 4 | | Samoa flag is Stage 1 **easy spare** only |
-| countries-s2-05 | Name the country (outline) | Cuba | `assets/flags/outlines/cuba.svg` | 5 | | |
-| countries-s2-06 | Name the country (outline) | Chile | `assets/flags/outlines/chile.svg` | 6 | | |
-| countries-s2-07 | Name the country (outline) | Iceland | `assets/flags/outlines/iceland.svg` | 7 | | |
-| countries-s2-08 | Name the country (outline) | Sri Lanka | `assets/flags/outlines/sri-lanka.svg` | 8 | | |
+| countries-s2-02 | Name the country (outline) | Madagascar | `assets/flags/outlines/madagascar.svg` | 2 | | **Not Japan** — **日本** reserved for Stage 3 |
+| countries-s2-03 | Name the state / island (outline) | Tasmania | `assets/flags/outlines/tasmania.svg` | 3 | | |
+| countries-s2-04 | Name the country (outline) | Cuba | `assets/flags/outlines/cuba.svg` | 4 | | |
+| countries-s2-05 | Name the country (outline) | Sri Lanka | `assets/flags/outlines/sri-lanka.svg` | 5 | | **Curve ball** |
 
 ### Stage 2 hard spares (outlines)
 
@@ -71,21 +68,21 @@ Silhouette on screen; **English** country/territory name. **No overlap** with St
 | Name the country (outline) | Malta | `assets/flags/outlines/malta.svg` | |
 | Name the country (outline) | Bahrain | `assets/flags/outlines/bahrain.svg` | |
 | Name the country (outline) | Tonga | `assets/flags/outlines/tonga.svg` | Add fetch when needed; not Fiji |
+| Name the country (outline) | Samoa | `assets/flags/outlines/samoa.svg` | Was **s2-04** |
+| Name the country (outline) | Chile | `assets/flags/outlines/chile.svg` | Was **s2-06** |
+| Name the country (outline) | Iceland | `assets/flags/outlines/iceland.svg` | Was **s2-07** |
 
 ## Stage 3 set — endonym
 
-Show **native name in script**; write **country in English**. Optional host subset 4–6 clues.
+Show **native name in script**; write **country in English**. **Up to five** on the board.
 
 | ID | Prompt (on screen) | Answer | Diff | Used | Notes |
 |----|-------------------|--------|------|------|-------|
 | countries-s3-01 | 中国 | China | 1 | | **Cultural nod** — **Zhōngguó** |
-| countries-s3-02 | 日本 | Japan | 2 | | **Nippon** / **Nihon**; no Japan outline on Stage 2 |
+| countries-s3-02 | 日本 | Japan | 2 | | **Nippon** / **Nihon** |
 | countries-s3-03 | Ελλάδα | Greece | 3 | | **Elláda** |
-| countries-s3-04 | Россия | Russia | 4 | | **Rossiya** |
-| countries-s3-05 | 한국 | Korea | 5 | | Usually **South Korea** in NZ context |
-| countries-s3-06 | भारत | India | 6 | | **Bhārat** |
-| countries-s3-07 | ประเทศไทย | Thailand | 7 | | **Prathet Thai** |
-| countries-s3-08 | España | Spain | 8 | | |
+| countries-s3-04 | 한국 | Korea | 4 | | Usually **South Korea** in NZ context |
+| countries-s3-05 | España | Spain | 5 | | **Curve ball** |
 
 ### Stage 3 hard spares (endonyms)
 
@@ -96,6 +93,9 @@ Show **native name in script**; write **country in English**. Optional host subs
 | مصر | Egypt | **Miṣr** |
 | Հայաստան | Armenia | **Hayastan** |
 | ኢትዮጵያ | Ethiopia | **Ītyōṗṗyā** |
+| Россия | Russia | Was **s3-04** |
+| भारत | India | Was **s3-06** |
+| ประเทศไทย | Thailand | Was **s3-07** |
 
 ## Asset checklist
 

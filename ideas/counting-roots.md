@@ -19,13 +19,10 @@
 | ID | Prompt | Answer | Diff | Used | Notes |
 |----|--------|--------|------|------|-------|
 | counting-roots-s1-01 | One colour only (design / print) | Monochrome | 1 | | **Mono-** + *chrōma* |
-| counting-roots-s1-02 | One marriage partner (relationship style) | Monogamy | 2 | | **Mono-** + *gamos* |
-| counting-roots-s1-03 | Solo speech on stage | Monologue | 3 | | **Mono-** + *logos* |
-| counting-roots-s1-04 | Train on a single rail | Monorail | 4 | | **Mono-** + *rail* |
-| counting-roots-s1-05 | Dull, single-tone delivery | Monotonous | 5 | | **Mono-** + *tonos* |
-| counting-roots-s1-06 | Board game; one seller (Greek roots) | Monopoly | 6 | | **Mono-** + *pōleîn* |
-| counting-roots-s1-07 | Speaks only one language | Monoglot | 7 | | **Mono-** + *glōtta*; not **polyglot** |
-| counting-roots-s1-08 | Cloistered figure; from Greek *alone* | Monk | 8 | | *Monachos* ← *monos* |
+| counting-roots-s1-02 | Solo speech on stage | Monologue | 2 | | **Mono-** + *logos* |
+| counting-roots-s1-03 | Dull, single-tone delivery | Monotonous | 3 | | **Mono-** + *tonos* |
+| counting-roots-s1-04 | Speaks only one language | Monoglot | 4 | | **Mono-** + *glōtta* |
+| counting-roots-s1-05 | Cloistered figure; from Greek *alone* | Monk | 5 | | *Monachos* ← *monos* |
 
 **Host traps (Stage 1):** **monsoon**, **money**, **Monday**, **lemon**, **harmony**. **Carbon monoxide** — off this stage (two words; *mono-* buried).
 
@@ -38,6 +35,9 @@
 | "Kissing disease" | Mononucleosis | |
 | Single large stone monument | Monolith | |
 | Silent killer gas (single technical word) | Monoxide | Host may require **carbon monoxide** as chat gloss only — scored word **Monoxide** if you use this spare |
+| One marriage partner (relationship style) | Monogamy | Was **s1-02** |
+| Train on a single rail | Monorail | Was **s1-04** |
+| Board game; one seller (Greek roots) | Monopoly | Was **s1-06** |
 
 ## Stage 2 set — Bi / Di
 
@@ -46,13 +46,10 @@
 | ID | Prompt (the thing) | Answer (phrase) | Image idea | Diff | Used | Notes |
 |----|-------------------|-----------------|------------|------|------|-------|
 | counting-roots-s2-01 | Dual-prescription field glasses | **Bifocal** **binoculars** | Binoculars with two distinct lens rings | 1 | | |
-| counting-roots-s2-02 | Vowel slide shared by two languages | **Bilingual** **diphthong** | Speech diagram or **oi** / **ao** on two flags | 2 | | Head noun **diphthong** |
-| counting-roots-s2-03 | Two-pointed shellfish | **Bicuspid** **bivalve** | Clam / mussel with pointed shell tips | 3 | | **Bivalve** = **bi-** + *valva* |
-| counting-roots-s2-04 | Two-headed arm muscle (anatomy diagram) | **Bilateral** **biceps** | Arm flex; label both heads | 4 | | **Biceps** = **bi-** + *caput* |
-| counting-roots-s2-05 | Altarpiece showing two body forms | **Dimorphic** **diptych** | Two-panel artwork; larva/adult or similar | 5 | | |
-| counting-roots-s2-06 | Ethics poster split between two bad choices | **Dichotomy** **dilemma** | Forked path / two-horned puzzle cartoon | 6 | | |
-| counting-roots-s2-07 | Satirical figure with two party rosettes and two rings | **Bipartisan** **bigamist** | Light cartoon; no real people | 7 | | |
-| counting-roots-s2-08 | Cartoon snack walking on two legs (hidden *bis-*) | **Bipedal** **biscuit** | Gingerbread person biscuit | 8 | | **Curve ball:** *bis coctus*; not **bi-** prefix on **biscuit** alone |
+| counting-roots-s2-02 | Vowel slide shared by two languages | **Bilingual** **diphthong** | Speech diagram or **oi** / **ao** on two flags | 2 | | |
+| counting-roots-s2-03 | Altarpiece showing two body forms | **Dimorphic** **diptych** | Two-panel artwork; larva/adult or similar | 3 | | |
+| counting-roots-s2-04 | Satirical figure with two party rosettes and two rings | **Bipartisan** **bigamist** | Light cartoon; no real people | 4 | | |
+| counting-roots-s2-05 | Cartoon snack walking on two legs (hidden *bis-*) | **Bipedal** **biscuit** | Gingerbread person biscuit | 5 | | **Curve ball:** *bis coctus* |
 
 **Host traps (Stage 2):** **biology** (*bios*), **biopic**, **bin**, **bird**, **bible**, **digital**, **dinosaur**, **diet**, **dial**, **bikini** (Bikini Atoll — not **bi-** two), **disaster** (Latin **dis-** ill + **astrum** star, not **di-**), **diorama** and **diagram** (Greek **dia-** through/across, not **di-** two).
 
@@ -64,12 +61,17 @@
 | Commemorative two-century bike | **Bicentennial** **bicycle** | Decorative vintage bicycle | |
 | Climate cartoon: CO₂ and a puzzle | **Dioxide** **dilemma** | Planet + question mark | Not **carbon dioxide** phrasing |
 | Twice-a-year vs every-two-years poster | **Biannual** **biennial** | Calendar trap — teaching spare only | |
+| Two-pointed shellfish | **Bicuspid** **bivalve** | Clam with pointed shells | Was **s2-03** |
+| Two-headed arm muscle (diagram) | **Bilateral** **biceps** | Arm flex | Was **s2-04** |
+| Ethics poster split between two bad choices | **Dichotomy** **dilemma** | Forked path cartoon | Was **s2-06** |
+
+**Genuine di- / bi- singles (loose spares for future phrases):** **digraph** (two letters, one sound), **dipole**, **dihedral**, **dimer**, **diatomic** — pair in a coherent two-word clue when commissioned; not on the board.
 
 Accept **Bifocal binoculars** capitalisation either way on paper.
 
 ## Stage 3 set — Poly (triple)
 
-**Optional** — **five** clues on the default board ([format.md](../docs/format.md#how-a-family-runs) allows a shorter Stage 3). **Three-word** noun phrases; genuine **poly-** morphemes; **no word repeats** on the board.
+**Optional** — **five** clues maximum ([format.md](../docs/format.md#how-a-family-runs)). **Three-word** noun phrases; genuine **poly-** morphemes; **no word repeats** on the board.
 
 | ID | Prompt (the thing) | Answer (phrase) | Image idea | Diff | Image | Used | Notes |
 |----|-------------------|-----------------|------------|------|-------|------|-------|
@@ -119,9 +121,9 @@ One-word **poly-** tie-breakers only (not Stage 3 format).
 
 **S1 (×1):** Monochrome, Monogamy, Monologue, Monorail, Monotonous, Monopoly, Monoglot, Monk.
 
-**S2 (×2):** sixteen unique **bi-** / **di-** words as table (no repeats).
+**S2 (×2):** ten **bi-** / **di-** words on the five-clue board.
 
-**S3 (×3):** fifteen **poly-** words on the five-clue board (no repeats across rows).
+**S3 (×3):** fifteen **poly-** words on the five-clue board.
 
 ## Legacy IDs
 

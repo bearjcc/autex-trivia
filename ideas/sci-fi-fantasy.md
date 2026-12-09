@@ -22,7 +22,7 @@ Short prompts; mix of film, TV, and literature.
 
 ## Stage 3 — TBD
 
-**Suggestion:** Board 4–6 **hard spares** below (*Spice*, rings count, **HAL**), or **"before they were NZ"** global films with a Kiwi cast cameo (new clues).
+**Suggestion:** Board up to five **hard spares** below (*Spice*, rings count, **HAL**), or new clues.
 
 ## Hard spares (tie-breakers / head-to-head)
 

@@ -20,7 +20,7 @@ Record **source** and **licence** per image in the category file or [`assets/<ca
 
 ## Families and stages
 
-Each **family** runs **Stage 1 → Stage 2 → optional Stage 3** (host reads in order). See [docs/format.md](../docs/format.md#how-a-family-runs).
+Each **family** runs **Stage 1 → Stage 2 → optional Stage 3** (host reads in order). **Default board: up to five clues per stage**; extras live in that family's spares. See [docs/format.md](../docs/format.md#how-a-family-runs).
 
 ## Paper answers
 

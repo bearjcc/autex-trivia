@@ -14,33 +14,27 @@ NRL rugby league club. Autex and the Warriors share payroll, parties, marketing,
 
 ## Stage 1 set — men's club
 
-Eight clues. **Diff** easiest first.
+**Five** clues. **Diff** easiest first.
 
 | ID | Prompt | Answer | Diff | Used | Notes / source |
 |----|--------|--------|------|------|----------------|
-| warriors-r1-01 | NRL team based in Penrose, Auckland | New Zealand Warriors | 1 | | Accept **Warriors**. [team_data.csv](https://github.com/uselessnrlstats/uselessnrlstats/blob/main/cleaned_data/nrl/team_data.csv) |
-| warriors-r1-02 | Year of first ARL/NRL top-grade season | 1995 | 2 | | Debut as **Auckland Warriors**, 10 March 1995 vs Brisbane. [match_data.csv](https://github.com/uselessnrlstats/uselessnrlstats/blob/main/cleaned_data/nrl/match_data.csv) |
-| warriors-r1-03 | Sponsored name of the Warriors' home ground | Go Media Stadium | 3 | | Accept **Mt Smart Stadium**. [venue_data.csv](https://github.com/uselessnrlstats/uselessnrlstats/blob/main/cleaned_data/nrl/venue_data.csv) |
-| warriors-r1-04 | Acoustics company that owns the Warriors | Autex Group | 4 | | Accept **Autex Industries**. ~**33%** stake Apr/May **2018** (Eric Watson sale to Carlaw Heritage Trust + Autex, NZ$16m); **sole owner** **24 Sep 2019**. CEO **Mark Robinson**; founder **David Robinson**. [Autex full ownership](https://www.warriors.kiwi/news/2019/09/24/autex-industries-takes-full-ownership/) |
-| warriors-r1-05 | First NZ business to sponsor a national sports team (1979) | Autex | 5 | | **Kiwis** rugby league, **$100,000**. Same [ownership article](https://www.warriors.kiwi/news/2019/09/24/autex-industries-takes-full-ownership/) |
-| warriors-r1-06 | 2002 grand final opponent | Sydney Roosters | 6 | | Lost 8–30. [match_data.csv](https://github.com/uselessnrlstats/uselessnrlstats/blob/main/cleaned_data/nrl/match_data.csv) |
-| warriors-r1-07 | Men's head coach from 2023 | Andrew Webster | 7 | | [coach_match_data.csv](https://github.com/uselessnrlstats/uselessnrlstats/blob/main/cleaned_data/nrl/coach_match_data.csv) |
-| warriors-r1-08 | Warriors and Kiwis captain, 2026 Dally M Captain of the Year | James Fisher-Harris | 8 | | 2025 NRL: co-captains with **Mitchell Barnett**; 2027 squad lists Fisher-Harris as **(c)**. Club's first haka **2026**. [Cultural leadership award](https://www.warriors.kiwi/news/2026/12/08/fisher-harris-honoured-with-top-cultural-leadership-award/) |
+| warriors-r1-01 | NRL team based in Penrose, Auckland | New Zealand Warriors | 1 | | Accept **Warriors** |
+| warriors-r1-02 | Sponsored name of the Warriors' home ground | Go Media Stadium | 2 | | Accept **Mt Smart Stadium** |
+| warriors-r1-03 | Acoustics company that owns the Warriors | Autex Group | 3 | | Accept **Autex Industries** |
+| warriors-r1-04 | Men's head coach from 2023 | Andrew Webster | 4 | | |
+| warriors-r1-05 | Warriors and Kiwis captain, 2026 Dally M Captain of the Year | James Fisher-Harris | 5 | | **Curve ball** |
 
 ## Stage 2 set — Warriors NRLW
 
-**Women's team** (history, return, 2026 form). Eight **new** clues vs Stage 1. **Diff** easiest first.
+**Women's team** (history, return, 2026 form). **Five** new clues vs Stage 1. **Diff** easiest first.
 
 | ID | Prompt | Answer | Diff | Used | Notes / source |
 |----|--------|--------|------|------|----------------|
 | warriors-r2-01 | Warriors' first NRLW captain | Laura Mariu | 1 | | **2018** inaugural season |
 | warriors-r2-02 | Warriors' first NRLW coach | Luisa Avaiki | 2 | | **2018–19** |
 | warriors-r2-03 | Warriors NRLW captain (2025–26) | Apii Nicholls-Pualau | 3 | | Accept **Apii Nicholls** |
-| warriors-r2-04 | Warriors NRLW head coach from July 2024 | Ron Griffiths | 4 | | Appointed **1 Jul 2024**. Predecessors include **Brad Donald** (**2020**) |
-| warriors-r2-05 | First calendar year Warriors fielded an NRLW team | 2018 | 5 | | [nrlw/match_data.csv](https://github.com/uselessnrlstats/uselessnrlstats/blob/main/cleaned_data/nrlw/match_data.csv) |
-| warriors-r2-06 | Sponsored home ground shared with men's NRL team | Go Media Stadium | 6 | | Accept **Mt Smart Stadium**. [venue_data.csv](https://github.com/uselessnrlstats/uselessnrlstats/blob/main/cleaned_data/nrl/venue_data.csv) |
-| warriors-r2-07 | Competition acronym for the Warriors women's team | NRLW | 7 | | National Rugby League Women's. [NRLW](https://www.nrl.com/women/) |
-| warriors-r2-08 | Warriors NRLW ladder finish in 2026 | 7th | 8 | | [Wikipedia — NZ Warriors Women](https://en.wikipedia.org/wiki/New_Zealand_Warriors_Women) |
+| warriors-r2-04 | First calendar year Warriors fielded an NRLW team | 2018 | 4 | | |
+| warriors-r2-05 | Warriors NRLW ladder finish in 2026 | 7th | 5 | | **Curve ball** |
 
 ## Stage 3 — TBD
 
@@ -83,3 +77,9 @@ Not assigned to an event by default — pick blanks as a fun column or inserts.
 | Telco in the club's commercial branding | One New Zealand Warriors | Accept **One NZ Warriors** |
 | Songwriter of the Warriors victory song | Peter Urlich | [warriors.kiwi tribute](https://www.warriors.kiwi/news/2023/08/21/the-echo-of-the-our-iconic-chant-a-tribute-to-peter-urlich/) |
 | Kiwi rapper behind 2025 anthem *Warrior Nation* | Savage | [The Post](https://www.thepost.co.nz/culture/361048088/savage-brings-his-full-arc-wellingtons-great-sounds-great) |
+| Year of first ARL/NRL top-grade season | 1995 | Was **r1-02** |
+| First NZ business to sponsor a national sports team (1979) | Autex | Was **r1-05** |
+| 2002 grand final opponent | Sydney Roosters | Was **r1-06** |
+| Warriors NRLW head coach from July 2024 | Ron Griffiths | Was **r2-04** |
+| Sponsored home ground shared with men's NRL team | Go Media Stadium | Was **r2-06** — duplicate answer with S1; spare only |
+| Competition acronym for the Warriors women's team | NRLW | Was **r2-07** |

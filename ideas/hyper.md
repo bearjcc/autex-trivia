@@ -2,7 +2,7 @@
 
 **Category type:** [Hidden category word](../docs/format.md#category-type-hidden-category-word) — column title stays secret; each answer embeds Greek **ὑπέρ** (*hyper*, **over, beyond**) as a real morpheme (see [morpheme rule](../docs/format.md#category-type-hidden-category-word)).
 
-**Family:** Hyper — **Stage 1** (**seven** clues: six **hyper-** answers + **Hyperion** curve) · **Stage 2** *TBD* · **Stage 3** *TBD*.
+**Family:** Hyper — **Stage 1** (**five** clues incl. **Hyperion** curve) · **Stage 2** *TBD* · **Stage 3** *TBD*.
 
 **Paper answers:** Single-word answers — fine on paper ([format.md](../docs/format.md#paper-answer-rules-bank-wide)).
 
@@ -13,14 +13,12 @@
 | ID | Prompt | Answer | Diff | Used | Notes |
 |----|--------|--------|------|------|-------|
 | hyper-01 | Can't sit still | Hyperactive | 1 | | |
-| hyper-02 | Exaggeration as a figure of speech | Hyperbole | 2 | | Pronounce **hy-PER-bo-lee** (not "hyper-bowl") |
-| hyper-03 | Clickable text on a web page | Hyperlink | 3 | | Design-adjacent |
-| hyper-04 | A Pringle is a ___ paraboloid | Hyperbolic | 4 | | **Geometry** sense (saddle shape), not rhetorical hyperbole; links [geometry.md](geometry.md) |
-| hyper-05 | Opposite of hypothermic | Hyperthermia | 5 | | Accept **hyperthermia** or **hyperthermic**; dangerously overheated body |
-| hyper-06 | High blood pressure | Hypertension | 6 | | |
-| hyper-07 | World's tallest known living tree, a California coast redwood | Hyperion | 7 | | **Curve ball (final):** spelled with **Hyper-** but said **hy-PEER-ee-ən**, not "HY-per-ion". Host: *spelling* fits the column; *sound* doesn't — that's the twist. Etymology (Greek Titan name the tree cites): **ὑπέρ** (*hypér*, "above") → roughly "the high one" / "the one who goes above" ([Wikipedia – Hyperion (Titan)](https://en.wikipedia.org/wiki/Hyperion_(Titan)), [Wiktionary ὑπέρ](https://en.wiktionary.org/wiki/%E1%BC%91%CF%80%CE%AD%CF%81)). Tree facts: ~**115.9 m**; *Sequoia sempervirens*; [Wikipedia – Hyperion (tree)](https://en.wikipedia.org/wiki/Hyperion_(tree)); grove access restricted |
+| hyper-02 | Clickable text on a web page | Hyperlink | 2 | | Design-adjacent |
+| hyper-03 | Opposite of hypothermic | Hyperthermia | 3 | | Accept **hyperthermia** or **hyperthermic** |
+| hyper-04 | High blood pressure | Hypertension | 4 | | |
+| hyper-05 | World's tallest known living tree, a California coast redwood | Hyperion | 5 | | **Curve ball:** **hy-PEER-ee-ən**, not "HY-per-ion". [Wikipedia – Hyperion (tree)](https://en.wikipedia.org/wiki/Hyperion_(tree)) |
 
-**Board tip:** Play **hyper-01**–**hyper-06** first; save **hyper-07** for the top cell as the reveal curve ball.
+**Board tip:** Save **hyper-05** for the reveal curve ball.
 
 ## Hard spares (tie-breakers / head-to-head)
 
@@ -32,7 +30,8 @@
 
 | Prompt | Answer | Notes |
 |--------|--------|-------|
-| (none yet) | | Add only **hyper-** morpheme words |
+| Exaggeration as a figure of speech | Hyperbole | Was **hyper-02** |
+| A Pringle is a ___ paraboloid | Hyperbolic | **Geometry** sense; was **hyper-04** |
 
 ## Stage 2 — TBD
 
@@ -44,7 +43,7 @@
 
 ## Morpheme audit (board, Dec 2026)
 
-All board answers use Greek **hyper-** "over, beyond": **Hyperactive**, **Hyperbole**, **Hyperlink**, **Hyperbolic**, **Hyperthermia**, **Hypertension**, **Hyperion** (Titan name from ὑπέρ, [Wikipedia – Hyperion (Titan)](https://en.wikipedia.org/wiki/Hyperion_(Titan))).
+All board answers use Greek **hyper-** "over, beyond": **Hyperactive**, **Hyperlink**, **Hyperthermia**, **Hypertension**, **Hyperion** (Titan name from ὑπέρ).
 
 ## Sources (fact-check Dec 2026)
 

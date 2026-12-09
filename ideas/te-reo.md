@@ -12,18 +12,15 @@
 
 ## Stage 1 set — everyday words
 
-~**8** clues · host gives **te reo** prompt; players write **English**. **Diff** = familiar in NZ English usage.
+**Five** clues · host gives **te reo** prompt; players write **English**. **Diff** = familiar in NZ English usage.
 
 | ID | Prompt (te reo) | Answer (English) | Diff | Used | Notes / source |
 |----|-----------------|------------------|------|------|----------------|
-| te-reo-s1-01 | kai | food | 1 | | Very common in NZ English. [Te Aka — kai](https://maoridictionary.co.nz/word/kai) |
-| te-reo-s1-02 | whānau | family | 2 | | Accept **whanau** on paper. [Te Aka — whānau](https://maoridictionary.co.nz/word/whānau) |
-| te-reo-s1-03 | aroha | love / compassion | 3 | | Accept **love**; **compassion** if host allows nuance. [Te Aka — aroha](https://maoridictionary.co.nz/word/aroha) |
-| te-reo-s1-04 | tamariki | children | 4 | | [Te Aka — tamariki](https://maoridictionary.co.nz/word/tamariki) |
-| te-reo-s1-05 | mahi | work | 5 | | Also *activity* in some contexts; prefer **work** as default. [Te Aka — mahi](https://maoridictionary.co.nz/word/mahi) |
-| te-reo-s1-06 | kōrero | talk / speech / story | 6 | | Accept **talk**, **speech**, or **story** if host cues context. [Te Aka — kōrero](https://maoridictionary.co.nz/word/kōrero) |
-| te-reo-s1-07 | waka | canoe / vehicle | 7 | | Design team may know **waka** as canoe; accept **canoe** or **vehicle**. [Te Aka — waka](https://maoridictionary.co.nz/word/waka) |
-| te-reo-s1-08 | puku | stomach / belly | 8 | | Common in compounds (*puku ache*). [Te Aka — puku](https://maoridictionary.co.nz/word/puku) |
+| te-reo-s1-01 | kai | food | 1 | | [Te Aka — kai](https://maoridictionary.co.nz/word/kai) |
+| te-reo-s1-02 | aroha | love / compassion | 2 | | Accept **love**. [Te Aka — aroha](https://maoridictionary.co.nz/word/aroha) |
+| te-reo-s1-03 | mahi | work | 3 | | [Te Aka — mahi](https://maoridictionary.co.nz/word/mahi) |
+| te-reo-s1-04 | waka | canoe / vehicle | 4 | | Accept **canoe** or **vehicle**. [Te Aka — waka](https://maoridictionary.co.nz/word/waka) |
+| te-reo-s1-05 | puku | stomach / belly | 5 | | [Te Aka — puku](https://maoridictionary.co.nz/word/puku) |
 
 ### Stage 1 hard spares (tie-breakers / head-to-head)
 
@@ -32,6 +29,9 @@
 | hui | meeting / gathering | [Te Aka — hui](https://maoridictionary.co.nz/word/hui) |
 | mana | prestige / authority | Abstract; accept either gloss. [Te Aka — mana](https://maoridictionary.co.nz/word/mana) |
 | iwi | tribe / people | [Te Aka — iwi](https://maoridictionary.co.nz/word/iwi) |
+| whānau | family | Was **s1-02** |
+| tamariki | children | Was **s1-04** |
+| kōrero | talk / speech / story | Was **s1-06** |
 
 ## Stage 2 set — place names
 
@@ -39,14 +39,11 @@ Te reo **place name** → **English** name (city, island, country). **Diff** eas
 
 | ID | Prompt (Māori) | Answer (English) | Diff | Used | Notes / source |
 |----|----------------|------------------|------|------|----------------|
-| te-reo-s2-01 | Aotearoa | New Zealand | 1 | | Today = whole country; historically sometimes **North Island** only. [Te Aka — Aotearoa](https://maoridictionary.co.nz/word/aotearoa) |
-| te-reo-s2-02 | Tāmaki Makaurau | Auckland | 2 | | [Te Aka — Tāmaki Makaurau](https://maoridictionary.co.nz/word/tāmaki-makaurau) |
-| te-reo-s2-03 | Te Whanganui-a-Tara | Wellington | 3 | | Capital. Gazetteer form **Te Whanganui-a-Tara**. [NZ Gazetteer](https://www.linz.govt.nz/guidance/placenames/find-names-by/new-zealand-gazetteer-official-geographic-names) |
-| te-reo-s2-04 | Ōtautahi | Christchurch | 4 | | [Te Aka — Ōtautahi](https://maoridictionary.co.nz/word/ōtautahi) — Stage 3 asks **meaning**, not this English name |
-| te-reo-s2-05 | Te Ika-a-Māui | North Island | 5 | | [Te Aka — Te Ika-a-Māui](https://maoridictionary.co.nz/word/te-ika-a-māui) |
-| te-reo-s2-06 | Te Waipounamu | South Island | 6 | | [Te Aka — Te Waipounamu](https://maoridictionary.co.nz/word/te-waipounamu) |
-| te-reo-s2-07 | Rakiura | Stewart Island / Rakiura | 7 | | Accept **Stewart Island** or **Rakiura**. [NZ Gazetteer](https://www.linz.govt.nz/guidance/placenames/find-names-by/new-zealand-gazetteer-official-geographic-names) |
-| te-reo-s2-08 | Aoraki | Aoraki / Mount Cook | 8 | | Dual name **Aoraki / Mount Cook**; accept **Mount Cook**. |
+| te-reo-s2-01 | Aotearoa | New Zealand | 1 | | [Te Aka — Aotearoa](https://maoridictionary.co.nz/word/aotearoa) |
+| te-reo-s2-02 | Te Whanganui-a-Tara | Wellington | 2 | | Capital. [NZ Gazetteer](https://www.linz.govt.nz/guidance/placenames/find-names-by/new-zealand-gazetteer-official-geographic-names) |
+| te-reo-s2-03 | Te Ika-a-Māui | North Island | 3 | | [Te Aka — Te Ika-a-Māui](https://maoridictionary.co.nz/word/te-ika-a-māui) |
+| te-reo-s2-04 | Rakiura | Stewart Island / Rakiura | 4 | | Accept **Stewart Island** or **Rakiura**. |
+| te-reo-s2-05 | Aoraki | Aoraki / Mount Cook | 5 | | Accept **Mount Cook**. |
 
 ### Stage 2 easy or medium spares (off board)
 
@@ -63,21 +60,23 @@ Te reo **place name** → **English** name (city, island, country). **Diff** eas
 |----------------|------------------|-------|
 | Rotorua | Rotorua | Town name (English same); use in **Stage 3 meanings**, not Stage 2, if you want no duplicate **names** |
 | Taupō | Lake Taupō / Taupō | Accept **Taupō** |
+| Tāmaki Makaurau | Auckland | Was **s2-02** |
+| Ōtautahi | Christchurch | Was **s2-04** |
+| Te Waipounamu | South Island | Was **s2-06** |
 
 ## Stage 3 set — place name meanings
 
-**Optional** (~4–6 on the night). Host gives the **place name**; players write the **usual English gloss** of the name's parts. Use only **sourced** glosses; accept close paraphrase if host agrees.
+**Optional** — **up to five** on the board. Host gives the **place name**; players write the **usual English gloss** of the name's parts. Use only **sourced** glosses; accept close paraphrase if host agrees.
 
 **Overlap with Stage 2:** Same string may appear in Stage 2 (→ English place name) and Stage 3 (→ gloss). Scored answers differ; say *meaning*, not *city*, when hosting Stage 3.
 
 | ID | Prompt (place name) | Answer (gloss) | Diff | Used | Notes / source |
 |----|---------------------|----------------|------|------|----------------|
-| te-reo-s3-01 | Rotorua | second lake | 1 | | *Roto* (lake) + *rua* (two). [Te Aka — Rotorua](https://maoridictionary.co.nz/word/rotorua) |
-| te-reo-s3-02 | Taupō | great shoulder | 2 | | Lake name; *tau* + *pō* reading common in place-name guides. Accept **shoulder** if host pins *Taupō*. [Te Aka — Taupō](https://maoridictionary.co.nz/word/taupō) |
-| te-reo-s3-03 | Whakatāne | like a man / act like a man | 3 | | From *whaka-* + *tāne*; linked to account of Wairaka. Accept **like a man**. [Te Aka — Whakatāne](https://maoridictionary.co.nz/word/whakatāne) |
-| te-reo-s3-04 | Waitematā | sparkling water / obsidian waters | 4 | | *Wai* (water) + *matā*; several traditions. Accept **sparkling water**. [Te Aka — Waitematā](https://maoridictionary.co.nz/word/waitematā) |
-| te-reo-s3-05 | Paraparaumu | scraps at a fire / embers at a fire | 5 | | Settlement name; gloss varies by source. Accept either phrase. [Te Aka — parapara](https://maoridictionary.co.nz/word/parapara) |
-| te-reo-s3-06 | Aotearoa | land of the long white cloud | 6 | | **Contested:** popular gloss; other etymologies debated in scholarship. Host: accept this phrase only. [Te Aka — Aotearoa](https://maoridictionary.co.nz/word/aotearoa) · see also [NZHistory — Aotearoa](https://nzhistory.govt.nz/culture/maori-new-zealanders/origins-of-aotearoa) |
+| te-reo-s3-01 | Rotorua | second lake | 1 | | [Te Aka — Rotorua](https://maoridictionary.co.nz/word/rotorua) |
+| te-reo-s3-02 | Taupō | great shoulder | 2 | | [Te Aka — Taupō](https://maoridictionary.co.nz/word/taupō) |
+| te-reo-s3-03 | Whakatāne | like a man / act like a man | 3 | | Accept **like a man**. [Te Aka — Whakatāne](https://maoridictionary.co.nz/word/whakatāne) |
+| te-reo-s3-04 | Waitematā | sparkling water / obsidian waters | 4 | | Accept **sparkling water**. [Te Aka — Waitematā](https://maoridictionary.co.nz/word/waitematā) |
+| te-reo-s3-05 | Aotearoa | land of the long white cloud | 5 | | Host: accept this phrase only. [Te Aka — Aotearoa](https://maoridictionary.co.nz/word/aotearoa) |
 
 ### Stage 3 hard spares (tie-breakers / head-to-head)
 
@@ -86,6 +85,7 @@ Te reo **place name** → **English** name (city, island, country). **Diff** eas
 | Ōtautahi | place of Tautahi | **Also Stage 2** prompt → **Christchurch**; different scored answer. [Te Aka — Ōtautahi](https://maoridictionary.co.nz/word/ōtautahi) |
 | Te Ika-a-Māui | the fish of Māui | **Also Stage 2** → **North Island**. [Te Aka — Te Ika-a-Māui](https://maoridictionary.co.nz/word/te-ika-a-māui) |
 | Rakiura | glowing skies | **Also Stage 2** → **Stewart Island**. [Te Aka — Rakiura](https://maoridictionary.co.nz/word/rakiura) |
+| Paraparaumu | scraps at a fire / embers at a fire | Was **s3-05** |
 
 ## Legacy IDs
 

@@ -14,14 +14,11 @@
 
 | ID | Prompt | Answer | Diff | Used | Notes |
 |----|--------|--------|------|------|-------|
-| made-in-nz-01 | Guided Frodo and Sam into Mordor | Gollum | 1 | | Accept **Sméagol**. Host: use **Mordor** or **Mount Doom** |
+| made-in-nz-01 | Guided Frodo and Sam into Mordor | Gollum | 1 | | Accept **Sméagol** |
 | made-in-nz-02 | Elf queen played by Cate Blanchett | Galadriel | 2 | | *Lord of the Rings* |
 | made-in-nz-03 | Kiwi vampire flatmate mockumentary | *What We Do in the Shadows* | 3 | | 2014 film |
-| made-in-nz-04 | Wellington company behind *Avatar*'s effects | Wētā FX | 4 | | Accept **Weta Digital** (former name) |
-| made-in-nz-05 | Wellington suburb housing Stone Street Studios | Miramar | 5 | | Film precinct with Wētā; tougher than Matamata postcode trivia. [Wikipedia – Stone Street Studios](https://en.wikipedia.org/wiki/Stone_Street_Studios) |
-| made-in-nz-06 | Upper Hutt regional park that stood in for Rivendell | Kaitoke Regional Park | 6 | | Accept **Kaitoke**. [DOC – Kaitoke Regional Park](https://www.doc.govt.nz/parks-and-recreation/places-to-go/wellington-kapiti/places/kaitoke-regional-park/) |
-| made-in-nz-07 | Volcano that played Mount Doom | Mount Ngauruhoe | 7 | | Tongariro National Park |
-| made-in-nz-08 | Wairarapa pinnacles in *Return of the King* (Paths of the Dead) | Putangirua Pinnacles | 8 | | Was **Cathedral Cove** at top rank (easier). [DOC – Putangirua Pinnacles](https://www.doc.govt.nz/parks-and-recreation/places-to-go/wellington-kapiti/places/putangirua-pinnacles/) |
+| made-in-nz-04 | Volcano that played Mount Doom | Mount Ngauruhoe | 4 | | Tongariro National Park |
+| made-in-nz-05 | Wairarapa pinnacles in *Return of the King* (Paths of the Dead) | Putangirua Pinnacles | 5 | | **Curve ball** |
 
 **Rebalance (Dec 2026):** Raised upper rungs vs Stage 1 sci-fi; **Matamata** / **Cathedral Cove** → medium spares.
 
@@ -37,4 +34,7 @@
 | Prompt | Answer | Notes |
 |--------|--------|-------|
 | Town that's home to the Hobbiton set | Matamata | Was **made-in-nz-02**; soft for high rungs |
-| Coromandel sea arch in *Narnia: Prince Caspian* | Cathedral Cove | Accept **Te Whanganui-A-Hei**; was **made-in-nz-07** |
+| Coromandel sea arch in *Narnia: Prince Caspian* | Cathedral Cove | Accept **Te Whanganui-A-Hei** |
+| Wellington company behind *Avatar*'s effects | Wētā FX | Was **made-in-nz-04** |
+| Wellington suburb housing Stone Street Studios | Miramar | Was **made-in-nz-05** |
+| Upper Hutt regional park that stood in for Rivendell | Kaitoke Regional Park | Was **made-in-nz-06** |
