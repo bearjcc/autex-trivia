@@ -26,6 +26,17 @@ Autex design team trivia uses a **Jeopardy-style board**: categories as columns,
 - **Short prompts**, not full sentences (e.g. `Heaviest parrot`, not "Which bird is the heaviest parrot?").
 - Optional host notes in the ideas bank cover wording caveats, accepted alternates, and sources.
 
+## People in categories (gender balance)
+
+Any category whose clues or answers are **people** (real or fictional) must meet **both**:
+
+- at least **30% male**, and
+- at least **30% female**
+
+Count **per category** in the [`ideas/`](../ideas/) bank when adding or swapping clues, and again for the clues actually on **each event's board** (if you drop or substitute rows for the night). Non-person clues in the same category (places, objects, concepts) do not count toward the ratio; only rows where the scored answer is a person.
+
+If a subset of the bank is used (e.g. five of nine leaders), the chosen set must still pass the rule. Spare rows kept off the board are excluded from the event check.
+
 ## Audience and tone
 
 Mostly Kiwi women under 30 with design degrees, plus some older members, men, overseas staff, and experienced designers without degrees.
