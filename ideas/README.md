@@ -49,4 +49,4 @@ If an event is still tentative (e.g. "pick 5 of 7"), leave **Used** blank for un
 | [warriors.md](warriors.md) | One NZ Warriors | **R1** men's club (8) + **R2** NRLW twist (8) |
 | [place-names.md](place-names.md) | Place names | **R1** te reo → English (8) + **R2** country endonyms (9); show R2 on screen |
 | [music.md](music.md) | Music | **R1** name artist (8) + **R2** lyric blanks (8); NZ/global mix |
-| [hyper.md](hyper.md) | Hyper (hidden category word) | Answers contain **hyper**; one curve ball; R2 idea: **Hypo** |
+| [hyper.md](hyper.md) | Hyper (hidden category word) | 7 board: **hyper-** answers + **Hyperion** pronunciation curve; R2 idea: **Hypo** |

@@ -31,9 +31,12 @@ Autex design team trivia uses a **Jeopardy-style board**: categories as columns,
 
 Some categories keep the **column title secret** until someone solves it. The host reads only the **prompt**; players infer the theme from answers.
 
-**Rule:** Each scored **answer** contains the category word **`hyper`** (or the Round 2 opposite, e.g. **`hypo`**) as a **contiguous substring**, usually at the **start** of one word (`Hyperactive`, `Hyperbole`, `Hyperlink`, …).
+**Rule:** Each scored **answer** contains the category word **`hyper`** (or the Round 2 opposite, e.g. **`hypo`**) as a **contiguous substring**, usually at the **start** of one word (`Hyperactive`, `Hyperbole`, `Hyperlink`, …), and usually **heard** when the answer is spoken.
 
-**Curve balls (one per board, optional spare):** The letters **`h-y-p-e-r`** still appear **in order** in the answer text, but **not** as a single word prefix — they can **span a word boundary** (e.g. `pushy person` → …`hy` … `per`…). Mark these in the bank; use the more familiar curve ball for NZ rooms (see [`ideas/hyper.md`](../ideas/hyper.md)).
+**Curve balls (one per board, optional spares):** The category link is fair on the page but **not** obvious out loud or across a space. Mark them in the bank. Types:
+
+1. **Pronunciation** — spelling matches the prefix, but speech does not (e.g. **Hyperion** hy-PEER-ee-ən, not "HY-per-ion"; Greek **ὑπέρ**, "above"). Host frames: spelling counts for the game; etymology backs the link if challenged ([`ideas/hyper.md`](../ideas/hyper.md)).
+2. **Letter-span** — **`h-y-p-e-r`** in order but **not** as one word prefix, e.g. across a word break (`pushy person` → …`hy` … `per`…). Keep as spares unless you want a second twist.
 
 **Round 2 twist (idea):** Paired category with the **opposite** prefix (e.g. *Hypo* after *Hyper*). Fresh clues only; watch **traps** (e.g. *hypodermic* is **hypo**, not hyper).
 
@@ -72,7 +75,7 @@ Adjust on the night if the room wants faster play; the **rank order** matters mo
 
 | Location | Purpose |
 |----------|---------|
-| [`ideas/`](../ideas/) | Question bank, one Markdown file per category |
+| [`ideas/`](../ideas/) | Question bank, one Markdown file per category (incl. [hidden category word](format.md#category-type-hidden-category-word) types) |
 | [`events/`](../events/) | One file per trivia night: which categories and clues are on the board |
 | [`docs/format.md`](format.md) | This document |
 
