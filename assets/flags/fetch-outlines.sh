@@ -14,7 +14,7 @@ download() {
 
 # Wikimedia Commons location / locator map SVGs (verify licence on each file page).
 download italy.svg "https://upload.wikimedia.org/wikipedia/commons/1/13/Italy_location_map.svg"
-download japan.svg "https://upload.wikimedia.org/wikipedia/commons/9/98/Japan_location_map.svg"
+download madagascar.svg "https://upload.wikimedia.org/wikipedia/commons/3/3f/Madagascar_location_map.svg"
 download tasmania.svg "https://upload.wikimedia.org/wikipedia/commons/2/29/Tasmania_location_map.svg"
 download samoa.svg "https://upload.wikimedia.org/wikipedia/commons/2/28/Samoa_location_map.svg"
 download cuba.svg "https://upload.wikimedia.org/wikipedia/commons/7/7d/Cuba_location_map.svg"

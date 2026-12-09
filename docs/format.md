@@ -1,61 +1,77 @@
 # Game format
 
-Autex design team trivia uses a **Jeopardy-style board**: categories as columns, clues as cells with **escalating point values**. Teams **choose** category and value before the clue is revealed.
+Autex design team trivia uses **category families**: each family has **three stages** (easy → harder → very hard), played **in order** within that family before moving to the next family on the night.
 
-## Pub-night scoring
+**Historical note:** Broadcast **Jeopardy!** uses three televised segments (**Jeopardy!**, **Double Jeopardy!**, **Final Jeopardy!**) with a buzzer and player-chosen grid. Autex nights are **not** that format; we use written answers and **host-led** progression (see below).
 
-Most rounds are **pub-night style**, not buzzer quiz:
+## How a family runs
 
-- Everyone writes answers on **their own paper** (pens; no phones).
-- Players may sit as **solo** or in **2-person teams** (one combined score per pair). Host collects or marks sheets at the end of each round.
-- **Category and value** still follow the Jeopardy-style ladder above; only the **response mode** differs (written, not fastest-hand).
-- Accept **reasonable spelling** unless the category says otherwise; macrons optional on paper if the English answer is clear.
+1. Host introduces the family (column title may stay secret for [hidden-word](#category-type-hidden-category-word) types).
+2. **Stage 1** — ~**8** clues, easiest in the family; host reads **in order** (no picking from a grid).
+3. **Stage 2** — ~**8** harder clues; same family theme or twist; **fresh answers** (no repeated scored answer from Stage 1 in that family).
+4. **Stage 3** — **optional:** ~**4–6** (sometimes up to 8 in the bank) **really hard** clues. Host plays Stage 3 **only if the room did well** on Stages 1–2; otherwise skip and move on.
 
-Each category file notes anything **awkward on paper** under **Paper answers** (see bank audit in PR / [`ideas/README.md`](../ideas/README.md)).
+Everyone writes on **paper** (pens; no phones), **solo** or in **2-person teams** (one combined score per pair). Host collects or marks sheets after each stage (or each family).
+
+### Scoring (default)
+
+- **1 point per correct answer** (adjustable on the night).
+- **Double clues** (e.g. [Double Poly](../ideas/counting-roots.md#stage-3-set--double-poly)): **1 point per correct word** (0, 1, or 2 per clue) unless the host sets a different rule.
+- Rank order in the bank is for **host pacing**, not Jeopardy dollar values.
+
+Accept **reasonable spelling** unless the category says otherwise; macrons optional on paper if the English answer is clear.
+
+Each category file notes anything **awkward on paper** under **Paper answers** (see [`ideas/README.md`](../ideas/README.md)).
 
 ### Paper-answer rules (bank-wide)
 
-- **Answers** must be writable in **English** (words, proper names, numerals). Non-Latin script may appear **on screen as the clue only** (e.g. place-name endonyms); players still write the **English** country or place name.
+- **Answers** must be writable in **English** (words, proper names, numerals). Non-Latin script may appear **on screen as the clue only** (e.g. endonyms); players still write the **English** country or place name.
 - **Lyric blanks** and **tongue-twister** puzzles: scored answers are **short words or numbers** — fine on paper.
-- **Two-word answers** are fine when the category defines them (e.g. [Poly Round 1](../ideas/poly.md#round-1-set--double-poly)); see **per-word scoring** below.
-- Avoid boarding answers that are **only** symbols, yes/no without a written word, or **very long official titles** unless the host accepts a **short labelled form** (noted in the category file).
+- **Two-word answers** when the category defines them (e.g. Double Poly); see **per-word scoring** above.
+- Avoid clues whose only scored answer is **symbols**, bare yes/no, or **very long official titles** unless the host accepts a **short labelled form** (noted in the category file).
 
-## Cultural nods (country-based categories)
+## Category families (bank)
 
-When the room includes players from specific home countries, include a **deliberate gimme or nod** per player in **country-based** categories (flags, place names, etc.):
+| Family | Stage 1 | Stage 2 | Stage 3 | Bank |
+|--------|---------|---------|---------|------|
+| **Counting roots** | Mono | Bi / Di | Double Poly | [`counting-roots.md`](../ideas/counting-roots.md) |
+| **Countries** | Flag | Outline map | Endonym | [`countries.md`](../ideas/countries.md) |
+| **Te reo** | Everyday words | Place names → English | Place-name meanings | [`te-reo.md`](../ideas/te-reo.md) |
+| **Superlative animals** | Global extremes | NZ animals | *TBD* | [`superlative-animals.md`](../ideas/superlative-animals.md), [`nz-animals.md`](../ideas/nz-animals.md) |
+| **Sci-fi on screen** | Sci-fi & fantasy | Made in NZ | *TBD* | [`sci-fi-fantasy.md`](../ideas/sci-fi-fantasy.md), [`made-in-nz.md`](../ideas/made-in-nz.md) |
+| **Geometry** | Vocabulary | *TBD* | *TBD* | [`geometry.md`](../ideas/geometry.md) |
+| **Named in honour** | Name the thing | Name the person | *TBD* | [`named-in-honour.md`](../ideas/named-in-honour.md) |
+| **Warriors** | Men's NRL | NRLW | *TBD* | [`warriors.md`](../ideas/warriors.md) |
+| **Music** | Name artist | Lyric blank | *TBD* | [`music.md`](../ideas/music.md) |
+| **Hyper** | hyper- words | *TBD* (hypo-) | *TBD* | [`hyper.md`](../ideas/hyper.md) |
+| **Iso** | iso- words | *TBD* | *TBD* | [`iso.md`](../ideas/iso.md) |
+| **Tongue twisters** | Host reads | Team reader twist | *TBD* | [`tongue-twisters.md`](../ideas/tongue-twisters.md) |
+| **World leaders** | Leader → country | Country + role → leader | Hard leaders | [`world-leaders.md`](../ideas/world-leaders.md) |
+
+Stage 3 **TBD** rows are intentional gaps; the ideas file holds a one-line suggestion until Bear commissions a full set.
+
+## Cultural nods (country family)
+
+When the room includes players from specific home countries, tuck a **gimme** in the **Countries** family (not hard cells):
 
 | Player home | Nod (Dec 2026 roster) | Where |
 |-------------|------------------------|--------|
-| China | **中国** → **China** | [`place-names-r2-01`](../ideas/place-names.md) |
-| Malaysia | **Jalur Gemilang** → **Malaysia** only | [`flags-r1-03`](../ideas/flags.md) |
+| China | **中国** → **China** | [`countries` Stage 3](../ideas/countries.md#stage-3-set--endonym) |
+| Malaysia | **Jalur Gemilang** → **Malaysia** | [`countries` Stage 1](../ideas/countries.md#stage-1-set--flag) |
 
-Do not replace hard cells with freebies; tuck nods at a **fairly easy** rung and document traps (e.g. Malaysia vs US lookalike).
+**Family rule:** no **country or territory** scores twice in the same family across Stages 1–3 (main boards). Tie-break spares may repeat; document swaps in the family file.
 
 ## What we do not do
 
-- No **answer-as-question** inversion (no "What is…?" framing required).
-- Answers are given in normal written or spoken English (pub-night: **written** unless a round says otherwise).
-
-## Rounds
-
-### Round 1
-
-- Several categories (typically five).
-- Each category has clues ranked **easiest → hardest** (e.g. 100 → 500 points, or 1 → 5 if you prefer small numbers on the night).
-- **Player-chosen difficulty:** the team picks category and value before the clue is read.
-
-### Round 2
-
-- **Same point values and difficulty ladder** as Round 1 for equivalent ranks (see [Point scale](#point-scale-suggested)).
-- **Category twist:** echo a Round 1 **theme** with a shift (e.g. *Superlative animals* → *NZ animals*), or a paired category mode (e.g. name the thing → name the person).
-- **Never reuse Round 1 items:** on a given night, Round 2 must use **fresh clues** — not the same facts, eponyms, leaders, or cells as Round 1, including flipped or rephrased versions of the same item.
-- Same board mechanics otherwise (player-chosen category and value).
+- No **player-chosen** category/difficulty grid (no Autex Jeopardy board).
+- No **answer-as-question** inversion.
+- Answers in normal written English (pub-night: **written** unless a twist says otherwise).
 
 ## Clues
 
 - **Short prompts**, not full sentences (e.g. `Heaviest parrot`, not "Which bird is the heaviest parrot?").
 - Optional host notes in the ideas bank cover wording caveats, accepted alternates, and sources.
-- **Image-clued** and **animated (GIF)** clues are exceptions: the on-screen asset is the clue; the ideas file may store a longer host line (see below).
+- **Image-clued** and **animated (GIF)** clues: the on-screen asset is the clue; the bank may store a brief host line (see below).
 
 ## Category type: image-clued
 
@@ -65,58 +81,42 @@ The **image is shown on screen** (projector / slide). Players answer from what t
 
 - Store files under **`assets/<category-slug>/`** (e.g. [`assets/flags/`](../assets/flags/)).
 - Prefer **SVG**; **PNG** acceptable when SVG is unavailable.
-- In the category Markdown, each clue row records:
-  - **Image** — repo path (e.g. `assets/flags/samoa.svg`)
-  - **Source** — where the file came from (e.g. Wikimedia Commons file page URL)
-  - **Licence / usage** — licence text or a link, plus any **non-CC** restrictions (Indigenous flags, government symbols, etc.)
+- In the category Markdown, each clue row records **Image**, **Source**, and **Licence / usage** (or point to [`assets/<category>/SOURCES.md`](../assets/flags/SOURCES.md)).
 
-**Populate assets:** Cloud Agent VMs may not reach Wikimedia; run [`assets/flags/fetch-from-commons.sh`](../assets/flags/fetch-from-commons.sh) on a machine with open egress before the event, then commit binaries if your repo policy allows.
+**Populate assets:** Cloud Agent VMs may not reach Wikimedia; run fetch scripts on a machine with open egress before the event.
 
 ### Animated (GIF) clues
 
-Same rules as **image-clued**, but the file is a **looped GIF** (or short silent video treated like a GIF on slides). The motion carries information (timing, before/after, rhythm).
+Same as image-clued, but the file is a **looped GIF** (or short silent video). Motion carries information (timing, rhythm).
 
-- Store under **`assets/<category-slug>/`** (e.g. [`assets/poly/polyrhythmic-polygons.gif`](../assets/poly/SOURCES.md)).
-- In the bank row, set **Image** to the repo path and **Notes** to what players should infer from the loop (hosts still avoid giving away the answer in speech).
-- Prefer **small file size** and **high contrast** for projectors; loop seamlessly.
+- Example: [`assets/poly/polyrhythmic-polygons.gif`](../assets/poly/SOURCES.md) (Counting roots Stage 3).
 
-**Private office trivia:** Indigenous and cultural flags often have **copyright or protocol conditions** beyond generic Creative Commons. Record them in the bank and use only for internal Autex nights unless you obtain wider permission.
+**Private office trivia:** Indigenous and cultural flags often have **copyright or protocol conditions** beyond generic Creative Commons. Record them in the bank; internal Autex nights only unless wider permission.
 
-**People / gender:** If the category asks for **designer or leader names** (not only places or design titles), apply the [30/30 gender rule](#people-in-categories-gender-balance). Prefer twists that name **designs, nations, or groups** when balance is awkward.
+**People / gender:** If the category asks for **people** by name, apply the [30/30 gender rule](#people-in-categories-gender-balance).
 
 ## Category type: hidden category word
 
-Some categories keep the **column title secret** until someone solves it. The host reads only the **prompt**; players infer the theme from answers.
+Some families keep the **theme word secret** until players spot the pattern. The host reads only the **prompt**; players infer the morpheme from answers.
 
-**Morpheme rule:** Each scored answer must contain the hidden word as a **genuine root or affix** (Greek **ὑπέρ** *hyper* "over, beyond"; Greek **ἴσος** *isos* "equal", etc.), not a **letter coincidence** inside unrelated etymology. Examples to **reject**: **Edison** (from *Ed* + personal name, not *iso*); **poison**, **comparison**, **disorder** (accidental *iso* letter runs); COVID **iso** from **isolation** (Latin *insula*, not Greek *isos*). Document etymology in the category file; host can cite dictionary or Wikipedia if challenged.
+**Morpheme rule:** Each scored answer must contain the hidden affix as a **genuine root** (Greek **μόνος** *monos*; Latin **bi-**; Greek **di-**; Greek **πολύς** *poly*; etc.), not a **letter coincidence**. Reject **biology** (*bios* = life), **digital** (*digit*), **bin** (storage), **dinosaur**, and similar traps documented per family.
 
-**Typical pattern:** Prefix at the start of one word (`Hyperactive`, `Isotonic`, …), obvious when spoken.
+**Curve balls:** Real dictionary words only; mark in the bank (pronunciation hide, buried root, hidden Latin like **biscuit** ← *bis coctus*).
 
-**Curve balls (one per board, optional hard spares):** Real dictionary words only — not multi-word phrase letter-spans. Mark in the bank. Common types:
+**Double Poly (Stage 3):** Two **poly-** words per clue; [per-word scoring](#scoring-default) on paper.
 
-1. **Pronunciation** — morpheme matches at the start in spelling, but speech hides it (e.g. **Hyperion**, named from the same *hyper* root; [`ideas/hyper.md`](../ideas/hyper.md)).
-2. **Root not lead syllable** — morpheme is real but buried after another prefix (e.g. **Anisotropic**: *an-* + *iso-* + *-tropic*; [`ideas/iso.md`](../ideas/iso.md)).
-
-**Acronyms:** Allowed only when the letters **stand for a name that derives from the morpheme** (e.g. camera **ISO** from the International Organization for Standardization, whose short name was chosen from Greek *isos* "equal"). Note the link in **Notes**; treat as optional if pronunciation is "eye-ess-oh".
-
-**Round 2 twist (idea):** Paired category with the **opposite** prefix (e.g. *Hypo* after *Hyper*). Fresh clues only; same morpheme rule; watch **traps** (e.g. *hypodermic* is **hypo**, not hyper).
-
-### Double Poly (Round 1 format)
-
-In [`ideas/poly.md`](../ideas/poly.md), **Poly Round 1** is **Double Poly**: one prompt; scored answer is **two words**, each a genuine **poly-** morpheme word ([Round 1 set](../ideas/poly.md#round-1-set--double-poly)). Round 2 **Mono** uses single-word answers as the paired opposite-prefix twist.
-
-**Per-word scoring (paper):** Players write both words. Award **1 point per correct word** (0, 1, or 2 per clue). If you map to the Jeopardy ladder, each word can count as **half the cell value** (host rounds or keeps halves — note on the night). Do **not** double the ladder values; one clue, two partial marks max.
+**Counting roots** runs **Mono → Bi/Di → Double Poly** in one family ([`counting-roots.md`](../ideas/counting-roots.md)).
 
 ## Spares (ideas bank)
 
-Every category file in [`ideas/`](../ideas/) includes:
+Every category file includes:
 
 | Section | Purpose |
 |---------|---------|
-| **Hard spares (tie-breakers / head-to-head)** | 2–4 **genuinely hard**, fact-checked clues with short prompts and sources in **Notes**. |
-| **Easy or medium spares** (optional) | Softer swap-ins; label clearly so hosts do not confuse them with hard spares. |
+| **Hard spares (tie-breakers / head-to-head)** | 2–4 genuinely hard, fact-checked clues. |
+| **Easy or medium spares** (optional) | Softer swap-ins; clearly labelled. |
 
-Hard spares still count toward the [people-category gender rule](#people-in-categories-gender-balance) when the category is about people.
+Hard spares count toward the [people-category gender rule](#people-in-categories-gender-balance) when answers are people.
 
 ## People in categories (gender balance)
 
@@ -125,9 +125,7 @@ Any category whose clues or answers are **people** (real or fictional) must meet
 - at least **30% male**, and
 - at least **30% female**
 
-Count **per category** in the [`ideas/`](../ideas/) bank when adding or swapping clues, and again for the clues actually on **each event's board** (if you drop or substitute rows for the night). Non-person clues in the same category (places, objects, concepts) do not count toward the ratio; only rows where the scored answer is a person.
-
-If a subset of the bank is used (e.g. five of nine leaders), the chosen set must still pass the rule. Spare rows kept off the board are excluded from the event check. **Hard spares** that name people **do** count when auditing the full category bank.
+Count **per category file** in [`ideas/`](../ideas/) and again for clues on **each event's** lineup. Non-person rows do not count. **Hard spares** count in the bank audit.
 
 ## Audience and tone
 
@@ -137,27 +135,13 @@ Mostly Kiwi women under 30 with design degrees, plus some older members, men, ov
 - Still aim to be **challenging**, not parochial trivia for its own sake.
 - Prefer **NZ English** spelling and correct **macrons** in written materials (e.g. kākāpō, Māui).
 
-## Point scale (suggested)
-
-Same scale **both rounds** (adjust on the night if the room wants faster play; **rank order** matters more than the exact numbers).
-
-| Rank in category | Points |
-|------------------|--------|
-| 1 (easiest)      | 100    |
-| 2                | 200    |
-| 3                | 300    |
-| 4                | 400    |
-| 5                | 500    |
-
-Categories with more than five cells extend the ladder (e.g. 600 …) using the same step.
-
 ## Files in this repo
 
 | Location | Purpose |
 |----------|---------|
-| [`ideas/`](../ideas/) | Question bank, one Markdown file per category (incl. [hidden category word](format.md#category-type-hidden-category-word) types) |
-| [`assets/`](../assets/) | Images for [image-clued](format.md#category-type-image-clued) categories |
-| [`events/`](../events/) | One file per trivia night: which categories and clues are on the board |
+| [`ideas/`](../ideas/) | Question bank (categories and families) |
+| [`assets/`](../assets/) | Images/GIFs for image-clued categories |
+| [`events/`](../events/) | One file per night: which families and clue IDs run |
 | [`docs/format.md`](format.md) | This document |
 
-See [`ideas/README.md`](../ideas/README.md) for how each clue is recorded and how **Used** is updated after an event is finalised.
+See [`ideas/README.md`](../ideas/README.md) for clue fields and **Used** tracking.

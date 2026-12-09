@@ -33,13 +33,12 @@ Produced by [`fetch-outlines.sh`](fetch-outlines.sh) into `assets/flags/outlines
 | File | Commons source | Licence / notes |
 |------|----------------|-----------------|
 | `outlines/italy.svg` | [Italy location map](https://commons.wikimedia.org/wiki/File:Italy_location_map.svg) | Check Commons licence tag on file page |
-| `outlines/japan.svg` | [Japan location map](https://commons.wikimedia.org/wiki/File:Japan_location_map.svg) | |
+| `outlines/madagascar.svg` | [Madagascar location map](https://commons.wikimedia.org/wiki/File:Madagascar_location_map.svg) | Stage 2; **Japan** endonym is Stage 3 only |
 | `outlines/tasmania.svg` | [Tasmania location map](https://commons.wikimedia.org/wiki/File:Tasmania_location_map.svg) | **Tasmania** only, not whole Australia |
-| `outlines/samoa.svg` | [Samoa location map](https://commons.wikimedia.org/wiki/File:Samoa_location_map.svg) | Not on R1 **flag** board |
+| `outlines/samoa.svg` | [Samoa location map](https://commons.wikimedia.org/wiki/File:Samoa_location_map.svg) | Stage 2; Samoa flag is Stage 1 easy spare only |
 | `outlines/cuba.svg` | [Cuba location map](https://commons.wikimedia.org/wiki/File:Cuba_location_map.svg) | |
 | `outlines/chile.svg` | [Chile location map](https://commons.wikimedia.org/wiki/File:Chile_location_map.svg) | |
 | `outlines/iceland.svg` | [Iceland location map](https://commons.wikimedia.org/wiki/File:Iceland_location_map.svg) | |
 | `outlines/sri-lanka.svg` | [Sri Lanka location map](https://commons.wikimedia.org/wiki/File:Sri_Lanka_location_map.svg) | |
 | `outlines/malta.svg` | [Malta location map](https://commons.wikimedia.org/wiki/File:Malta_location_map.svg) | R2 hard spare |
 | `outlines/bahrain.svg` | [Bahrain location map](https://commons.wikimedia.org/wiki/File:Bahrain_location_map.svg) | R2 hard spare |
-| `outlines/bhutan.svg` | [Bhutan location map](https://commons.wikimedia.org/wiki/File:Bhutan_location_map.svg) | R2 hard spare; flag on R1 hard spare only |

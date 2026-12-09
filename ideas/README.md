@@ -8,8 +8,8 @@ Each clue is a table row (or equivalent list) with:
 
 | Field | Meaning |
 |-------|---------|
-| **ID** | Stable id: `category-slug-NN` (e.g. `superlative-animals-03`) |
-| **Prompt** | Short Jeopardy-style prompt (not a full sentence); **image-clued** categories may use a brief host line while the picture is on screen |
+| **ID** | Stable id: `family-slug-sN-NN` (e.g. `te-reo-s2-03`, `countries-s1-02`) or legacy `category-NN` |
+| **Prompt** | Short prompt (not a full sentence); **image-clued** categories may use a brief host line while the picture is on screen |
 | **Answer** | What scores; include acceptable variants in **Notes** if needed |
 | **Diff** | Difficulty rank within the category: `1` = easiest in that set, higher = harder |
 | **Used** | Empty until played; then event id (e.g. `event1`) or `—` if dropped |
