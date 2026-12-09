@@ -29,7 +29,7 @@ Nine clues, **4 men / 5 women** among honourees. **Diff** easiest first.
 
 ## Round 2 set — name the person
 
-Ten **different** clues (not drawn from the Round 1 set). **6 women / 4 men** among answers. **Diff** easiest first.
+Ten **different** clues (not drawn from the Round 1 set). Board: **4 women / 6 men** among answers (**Diff** easiest first). Hard spares restore extra women for bank audits.
 
 | ID | R2 prompt | R2 answer (person) | Gender | Diff | Used | Notes |
 |----|-----------|--------------------|--------|------|------|-------|
@@ -41,5 +41,14 @@ Ten **different** clues (not drawn from the Round 1 set). **6 women / 4 men** am
 | named-in-honour-r2-06 | NZ's largest city | Lord Auckland | m | 6 | | **George Eden**, Earl of Auckland |
 | named-in-honour-r2-07 | 1850s women's trousers worn under a skirt | Amelia Bloomer | f | 7 | | **Bloomers** |
 | named-in-honour-r2-08 | Addictive chemical in tobacco | Jean Nicot | m | 8 | | **Nicotine** |
-| named-in-honour-r2-09 | NASA's newest flagship space telescope | Nancy Grace Roman | f | 9 | | Nancy Grace Roman Space Telescope launched 30 August 2026 on Falcon Heavy (verified 10 December 2026). Roman was NASA's first chief of astronomy, called the "mother of Hubble". Alt prompt: **NASA's latest high-resolution orbiting telescope**. First seven images released 7 December 2026 (US time) at AGU26, including Carina Nebula, Orion Nebula, Milky Way core; largest image over 10 billion pixels |
-| named-in-honour-r2-10 | European Space Agency's Mars rover | Rosalind Franklin | f | 10 | | |
+| named-in-honour-r2-09 | Heat treatment that kills microbes in milk | Louis Pasteur | m | 9 | | **Pasteurisation**; was **Nancy Grace Roman** → hard spare |
+| named-in-honour-r2-10 | Raised-dot writing system for touch reading | Louis Braille | m | 10 | | **Braille**; was **Rosalind Franklin** rover → hard spare. [Wikipedia – Louis Braille](https://en.wikipedia.org/wiki/Louis_Braille) |
+
+## Hard spares (tie-breakers / head-to-head)
+
+| R2 prompt | R2 answer (person) | Gender | Notes / source |
+|-----------|-------------------|--------|----------------|
+| NASA's newest flagship space telescope | Nancy Grace Roman | f | Roman Space Telescope launched 30 Aug 2026; was **r2-09** | [NASA – Roman mission](https://www.nasa.gov/mission_pages/roman/index.html) |
+| European Space Agency's Mars rover | Rosalind Franklin | f | **Rosalind Franklin** rover; was **r2-10** | [ESA – ExoMars Rosalind Franklin](https://www.esa.int/Science_Exploration/Human_and_Robotic_Exploration/Exploration/ExoMars) |
+
+**R2 gender note (bank):** board answers **4 women / 6 men** after swap; hard spares add **2 women** for audits that include spares.

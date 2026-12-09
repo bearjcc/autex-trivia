@@ -36,8 +36,8 @@ Twist: **women's team** (history, return, 2026 form). Eight **new** clues. **Dif
 | warriors-r2-03 | Warriors NRLW captain (2025–26) | Apii Nicholls-Pualau | 3 | | Accept **Apii Nicholls** |
 | warriors-r2-04 | Warriors NRLW head coach from July 2024 | Ron Griffiths | 4 | | Appointed **1 Jul 2024**. Predecessors include **Brad Donald** (**2020**) |
 | warriors-r2-05 | First calendar year Warriors fielded an NRLW team | 2018 | 5 | | [nrlw/match_data.csv](https://github.com/uselessnrlstats/uselessnrlstats/blob/main/cleaned_data/nrlw/match_data.csv) |
-| warriors-r2-06 | NRLW seasons missed before the 2025 return | 4 | 6 | | **2021–2024** (last prior season **2020**). Club sometimes says **five-year absence** (counting differently) — accept **4** as the season count |
-| warriors-r2-07 | Warriors NRLW top point-scorer in 2026 | Patricia Maliepo | 7 | | **38** points. [RLP NRLW 2026 summary](https://www.rugbyleagueproject.org/seasons/nrlw-2026/warriors-w/summary.html) |
+| warriors-r2-06 | Sponsored home ground shared with men's NRL team | Go Media Stadium | 6 | | Accept **Mt Smart Stadium**. [venue_data.csv](https://github.com/uselessnrlstats/uselessnrlstats/blob/main/cleaned_data/nrl/venue_data.csv) |
+| warriors-r2-07 | Competition acronym for the Warriors women's team | NRLW | 7 | | National Rugby League Women's. [NRLW](https://www.nrl.com/women/) |
 | warriors-r2-08 | Warriors NRLW ladder finish in 2026 | 7th | 8 | | [Wikipedia — NZ Warriors Women](https://en.wikipedia.org/wiki/New_Zealand_Warriors_Women) |
 
 ## Complete the lyrics — home victory song
@@ -59,7 +59,14 @@ Not assigned to an event by default — pick blanks as a fun column or inserts.
 | warriors-lyrics-03 | We are the power, we are the ___ | speed | 3 | | |
 | warriors-lyrics-04 | We are the power, we are the speed, we are the ___ | skill | 4 | | |
 
-## Optional extras (off board)
+## Hard spares (tie-breakers / head-to-head)
+
+| Prompt | Answer | Notes / source |
+|--------|--------|----------------|
+| NRLW seasons missed before the 2025 return | 4 | **2021–2024** after **2020**; was **warriors-r2-06**. Accept **four** / **4 seasons** | [NRLW history](https://en.wikipedia.org/wiki/NRL_Women%27s) · club messaging |
+| Warriors NRLW top point-scorer in 2026 | Patricia Maliepo | **38** points; was **warriors-r2-07** (f; counts for gender audit if used) | [RLP NRLW 2026 summary](https://www.rugbyleagueproject.org/seasons/nrlw-2026/warriors-w/summary.html) |
+
+## Easy or medium spares (off board)
 
 | Prompt | Answer | Notes |
 |--------|--------|-------|

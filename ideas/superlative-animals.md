@@ -12,3 +12,11 @@ General-knowledge superlatives. **Extinct species are out of scope** (e.g. moa d
 | superlative-animals-03 | Largest bird | Ostrich | 3 | event1 | Extinct moa excluded by not-extinct rule |
 | superlative-animals-04 | Longest mammal pregnancy | African elephant (~22 months) | 4 | event1 | Must say **mammal**; frilled shark and alpine salamander can gestate 3+ years |
 | superlative-animals-05 | Lightest mammal | Etruscan shrew (~2 g) | 5 | event1 | Must say **lightest**; by length, bumblebee bat / Kitti's hog-nosed bat wins; decide whether **shrew** alone scores |
+
+## Hard spares (tie-breakers / head-to-head)
+
+| Prompt | Answer | Notes / source |
+|--------|--------|----------------|
+| Fastest marine animal (reaches ~130 km/h in bursts) | Sailfish | Accept **black marlin** in older texts; define **marine** | [Wikipedia – Sailfish](https://en.wikipedia.org/wiki/Sailfish) |
+| Most venomous snake (by LD₅₀ on mice) | Inland taipan | Australian; room may guess **funnel-web** (spider) | [Wikipedia – Inland taipan](https://en.wikipedia.org/wiki/Inland_taipan) |
+| Largest living lizard | Komodo dragon | | [Wikipedia – Komodo dragon](https://en.wikipedia.org/wiki/Komodo_dragon) |

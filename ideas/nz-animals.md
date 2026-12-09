@@ -14,3 +14,11 @@ Round 2-style twist on [Superlative animals](superlative-animals.md): same "extr
 | nz-animals-05 | Biggest egg for its body size | Kiwi | 5 | | Egg can be ~20% of mother's weight |
 | nz-animals-06 | Rarest dolphin | Māui dolphin | 6 | | Subspecies of Hector's dolphin |
 | nz-animals-07 | 'God of ugly things' | Wētāpunga | 7 | | |
+
+## Hard spares (tie-breakers / head-to-head)
+
+| Prompt | Answer | Notes / source |
+|--------|--------|----------------|
+| Only mammals that can fly | Bats | Global superlative echo; NZ has two native species | [DOC – Bats](https://www.doc.govt.nz/nature/native-animals/bats-pekapeka/) |
+| Glow-worm caves icon (North Island tourist caves) | Arachnocampa luminosa | Accept **glow-worm** | [Wikipedia – Arachnocampa luminosa](https://en.wikipedia.org/wiki/Arachnocampa_luminosa) |
+| World's heaviest insect (giant wētā) | Wetapunga | Accept **wētāpunga** if not on board | [DOC – Wetapunga](https://www.doc.govt.nz/nature/native-animals/invertebrates/wetapunga/) |

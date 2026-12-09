@@ -1,6 +1,6 @@
 # Hyper
 
-**Category type:** [Hidden category word](../docs/format.md#category-type-hidden-category-word) — column title stays secret; each answer embeds **`hyper`** (usually as a word prefix you can **hear**).
+**Category type:** [Hidden category word](../docs/format.md#category-type-hidden-category-word) — column title stays secret; each answer embeds Greek **ὑπέρ** (*hyper*, **over, beyond**) as a real morpheme (see [morpheme rule](../docs/format.md#category-type-hidden-category-word)).
 
 **Proposed use:** Round 1 (**seven** on board: six spoken **hyper-** answers + **Hyperion** as the pronunciation curve ball at the highest value).
 
@@ -18,11 +18,17 @@
 
 **Board tip:** Play **hyper-01**–**hyper-06** first; save **hyper-07** for the top cell as the reveal curve ball.
 
-## Spare (off board)
+## Hard spares (tie-breakers / head-to-head)
 
 | Prompt | Answer | Notes |
 |--------|--------|-------|
-| Rocket fuels that ignite on contact | Hypergolic | [Wikipedia – Hypergolic propellant](https://en.wikipedia.org/wiki/Hypergolic_propellant) |
+| Rocket fuels that ignite on contact | Hypergolic | Coined with **hyper-** + fuel sense; [Wikipedia – Hypergolic propellant](https://en.wikipedia.org/wiki/Hypergolic_propellant) |
+
+## Easy or medium spares (off board)
+
+| Prompt | Answer | Notes |
+|--------|--------|-------|
+| (none yet) | | Add only **hyper-** morpheme words |
 
 ## Round 2 twist idea (not built yet)
 
@@ -37,6 +43,10 @@
 | Chronic worry about illness | Hypochondriac | |
 
 No separate clue table yet; add `ideas/hypo.md` when the twist is commissioned.
+
+## Morpheme audit (board, Dec 2026)
+
+All board answers use Greek **hyper-** "over, beyond": **Hyperactive**, **Hyperbole**, **Hyperlink**, **Hyperbolic**, **Hyperthermia**, **Hypertension**, **Hyperion** (Titan name from ὑπέρ, [Wikipedia – Hyperion (Titan)](https://en.wikipedia.org/wiki/Hyperion_(Titan))).
 
 ## Sources (fact-check Dec 2026)
 

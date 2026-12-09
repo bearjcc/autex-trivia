@@ -30,3 +30,11 @@ Use one column on the board; pick **one mode per round** (or split across Round 
 | world-leaders-07 | Sanae Takaichi | Japan (Prime Minister) | Japan prime minister | Sanae Takaichi | 7 | | Japan's first female PM |
 | world-leaders-08 | Ulf Kristersson | Sweden (Prime Minister) | Sweden prime minister | Ulf Kristersson | 8 | | Second term began 4 December 2026 |
 | world-leaders-09 | Claudia Sheinbaum | Mexico (President) | Mexico president | Claudia Sheinbaum | 9 | | Mexico's first female president; hardest for this crowd |
+
+## Hard spares (tie-breakers / head-to-head)
+
+| L→C prompt | L→C answer | C→L prompt | C→L answer | Notes / source |
+|------------|------------|------------|------------|----------------|
+| Nayib Bukele | El Salvador (President) | El Salvador president | Nayib Bukele | m | [Wikipedia – Nayib Bukele](https://en.wikipedia.org/wiki/Nayib_Bukele) |
+| Mette Frederiksen | Denmark (Prime Minister) | Denmark prime minister | Mette Frederiksen | f | [Wikipedia – Mette Frederiksen](https://en.wikipedia.org/wiki/Mette_Frederiksen) |
+| Justin Trudeau | Canada (Prime Minister) | Canada prime minister | Justin Trudeau | m | Recheck incumbent before play | [Wikipedia – Prime Minister of Canada](https://en.wikipedia.org/wiki/Prime_Minister_of_Canada) |

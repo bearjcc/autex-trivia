@@ -31,16 +31,29 @@ Autex design team trivia uses a **Jeopardy-style board**: categories as columns,
 
 Some categories keep the **column title secret** until someone solves it. The host reads only the **prompt**; players infer the theme from answers.
 
-**Rule:** Each scored **answer** contains the hidden substring (e.g. **`hyper`**, **`iso`**) as **contiguous letters**, usually at the **start** of one word (`Hyperactive`, `Isolation`, …) and usually obvious when spoken.
+**Morpheme rule:** Each scored answer must contain the hidden word as a **genuine root or affix** (Greek **ὑπέρ** *hyper* "over, beyond"; Greek **ἴσος** *isos* "equal", etc.), not a **letter coincidence** inside unrelated etymology. Examples to **reject**: **Edison** (from *Ed* + personal name, not *iso*); **poison**, **comparison**, **disorder** (accidental *iso* letter runs); COVID **iso** from **isolation** (Latin *insula*, not Greek *isos*). Document etymology in the category file; host can cite dictionary or Wikipedia if challenged.
 
-**Curve balls (one per board, optional spares):** Real words only — not multi-word phrase letter-spans. Mark in the bank. Common types:
+**Typical pattern:** Prefix at the start of one word (`Hyperactive`, `Isotonic`, …), obvious when spoken.
 
-1. **Pronunciation** — letters match at the start, but speech does not (e.g. **Hyperion**; [`ideas/hyper.md`](../ideas/hyper.md)).
-2. **Mid-word** — substring sits inside one word and is easy to miss (e.g. **Edison**; [`ideas/iso.md`](../ideas/iso.md)).
+**Curve balls (one per board, optional hard spares):** Real dictionary words only — not multi-word phrase letter-spans. Mark in the bank. Common types:
 
-Host: spelling counts; etymology or dictionary backs the link if challenged.
+1. **Pronunciation** — morpheme matches at the start in spelling, but speech hides it (e.g. **Hyperion**, named from the same *hyper* root; [`ideas/hyper.md`](../ideas/hyper.md)).
+2. **Root not lead syllable** — morpheme is real but buried after another prefix (e.g. **Anisotropic**: *an-* + *iso-* + *-tropic*; [`ideas/iso.md`](../ideas/iso.md)).
 
-**Round 2 twist (idea):** Paired category with the **opposite** prefix (e.g. *Hypo* after *Hyper*). Fresh clues only; watch **traps** (e.g. *hypodermic* is **hypo**, not hyper).
+**Acronyms:** Allowed only when the letters **stand for a name that derives from the morpheme** (e.g. camera **ISO** from the International Organization for Standardization, whose short name was chosen from Greek *isos* "equal"). Note the link in **Notes**; treat as optional if pronunciation is "eye-ess-oh".
+
+**Round 2 twist (idea):** Paired category with the **opposite** prefix (e.g. *Hypo* after *Hyper*). Fresh clues only; same morpheme rule; watch **traps** (e.g. *hypodermic* is **hypo**, not hyper).
+
+## Spares (ideas bank)
+
+Every category file in [`ideas/`](../ideas/) includes:
+
+| Section | Purpose |
+|---------|---------|
+| **Hard spares (tie-breakers / head-to-head)** | 2–4 **genuinely hard**, fact-checked clues with short prompts and sources in **Notes**. |
+| **Easy or medium spares** (optional) | Softer swap-ins; label clearly so hosts do not confuse them with hard spares. |
+
+Hard spares still count toward the [people-category gender rule](#people-in-categories-gender-balance) when the category is about people.
 
 ## People in categories (gender balance)
 
@@ -51,7 +64,7 @@ Any category whose clues or answers are **people** (real or fictional) must meet
 
 Count **per category** in the [`ideas/`](../ideas/) bank when adding or swapping clues, and again for the clues actually on **each event's board** (if you drop or substitute rows for the night). Non-person clues in the same category (places, objects, concepts) do not count toward the ratio; only rows where the scored answer is a person.
 
-If a subset of the bank is used (e.g. five of nine leaders), the chosen set must still pass the rule. Spare rows kept off the board are excluded from the event check.
+If a subset of the bank is used (e.g. five of nine leaders), the chosen set must still pass the rule. Spare rows kept off the board are excluded from the event check. **Hard spares** that name people **do** count when auditing the full category bank.
 
 ## Audience and tone
 

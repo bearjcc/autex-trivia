@@ -8,9 +8,9 @@ Pop and NZ hits for the Autex design team (mostly Kiwi women under 30, plus some
 
 **Lyrics:** One short quoted line per clue (~fair dealing). **Verify** against Genius (or label text) before play. Blank is **not** the song title word.
 
-**R2 lyric audit (Dec 2026):** Lines checked against mirrored lyric corpora on GitHub (Genius blocked from Cloud Agent egress). Full source lines recorded in the [R2 verification table](#r2-lyric-verification-full-source-lines) below.
+**R2 lyric audit (Dec 2026):** Lines checked against mirrored lyric corpora on GitHub (Genius blocked from Cloud Agent egress). Full source lines in the [R2 verification table](#r2-lyric-verification-full-source-lines).
 
-**Gender balance (lead vocalist, each round):** count **male-fronted** vs **female-fronted** (solo or dominant lead; mixed bands noted). Target **≥30%** each per round.
+**Gender balance (lead vocalist, each round):** count **male-fronted** vs **female-fronted** (solo or dominant lead; mixed bands noted). Target **≥30%** each per round. **Lorde** appears **once** on the R1 board only.
 
 **Event assignment:** none yet.
 
@@ -41,12 +41,12 @@ Eight clues · **4 male-fronted / 4 female-fronted** · difficulty = how likely 
 |----|-------------------|--------|------------------|------|------|------|-------|--------|
 | music-r2-01 | If you liked it then you should have put a ___ on it | ring | *Single Ladies (Put a Ring on It)* — Beyoncé | f | 1 | | Also sung as "shoulda" on some releases | [Genius](https://genius.com/Beyonce-single-ladies-put-a-ring-on-it-lyrics) · [corpus](https://github.com/coelho-cassi/AVA/blob/master/Text2Emotion/Lyrics/SingleLadies.txt) |
 | music-r2-02 | You can dance, you can jive, having the time of your ___ | life | *Dancing Queen* — ABBA | f | 2 | | Hooks older players | [Genius](https://genius.com/Abba-dancing-queen-lyrics) · [corpus](https://github.com/NickLargey/TextMiningAssignment3/blob/main/Training%20Songs/Pop/Dancing%20Queen.txt) |
-| music-r2-03 | Now bring my boys in, their skin in craters like the ___ | moon | *Team* — Lorde | f | 3 | | NZ; second verse, not the "on each other's team" hook | [Genius](https://genius.com/Lorde-team-lyrics) · [corpus](https://github.com/MatheusFreitag/lyrics-exploration-lorde/blob/master/data/Lorde.tsv) |
+| music-r2-03 | But you didn't have to ___ me off | cut | *Somebody That I Used to Know* — Gotye feat. Kimbra | m | 3 | | NZ feature (Kimbra); blank is chorus hook | [Genius](https://genius.com/Gotye-somebody-that-i-used-to-know-lyrics) · [corpus](https://raw.githubusercontent.com/imrituraj/music-sentimental-analysis-lyrics/master/happy_songs_lyrics/0675_Somebody%20That%20I%20Used%20to%20Know.txt) |
 | music-r2-04 | You don't have to be cool to rule my ___ | world | *Kiss* — Prince | m | 4 | | Chorus | [Genius](https://genius.com/Prince-kiss-lyrics) · [corpus](https://github.com/francois-codes/happikaraoke/blob/master/songs-library/Prince-kiss.txt) |
 | music-r2-05 | I got you, and that's all I ___ | want | *I Got You* — Split Enz | m | 5 | | NZ; opens the song (not "you got me") | [Genius](https://genius.com/Split-enz-i-got-you-lyrics) · [corpus](https://github.com/NickLargey/TextMiningAssignment3/blob/main/Training%20Songs/Rock/I%20Got%20You.txt) · [AudioCulture](https://www.audioculture.co.nz/artists/split-enz) |
-| music-r2-06 | Everywhere you go, you always take the weather with ___ | you | *Weather With You* — Crowded House | m | 6 | | NZ; replaces unverified *Slice of Heaven* "funky ride" line | [Genius](https://genius.com/Crowded-house-weather-with-you-lyrics) · [corpus](https://github.com/ChrVas/MYE003-Information-Retrieval/blob/master/data/28429.txt) · [AudioCulture](https://www.audioculture.co.nz/artists/crowded-house) |
-| music-r2-07 | Heathcliff, it's me, I'm Cathy, I've come home, I'm so ___ | cold | *Wuthering Heights* — Kate Bush | f | 7 | | Host may merge chorus onto one line; some transcripts split before "cold" | [Genius](https://genius.com/Kate-bush-wuthering-heights-lyrics) · [corpus](https://github.com/ChrVas/MYE003-Information-Retrieval/blob/master/data/15494.txt) |
-| music-r2-08 | I'm waiting for it, that green light, I want ___ | it | *Green Light* — Lorde | f | 8 | | NZ; different song from *Team*; not on R1 | [Genius](https://genius.com/Lorde-green-light-lyrics) · [corpus](https://github.com/MatheusFreitag/lyrics-exploration-lorde/blob/master/data/Lorde.tsv) |
+| music-r2-06 | Julius Caesar and the Roman Empire couldn't conquer the blue ___ | sky | *Weather With You* — Crowded House | m | 6 | | NZ; verse image (not the "weather with you" tail) | [Genius](https://genius.com/Crowded-house-weather-with-you-lyrics) · [corpus](https://raw.githubusercontent.com/ChrVas/MYE003-Information-Retrieval/master/data/28429.txt) |
+| music-r2-07 | Thunder only happens when it's ___ | raining | *Dreams* — Fleetwood Mac | f | 7 | | Stevie Nicks lead single | [Genius](https://genius.com/Fleetwood-mac-dreams-lyrics) · [corpus](https://raw.githubusercontent.com/mathigatti/pop-lyrics-dataset/master/lyrics/fleetwood-mac/14972.txt) |
+| music-r2-08 | When I was a broken ___ | soul | *Sway* — Bic Runga | f | 8 | | NZ; verse (not title hook "sway") | [Genius](https://genius.com/Bic-runga-sway-lyrics) · [corpus](https://raw.githubusercontent.com/NickLargey/TextMiningAssignment3/main/Training%20Songs/Pop/Sway.txt) |
 
 ### R2 lyric verification (full source lines)
 
@@ -56,20 +56,24 @@ Fetched Dec 2026 (Genius/AZLyrics not reachable from agent VM; GitHub lyric mirr
 |----|--------|------|----------------------------------|--------------|
 | music-r2-01 | Beyoncé | *Single Ladies* | If you liked it then you should have put a ring on it | [SingleLadies.txt](https://raw.githubusercontent.com/coelho-cassi/AVA/master/Text2Emotion/Lyrics/SingleLadies.txt) |
 | music-r2-02 | ABBA | *Dancing Queen* | You can dance, you can jive, having the time of your life | [Dancing Queen.txt](https://raw.githubusercontent.com/NickLargey/TextMiningAssignment3/main/Training%20Songs/Pop/Dancing%20Queen.txt) |
-| music-r2-03 | Lorde | *Team* | Now bring my boys in, their skin in craters like the moon | [Lorde.tsv](https://raw.githubusercontent.com/MatheusFreitag/lyrics-exploration-lorde/master/data/Lorde.tsv) (*Team* row) |
+| music-r2-03 | Gotye feat. Kimbra | *Somebody That I Used to Know* | But you didn't have to cut me off | [0675_Somebody That I Used to Know.txt](https://raw.githubusercontent.com/imrituraj/music-sentimental-analysis-lyrics/master/happy_songs_lyrics/0675_Somebody%20That%20I%20Used%20to%20Know.txt) |
 | music-r2-04 | Prince | *Kiss* | You don't have to be cool to rule my world | [Prince-kiss.txt](https://raw.githubusercontent.com/francois-codes/happikaraoke/master/songs-library/Prince-kiss.txt) |
 | music-r2-05 | Split Enz | *I Got You* | I got you, and that's all I want | [I Got You.txt](https://raw.githubusercontent.com/NickLargey/TextMiningAssignment3/main/Training%20Songs/Rock/I%20Got%20You.txt) |
-| music-r2-06 | Crowded House | *Weather With You* | Everywhere you go, you always take the weather with you | [28429.txt](https://raw.githubusercontent.com/ChrVas/MYE003-Information-Retrieval/master/data/28429.txt) |
-| music-r2-07 | Kate Bush | *Wuthering Heights* | Heathcliff, it's me, I'm cathy, I've come home / I'm - so cold, let me in your window | [15494.txt](https://raw.githubusercontent.com/ChrVas/MYE003-Information-Retrieval/master/data/15494.txt) (lowercase "cathy" in file) |
-| music-r2-08 | Lorde | *Green Light* | I'm waiting for it, that green light, I want it | [Lorde.tsv](https://raw.githubusercontent.com/MatheusFreitag/lyrics-exploration-lorde/master/data/Lorde.tsv) (*Green Light* row) |
+| music-r2-06 | Crowded House | *Weather With You* | Julius Caesar and the Roman Empire / Couldn't conquer the blue sky | [28429.txt](https://raw.githubusercontent.com/ChrVas/MYE003-Information-Retrieval/master/data/28429.txt) |
+| music-r2-07 | Fleetwood Mac | *Dreams* | Thunder only happens when it's raining | [14972.txt](https://raw.githubusercontent.com/mathigatti/pop-lyrics-dataset/master/lyrics/fleetwood-mac/14972.txt) |
+| music-r2-08 | Bic Runga | *Sway* | When I was a broken soul | [Sway.txt](https://raw.githubusercontent.com/NickLargey/TextMiningAssignment3/main/Training%20Songs/Pop/Sway.txt) |
 
-**Removed after audit (could not confirm from fetched text):**
+**Board moves (Dec 2026):** **music-r2-03** *Team* / moon, **music-r2-07** *Wuthering Heights*, **music-r2-08** *Green Light* / it → [hard spares](#hard-spares-tie-breakers--head-to-head) (too hard or too guessable). Backfilled with Gotye, *Dreams*, Bic *Sway* verse.
 
-- *I Got You* — "I got you, and you got me" (wrong; hook is **that's all I want**).
-- *Slice of Heaven* — "Gonna take you on a funky ride" (no matching line in reachable corpora).
-- *Glitter* — "covered in glitter and gloss" (not found in reachable corpora).
+## Hard spares (tie-breakers / head-to-head)
 
-## Optional extras (off board)
+| Prompt (one line) | Answer | Song | Lead | Notes / source |
+|-------------------|--------|------|------|----------------|
+| Now bring my boys in, their skin in craters like the ___ | moon | *Team* — Lorde | f | Second verse; was **music-r2-03** | [Lorde.tsv](https://raw.githubusercontent.com/MatheusFreitag/lyrics-exploration-lorde/master/data/Lorde.tsv) |
+| Heathcliff, it's me, I'm Cathy, I've come home, I'm so ___ | cold | *Wuthering Heights* — Kate Bush | f | Was **music-r2-07**; merge lines for host | [15494.txt](https://raw.githubusercontent.com/ChrVas/MYE003-Information-Retrieval/master/data/15494.txt) |
+| I'm waiting for it, that green light, I want ___ | it | *Green Light* — Lorde | f | Was **music-r2-08**; blank too easy on board | [Lorde.tsv](https://raw.githubusercontent.com/MatheusFreitag/lyrics-exploration-lorde/master/data/Lorde.tsv) |
+
+## Easy or medium spares (off board)
 
 | Prompt | Answer | Notes |
 |--------|--------|-------|
@@ -79,4 +83,3 @@ Fetched Dec 2026 (Genius/AZLyrics not reachable from agent VM; GitHub lyric mirr
 | *Running Up That Hill* (1985) | Kate Bush | *Stranger Things* revival |
 | *Slice of Heaven* (1986) | Dave Dobbyn (with Herbs) | Revisit lyric line before boarding |
 | *Glitter* (2019) | Benee | Confirm chorus on Genius before use |
-| *Green Light* spare (Lorde) | Lorde | Second Lorde in R2; swap for another NZ f if you want only one Lorde |

@@ -38,10 +38,16 @@ Nine **different** clues. Host shows **native name in script**; players name the
 | place-names-r2-05 | 한국 | Korea | 5 | | **Hanguk** — usually **South Korea** in NZ trivia context; clarify if you mean the ROK |
 | place-names-r2-06 | भारत | India | 6 | | **Bhārat** (Hindi). Accept **India** |
 | place-names-r2-07 | ประเทศไทย | Thailand | 7 | | **Prathet Thai** |
-| place-names-r2-08 | ᑲᓇᑕ | Canada | 8 | | **Kanata** (Inuktitut). **Inuktitut is an official language of Nunavut**, not Canada federally |
+| place-names-r2-08 | España | Spain | 8 | | **España** (Spanish); was **ᑲᓇᑕ** / Canada — moved to hard spare |
 | place-names-r2-09 | ישראל | Israel | 9 | | **Yisrael** |
 
-## Optional extras (off board)
+## Hard spares (tie-breakers / head-to-head)
+
+| Prompt (on screen) | Answer | Notes / source |
+|--------------------|--------|----------------|
+| ᑲᓇᑕ | Canada | **Kanata** (Inuktitut); was **place-names-r2-08**. Inuktitut official in **Nunavut**, not federally for all Canada | [Government of Canada – Indigenous languages](https://www.canada.ca/en/services/culture/canadian-identity-society/indigenous-peoples.html) |
+
+## Easy or medium spares (off board)
 
 | Māori prompt | English | Notes |
 |--------------|---------|-------|

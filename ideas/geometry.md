@@ -14,6 +14,14 @@ Short prompts; plane and solid geometry.
 | geometry-04 | Degrees of freedom of an object free to move and rotate in 3D | 6 | 4 | | Must say **3D**; in 2D it is 3 |
 | geometry-05 | Non-parallel lines that never meet | Skew lines | 5 | | Only possible in 3D |
 
+## Hard spares (tie-breakers / head-to-head)
+
+| Prompt | Answer | Notes / source |
+|--------|--------|----------------|
+| Angle sum of a Euclidean triangle | 180° | Accept **180 degrees** | Standard Euclidean geometry |
+| Platonic solid with triangular faces only | Tetrahedron | Four faces | [Wikipedia – Platonic solid](https://en.wikipedia.org/wiki/Platonic_solid) |
+| Curve traced by a circle rolling on a line | Cycloid | Design / mechanics link | [Wikipedia – Cycloid](https://en.wikipedia.org/wiki/Cycloid) |
+
 ## Round 2 twist idea (not built yet)
 
 **Geometry in design** — same discipline, angles and ratios designers meet at work. Seed facts for a future category file:

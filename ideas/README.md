@@ -35,6 +35,15 @@ When an event lineup is **final**:
 
 If an event is still tentative (e.g. "pick 5 of 7"), leave **Used** blank for unchosen clues and note the gap in the event file.
 
+## Spare sections (every category file)
+
+Each `ideas/*.md` category ends with:
+
+1. **Hard spares (tie-breakers / head-to-head)** — 2–4 genuinely hard, sourced clues (short prompts; facts in **Notes**).
+2. **Easy or medium spares** (optional) — clearly labelled swap-ins; not interchangeable with hard spares.
+
+Hard spares count toward the [30% gender rule](../docs/format.md#people-in-categories-gender-balance) when answers are people. See [docs/format.md](../docs/format.md#spares-ideas-bank).
+
 ## Category index
 
 | File | Category | Notes |
@@ -43,11 +52,11 @@ If an event is still tentative (e.g. "pick 5 of 7"), leave **Used** blank for un
 | [nz-animals.md](nz-animals.md) | NZ animals | Round 2 twist on superlatives; 7 clues, usually pick 5 |
 | [world-leaders.md](world-leaders.md) | World leaders | 9 slots, L→C / C→L; verified Dec 2026; gender-balanced |
 | [sci-fi-fantasy.md](sci-fi-fantasy.md) | Sci-fi & fantasy | **Round 1** pair — [made-in-nz.md](made-in-nz.md); person-balance on board |
-| [made-in-nz.md](made-in-nz.md) | Made in NZ | **Round 2** twist; 7 clues incl. Galadriel |
+| [made-in-nz.md](made-in-nz.md) | Made in NZ | **Round 2** twist; 8 clues; tougher location rungs |
 | [geometry.md](geometry.md) | Geometry | Round 1; possible R2 twist: Geometry in design (idea only) |
 | [named-in-honour.md](named-in-honour.md) | Named in honour | **R1** name thing (9) + **R2** name person (10); separate items |
 | [warriors.md](warriors.md) | One NZ Warriors | **R1** men's club (8) + **R2** NRLW twist (8) |
 | [place-names.md](place-names.md) | Place names | **R1** te reo → English (8) + **R2** country endonyms (9); show R2 on screen |
 | [music.md](music.md) | Music | **R1** name artist (8) + **R2** lyric blanks (8); NZ/global mix |
-| [hyper.md](hyper.md) | Hyper (hidden category word) | 7 board + **Hypergolic** spare; **Hyperion** pronunciation curve; R2 idea: **Hypo** |
-| [iso.md](iso.md) | Iso (hidden category word) | 8 board; **ISO** optional; **Edison** mid-word curve; ischaemic trap note |
+| [hyper.md](hyper.md) | Hyper (hidden category word) | 7 board; **Hyperion** pronunciation curve; **Hypergolic** hard spare; morpheme rule |
+| [iso.md](iso.md) | Iso (hidden category word) | 8 board; **ISO** optional; **Anisotropic** closer; hard: anisocoria, diisocyanate |

@@ -17,7 +17,15 @@ Short prompts; mix of film, TV, and literature.
 | sci-fi-fantasy-04 | Desert planet in *Dune* | Arrakis | 4 | | Accept **Dune** |
 | sci-fi-fantasy-05 | Would fail a Voight-Kampff test | Replicant | 5 | | *Blade Runner*; accept **android** (the novel's term) |
 
-## Spares (off default board)
+## Hard spares (tie-breakers / head-to-head)
+
+| Prompt | Answer | Notes / source |
+|--------|--------|----------------|
+| Spacing Guild navigators' drug in *Dune* | Spice | Accept **melange** | [Wikipedia – Melange (Dune)](https://en.wikipedia.org/wiki/Melange_(Dune)) |
+| Number of rings of power forged by Celebrimbor (canonical count) | Three | For **Elves**; trap: **Twenty** forged in total | [Wikipedia – Rings of Power](https://en.wikipedia.org/wiki/Rings_of_Power) |
+| Name of the AI in *2001* | HAL 9000 | Accept **HAL** | [Wikipedia – HAL 9000](https://en.wikipedia.org/wiki/HAL_9000) |
+
+## Easy or medium spares (off board)
 
 | ID | Prompt | Answer | Diff | Used | Notes |
 |----|--------|--------|------|------|-------|
