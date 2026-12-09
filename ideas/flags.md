@@ -20,9 +20,8 @@ Eight clues · puzzle **Diff** ranked for **Autex** (cafeteria flags are not fre
 | flags-r1-04 | Name the country | Niue | `assets/flags/niue.svg` | 4 | | [Commons](https://commons.wikimedia.org/wiki/File:Flag_of_Niue.svg) | NZ realm; yellow field unlike Cook Islands |
 | flags-r1-05 | Name the country | Tuvalu | `assets/flags/tuvalu.svg` | 5 | | [Commons](https://commons.wikimedia.org/wiki/File:Flag_of_Tuvalu.svg) | Nine stars = nine islands |
 | flags-r1-06 | Name the country | Vanuatu | `assets/flags/vanuatu.svg` | 6 | | [Commons](https://commons.wikimedia.org/wiki/File:Flag_of_Vanuatu.svg) | Boar tusk / custom layout |
-| flags-r1-07 | Name the country | Solomon Islands | `assets/flags/solomon-islands.svg` | 7 | | [Commons](https://commons.wikimedia.org/wiki/File:Flag_of_the_Solomon_Islands.svg) | Five stars in saltire |
+| flags-r1-07 | Name the country | Papua New Guinea | `assets/flags/papua-new-guinea.svg` | 7 | | [Commons](https://commons.wikimedia.org/wiki/File:Flag_of_Papua_New_Guinea.svg) | Bird-of-paradise / southern-cross side |
 | flags-r1-08 | Name this flag (official name) | Tino Rangatiratanga | `assets/flags/tino-rangatiratanga.svg` | 8 | | [Commons](https://commons.wikimedia.org/wiki/File:Flag_of_Tino_Rangatiratanga.svg) | Accept **the Tino Rangatiratanga flag**. **Do not** accept **Māori** or **Māori flag** — host: *we need the flag's name*. |
-| flags-r1-spare-board | Name the country | Papua New Guinea | `assets/flags/papua-new-guinea.svg` | ~7 | | [Commons](https://commons.wikimedia.org/wiki/File:Flag_of_Papua_New_Guinea.svg) | **Swap-in** for `flags-r1-07` if Solomon Islands feels too easy; bird-of-paradise side |
 
 ## Round 2 twist (pick one per night)
 
@@ -58,7 +57,7 @@ Facts checked against [2015–16 New Zealand flag referendums](https://en.wikipe
 | Name the country | Mozambique | `assets/flags/mozambique.svg` | AK-47 on flag |
 | Name the country | Kiribati | `assets/flags/kiribati.svg` | Pacific; sun above frigatebird |
 | Name the territory | Tokelau | `assets/flags/tokelau.svg` | NZ territory |
-| Name the country | Papua New Guinea | `assets/flags/papua-new-guinea.svg` | Use when not on board |
+| Name the country | Solomon Islands | `assets/flags/solomon-islands.svg` | Swap for `flags-r1-07` if PNG too hard |
 | Name the country | Bhutan | `assets/flags/bhutan.svg` | Dragon flag |
 | Name the people | Torres Strait Islander peoples | `assets/flags/torres-strait.svg` | **Bernard Namok**; official **14 July 1995** — [SOURCES.md](../assets/flags/SOURCES.md) |
 | Name the country (**host trap**) | Republic of the Congo | `assets/flags/congo-republic.svg` | **Not** DRC — companion `dr-congo.svg` |

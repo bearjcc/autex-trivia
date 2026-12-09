@@ -26,5 +26,9 @@ download mozambique.svg "https://upload.wikimedia.org/wikipedia/commons/d/d0/Fla
 download kiribati.svg "https://upload.wikimedia.org/wikipedia/commons/d/d3/Flag_of_Kiribati.svg"
 download tokelau.svg "https://upload.wikimedia.org/wikipedia/commons/8/8e/Flag_of_Tokelau.svg"
 download niue.svg "https://upload.wikimedia.org/wikipedia/commons/0/01/Flag_of_Niue.svg"
+download tuvalu.svg "https://upload.wikimedia.org/wikipedia/commons/3/38/Flag_of_Tuvalu.svg"
+download vanuatu.svg "https://upload.wikimedia.org/wikipedia/commons/b/bc/Flag_of_Vanuatu.svg"
+download papua-new-guinea.svg "https://upload.wikimedia.org/wikipedia/commons/e/e3/Flag_of_Papua_New_Guinea.svg"
+download solomon-islands.svg "https://upload.wikimedia.org/wikipedia/commons/7/74/Flag_of_the_Solomon_Islands.svg"
 
 echo "Done. See SOURCES.md for licence notes."

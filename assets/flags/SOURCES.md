@@ -20,6 +20,10 @@ Files are produced by [`fetch-from-commons.sh`](fetch-from-commons.sh). **Dec 20
 | `kiribati.svg` | [Flag of Kiribati](https://commons.wikimedia.org/wiki/File:Flag_of_Kiribati.svg) | |
 | `tokelau.svg` | [Flag of Tokelau](https://commons.wikimedia.org/wiki/File:Flag_of_Tokelau.svg) | NZ territory |
 | `niue.svg` | [Flag of Niue](https://commons.wikimedia.org/wiki/File:Flag_of_Niue.svg) | NZ realm |
+| `tuvalu.svg` | [Flag of Tuvalu](https://commons.wikimedia.org/wiki/File:Flag_of_Tuvalu.svg) | Pacific |
+| `vanuatu.svg` | [Flag of Vanuatu](https://commons.wikimedia.org/wiki/File:Flag_of_Vanuatu.svg) | Pacific |
+| `papua-new-guinea.svg` | [Flag of Papua New Guinea](https://commons.wikimedia.org/wiki/File:Flag_of_Papua_New_Guinea.svg) | Pacific |
+| `solomon-islands.svg` | [Flag of the Solomon Islands](https://commons.wikimedia.org/wiki/File:Flag_of_the_Solomon_Islands.svg) | Pacific hard spare / swap |
 
 ## NZ flag referendum artwork (Round 2)
 
