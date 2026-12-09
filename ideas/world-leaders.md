@@ -23,7 +23,11 @@
 
 ## Stage 1 set — leader → country
 
-Use **L→C** columns. **Stage 2** uses the same rows with **C→L** prompts (see [format.md](../docs/format.md#category-families-bank)).
+Read **L→C** prompt → answer with **L→C** country (role in notes).
+
+## Stage 2 set — country + role → leader
+
+Same table rows as Stage 1; read **C→L** prompt → answer with **C→L** leader name. **Fresh mechanics**, same people (see [format.md](../docs/format.md#category-families-bank)).
 
 | ID | L→C prompt | L→C answer | C→L prompt | C→L answer | Diff | Used | Notes |
 |----|------------|------------|------------|------------|------|------|-------|
