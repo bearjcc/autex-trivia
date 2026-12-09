@@ -31,9 +31,14 @@ Autex design team trivia uses a **Jeopardy-style board**: categories as columns,
 
 Some categories keep the **column title secret** until someone solves it. The host reads only the **prompt**; players infer the theme from answers.
 
-**Rule:** Each scored **answer** contains the category word **`hyper`** (or the Round 2 opposite, e.g. **`hypo`**) as a **contiguous substring**, usually at the **start** of one word (`Hyperactive`, `Hyperbole`, `Hyperlink`, …), and usually **heard** when the answer is spoken.
+**Rule:** Each scored **answer** contains the hidden substring (e.g. **`hyper`**, **`iso`**) as **contiguous letters**, usually at the **start** of one word (`Hyperactive`, `Isolation`, …) and usually obvious when spoken.
 
-**Curve ball (one per board, optional spare):** Spelling matches the prefix, but **speech does not** (e.g. **Hyperion** hy-PEER-ee-ən, not "HY-per-ion"; Greek **ὑπέρ**, "above"). Host frames: spelling counts for the game; etymology backs the link if challenged ([`ideas/hyper.md`](../ideas/hyper.md)).
+**Curve balls (one per board, optional spares):** Real words only — not multi-word phrase letter-spans. Mark in the bank. Common types:
+
+1. **Pronunciation** — letters match at the start, but speech does not (e.g. **Hyperion**; [`ideas/hyper.md`](../ideas/hyper.md)).
+2. **Mid-word** — substring sits inside one word and is easy to miss (e.g. **Edison**; [`ideas/iso.md`](../ideas/iso.md)).
+
+Host: spelling counts; etymology or dictionary backs the link if challenged.
 
 **Round 2 twist (idea):** Paired category with the **opposite** prefix (e.g. *Hypo* after *Hyper*). Fresh clues only; watch **traps** (e.g. *hypodermic* is **hypo**, not hyper).
 
