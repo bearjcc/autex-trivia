@@ -26,7 +26,7 @@ Files are produced by [`fetch-from-commons.sh`](fetch-from-commons.sh). **Dec 20
 | `papua-new-guinea.svg` | [Flag of Papua New Guinea](https://commons.wikimedia.org/wiki/File:Flag_of_Papua_New_Guinea.svg) | Pacific |
 | `solomon-islands.svg` | [Flag of the Solomon Islands](https://commons.wikimedia.org/wiki/File:Flag_of_the_Solomon_Islands.svg) | Pacific hard spare / swap |
 
-## Outline maps (Round 2)
+## Outline maps (Countries Stage 2)
 
 Produced by [`fetch-outlines.sh`](fetch-outlines.sh) into `assets/flags/outlines/`. Prefer **neutral silhouette** slides (hide city labels if the Commons map is busy). Alternative source: [Natural Earth 110m countries](https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/) (public domain).
 
