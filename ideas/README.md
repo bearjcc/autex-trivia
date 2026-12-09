@@ -46,4 +46,5 @@ If an event is still tentative (e.g. "pick 5 of 7"), leave **Used** blank for un
 | [made-in-nz.md](made-in-nz.md) | Made in NZ | **Round 2** twist; 7 clues incl. Galadriel |
 | [geometry.md](geometry.md) | Geometry | Round 1; possible R2 twist: Geometry in design (idea only) |
 | [named-in-honour.md](named-in-honour.md) | Named in honour | **R1** name thing (9) + **R2** name person (10); separate items |
-| [warriors.md](warriors.md) | One NZ Warriors | **R1** men's club (8) + **R2** NRLW twist (8); verify 2026 roles |
+| [warriors.md](warriors.md) | One NZ Warriors | **R1** men's club (8) + **R2** NRLW twist (8) |
+| [place-names.md](place-names.md) | Place names | **R1** te reo → English (8) + **R2** country endonyms (9); show R2 on screen |

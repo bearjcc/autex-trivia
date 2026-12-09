@@ -2,11 +2,11 @@
 
 NRL rugby league club. Autex and the Warriors share payroll, parties, marketing, and clinicians; audience has **some** insider context but is not mostly hardcore league.
 
-**Proposed use:** Round 1 (men's club) + Round 2 twist [**Warriors NRLW**](#round-2-set--warriors-nrlw) (women's team and return). Fresh clues in Round 2 only ([format.md](../docs/format.md)).
+**Proposed use:** Round 1 (men's club + Autex) + Round 2 twist [**Warriors NRLW**](#round-2-set--warriors-nrlw). Fresh clues in Round 2 only ([format.md](../docs/format.md)).
 
-**Fact-check note:** Structured data in this file was checked against Rugby League Project via the [uselessnrlstats](https://github.com/uselessnrlstats/uselessnrlstats) CSV mirror on **10 December 2026** (NRL/NRLW through **2025**). There is **no 2026 season** in that scrape. Anything marked **UNCERTAIN** must be re-checked on [warriors.kiwi](https://www.warriors.kiwi/) before play.
+**Verified as of:** 10 December 2026. Club news: [warriors.kiwi](https://www.warriors.kiwi/). NRL/NRLW historical matches also cross-checked via [uselessnrlstats](https://github.com/uselessnrlstats/uselessnrlstats) (Rugby League Project mirror, through **2025**).
 
-**Gender balance (person answers, whole file):** Round 1 men — Andrew Webster, James Fisher-Harris; Round 2 — Apii Nicholls-Pualau, Patricia Maliepo, Ron Griffiths, Eric Watson (**4 men / 4 women** among person rows).
+**Gender balance (person answers, whole file):** men — Andrew Webster, James Fisher-Harris, Ron Griffiths; women — Laura Mariu, Luisa Avaiki, Apii Nicholls-Pualau, Patricia Maliepo (**≥30%** each).
 
 **Event assignment:** none yet.
 
@@ -16,33 +16,36 @@ Eight clues. **Diff** easiest first.
 
 | ID | Prompt | Answer | Diff | Used | Notes / source |
 |----|--------|--------|------|------|----------------|
-| warriors-r1-01 | NRL team based in Penrose, Auckland | New Zealand Warriors | 1 | | Accept **Warriors**. Team row: [team_data.csv](https://github.com/uselessnrlstats/uselessnrlstats/blob/main/cleaned_data/nrl/team_data.csv) |
-| warriors-r1-02 | Year of first ARL/NRL top-grade season | 1995 | 2 | | Debut as **Auckland Warriors** 10 March 1995 vs Brisbane. [match_data.csv](https://github.com/uselessnrlstats/uselessnrlstats/blob/main/cleaned_data/nrl/match_data.csv) (ARL 1995 Round 1) |
-| warriors-r1-03 | Sponsored name of the Warriors' home ground | Go Media Stadium | 3 | | Accept **Mt Smart Stadium**. Venue id 6 in [venue_data.csv](https://github.com/uselessnrlstats/uselessnrlstats/blob/main/cleaned_data/nrl/venue_data.csv). **UNCERTAIN:** naming-rights start date (verify with club) |
-| warriors-r1-04 | Acoustics company that owns the Warriors | Autex Group | 4 | | Accept **Autex Industries**. **UNCERTAIN:** public timeline for majority/full acquisition (verify internally or [warriors.kiwi](https://www.warriors.kiwi/) news before event) |
-| warriors-r1-05 | 2002 grand final opponent | Sydney Roosters | 5 | | Warriors lost 8–30. [match_data.csv](https://github.com/uselessnrlstats/uselessnrlstats/blob/main/cleaned_data/nrl/match_data.csv) (NRL 2002 Grand Final) |
-| warriors-r1-06 | 2011 grand final opponent | Manly Warringah Sea Eagles | 6 | | Accept **Manly**. Warriors lost 10–12. Same source (NRL 2011 Grand Final) |
-| warriors-r1-07 | Men's head coach from 2023 | Andrew Webster | 7 | | Coach id 23457 from 2023 Round 1. [coach_match_data.csv](https://github.com/uselessnrlstats/uselessnrlstats/blob/main/cleaned_data/nrl/coach_match_data.csv) |
-| warriors-r1-08 | Men's NRL captain through 2025 (per RLP) | James Fisher-Harris | 8 | | Captain flag all 2025 matches sampled incl. elimination final. **UNCERTAIN:** captaincy in **2026** — confirm before play. [player_match_data.csv](https://github.com/uselessnrlstats/uselessnrlstats/blob/main/cleaned_data/nrl/player_match_data.csv) |
+| warriors-r1-01 | NRL team based in Penrose, Auckland | New Zealand Warriors | 1 | | Accept **Warriors**. [team_data.csv](https://github.com/uselessnrlstats/uselessnrlstats/blob/main/cleaned_data/nrl/team_data.csv) |
+| warriors-r1-02 | Year of first ARL/NRL top-grade season | 1995 | 2 | | Debut as **Auckland Warriors**, 10 March 1995 vs Brisbane. [match_data.csv](https://github.com/uselessnrlstats/uselessnrlstats/blob/main/cleaned_data/nrl/match_data.csv) |
+| warriors-r1-03 | Sponsored name of the Warriors' home ground | Go Media Stadium | 3 | | Accept **Mt Smart Stadium**. [venue_data.csv](https://github.com/uselessnrlstats/uselessnrlstats/blob/main/cleaned_data/nrl/venue_data.csv) |
+| warriors-r1-04 | Acoustics company that owns the Warriors | Autex Group | 4 | | Accept **Autex Industries**. ~**33%** stake Apr/May **2018** (Eric Watson sale to Carlaw Heritage Trust + Autex, NZ$16m); **sole owner** **24 Sep 2019**. CEO **Mark Robinson**; founder **David Robinson**. [Autex full ownership](https://www.warriors.kiwi/news/2019/09/24/autex-industries-takes-full-ownership/) |
+| warriors-r1-05 | First NZ business to sponsor a national sports team (1979) | Autex | 5 | | **Kiwis** rugby league, **$100,000**. Same [ownership article](https://www.warriors.kiwi/news/2019/09/24/autex-industries-takes-full-ownership/) |
+| warriors-r1-06 | 2002 grand final opponent | Sydney Roosters | 6 | | Lost 8–30. [match_data.csv](https://github.com/uselessnrlstats/uselessnrlstats/blob/main/cleaned_data/nrl/match_data.csv) |
+| warriors-r1-07 | Men's head coach from 2023 | Andrew Webster | 7 | | [coach_match_data.csv](https://github.com/uselessnrlstats/uselessnrlstats/blob/main/cleaned_data/nrl/coach_match_data.csv) |
+| warriors-r1-08 | Warriors and Kiwis captain, 2026 Dally M Captain of the Year | James Fisher-Harris | 8 | | 2025 NRL: co-captains with **Mitchell Barnett**; 2027 squad lists Fisher-Harris as **(c)**. Club's first haka **2026**. [Cultural leadership award](https://www.warriors.kiwi/news/2026/12/08/fisher-harris-honoured-with-top-cultural-leadership-award/) |
 
 ## Round 2 set — Warriors NRLW
 
-Twist: **women's team** (history, return, names). Eight **new** clues (not Round 1 repeats). **Diff** easiest first; points ×2 on the night.
+Twist: **women's team** (history, return, 2026 form). Eight **new** clues. **Diff** easiest first; points ×2 on the night.
 
 | ID | Prompt | Answer | Diff | Used | Notes / source |
 |----|--------|--------|------|------|----------------|
-| warriors-r2-01 | Warriors NRLW captain in 2025 | Apii Nicholls-Pualau | 1 | | Captain all 2025 rounds sampled. [nrlw/player_match_data.csv](https://github.com/uselessnrlstats/uselessnrlstats/blob/main/cleaned_data/nrlw/player_match_data.csv) |
-| warriors-r2-02 | Warriors NRLW head coach in 2025 | Ron Griffiths | 2 | | Coach id 33995. [nrlw/coach_match_data.csv](https://github.com/uselessnrlstats/uselessnrlstats/blob/main/cleaned_data/nrlw/coach_match_data.csv) |
-| warriors-r2-03 | First calendar year Warriors fielded an NRLW team | 2018 | 3 | | [nrlw/match_data.csv](https://github.com/uselessnrlstats/uselessnrlstats/blob/main/cleaned_data/nrlw/match_data.csv) (NRLW 2018 Round 1) |
-| warriors-r2-04 | NRLW seasons Warriors sat out before 2025 return | 4 | 4 | | Gap **2021–2024** (no Warriors fixtures in RLP NRLW data). Last prior season **2020** |
-| warriors-r2-05 | Auckland-born Warriors NRLW try-scorer (2025) | Patricia Maliepo | 5 | | Born Auckland; played 2025 squad. [nrlw/player_data.csv](https://github.com/uselessnrlstats/uselessnrlstats/blob/main/cleaned_data/nrlw/player_data.csv) |
-| warriors-r2-06 | Former majority owner before Autex era | Eric Watson | 6 | | **UNCERTAIN:** sale dates — verify before play; not in RLP CSV |
-| warriors-r2-07 | 2025 NRLW round-1 opponent | Sydney Roosters (W) | 7 | | Accept **Roosters**. Lost 6–30 away. [nrlw/match_data.csv](https://github.com/uselessnrlstats/uselessnrlstats/blob/main/cleaned_data/nrlw/match_data.csv) |
-| warriors-r2-08 | Warriors' primary jersey green (RLP team colour) | Green | 8 | | Hex **#05a655** in [team_logos.csv](https://github.com/uselessnrlstats/uselessnrlstats/blob/main/cleaned_data/nrl/team_logos.csv); accept **green** |
+| warriors-r2-01 | Warriors' first NRLW captain | Laura Mariu | 1 | | **2018** inaugural season |
+| warriors-r2-02 | Warriors' first NRLW coach | Luisa Avaiki | 2 | | **2018–19** |
+| warriors-r2-03 | Warriors NRLW captain (2025–26) | Apii Nicholls-Pualau | 3 | | Accept **Apii Nicholls** |
+| warriors-r2-04 | Warriors NRLW head coach from July 2024 | Ron Griffiths | 4 | | Appointed **1 Jul 2024**. Predecessors include **Brad Donald** (**2020**) |
+| warriors-r2-05 | First calendar year Warriors fielded an NRLW team | 2018 | 5 | | [nrlw/match_data.csv](https://github.com/uselessnrlstats/uselessnrlstats/blob/main/cleaned_data/nrlw/match_data.csv) |
+| warriors-r2-06 | NRLW seasons missed before the 2025 return | 4 | 6 | | **2021–2024** (last prior season **2020**). Club sometimes says **five-year absence** (counting differently) — accept **4** as the season count |
+| warriors-r2-07 | Warriors NRLW top point-scorer in 2026 | Patricia Maliepo | 7 | | **38** points. [RLP NRLW 2026 summary](https://www.rugbyleagueproject.org/seasons/nrlw-2026/warriors-w/summary.html) |
+| warriors-r2-08 | Warriors NRLW ladder finish in 2026 | 7th | 8 | | [Wikipedia — NZ Warriors Women](https://en.wikipedia.org/wiki/New_Zealand_Warriors_Women) |
 
 ## Optional extras (off board)
 
 | Prompt | Answer | Notes |
 |--------|--------|-------|
-| Telco in the club's commercial branding | One New Zealand Warriors | Accept **One NZ Warriors**. **UNCERTAIN:** exact rebrand date from Vodafone Warriors |
-| 2025 men's elimination-final opponent | Penrith Panthers | Lost 8–24 at Go Media Stadium. [match_data.csv](https://github.com/uselessnrlstats/uselessnrlstats/blob/main/cleaned_data/nrl/match_data.csv) (NRL 2025 Elim Final) |
+| Owner who sold much of the club in 2018 | Eric Watson | Part of sale to Carlaw Heritage Trust + Autex |
+| 2011 grand final opponent | Manly Warringah Sea Eagles | Accept **Manly**. Lost 10–12 |
+| 2026 NRL regular-season finish | 2nd | Lost qualifying final to **Dolphins** 16–26 at Mt Smart. [Wikipedia — NZ Warriors](https://en.wikipedia.org/wiki/New_Zealand_Warriors) |
+| 2025 NRL co-captain alongside Fisher-Harris | Mitchell Barnett | |
+| Telco in the club's commercial branding | One New Zealand Warriors | Accept **One NZ Warriors** |
