@@ -8,6 +8,10 @@
 
 **Gender balance:** not applicable (no person answers).
 
+**Cultural nod:** [`place-names-r2-01`](#round-2-set--countries-by-endonym) **中国** → **China** (Chinese player). Malaysia nod: [`flags-r1-03`](flags.md).
+
+**Paper answers:** Prompts may use **Māori** or **foreign script on screen**; scored answers are **English** place/country names only ([format.md](../docs/format.md#paper-answer-rules-bank-wide)). Slash forms (e.g. **Stewart Island** or **Rakiura**) — either side scores.
+
 **Event assignment:** none yet.
 
 ## Round 1 set — te reo Māori → English
@@ -31,7 +35,7 @@ Nine **different** clues. Host shows **native name in script**; players name the
 
 | ID | Prompt (on screen) | Answer | Diff | Used | Romanisation / notes |
 |----|-------------------|--------|------|------|----------------------|
-| place-names-r2-01 | 中国 | China | 1 | | **Zhōngguó** (Mandarin) |
+| place-names-r2-01 | 中国 | China | 1 | | **Zhōngguó** (Mandarin); **cultural nod** — write **China** on paper |
 | place-names-r2-02 | 日本 | Japan | 2 | | **Nippon** / **Nihon** |
 | place-names-r2-03 | Ελλάδα | Greece | 3 | | **Elláda** |
 | place-names-r2-04 | Россия | Russia | 4 | | **Rossiya** |

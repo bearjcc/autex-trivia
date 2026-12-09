@@ -5,6 +5,8 @@ General-knowledge superlatives. **Extinct species are out of scope** (e.g. moa d
 **Proposed use:** Round 1.  
 **See also:** [NZ animals](nz-animals.md) for Round 2 twist.
 
+**Paper answers:** Animal names in English — fine on paper ([format.md](../docs/format.md#paper-answer-rules-bank-wide)).
+
 | ID | Prompt | Answer | Diff | Used | Notes |
 |----|--------|--------|------|------|-------|
 | superlative-animals-01 | Fastest land animal | Cheetah | 1 | event1 | |

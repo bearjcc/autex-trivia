@@ -5,6 +5,8 @@ Round 2-style twist on [Superlative animals](superlative-animals.md): same "extr
 **Proposed use:** Round 2 twist on [Superlative animals](superlative-animals.md) (same point ladder as Round 1).  
 **Event1:** Bear to **choose five** of the seven clues below.
 
+**Paper answers:** Animal names; macrons optional on paper ([format.md](../docs/format.md#paper-answer-rules-bank-wide)).
+
 | ID | Prompt | Answer | Diff | Used | Notes |
 |----|--------|--------|------|------|-------|
 | nz-animals-01 | Alpine parrot | Kea | 1 | | |

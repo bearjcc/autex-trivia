@@ -14,6 +14,7 @@ download samoa.svg "https://upload.wikimedia.org/wikipedia/commons/3/31/Flag_of_
 download tonga.svg "https://upload.wikimedia.org/wikipedia/commons/9/9e/Flag_of_Tonga.svg"
 download fiji.svg "https://upload.wikimedia.org/wikipedia/commons/b/ba/Flag_of_Fiji.svg"
 download brazil.svg "https://upload.wikimedia.org/wikipedia/commons/0/05/Flag_of_Brazil.svg"
+download malaysia.svg "https://upload.wikimedia.org/wikipedia/commons/6/66/Flag_of_Malaysia.svg"
 download congo-republic.svg "https://upload.wikimedia.org/wikipedia/commons/9/92/Flag_of_the_Republic_of_the_Congo.svg"
 download dr-congo.svg "https://upload.wikimedia.org/wikipedia/commons/6/6f/Flag_of_the_Democratic_Republic_of_the_Congo.svg"
 download bhutan.svg "https://upload.wikimedia.org/wikipedia/commons/9/91/Flag_of_Bhutan.svg"

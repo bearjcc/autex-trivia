@@ -12,6 +12,8 @@ Pop and NZ hits for the Autex design team (mostly Kiwi women under 30, plus some
 
 **Gender balance (lead vocalist, each round):** count **male-fronted** vs **female-fronted** (solo or dominant lead; mixed bands noted). Target **≥30%** each per round. **Lorde** appears **once** on the R1 board only.
 
+**Paper answers:** Round 1 artist names and Round 2 **single-word lyric blanks** are writable English ([format.md](../docs/format.md#paper-answer-rules-bank-wide)).
+
 **Event assignment:** none yet.
 
 ## Round 1 set — name the artist

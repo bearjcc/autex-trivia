@@ -1,11 +1,39 @@
 # Game format
 
-Autex design team trivia uses a **Jeopardy-style board**: categories as columns, clues as cells with **escalating point values**. Players **choose** which clue to attempt and at what value within a category.
+Autex design team trivia uses a **Jeopardy-style board**: categories as columns, clues as cells with **escalating point values**. Teams **choose** category and value before the clue is revealed.
+
+## Pub-night scoring
+
+Most rounds are **pub-night style**, not buzzer quiz:
+
+- Everyone writes answers on **their own paper** (pens; no phones).
+- Players may sit as **solo** or in **2-person teams** (one combined score per pair). Host collects or marks sheets at the end of each round.
+- **Category and value** still follow the Jeopardy-style ladder above; only the **response mode** differs (written, not fastest-hand).
+- Accept **reasonable spelling** unless the category says otherwise; macrons optional on paper if the English answer is clear.
+
+Each category file notes anything **awkward on paper** under **Paper answers** (see bank audit in PR / [`ideas/README.md`](../ideas/README.md)).
+
+### Paper-answer rules (bank-wide)
+
+- **Answers** must be writable in **English** (words, proper names, numerals). Non-Latin script may appear **on screen as the clue only** (e.g. place-name endonyms); players still write the **English** country or place name.
+- **Lyric blanks** and **tongue-twister** puzzles: scored answers are **short words or numbers** — fine on paper.
+- Avoid boarding answers that are **only** symbols, yes/no without a written word, or **very long official titles** unless the host accepts a **short labelled form** (noted in the category file).
+
+## Cultural nods (country-based categories)
+
+When the room includes players from specific home countries, include a **deliberate gimme or nod** per player in **country-based** categories (flags, place names, etc.):
+
+| Player home | Nod (Dec 2026 roster) | Where |
+|-------------|------------------------|--------|
+| China | **中国** → **China** | [`place-names-r2-01`](../ideas/place-names.md) |
+| Malaysia | **Jalur Gemilang** → **Malaysia** only | [`flags-r1-03`](../ideas/flags.md) |
+
+Do not replace hard cells with freebies; tuck nods at a **fairly easy** rung and document traps (e.g. Malaysia vs US lookalike).
 
 ## What we do not do
 
 - No **answer-as-question** inversion (no "What is…?" framing required).
-- Answers are given in normal spoken form.
+- Answers are given in normal written or spoken English (pub-night: **written** unless a round says otherwise).
 
 ## Rounds
 

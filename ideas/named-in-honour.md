@@ -9,6 +9,8 @@ Eponyms: things named after people.
 | **Round 1 — name the thing** | Description of something named after a person | The **thing** (eponym) |
 | **Round 2 — name the person** | Description of the **thing** (not the same items as Round 1) | The **person** it was named for |
 
+**Paper answers:** Person and eponym names in English — fine on paper; long titles OK ([format.md](../docs/format.md#paper-answer-rules-bank-wide)).
+
 **Event assignment:** none yet.
 
 ## Round 1 set — name the thing

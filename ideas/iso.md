@@ -4,6 +4,8 @@
 
 **Proposed use:** Round 1 (**eight** on board: seven prefix **iso-** answers, optional **iso-07** + **Anisotropic** curve at top value). Same point ladder both rounds ([format.md](../docs/format.md)).
 
+**Paper answers:** Single-word answers (plus optional **ISO** letters) — fine on paper ([format.md](../docs/format.md#paper-answer-rules-bank-wide)).
+
 **Event assignment:** none yet.
 
 | ID | Prompt | Answer | Diff | Used | Notes |

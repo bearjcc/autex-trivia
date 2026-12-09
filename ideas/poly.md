@@ -4,6 +4,8 @@
 
 **Proposed use:** Round 1 (**eight** on board: six prefix **poly-** answers + **Copolymer** mid-word curve + **Polyp** spelling curve at top value) + Round 2 twist [**Mono**](#round-2-set--mono-twist) (fresh **mono-** clues; same point ladder; [format.md](../docs/format.md)).
 
+**Paper answers:** All board answers are single English words or **carbon monoxide** (two words) — fine on paper ([format.md](../docs/format.md#paper-answer-rules-bank-wide)).
+
 **Event assignment:** none yet.
 
 ## Round 1 set — poly

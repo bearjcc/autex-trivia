@@ -8,6 +8,7 @@ Files are produced by [`fetch-from-commons.sh`](fetch-from-commons.sh). **Dec 20
 | `tonga.svg` | [Flag of Tonga](https://commons.wikimedia.org/wiki/File:Flag_of_Tonga.svg) | PD / national symbol |
 | `fiji.svg` | [Flag of Fiji](https://commons.wikimedia.org/wiki/File:Flag_of_Fiji.svg) | PD / national symbol |
 | `brazil.svg` | [Flag of Brazil](https://commons.wikimedia.org/wiki/File:Flag_of_Brazil.svg) | PD / national symbol |
+| `malaysia.svg` | [Flag of Malaysia](https://commons.wikimedia.org/wiki/File:Flag_of_Malaysia.svg) | **Jalur Gemilang**; cultural nod on default board |
 | `congo-republic.svg` | [Flag of the Republic of the Congo](https://commons.wikimedia.org/wiki/File:Flag_of_the_Republic_of_the_Congo.svg) | **Republic of the Congo** (Brazzaville); not DRC |
 | `dr-congo.svg` | [Flag of the Democratic Republic of the Congo](https://commons.wikimedia.org/wiki/File:Flag_of_the_Democratic_Republic_of_the_Congo.svg) | Spare / host comparison only |
 | `bhutan.svg` | [Flag of Bhutan](https://commons.wikimedia.org/wiki/File:Flag_of_Bhutan.svg) | National symbol |

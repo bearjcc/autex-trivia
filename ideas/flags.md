@@ -6,6 +6,10 @@
 
 **Verified as of:** 9 December 2026.
 
+**Cultural nod:** [`flags-r1-03`](#round-1-set--national-or-group-flag) **Malaysia** (Malaysian player). China nod is [`place-names-r2-01`](place-names.md).
+
+**Paper answers:** Round 1 country/group names are fine on paper. Round 2 referendum rows with long **design titles** accept a **short written label** if unambiguous (e.g. **Silver Fern BWB** for *Silver Fern (Black, White and Blue)*; **Yes** / **No** for the keep-flag question). See [format.md](../docs/format.md#paper-answer-rules-bank-wide).
+
 **Event assignment:** none yet.
 
 ## Round 1 set — national or group flag
@@ -16,8 +20,8 @@ Eight clues · puzzle **Diff** ranked for **Autex** (cafeteria flags are not fre
 |----|------------------------|--------|-------|------|------|------------------|-------|
 | flags-r1-01 | Name the country | Fiji | `assets/flags/fiji.svg` | 1 | | [Commons](https://commons.wikimedia.org/wiki/File:Flag_of_Fiji.svg) · [SOURCES.md](../assets/flags/SOURCES.md) | Sole Pacific **warm-up** (still flown on site) |
 | flags-r1-02 | Name the country | Brazil | `assets/flags/brazil.svg` | 2 | | [Commons](https://commons.wikimedia.org/wiki/File:Flag_of_Brazil.svg) | |
-| flags-r1-03 | Name the country or territory | Cook Islands | `assets/flags/cook-islands.svg` | 3 | | [Commons](https://commons.wikimedia.org/wiki/File:Flag_of_the_Cook_Islands.svg) | NZ realm |
-| flags-r1-04 | Name the country | Niue | `assets/flags/niue.svg` | 4 | | [Commons](https://commons.wikimedia.org/wiki/File:Flag_of_Niue.svg) | NZ realm; yellow field unlike Cook Islands |
+| flags-r1-03 | Name the country | Malaysia | `assets/flags/malaysia.svg` | 3 | | [Commons](https://commons.wikimedia.org/wiki/File:Flag_of_Malaysia.svg) · **Jalur Gemilang** | **Cultural nod.** Accept **Malaysia** only (not *Malaysian flag* alone). **Trap:** stripes/canton look like a US-style flag to some eyes — still **Malaysia** |
+| flags-r1-04 | Name the country | Niue | `assets/flags/niue.svg` | 4 | | [Commons](https://commons.wikimedia.org/wiki/File:Flag_of_Niue.svg) | NZ realm; yellow field |
 | flags-r1-05 | Name the country | Tuvalu | `assets/flags/tuvalu.svg` | 5 | | [Commons](https://commons.wikimedia.org/wiki/File:Flag_of_Tuvalu.svg) | Nine stars = nine islands |
 | flags-r1-06 | Name the country | Vanuatu | `assets/flags/vanuatu.svg` | 6 | | [Commons](https://commons.wikimedia.org/wiki/File:Flag_of_Vanuatu.svg) | Boar tusk / custom layout |
 | flags-r1-07 | Name the country | Papua New Guinea | `assets/flags/papua-new-guinea.svg` | 7 | | [Commons](https://commons.wikimedia.org/wiki/File:Flag_of_Papua_New_Guinea.svg) | Bird-of-paradise / southern-cross side |
@@ -38,13 +42,13 @@ Facts checked against [2015–16 New Zealand flag referendums](https://en.wikipe
 
 | ID | Host prompt | Answer | Image (when added) | Diff | Used | Notes |
 |----|-------------|--------|--------------------|------|------|-------|
-| flags-r2-01 | Name this shortlisted design | Silver Fern (Black, White and Blue) | `assets/flags/referendum/lockwood-bwb.svg` | 1 | | By **Kyle Lockwood**; fetch art + licence before play |
+| flags-r2-01 | Name this shortlisted design | Silver Fern (Black, White and Blue) | `assets/flags/referendum/lockwood-bwb.svg` | 1 | | By **Kyle Lockwood**; fetch art + licence before play. **Paper:** accept **Silver Fern BWB** |
 | flags-r2-02 | Name this shortlisted design | Red Peak | `assets/flags/referendum/red-peak.svg` | 2 | | **Aaron Dustin** design |
 | flags-r2-03 | Name this shortlisted design | Koru | `assets/flags/referendum/koru.svg` | 3 | | Koru option from long-list; confirm exact SVG against NZ flag panel docs |
 | flags-r2-04 | Which alternative design won the **first** referendum (2015)? | Silver Fern (Black, White and Blue) | (none — text or winning art) | 4 | | Nov–Dec **2015** binding vote among alternatives |
 | flags-r2-05 | In the **second** referendum (March **2016**), did NZ keep the existing flag? | Yes | (optional: current NZ flag image) | 5 | | **56.6%** for existing flag, **43.2%** for Lockwood alternative ([results summary](https://en.wikipedia.org/wiki/2015%E2%80%9316_New_Zealand_flag_referendums#Second_referendum)) |
 | flags-r2-06 | Second referendum: round the **existing-flag** vote to one decimal place (percent) | 56.6 | — | 6 | | Accept **56.6%**; accept **56.7** only if using a different published rounding |
-| flags-r2-07 | Name this design (Lockwood red-white-blue variant) | Silver Fern (Red, White and Blue) | `assets/flags/referendum/lockwood-rwb.svg` | 7 | | Distinct from winning **Black, White and Blue** |
+| flags-r2-07 | Name this design (Lockwood red-white-blue variant) | Silver Fern (Red, White and Blue) | `assets/flags/referendum/lockwood-rwb.svg` | 7 | | Distinct from winning **Black, White and Blue**. **Paper:** accept **Silver Fern RWB** |
 | flags-r2-08 | How many binding national referendums in this process? | 2 | — | 8 | | First chose alternative; second chose between alternative and incumbent |
 
 **Optional people sub-mode (off board):** designer names — poor gender balance (mostly men); use only with swaps from [hard spares](#hard-spares-tie-breakers--head-to-head) if you want a quick single cell.
@@ -69,6 +73,7 @@ Facts checked against [2015–16 New Zealand flag referendums](https://en.wikipe
 |-------------|--------|-------|-------|
 | Name the country | Samoa | `assets/flags/samoa.svg` | Flown in Autex cafeteria — too easy for default board |
 | Name the country | Tonga | `assets/flags/tonga.svg` | Same |
+| Name the country or territory | Cook Islands | `assets/flags/cook-islands.svg` | Displaced by **Malaysia** nod at **flags-r1-03** |
 | DRC trap companion | Democratic Republic of the Congo | `assets/flags/dr-congo.svg` | Pairs Congo hard spare |
 
 ## Asset checklist

@@ -12,6 +12,8 @@ The **presenter reads the full clue aloud** (exception to the usual short-prompt
 
 **Proposed use:** Round 1 (eight board clues) + Round 2 twist (eight **new** twisters; same point ladder as Round 1; [format.md](../docs/format.md)).
 
+**Paper answers:** Scored answers are **numerals or short words** — fine on paper ([format.md](../docs/format.md#paper-answer-rules-bank-wide)).
+
 **Event assignment:** none yet.
 
 ## Round 1 twist (default)
@@ -22,7 +24,7 @@ Host or designated reader reads the twister aloud to the room (may repeat once o
 
 | Option | Mechanics |
 |--------|-----------|
-| **Bear's pick (suggested)** | After the category and value are chosen, **one player on the answering team** reads the twister aloud **to their own team only** (card on screen or handed to them). Host timer starts when they begin; team may ask for **one** repeat read by the same player. Kiwi reader on a Kiwi team: accent clash flips — still funny. |
+| **Bear's pick (suggested)** | After the category and value are chosen, **one player on the answering team** reads the twister aloud **to their own team only** (card on screen or handed to them). Host timer starts when they begin; team may ask for **one** repeat read by the same player. **2-person teams:** one reads, **both** write the same answer on one sheet. **Solo** at a pair table: that player reads to themselves OR host does a **single** public read (room agreement). Kiwi reader on a Kiwi team: accent clash flips — still funny. |
 | **Alternative: lip-sync lock** | Host reads aloud **once** to the room, but the answering team must submit the answer in writing **before** discussing aloud (30 s). Reduces table-echo advantage; keeps pronunciation chaos for everyone else. |
 
 ## Round 1 set

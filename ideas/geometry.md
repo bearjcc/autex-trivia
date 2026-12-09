@@ -4,6 +4,8 @@ Short prompts; plane and solid geometry.
 
 **Proposed use:** Round 1.
 
+**Paper answers:** Words and numerals — fine on paper ([format.md](../docs/format.md#paper-answer-rules-bank-wide)).
+
 **Event assignment:** none yet.
 
 | ID | Prompt | Answer | Diff | Used | Notes |

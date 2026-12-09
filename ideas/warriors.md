@@ -8,6 +8,8 @@ NRL rugby league club. Autex and the Warriors share payroll, parties, marketing,
 
 **Gender balance (person answers, R1 + R2 boards):** men — Andrew Webster, James Fisher-Harris, Ron Griffiths; women — Laura Mariu, Luisa Avaiki, Apii Nicholls-Pualau, Patricia Maliepo (**≥30%** each). Optional person spares (Urlich, Savage) are off-board unless you add them to a night.
 
+**Paper answers:** Names, years, and short numerals — fine on paper ([format.md](../docs/format.md#paper-answer-rules-bank-wide)).
+
 **Event assignment:** none yet.
 
 ## Round 1 set — men's club

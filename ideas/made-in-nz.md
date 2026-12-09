@@ -6,6 +6,8 @@ Round 2-style twist on [Sci-fi & fantasy](sci-fi-fantasy.md): same genre, produc
 
 **Gender balance (default board):** person answers — Gollum (male), Galadriel (female); meets ≥30% among person clues.
 
+**Paper answers:** Mostly plain names; **`made-in-nz-03`** — accept title **without** italics: `What We Do in the Shadows` written as **What We Do in the Shadows** (or **WWDITS** only if host pre-announces shorthand).
+
 **Event assignment:** none yet.
 
 | ID | Prompt | Answer | Diff | Used | Notes |

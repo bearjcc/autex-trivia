@@ -7,6 +7,8 @@ Short prompts; mix of film, TV, and literature.
 
 **Gender balance (default board):** person answers — Chewbacca, Bucky Barnes (male), Selina Kyle (female); meets ≥30% rule.
 
+**Paper answers:** Names and terms in English — fine on paper ([format.md](../docs/format.md#paper-answer-rules-bank-wide)).
+
 **Event assignment:** none yet.
 
 | ID | Prompt | Answer | Diff | Used | Notes |

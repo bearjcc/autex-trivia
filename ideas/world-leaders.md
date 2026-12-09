@@ -17,6 +17,8 @@ Use one column on the board; pick **one mode per round** (or split across Round 
 
 **Gender balance:** nine leaders — six men, three women (≥30% each). Re-check if the board uses a subset.
 
+**Paper answers:** Leader and country names in English — fine on paper ([format.md](../docs/format.md#paper-answer-rules-bank-wide)). No dedicated roster nod beyond general board mix.
+
 **Event assignment:** none yet.
 
 | ID | L→C prompt | L→C answer | C→L prompt | C→L answer | Diff | Used | Notes |

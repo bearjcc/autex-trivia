@@ -4,6 +4,8 @@
 
 **Proposed use:** Round 1 (**seven** on board: six spoken **hyper-** answers + **Hyperion** as the pronunciation curve ball at the highest value).
 
+**Paper answers:** Single-word answers — fine on paper ([format.md](../docs/format.md#paper-answer-rules-bank-wide)).
+
 **Event assignment:** none yet.
 
 | ID | Prompt | Answer | Diff | Used | Notes |
