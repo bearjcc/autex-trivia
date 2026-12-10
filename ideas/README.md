@@ -75,3 +75,4 @@ See [docs/format.md](../docs/format.md#category-families-bank). **Stage 1 → 2 
 | [hyper.md](hyper.md) · [iso.md](iso.md) | Hidden morpheme | S1 |
 | [tongue-twisters.md](tongue-twisters.md) | Tongue twisters | S1 · S2 |
 | [geometry.md](geometry.md) · [geometry-diagrams.md](geometry-diagrams.md) | Geometry | S1 · diagrams placeholder |
+| [human-traits-animals.md](human-traits-animals.md) | **Animals with human traits** | S1 familiar · S2 harder · S3 helps humans / obscure |
