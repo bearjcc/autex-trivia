@@ -1,20 +1,18 @@
 # Animals with human traits
 
-Open-answer family: behaviour or abilities that remind us of human culture, minus **Homo sapiens**.
+Behaviour or culture-like habits in **wild** animals (not humans). Each clue is a **tight descriptive question** that should point to **one** scored species; only **close synonyms** count (see **Notes** per row).
 
 **Family:** Animals with human traits — **Stage 1** (familiar) · **Stage 2** (harder) · **Stage 3** (optional, very hard).
 
-**Host intro (every clue):** *"Name an animal, other than humans, that …"* then the short **Prompt** below.
+**Host:** Read each **Prompt** as written (no shared “name an animal that…” intro). Default **1 point** per clue ([format.md](../docs/format.md#scoring-default)).
 
-**Scoring:** one written species (or usual common name) per clue; default **1 point** ([format.md](../docs/format.md#scoring-default)). Bear allows the **same species on different clues** when the behaviour differs (e.g. **ant** farming vs **ant** teaching; **bottlenose dolphin** mirror row vs Laguna fishing). Do not score the **same clue** twice.
+**Repeats:** The **same species** may appear on more than one clue when the behaviour differs (e.g. **leafcutter ant** vs **rock ant**; **bottlenose dolphin** on Laguna fishing vs a spare on signature whistles).
 
-**Wild vs domestic:** Prefer **wild** or **free-living** populations unless the prompt names a famous individual (e.g. Bruce the kea). **DON'T ACCEPT** domesticated dogs, cats, horses, or livestock unless a row says otherwise.
+**Tool use vs manufacture:** **Use** = found object, unmodified. **Manufacture** = making or modifying a tool (Shumaker, Walkup & Beck 2011, *Animal Tool Behaviour*).
 
-**Paper answers:** English common names (e.g. **sea otter**, **leafcutter ant**) — fine on paper ([format.md](../docs/format.md#paper-answer-rules-bank-wide)).
+**Paper answers:** English common names; genus or well-known nickname OK only where **Notes** say so.
 
-**Tool use vs tool manufacture:** **Use** = employing an unmodified or found object. **Manufacture** (scientific term: **tool manufacture**) = modifying or making an object into a tool (Shumaker, Walkup & Beck 2011, *Animal Tool Behaviour*). **Sea otters** smash shellfish on rocks (**use**); they are **not** accepted on the manufacture clue.
-
-**Gender balance:** not applicable (species answers).
+**Gender balance:** not applicable.
 
 **Verified as of:** 10 December 2026.
 
@@ -24,75 +22,79 @@ Open-answer family: behaviour or abilities that remind us of human culture, minu
 
 Five clues · easiest first.
 
-| ID | Prompt | Example answer | Diff | Used | Marking |
-|----|--------|----------------|------|------|---------|
-| human-traits-s1-01 | Uses a stone on its chest as an anvil | Sea otter | 1 | | **ACCEPT:** sea otter. **DON'T ACCEPT:** humans; otters that only swim; **tool manufacture** answers (this clue is **use** only). Source: Shumaker et al. *Animal Tool Behavior*; sea otter stone anvil behaviour widely reported. |
-| human-traits-s1-02 | Passes the mirror mark test (self-recognition) | Asian elephant | 2 | | **ACCEPT:** Asian elephant, African elephant, common chimpanzee, bonobo, orangutan, bottlenose dolphin, Eurasian magpie. **DON'T ACCEPT:** humans; dogs/cats (unreliable in standard mark tests); species not in ACCEPT without host say-so. **Contested:** cleaner wrasse (mark-test papers exist; use **s1-05** for reef cleaning, not mirror, unless host previews both). Sources: Plotnik, de Waal & Reiss (2006) PNAS (elephant); prior ape/dolphin/magpie mirror literature. |
-| human-traits-s1-03 | Attends to or guards a dead group-mate | Bonobo | 3 | | **ACCEPT:** bonobo, common chimpanzee, African elephant, Asian elephant, western scrub-jay. **DON'T ACCEPT:** humans; vultures or hyenas (scavenge, not analogous grief care). Source: Anderson et al. (2011) Current Biology (chimpanzee mourning); elephant corpse attendance widely documented. |
-| human-traits-s1-04 | Famous NZ parrot; missing upper beak; preens with pebbles | Kea | 4 | | **ACCEPT:** kea. **DON'T ACCEPT:** kākā, kākāpō, humans; other parrots without the Bruce / pebble-preen story. **ACCEPT** "kea" even if players do not write **Bruce**. Source: Bastos et al. (2021) *Scientific Reports* (individual **Bruce**, Willowbank). |
-| human-traits-s1-05 | Runs a cleaning service (eats parasites off other animals) | Oxpecker | 5 | | **ACCEPT:** oxpecker (red-billed or yellow-billed), cleaner wrasse, cleaner shrimp, cleaner goby, cleaner fish (if player means reef **Labroides**-type cleaners). **DON'T ACCEPT:** remora, pilot fish, most hitchhikers (transport or scavenging, not parasite removal); cattle egret, cattle birds (mostly insects **disturbed** by grazers, not a body cleaning mutualism); humans. **Host note:** oxpeckers remove ticks but also pick at wound blood and keep wounds open, so the relationship is **partly parasitic** as well as mutualistic (Weeks 2000 *Behavioral Ecology*). Cleaner wrasse work at reef **cleaning stations** (e.g. manta rays, larger fish clients). Sources: Grutter (1999) *Coral Reefs* (cleaner wrasse removal of gnathiid parasites); Bshary & Grutter (2006) *Biology Letters* (cleaning mutualism); Becker & Curtis (1985) *Biol. Bull.* (cleaner shrimp); Colin (1974) goby–shrimp cleaning stations. |
+| ID | Prompt | Answer | Diff | Used | Notes |
+|----|--------|--------|------|------|-------|
+| human-traits-s1-01 | What marine mammal floats on its back and bashes shellfish open with a rock held on its chest? | Sea otter | 1 | | Also **southern sea otter**. Stone anvil **use**, not manufacture. Shumaker et al.; classic ethology. |
+| human-traits-s1-02 | What animal was the first elephant shown to pass the mirror mark test, touching the mark on its head with its trunk? | Asian elephant | 2 | | **Also:** Indian elephant. Plotnik, de Waal & Reiss (2006) *PNAS*. |
+| human-traits-s1-03 | What great ape at a Swiss zoo was filmed in 2010 repeatedly carrying and grooming the dried body of its dead infant? | Common chimpanzee | 3 | | **Also:** chimpanzee, chimp. Anderson et al. (2011) *Current Biology*. |
+| human-traits-s1-04 | What New Zealand parrot, born without an upper beak, was seen holding pebbles to preen its feathers (the Willowbank bird Bruce)? | Kea | 4 | | Bastos et al. (2021) *Scientific Reports*. |
+| human-traits-s1-05 | What small reef fish runs cleaning stations where bigger fish queue to have parasites picked from their skin, mouths, and gills? | Cleaner wrasse | 5 | | **Also:** cleaner fish, *Labroides*. Grutter (1999) *Coral Reefs*; Bshary & Grutter (2006) *Biology Letters*. |
 
 ## Stage 2 set
 
 Five clues · harder.
 
-| ID | Prompt | Example answer | Diff | Used | Marking |
-|----|--------|----------------|------|------|---------|
-| human-traits-s2-01 | Farms fungus on cut leaves | Leafcutter ant | 1 | | **ACCEPT:** leafcutter ant, **Atta**, **Acromyrmex** (accept genus if player names ant farming). **DON'T ACCEPT:** termites on this row (see spares); mushrooms alone; humans. Source: Schultz & Brady (2004) PNAS (fungus-farming ants). |
-| human-traits-s2-02 | Tends an algae crop on a defended reef patch | Damselfish | 2 | | **ACCEPT:** damselfish, **Stegastes** (farmerfish). **DON'T ACCEPT:** humans; generic “fish” without farming context. Source: Hata & Nishihira (2002) *Nature* (damselfish algal gardens). |
-| human-traits-s2-03 | Makes its own tools | New Caledonian crow | 3 | | **Host note:** scientific term **tool manufacture** (modifying or making a tool), per Shumaker, Walkup & Beck (2011) *Animal Tool Behaviour* — not plain **tool use**. **ACCEPT:** New Caledonian crow, common chimpanzee (stripped termite-fishing sticks), orangutan, Goffin's cockatoo, bearded capuchin (stone-hammer traditions if player names manufacture). **DON'T ACCEPT:** sea otter (uses unmodified rocks); woodpecker finch (mostly **use**); humans. Sources: Hunt & Gray (2004) *Science* (NC crow hooks); van Schaik et al. orangutan tool manufacture; Auersperg et al. Goffin's cockatoo. |
-| human-traits-s2-04 | Songs use rhyme | Humpback whale | 4 | | **ACCEPT:** humpback whale. **DON'T ACCEPT:** humans; other whales unless host extends to species with published rhyme-like theme data; birdsong with only repetition (no **rhyme-like** claim). **Note:** "rhyme" is **rhyme-like** phrasing in ethology, not human poetry. Sources: Guinee & Payne (1988) *Ethology* 78, 295–306 ("Rhyme-like repetitions in songs of humpback whales"); Arnon et al. (2025) *Science* 387, 649–653 (language-like statistical structure in humpback song) [doi:10.1126/science.adq7055](https://doi.org/10.1126/science.adq7055). |
-| human-traits-s2-05 | Teaches a nest-mate the route by tandem running | Ant | 5 | | **ACCEPT:** ant (**Temnothorax** / rock ant tandem-running species), rock ant. **DON'T ACCEPT:** humans; meerkat (see spares); species with only observational learning. Source: Franks & Richardson (2006) *Nature* (tandem running teaches route). |
+| ID | Prompt | Answer | Diff | Used | Notes |
+|----|--------|--------|------|------|-------|
+| human-traits-s2-01 | What ant cuts fresh leaves into pieces to grow a underground garden of fungus it eats? | Leafcutter ant | 1 | | **Also:** *Atta*, *Acromyrmex*. Schultz & Brady (2004) *PNAS*. |
+| human-traits-s2-02 | What reef fish keeps a turf-algae garden on the reef, defending its patch, weeding unwanted algae, and biting live coral to clear ground so the lawn can spread? | Damselfish | 2 | | **Also:** farmerfish, *Stegastes* (e.g. dusky farmerfish *S. nigricans*). Defence and selective weeding: Hata & Kato (2002, 2006) *Marine Ecology Progress Series*. Expanding the garden by cropping live coral and limiting coral within territories: Jones et al. (2006) *Marine Ecology Progress Series* [doi:10.3354/meps328215](https://doi.org/10.3354/meps328215). Review: Ceccarelli, Jones & McCook (2001) *Oceanogr. Mar. Biol. Annu. Rev.* **Not planting:** *Stegastes nigricans* does not sow or transplant its algae crop (Hata et al. 2010 *BMC Evol. Biol.*). **Related (not required for the clue):** longfin damselfish farms mysid swarms as fertiliser (Brooker et al. 2020 *Nat. Ecol. Evol.*). |
+| human-traits-s2-03 | What bird from New Caledonia cuts pandanus leaves into hooked probes to pull grubs from dead wood? | New Caledonian crow | 3 | | **Also:** NC crow. Manufactures tools, per Shumaker et al. Hunt & Gray (2004) *Science*. |
+| human-traits-s2-04 | What whale’s long song repeats rhyme-like themes at the ends of phrases? | Humpback whale | 4 | | “Rhyme” = rhyme-like structure in ethology, not human poetry. Guinee & Payne (1988) *Ethology*; Arnon et al. (2025) *Science* [doi:10.1126/science.adq7055](https://doi.org/10.1126/science.adq7055). |
+| human-traits-s2-05 | What European rock ant leads a nest-mate to food by tandem running, pausing until the follower catches up? | Rock ant | 5 | | **Also:** *Temnothorax* (e.g. *T. albipennis*). Franks & Richardson (2006) *Nature*. |
 
 ## Stage 3 set — optional
 
-**Up to five** if the room did well. Helps **humans** or obscure culture-like behaviour.
+**Up to five** if the room did well.
 
-| ID | Prompt | Example answer | Diff | Used | Marking |
-|----|--------|----------------|------|------|---------|
-| human-traits-s3-01 | Leads people to wild bee nests (mutualism) | Greater honeyguide | 1 | | **ACCEPT:** greater honeyguide, honeyguide. **DON'T ACCEPT:** humans; other birds without guiding mutualism literature. Source: Spottiswoode, Begg & Begg (2016) *Science* (Hadza mutualism); later human–guide call experiments. |
-| human-traits-s3-02 | Cooperates with artisanal net fishers (Brazil) | Bottlenose dolphin | 2 | | **ACCEPT:** bottlenose dolphin (Laguna / Santa Catarina cooperative net fishing). **DON'T ACCEPT:** humans alone; generic dolphin without cooperative **fishing** context. Source: Daura-Jorge et al. (2012) *Biology Letters*; continued Laguna research (e.g. Valle-Pereira et al.). |
-| human-traits-s3-03 | Cooperates with cast-net fishers (Myanmar) | Irrawaddy dolphin | 3 | | **ACCEPT:** Irrawaddy dolphin. **DON'T ACCEPT:** bottlenose dolphin (different species / row); humans alone. Source: Tun (2008) and subsequent cooperative-fishing reports (Irrawaddy dolphin–fisher mutualism). |
-| human-traits-s3-04 | Historic partnership with shore whalers (Twofold Bay, NSW) | Killer whale | 4 | | **ACCEPT:** killer whale, orca. **DON'T ACCEPT:** humpback whale; humans; living captive orca shows. **Contested details:** 19th–early 20th c. **Eden** story mixes oral history and documentation; host: accept orca/Eden partnership as historiography, not current behaviour. Sources: documentary and historical accounts (e.g. **Old Tom**); overview in whaling histories. |
-| human-traits-s3-05 | Hunts in a team with a different species | Roving coral grouper | 5 | | **ACCEPT any documented partner species** (name one): roving coral grouper / coral grouper, giant moray eel, moray eel, coral trout, day octopus (**Octopus cyanea**), goatfish, coyote, American badger. **DON'T ACCEPT:** humans; domestic dogs or cats hunting with people; hyenas or jackals merely **following** lions or wolves to scavenge leftovers; ravens or crows only tail-gating carnivores; remoras or pilot fish; same-species packs only (wolves, African wild dogs, etc.) unless player names a **cross-species** partnership below. **Host:** players may not list both partners; one scored species is enough if it appears in a verified pair. Sources: Bshary, Hohner & Ait-el-Mjdoub (2006) *PLoS Biology* (grouper + giant moray coordinated hunting; doi:10.1371/journal.pbio.0040431); Vail, Manica & Bshary (2013) *Nature Communications* (coral trout referential signals toward morays; doi:10.1038/ncomms2781); Sampaio, Couzin, Gingins et al. (2024) *Nature Ecology & Evolution* (day octopus leading mixed groups with goatfish and groupers; incl. punching; doi:10.1038/s41559-024-02525-1; see also Sampaio et al. 2020 *Ecology* doi:10.1002/ecy.3266); Minta, Minta & Lott (1992) *Journal of Mammalogy* 73:814–820 (coyote + badger associations hunting prairie dogs). |
+| ID | Prompt | Answer | Diff | Used | Notes |
+|----|--------|--------|------|------|-------|
+| human-traits-s3-01 | What bird guides people to wild bee nests so it can eat wax left when the hive is opened? | Greater honeyguide | 1 | | **Also:** honeyguide. Spottiswoode, Begg & Begg (2016) *Science* (Hadza mutualism). |
+| human-traits-s3-02 | What dolphins in Laguna, Brazil, work with artisanal net fishers to herd mullet into the nets? | Bottlenose dolphin | 2 | | **Also:** bottlenose. Laguna / Santa Catarina. Daura-Jorge et al. (2012) *Biology Letters*. |
+| human-traits-s3-03 | What dolphin in Myanmar cooperates with cast-net fishers, driving fish toward the thrown nets? | Irrawaddy dolphin | 3 | | Tun (2008) and later cooperative-fishing reports. |
+| human-traits-s3-04 | What killer whale was part of the historic Eden, NSW, partnership with shore whalers (including Old Tom at Twofold Bay)? | Killer whale | 4 | | **Also:** orca. Oral history plus documentation; host: historiography, not present-day behaviour. |
+| human-traits-s3-05 | What coral-trout species does a headstand and shimmy to signal a moray eel toward prey hiding in the reef? | Coral trout | 5 | | **Also:** leopard coral trout, *Plectropomus leopardus*. Coordinated hunting with morays: Bshary, Hohner & Ait-el-Mjdoub (2006) *PLoS Biology* (grouper–moray); referential signal: Vail, Manica & Bshary (2013) *Nature Communications* [doi:10.1038/ncomms2781](https://doi.org/10.1038/ncomms2781). |
 
 ## Stage 3 — TBD
 
-If Stage 3 is skipped, move obscure rows to spares unchanged.
+If Stage 3 is skipped, swap in hard spares as needed.
 
 ## Hard spares (tie-breakers / head-to-head)
 
-| Prompt (suffix after host intro) | Example answer | Marking / source |
-|----------------------------------|----------------|------------------|
-| Farms fungus inside nest mounds | Fungus-farming termite (*Macrotermes* / termite) | ACCEPT: fungus-farming termite, **Macrotermes**. Schultz & Aanen termite fungiculture reviews. |
-| Farms fungus in dead wood galleries | Ambrosia beetle | ACCEPT: ambrosia beetle. Agricultural symbiosis with ambrosia fungi. |
-| Makes its own tools (cockatoo) | Goffin's cockatoo | Overlaps Stage 2 manufacture ACCEPT list. Auersperg et al. |
-| Uses a signature whistle like a name | Bottlenose dolphin | ACCEPT: bottlenose dolphin. Signature whistle literature (e.g. Janik & Slater). **Spare only:** Stage 3 uses bottlenose for Laguna fishing. |
-| Cooperative net fishing with people (Laguna) | Bottlenose dolphin | Same as **s3-02** if moved off board. |
-| Actively teaches youngsters a skill | Meerkat | ACCEPT: meerkat. Thornton & McAuliffe (2006) *Nature*. Bumped for rhyme row on board. |
-| Teaches route to nest-mate (tandem running) | Ant (*Temnothorax*) | Duplicate of **s2-05** if swapped. Franks & Richardson (2006) *Nature*. |
-| Probes for insects with a stick or twig (tool use) | Woodpecker finch | ACCEPT: woodpecker finch, common chimpanzee, capuchin monkey. Too hard for default Stage 1. Galápagos finch tool-use literature. |
-| Farms fungus by wounding marsh grass | Marsh periwinkle | ACCEPT: marsh periwinkle, **Littoraria irrorata**. Bumped from Stage 3 for cross-species hunting row. Silliman & Newell (2003) *PNAS*. |
-| Herds aphids for honeydew (ranchers) | Ant | ACCEPT: ant (e.g. yellow meadow ant, wood ant, cornfield ant herding aphids). **DON'T** leafcutter fungus-farming alone without aphid herding. Stadler & Dixon (2005) *Ecology* (ant–aphid mutualisms); Detrain & Deneubourg reviews. |
-| Grows antibiotic bacteria on its cuticle (pharmacists) | Leafcutter ant | ACCEPT: leafcutter ant, **Atta**, **Acromyrmex** (grey **Pseudonocardia** symbiont). Currie et al. (1999) *Science* (actinomycete defence on attine ants); Currie et al. (2006) *PNAS* (*Pseudonocardia* vs *Escovopsis*). Distinct from fungus **food** farm on **s2-01**. |
+| Prompt | Answer | Notes |
+|--------|--------|-------|
+| What bird on African mammals removes ticks but also pecks at wound blood? | Oxpecker | **Also:** red-billed or yellow-billed oxpecker. Partly mutualistic, partly parasitic. Weeks (2000) *Behavioral Ecology*. |
+| What fish keeps captive mysid shrimps in its algae farm and eats their swarms as fertilizer? | Longfin damselfish | Brooker et al. (2020) *Nat. Ecol. Evol.* (*Stegastes diencaeus*). |
+| What termite farms fungus inside its nest mounds on processed plant material? | Fungus-farming termite | **Also:** *Macrotermes*, macrotermite. Schultz & Aanen reviews. |
+| What beetle farms ambrosia fungus in tunnels it chews through dead wood? | Ambrosia beetle | Agricultural symbiosis with ambrosia fungi. |
+| What cockatoo from Indonesia fashions tools from wood and cardboard in captivity studies? | Goffin's cockatoo | Auersperg et al. Manufacture; overlaps **s2-03** theme. |
+| What dolphin uses a signature whistle that acts like an individual name? | Bottlenose dolphin | Janik & Slater literature. Spare while **s3-02** uses Laguna bottlenose. |
+| What meerkat was shown to actively teach pups how to handle scorpions? | Meerkat | Thornton & McAuliffe (2006) *Nature*. |
+| What Galápagos finch uses a twig to probe for insects in bark? | Woodpecker finch | Too hard for default Stage 1. Classic Darwin finch tool use. |
+| What marsh snail wounds cordgrass so a fungus it eats can grow on the plant? | Marsh periwinkle | **Also:** *Littoraria irrorata*. Silliman & Newell (2003) *PNAS*. |
+| What ant herds aphids and “milks” them for honeydew? | Ant | **Specify:** yellow meadow ant, wood ant, etc. Stadler & Dixon (2005) *Ecology*. |
+| What leafcutter ant grows antibiotic *Pseudonocardia* bacteria on its body to protect its fungus garden? | Leafcutter ant | Currie et al. (1999) *Science*; Currie et al. (2006) *PNAS*. Distinct from fungus **food** on **s2-01**. |
+| What day octopus leads mixed hunting groups with goatfish and groupers in the Red Sea? | Day octopus | **Also:** *Octopus cyanea*. Sampaio et al. (2024) *Nat. Ecol. Evol.* [doi:10.1038/s41559-024-02525-1](https://doi.org/10.1038/s41559-024-02525-1); punching partners Sampaio et al. (2020) *Ecology*. |
+| What American badger hunts prairie dogs alongside coyotes, with the pair often catching more together? | American badger | Minta, Minta & Lott (1992) *Journal of Mammalogy* 73:814–820. |
 
 ## Easy or medium spares (off board)
 
-| Prompt | Example answer | Notes |
-|--------|----------------|-------|
-| Uses a rock to crack shellfish (does not shape the rock) | Sea otter | Reinforces **use** vs **manufacture** distinction. |
-| Strips leaves to fashion a termite dip-stick | Common chimpanzee | Manufacture; overlaps **s2-03** ACCEPT. |
+| Prompt | Answer | Notes |
+|--------|--------|-------|
+| What otter uses a rock as an anvil but does not shape the rock into a new tool? | Sea otter | Reinforces use vs manufacture. |
+| What chimp strips side branches off a stick to fish for termites? | Common chimpanzee | Manufacture; overlaps **s2-03** theme. |
 
 ## Sources (fact-check Dec 2026)
 
 | Topic | Reference |
 |-------|-----------|
 | Tool manufacture definition | Shumaker, Walkup & Beck (2011) *Animal Tool Behavior* |
-| Humpback rhyme-like song | Guinee & Payne (1988) *Ethology*; Arnon et al. (2025) *Science* [doi:10.1126/science.adq7055](https://doi.org/10.1126/science.adq7055) |
+| Damselfish farming | Hata & Kato (2002, 2006) *MEPS*; Hata et al. (2010) *BMC Evol. Biol.*; Jones et al. (2006) *MEPS* [doi:10.3354/meps328215](https://doi.org/10.3354/meps328215); Ceccarelli, Jones & McCook (2001) *Oceanogr. Mar. Biol. Annu. Rev.*; Brooker et al. (2020) *Nat. Ecol. Evol.* |
+| Humpback rhyme-like song | Guinee & Payne (1988) *Ethology*; Arnon et al. (2025) *Science* |
 | Bruce the kea | Bastos et al. (2021) *Scientific Reports* |
-| Honeyguide mutualism | Spottiswoode et al. *Science* (2016) |
+| Honeyguide | Spottiswoode et al. (2016) *Science* |
 | Laguna dolphins | Daura-Jorge et al. (2012) *Biology Letters* |
-| Cleaning mutualism | Grutter (1999) *Coral Reefs*; Bshary & Grutter (2006) *Biology Letters*; Weeks (2000) *Behavioral Ecology* (oxpecker) |
-| Cross-species hunting | Bshary et al. (2006) *PLoS Biology*; Vail et al. (2013) *Nature Communications*; Sampaio et al. (2024) *Nat. Ecol. Evol.*; Minta et al. (1992) *J. Mammalogy* |
-| Ant aphid ranching / antibiotic symbionts | Stadler & Dixon (2005); Currie et al. (1999) *Science*; Currie et al. (2006) *PNAS* |
-| Marsh periwinkle fungal farming | Silliman & Newell (2003) *PNAS* |
+| Cleaning | Grutter (1999); Bshary & Grutter (2006) |
+| Grouper–moray / coral trout signal | Bshary et al. (2006) *PLoS Biology*; Vail et al. (2013) *Nat. Commun.* |
+| Octopus–fish hunts | Sampaio et al. (2024); Sampaio et al. (2020) *Ecology* |
+| Coyote–badger | Minta et al. (1992) *J. Mammalogy* |
+| Ant symbionts | Currie et al. (1999, 2006); Stadler & Dixon (2005) |

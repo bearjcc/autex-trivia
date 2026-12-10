@@ -8,7 +8,7 @@ Autex design team trivia uses **category families**: each family has **three sta
 
 1. Host introduces the family (column title may stay secret for [hidden-word](#category-type-hidden-category-word) types).
 2. **Stage 1** — **up to 5** clues, easiest first; host reads **in order** (no picking from a grid).
-3. **Stage 2** — **up to 5** harder clues; same family theme or twist; **fresh answers** (no repeated scored answer from Stage 1 in that family).
+3. **Stage 2** — **up to 5** harder clues; same family theme or twist; **fresh answers** (no repeated scored answer from Stage 1 in that family), except [Animals with human traits](#animals-with-human-traits-answer-style) where the same species may recur when the clue describes different behaviour.
 4. **Stage 3** — **optional**, **up to 5** really hard clues. Host plays Stage 3 **only if the room did well** on Stages 1–2; otherwise skip. Extra rungs stay in the bank as **spares**.
 
 **Board cap:** Every stage of every family keeps a **maximum of five** clues on the default board (see [`ideas/`](ideas/) — cut rows move to that family's spares, not deleted).
@@ -73,6 +73,15 @@ Each category file notes anything **awkward on paper** under **Paper answers** (
 | **Animals with human traits** | Tool use, self-awareness, grief | Farms, tool manufacture, rhyme in song | Mutualism with fishers, historic orca | [`human-traits-animals.md`](../ideas/human-traits-animals.md) |
 
 Stage 3 **TBD** rows are intentional gaps; the ideas file holds a one-line suggestion until Bear commissions a full set.
+
+### Animals with human traits (answer style)
+
+Family bank: [`human-traits-animals.md`](../ideas/human-traits-animals.md).
+
+- Each prompt is a **short descriptive question** (one tight sentence is fine) that should point to **one** species.
+- Mark **close synonyms** only (e.g. **orca** / **killer whale**), listed in that row’s **Notes**.
+- No wide “name any animal that…” ACCEPT lists; if players argue a second species, the clue text should be tightened in the bank, not expanded at the table.
+- **Same species** may score on multiple clues in one night when the behaviours differ (e.g. ant fungus-farming vs tandem-running teaching; bottlenose dolphin on different clues).
 
 ## Cultural nods (country family)
 
