@@ -6,7 +6,7 @@ Open-answer family: behaviour or abilities that remind us of human culture, minu
 
 **Host intro (every clue):** *"Name an animal, other than humans, that …"* then the short **Prompt** below.
 
-**Scoring:** one written species (or usual common name) per clue; default **1 point** ([format.md](../docs/format.md#scoring-default)). Same species must not score twice in this family on one night ([format.md](../docs/format.md#category-families-bank)).
+**Scoring:** one written species (or usual common name) per clue; default **1 point** ([format.md](../docs/format.md#scoring-default)). Bear allows the **same species on different clues** when the behaviour differs (e.g. **ant** farming vs **ant** teaching; **bottlenose dolphin** mirror row vs Laguna fishing). Do not score the **same clue** twice.
 
 **Wild vs domestic:** Prefer **wild** or **free-living** populations unless the prompt names a famous individual (e.g. Bruce the kea). **DON'T ACCEPT** domesticated dogs, cats, horses, or livestock unless a row says otherwise.
 
@@ -27,14 +27,14 @@ Five clues · easiest first.
 | ID | Prompt | Example answer | Diff | Used | Marking |
 |----|--------|----------------|------|------|---------|
 | human-traits-s1-01 | Uses a stone on its chest as an anvil | Sea otter | 1 | | **ACCEPT:** sea otter. **DON'T ACCEPT:** humans; otters that only swim; **tool manufacture** answers (this clue is **use** only). Source: Shumaker et al. *Animal Tool Behavior*; sea otter stone anvil behaviour widely reported. |
-| human-traits-s1-02 | Passes the mirror mark test (self-recognition) | Asian elephant | 2 | | **ACCEPT:** Asian elephant, African elephant, common chimpanzee, bonobo, orangutan, bottlenose dolphin, Eurasian magpie. **DON'T ACCEPT:** humans; dogs/cats (unreliable in standard mark tests); species not in ACCEPT without host say-so. **Contested:** cleaner wrasse (some papers pass mark test; off board unless host previews). Sources: Plotnik, de Waal & Reiss (2006) PNAS (elephant); prior ape/dolphin/magpie mirror literature. |
+| human-traits-s1-02 | Passes the mirror mark test (self-recognition) | Asian elephant | 2 | | **ACCEPT:** Asian elephant, African elephant, common chimpanzee, bonobo, orangutan, bottlenose dolphin, Eurasian magpie. **DON'T ACCEPT:** humans; dogs/cats (unreliable in standard mark tests); species not in ACCEPT without host say-so. **Contested:** cleaner wrasse (mark-test papers exist; use **s1-05** for reef cleaning, not mirror, unless host previews both). Sources: Plotnik, de Waal & Reiss (2006) PNAS (elephant); prior ape/dolphin/magpie mirror literature. |
 | human-traits-s1-03 | Attends to or guards a dead group-mate | Bonobo | 3 | | **ACCEPT:** bonobo, common chimpanzee, African elephant, Asian elephant, western scrub-jay. **DON'T ACCEPT:** humans; vultures or hyenas (scavenge, not analogous grief care). Source: Anderson et al. (2011) Current Biology (chimpanzee mourning); elephant corpse attendance widely documented. |
 | human-traits-s1-04 | Famous NZ parrot; missing upper beak; preens with pebbles | Kea | 4 | | **ACCEPT:** kea. **DON'T ACCEPT:** kākā, kākāpō, humans; other parrots without the Bruce / pebble-preen story. **ACCEPT** "kea" even if players do not write **Bruce**. Source: Bastos et al. (2021) *Scientific Reports* (individual **Bruce**, Willowbank). |
-| human-traits-s1-05 | Probes for insects with a stick or twig (tool use) | Woodpecker finch | 5 | | **ACCEPT:** woodpecker finch (Galápagos), common chimpanzee, New Caledonian crow (if host counts probing only as **use**), capuchin monkey. **DON'T ACCEPT:** sea otter (anvil clue); **manufactured** stick tools on Stage 1 unless host allows borderline **use**. Source: classic Galápagos finch tool-use observations; chimpanzee fishing probes. |
+| human-traits-s1-05 | Runs a cleaning service (eats parasites off other animals) | Oxpecker | 5 | | **ACCEPT:** oxpecker (red-billed or yellow-billed), cleaner wrasse, cleaner shrimp, cleaner goby, cleaner fish (if player means reef **Labroides**-type cleaners). **DON'T ACCEPT:** remora, pilot fish, most hitchhikers (transport or scavenging, not parasite removal); cattle egret, cattle birds (mostly insects **disturbed** by grazers, not a body cleaning mutualism); humans. **Host note:** oxpeckers remove ticks but also pick at wound blood and keep wounds open, so the relationship is **partly parasitic** as well as mutualistic (Weeks 2000 *Behavioral Ecology*). Cleaner wrasse work at reef **cleaning stations** (e.g. manta rays, larger fish clients). Sources: Grutter (1999) *Coral Reefs* (cleaner wrasse removal of gnathiid parasites); Bshary & Grutter (2006) *Biology Letters* (cleaning mutualism); Becker & Curtis (1985) *Biol. Bull.* (cleaner shrimp); Colin (1974) goby–shrimp cleaning stations. |
 
 ## Stage 2 set
 
-Five clues · harder; **no species repeated from Stage 1** on this board.
+Five clues · harder.
 
 | ID | Prompt | Example answer | Diff | Used | Marking |
 |----|--------|----------------|------|------|---------|
@@ -71,6 +71,7 @@ If Stage 3 is skipped, move obscure rows to spares unchanged.
 | Cooperative net fishing with people (Laguna) | Bottlenose dolphin | Same as **s3-02** if moved off board. |
 | Actively teaches youngsters a skill | Meerkat | ACCEPT: meerkat. Thornton & McAuliffe (2006) *Nature*. Bumped for rhyme row on board. |
 | Teaches route to nest-mate (tandem running) | Ant (*Temnothorax*) | Duplicate of **s2-05** if swapped. Franks & Richardson (2006) *Nature*. |
+| Probes for insects with a stick or twig (tool use) | Woodpecker finch | ACCEPT: woodpecker finch, common chimpanzee, capuchin monkey. Too hard for default Stage 1. Galápagos finch tool-use literature. |
 
 ## Easy or medium spares (off board)
 
@@ -88,3 +89,4 @@ If Stage 3 is skipped, move obscure rows to spares unchanged.
 | Bruce the kea | Bastos et al. (2021) *Scientific Reports* |
 | Honeyguide mutualism | Spottiswoode et al. *Science* (2016) |
 | Laguna dolphins | Daura-Jorge et al. (2012) *Biology Letters* |
+| Cleaning mutualism | Grutter (1999) *Coral Reefs*; Bshary & Grutter (2006) *Biology Letters*; Weeks (2000) *Behavioral Ecology* (oxpecker) |
