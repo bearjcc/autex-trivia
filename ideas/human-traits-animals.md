@@ -54,7 +54,7 @@ Five clues · harder.
 | human-traits-s3-02 | Cooperates with artisanal net fishers (Brazil) | Bottlenose dolphin | 2 | | **ACCEPT:** bottlenose dolphin (Laguna / Santa Catarina cooperative net fishing). **DON'T ACCEPT:** humans alone; generic dolphin without cooperative **fishing** context. Source: Daura-Jorge et al. (2012) *Biology Letters*; continued Laguna research (e.g. Valle-Pereira et al.). |
 | human-traits-s3-03 | Cooperates with cast-net fishers (Myanmar) | Irrawaddy dolphin | 3 | | **ACCEPT:** Irrawaddy dolphin. **DON'T ACCEPT:** bottlenose dolphin (different species / row); humans alone. Source: Tun (2008) and subsequent cooperative-fishing reports (Irrawaddy dolphin–fisher mutualism). |
 | human-traits-s3-04 | Historic partnership with shore whalers (Twofold Bay, NSW) | Killer whale | 4 | | **ACCEPT:** killer whale, orca. **DON'T ACCEPT:** humpback whale; humans; living captive orca shows. **Contested details:** 19th–early 20th c. **Eden** story mixes oral history and documentation; host: accept orca/Eden partnership as historiography, not current behaviour. Sources: documentary and historical accounts (e.g. **Old Tom**); overview in whaling histories. |
-| human-traits-s3-05 | Farms fungus by wounding marsh grass | Marsh periwinkle | 5 | | **ACCEPT:** marsh periwinkle, **Littoraria irrorata**, periwinkle (if host ties to salt-marsh fungal farming). **DON'T ACCEPT:** leafcutter ant (Stage 2); terrestrial snails without farming literature. Source: Silliman & Newell (2003) *PNAS* (marsh periwinkle fungal farming). |
+| human-traits-s3-05 | Hunts in a team with a different species | Roving coral grouper | 5 | | **ACCEPT any documented partner species** (name one): roving coral grouper / coral grouper, giant moray eel, moray eel, coral trout, day octopus (**Octopus cyanea**), goatfish, coyote, American badger. **DON'T ACCEPT:** humans; domestic dogs or cats hunting with people; hyenas or jackals merely **following** lions or wolves to scavenge leftovers; ravens or crows only tail-gating carnivores; remoras or pilot fish; same-species packs only (wolves, African wild dogs, etc.) unless player names a **cross-species** partnership below. **Host:** players may not list both partners; one scored species is enough if it appears in a verified pair. Sources: Bshary, Hohner & Ait-el-Mjdoub (2006) *PLoS Biology* (grouper + giant moray coordinated hunting; doi:10.1371/journal.pbio.0040431); Vail, Manica & Bshary (2013) *Nature Communications* (coral trout referential signals toward morays; doi:10.1038/ncomms2781); Sampaio, Couzin, Gingins et al. (2024) *Nature Ecology & Evolution* (day octopus leading mixed groups with goatfish and groupers; incl. punching; doi:10.1038/s41559-024-02525-1; see also Sampaio et al. 2020 *Ecology* doi:10.1002/ecy.3266); Minta, Minta & Lott (1992) *Journal of Mammalogy* 73:814–820 (coyote + badger associations hunting prairie dogs). |
 
 ## Stage 3 — TBD
 
@@ -72,6 +72,9 @@ If Stage 3 is skipped, move obscure rows to spares unchanged.
 | Actively teaches youngsters a skill | Meerkat | ACCEPT: meerkat. Thornton & McAuliffe (2006) *Nature*. Bumped for rhyme row on board. |
 | Teaches route to nest-mate (tandem running) | Ant (*Temnothorax*) | Duplicate of **s2-05** if swapped. Franks & Richardson (2006) *Nature*. |
 | Probes for insects with a stick or twig (tool use) | Woodpecker finch | ACCEPT: woodpecker finch, common chimpanzee, capuchin monkey. Too hard for default Stage 1. Galápagos finch tool-use literature. |
+| Farms fungus by wounding marsh grass | Marsh periwinkle | ACCEPT: marsh periwinkle, **Littoraria irrorata**. Bumped from Stage 3 for cross-species hunting row. Silliman & Newell (2003) *PNAS*. |
+| Herds aphids for honeydew (ranchers) | Ant | ACCEPT: ant (e.g. yellow meadow ant, wood ant, cornfield ant herding aphids). **DON'T** leafcutter fungus-farming alone without aphid herding. Stadler & Dixon (2005) *Ecology* (ant–aphid mutualisms); Detrain & Deneubourg reviews. |
+| Grows antibiotic bacteria on its cuticle (pharmacists) | Leafcutter ant | ACCEPT: leafcutter ant, **Atta**, **Acromyrmex** (grey **Pseudonocardia** symbiont). Currie et al. (1999) *Science* (actinomycete defence on attine ants); Currie et al. (2006) *PNAS* (*Pseudonocardia* vs *Escovopsis*). Distinct from fungus **food** farm on **s2-01**. |
 
 ## Easy or medium spares (off board)
 
@@ -90,3 +93,6 @@ If Stage 3 is skipped, move obscure rows to spares unchanged.
 | Honeyguide mutualism | Spottiswoode et al. *Science* (2016) |
 | Laguna dolphins | Daura-Jorge et al. (2012) *Biology Letters* |
 | Cleaning mutualism | Grutter (1999) *Coral Reefs*; Bshary & Grutter (2006) *Biology Letters*; Weeks (2000) *Behavioral Ecology* (oxpecker) |
+| Cross-species hunting | Bshary et al. (2006) *PLoS Biology*; Vail et al. (2013) *Nature Communications*; Sampaio et al. (2024) *Nat. Ecol. Evol.*; Minta et al. (1992) *J. Mammalogy* |
+| Ant aphid ranching / antibiotic symbionts | Stadler & Dixon (2005); Currie et al. (1999) *Science*; Currie et al. (2006) *PNAS* |
+| Marsh periwinkle fungal farming | Silliman & Newell (2003) *PNAS* |
