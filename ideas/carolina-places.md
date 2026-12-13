@@ -34,6 +34,8 @@
 | Exotic-sounding (old bank, 3-up) | **Hatteras** · **Ocracoke** · **Dagobah** | Dagobah | **Dagobah** — fictional; *Empire Strikes Back*. Reals both NC. |
 | English-sounding coast (3-up) | **Nags Head** · **Kill Devil Hills** · **Hogsmeade** | Hogsmeade | **Hogsmeade** — *Harry Potter* fiction. Reals NC. |
 | Out-of-state “Twin name” | **Saluda** · **Florence** · **Yuma** | Yuma | **Yuma**, **Arizona**. **Saluda** — town on NC/SC line (both states have Saluda connections). **Florence** — city, **SC**. |
+| Beach / island (coastal) | **Holden Beach** · **Isle of Palms** · **Amity Island** | Amity Island | Dropped from board for **rude names** set; unchanged clues. |
+| Rude names (alternate) | **Horneytown** · **Sugarloaf** · **Blue Ball** | Blue Ball | **NOT Carolinas:** **Blue Ball** — **Blue Ball, Pennsylvania** (Lancaster County). **Real:** **Horneytown** — unincorporated community, **Forsyth County**, NC (Guilford border area; historic name spelling **Horneytown**). **Sugarloaf** — accept if player names a **Carolinas** Sugarloaf (e.g. mountain/hump toponyms); use only with host ready to accept **Blue Ball** as the intended odd-one-out. |
 
 ## Sources (fact-check Dec 2026)
 
@@ -46,6 +48,9 @@
 | Occoneechee | NC State Parks — Occoneechee Mountain State Natural Area |
 | Bat Cave / Lizard Lick | Henderson & Wake County references; USPS **28710** (Bat Cave) |
 | Possum Kingdom | Texas Parks & Wildlife / GNIS (Texas) |
-| Holden Beach / Isle of Palms | Brunswick County NC; City of Isle of Palms SC |
-| Amity Island | *Jaws* production history (fiction) |
+| Holden Beach / Isle of Palms | Brunswick County NC; City of Isle of Palms SC (spare set) |
+| Amity Island | *Jaws* (fiction; spare set) |
+| Middlesex / Climax NC | Nash County; Guilford County NC GNIS / USPS **27557** |
+| Intercourse PA | Lancaster County PA USPS **17534** |
+| Horneytown / Blue Ball spare | Forsyth County NC; Blue Ball PA |
 | Endor spare | NC Historic Sites — Endor Iron Furnace, Lee County |
