@@ -24,7 +24,7 @@ In the bank, each **family** may have **Stage 1 → Stage 2 → optional Stage 3
 
 ## Paper answers
 
-Scoring is **written** on paper (solo or **2-person teams**); default **1 point** per answer. See [docs/format.md](../docs/format.md#scoring-default). **Free-write** answers stay **1–3 words** on paper where possible; **pick-one (A–D)** rows let option text be longer phrases because players write the **letter** only — see [Paper-answer rules](../docs/format.md#paper-answer-rules-bank-wide). Each category file has a **Paper answers** line; awkward cells are called out there (e.g. film italics in made-in-nz).
+Scoring is **written** on paper (solo or **2-person teams**); default **1 point** per answer. See [docs/format.md](../docs/format.md#scoring-default). Keep answers easy to write (prefer one word; **A–D** pick-ones: players write the letter) — [Paper-answer rules](../docs/format.md#paper-answer-rules-bank-wide). Each category file has a **Paper answers** line; awkward cells are called out there (e.g. film italics in made-in-nz).
 
 ## People categories (gender balance)
 

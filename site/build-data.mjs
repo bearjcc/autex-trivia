@@ -50,6 +50,22 @@ function parseSpotOptions(text) {
     .filter(Boolean);
 }
 
+const OPTION_LETTERS = 'ABCDEFGHIJ';
+
+function pickOneAnswerKey(spotOptions, answerText) {
+  const target = stripMd(answerText).toLowerCase();
+  let idx = spotOptions.findIndex((o) => stripMd(o).toLowerCase() === target);
+  if (idx < 0) {
+    idx = spotOptions.findIndex((o) => {
+      const low = stripMd(o).toLowerCase();
+      return low.includes(target) || target.includes(low);
+    });
+  }
+  const letter = idx >= 0 ? OPTION_LETTERS[idx] : '?';
+  const label = idx >= 0 ? stripMd(spotOptions[idx]) : stripMd(answerText);
+  return { answerLetter: letter, answerDisplay: `${letter}, ${label}` };
+}
+
 function assetPath(p) {
   if (!p) return null;
   const t = p.replace(/`/g, '').trim();
@@ -226,9 +242,18 @@ function rowToQuestion(row, ctx) {
 
   if (image && !displayPrompt) displayPrompt = 'What country is this?';
 
+  let answerLetter = null;
+  let answerDisplay = stripMd(answer);
+  if (kind === 'spot-fake' && spotOptions?.length) {
+    const keyed = pickOneAnswerKey(spotOptions, answer);
+    answerLetter = keyed.answerLetter;
+    answerDisplay = keyed.answerDisplay;
+  }
+
   return {
     prompt: displayPrompt,
-    answer: stripMd(answer),
+    answer: answerDisplay,
+    answerLetter,
     accept: parseAccept(notes),
     kind,
     spotOptions,
@@ -364,6 +389,7 @@ for (const fam of FAMILIES) {
 const out = {
   version: 1,
   gridSize: 9,
+  pointsPerStage: 6,
   stages,
   familyNextStage,
   skipped: SKIPPED,

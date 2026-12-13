@@ -67,27 +67,11 @@ Each category file notes anything **awkward on paper** under **Paper answers** (
 - **Multi-word answers** when the category defines them (e.g. [Counting roots](#counting-roots-scoring)); see **per-word scoring** above.
 - Avoid clues whose only scored answer is **symbols**, bare yes/no, or **very long official titles** unless the host accepts a **short labelled form** (noted in the category file).
 
-#### Free-write answer length
+#### Answer length on paper
 
-For clues where players **write the answer itself** (not a letter choice), keep paper quick — **Jeopardy!**-style:
+Keep answers **easy to write down**. Prefer **one word**; **two or three words** from time to time is fine (think **Jeopardy!**). Note **short accepted forms** in **Notes** when the full fact is longer (e.g. **NRC**, **√2**).
 
-- Prefer **one word**; **two or three words** occasionally when the fact needs it.
-- If the scored answer would be **longer than three words**, **rephrase** or accept a **short labelled form** in **Notes** (e.g. **NRC** for noise reduction coefficient, **√2** or **root 2** for the square root of 2).
-- **Translate-it** clues (e.g. Carolinaese): accept a **short English gist** (1–3 words), not a full sentence; longer glosses stay in host **Notes**.
-- **Audit fix:** turning a long free-write clue into a **pick-one (A/B/C/D)** question is allowed when the fact still fits four options (see below).
-
-This **1–3 word limit applies only to free-write answers**. It does **not** cap how long each **option label** may be on a pick-one row.
-
-#### Pick-one questions (A / B / C / D)
-
-**Spot-the-fake**, **multiple choice**, and any row where players pick **one of several listed options**:
-
-1. Label options **A**, **B**, **C**, **D** (and **E** only if the bank lists five options on that row).
-2. Players write **only the letter** on paper.
-3. The **answer key** records **letter + item**, e.g. `C, Piedmont Pelicans` (host reads both when revealing).
-4. **Option text** may be **long phrases**, *Who Wants to Be a Millionaire*–style — e.g. full team names, town names, or menu items — because players never copy the phrase. **Do not shorten option labels** just to satisfy the free-write length rule.
-
-The host app shows letters on listed options, on **multi-image reveals** (e.g. four logos **A–D**), and on the answer screen.
+**Pick-one** rows (**spot-the-fake** and similar): label options **A**, **B**, **C**, **D** (and **E** if the bank lists five). Players write **only the letter**. The answer key gives **letter + item** (e.g. `C, Piedmont Pelicans`). The host app shows letters on options, **multi-image reveals**, and the answer screen.
 
 ## Category families (bank)
 
@@ -119,7 +103,7 @@ Reusable **stage** mechanic (any family; first use: [Carolinaese](../ideas/carol
 
 1. Host reads **3–4** items aloud, or projects options labelled **A–D** (terms, titles, names, logos — whatever the bank specifies).
 2. **Exactly one** item is **invented** or not attested; the rest are real within the category rules.
-3. Players write **only the letter** of the fake ([pick-one rules](#pick-one-questions-a--b--c--d)); option phrases may be long on paper.
+3. Players write **only the letter** of the fake ([answer length on paper](#answer-length-on-paper)).
 4. **1 point** per row if correct; no partial credit for listing reals.
 5. Bank **Notes** must include: verification that the fake is **not** a real term/product; **one-line host reveal** for each real item (meaning, who/what it is).
 

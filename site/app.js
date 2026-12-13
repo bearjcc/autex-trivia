@@ -2,7 +2,17 @@
   const DATA = window.TRIVIA_DATA;
   const STORAGE_KEY = 'autex-trivia-host-v1';
   const GRID_SIZE = DATA.gridSize || 9;
+  const POINTS_PER_STAGE = DATA.pointsPerStage || 6;
   const R = window.TriviaReveal;
+  const OPT_LETTERS = 'ABCDEFGHIJ';
+
+  function optionLetter(index) {
+    return OPT_LETTERS[index] || String(index + 1);
+  }
+
+  function labeledOption(index, text) {
+    return `${optionLetter(index)}. ${text}`;
+  }
 
   let showHostNotes = false;
   let panelOpen = false;
@@ -260,7 +270,7 @@
     if (idx < 0) return false;
     R.startSplash(seq, idx, {
       imageSrc: q.spotImages[idx],
-      caption: q.spotOptions[idx],
+      caption: labeledOption(idx, q.spotOptions[idx]),
     });
     save();
     render();
@@ -600,7 +610,7 @@
       el(
         'p',
         'nav-hint',
-        `${st.questions.length} question${st.questions.length === 1 ? '' : 's'}. Press space or right arrow when ready.`,
+        `${st.questions.length} question${st.questions.length === 1 ? '' : 's'}, ${Math.min(st.questions.length, POINTS_PER_STAGE)} point${Math.min(st.questions.length, POINTS_PER_STAGE) === 1 ? '' : 's'}. Press space or right arrow when ready.`,
       ),
     );
   }
@@ -631,14 +641,18 @@
         img.src = q.spotImages[idx] || q.spotImages[0];
         img.alt = '';
         cell.appendChild(img);
-        cell.appendChild(el('span', null, opt));
+        cell.appendChild(el('span', 'pick-label', labeledOption(idx, opt)));
         grid.appendChild(cell);
       });
       body.appendChild(grid);
     } else if (q.kind === 'spot-fake' && q.spotOptions?.length) {
-      const ul = el('ul', 'spot-list');
-      q.spotOptions.forEach((opt) => ul.appendChild(el('li', null, opt)));
-      body.appendChild(ul);
+      const grid = el('div', 'pick-grid');
+      if (q.spotOptions.length === 3) grid.classList.add('pick-grid--3');
+      q.spotOptions.forEach((opt, idx) => {
+        const cell = el('div', 'pick-option', labeledOption(idx, opt));
+        grid.appendChild(cell);
+      });
+      body.appendChild(grid);
     } else {
       const prompt = el('p', 'question-text', q.prompt);
       body.appendChild(prompt);
@@ -664,7 +678,7 @@
     const body = el('div', 'question-body');
     const line = el('p', 'question-text question-text--small', null);
     if (q.spotOptions?.length) {
-      line.textContent = q.spotOptions.join(' · ');
+      line.textContent = q.spotOptions.map((opt, idx) => labeledOption(idx, opt)).join(' · ');
     } else {
       line.textContent = q.prompt.length > 120 ? q.prompt.slice(0, 80) + '…' : q.prompt;
     }

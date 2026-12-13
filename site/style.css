@@ -90,10 +90,10 @@ body {
 
 .team-grid {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 0.75rem 1rem;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.75rem 1.25rem;
   width: 100%;
-  max-width: 76rem;
+  max-width: 52rem;
   flex: 1;
   align-content: center;
   margin: 0 auto;
@@ -117,12 +117,45 @@ body {
   padding: 0.5rem;
 }
 
-.team-grid-item span {
+.team-grid-item .pick-label,
+.pick-label {
   text-align: center;
   font-size: clamp(0.95rem, 1.65vw, 1.35rem);
   font-weight: 700;
   line-height: 1.2;
   margin-top: 0.5rem;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 100%;
+}
+
+.pick-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem 1.5rem;
+  width: 100%;
+  max-width: 52rem;
+  margin: 0 auto;
+  align-content: center;
+  flex: 1;
+}
+
+.pick-grid--3 .pick-option:last-child {
+  grid-column: 1 / -1;
+  justify-self: center;
+  max-width: calc(50% - 0.75rem);
+}
+
+.pick-option {
+  font-size: clamp(1.35rem, 2.8vw, 2rem);
+  font-weight: 700;
+  line-height: 1.2;
+  text-align: center;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  padding: 0.35rem 0.25rem;
 }
 
 .visual-stage {

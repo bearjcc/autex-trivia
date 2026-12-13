@@ -2,6 +2,7 @@
 window.TRIVIA_DATA = {
   "version": 1,
   "gridSize": 9,
+  "pointsPerStage": 6,
   "stages": {
     "carolina-places:s1": {
       "key": "carolina-places:s1",
@@ -12,7 +13,8 @@ window.TRIVIA_DATA = {
       "questions": [
         {
           "prompt": "Mooresville · Morrisville · Mayberry",
-          "answer": "Mayberry",
+          "answer": "C, Mayberry",
+          "answerLetter": "C",
           "accept": [],
           "kind": "spot-fake",
           "spotOptions": [
@@ -26,7 +28,8 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "Rock Hill · Chapel Hill · Blue Hill",
-          "answer": "Blue Hill",
+          "answer": "C, Blue Hill",
+          "answerLetter": "C",
           "accept": [],
           "kind": "spot-fake",
           "spotOptions": [
@@ -40,7 +43,8 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "Occoneechee · Ocracoke · Okeechobee",
-          "answer": "Okeechobee",
+          "answer": "C, Okeechobee",
+          "answerLetter": "C",
           "accept": [],
           "kind": "spot-fake",
           "spotOptions": [
@@ -54,7 +58,8 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "Bat Cave · Lizard Lick · Possum Kingdom",
-          "answer": "Possum Kingdom",
+          "answer": "C, Possum Kingdom",
+          "answerLetter": "C",
           "accept": [],
           "kind": "spot-fake",
           "spotOptions": [
@@ -68,7 +73,8 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "Middlesex · Climax · Intercourse",
-          "answer": "Intercourse",
+          "answer": "C, Intercourse",
+          "answerLetter": "C",
           "accept": [],
           "kind": "spot-fake",
           "spotOptions": [
@@ -82,7 +88,8 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "Burlington Sock Puppets · Hickory Crawdads · Asheville Tourists · Piedmont Pelicans",
-          "answer": "Piedmont Pelicans",
+          "answer": "D, Piedmont Pelicans",
+          "answerLetter": "D",
           "accept": [],
           "kind": "spot-fake",
           "spotOptions": [
