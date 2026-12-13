@@ -47,6 +47,8 @@
 |-------|-----------|
 | NC/SC places | USGS GNIS; USPS city files; NC/SC tourism and county sites |
 | Mayberry / Mount Airy | *The Andy Griffith Show*; Mount Airy, NC |
+| On-air title | James Taylor, “Carolina in My Mind” (1968); Taylor upbringing tied to Chapel Hill area |
+| Got to Be NC (other family) | NC DA&CS **Got to Be NC** — see [`carolinaese.md`](carolinaese.md) |
 | Blue Hill | Not listed as NC/SC municipality; **Blue Hill, ME** (benchmark contrast) |
 | Okeechobee | State of Florida / USGS (lake & city) |
 | Occoneechee | NC State Parks — Occoneechee Mountain State Natural Area |

@@ -72,7 +72,7 @@ See [docs/format.md](../docs/format.md#category-families-bank). **Stage 1 → 2 
 | [design-deep-cuts.md](design-deep-cuts.md) | **Design deep cuts** | S1 familiar · S2 harder · S3 surfacing / print |
 | [carolinaese.md](carolinaese.md) | **Got to Be NC** (`carolinaese`) | S1 easy phrases · S2 · S3 (Bear reads aloud) |
 | [carolina-places.md](carolina-places.md) | **In My Mind I'm Going to Carolina** (`carolina-places`) | S1 spot the fictional (5 sets) |
-| [real-or-fake-teams.md](real-or-fake-teams.md) | **Real or made up? US teams** | S1 spot the fake (5 sets) |
+| [real-or-fake-teams.md](real-or-fake-teams.md) | **Real or made up? US teams** | S1 spot the fake (1 × four names/logos) |
 | [warriors.md](warriors.md) | Warriors | S1 men's · S2 NRLW |
 | [music.md](music.md) | Music | S1 artist · S2 lyrics |
 | [world-leaders.md](world-leaders.md) | World leaders | S1 L→C · S2 C→L |
