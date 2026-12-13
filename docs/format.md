@@ -72,8 +72,8 @@ Each category file notes anything **awkward on paper** under **Paper answers** (
 | **World leaders** | Leader → country | Country + role → leader | Hard leaders | [`world-leaders.md`](../ideas/world-leaders.md) (Stage 3 in file) |
 | **Animals with human traits** | Tool use, self-awareness, grief | Farms, tool manufacture, rhyme in song | Mutualism with fishers, historic orca | [`human-traits-animals.md`](../ideas/human-traits-animals.md) |
 | **Design deep cuts** | Type, print, UX terms | Acoustics specs, curves, signage | G3 continuity, Class-A surfacing | [`design-deep-cuts.md`](../ideas/design-deep-cuts.md) |
-| **Carolinaese** | Translate: y’all, buggy… | Translate: cattywampus… | Spot the fake (5 sets) | [`carolinaese.md`](../ideas/carolinaese.md) |
-| **Carolina places** | Spot the fictional (5 sets) | — | — | [`carolina-places.md`](../ideas/carolina-places.md) |
+| **Got to Be NC** (Carolinaese) | Translate: y’all, buggy… | Translate: cattywampus… | Spot the fake (5 sets) | [`carolinaese.md`](../ideas/carolinaese.md) |
+| **In My Mind I'm Going to Carolina** (places) | Spot the fictional (5 sets) | — | — | [`carolina-places.md`](../ideas/carolina-places.md) |
 | **Real or made up? US teams** | MiLB absurd names (5 sets) | — | — | [`real-or-fake-teams.md`](../ideas/real-or-fake-teams.md) |
 
 Stage 3 **TBD** rows are intentional gaps; the ideas file holds a one-line suggestion until Bear commissions a full set.

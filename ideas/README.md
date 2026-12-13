@@ -70,8 +70,8 @@ See [docs/format.md](../docs/format.md#category-families-bank). **Stage 1 → 2 
 | [sci-fi-fantasy.md](sci-fi-fantasy.md) · [made-in-nz.md](made-in-nz.md) | Sci-fi on screen | S1 · S2 |
 | [named-in-honour.md](named-in-honour.md) | Named in honour | S1 thing · S2 person · S3 person (hard) |
 | [design-deep-cuts.md](design-deep-cuts.md) | **Design deep cuts** | S1 familiar · S2 harder · S3 surfacing / print |
-| [carolinaese.md](carolinaese.md) | **Carolinaese** | S1 easy phrases · S2 · S3 (Bear reads aloud) |
-| [carolina-places.md](carolina-places.md) | **Carolina places** | S1 spot the fictional (5 sets) |
+| [carolinaese.md](carolinaese.md) | **Got to Be NC** (`carolinaese`) | S1 easy phrases · S2 · S3 (Bear reads aloud) |
+| [carolina-places.md](carolina-places.md) | **In My Mind I'm Going to Carolina** (`carolina-places`) | S1 spot the fictional (5 sets) |
 | [real-or-fake-teams.md](real-or-fake-teams.md) | **Real or made up? US teams** | S1 spot the fake (5 sets) |
 | [warriors.md](warriors.md) | Warriors | S1 men's · S2 NRLW |
 | [music.md](music.md) | Music | S1 artist · S2 lyrics |

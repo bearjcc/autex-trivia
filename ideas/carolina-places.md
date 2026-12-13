@@ -1,5 +1,9 @@
 # Carolina places: spot the fictional
 
+**On-air title:** **In My Mind I'm Going to Carolina**
+
+**Host (intro):** Lyric echo of James Taylor’s **“Carolina in My Mind”** (1968). Taylor was raised around **Chapel Hill**, NC — a **real** answer in **set 2** (**Chapel Hill** · Rock Hill · Blue Hill). Say the song title if players want the full reference.
+
 **The Carolinas** (North Carolina + South Carolina). Each clue is a **themed list of three** names. Bear asks: **Which one is NOT a real place in the Carolinas?** The odd one out is either **fictional** or a **real place outside NC/SC** (still only one correct answer per row).
 
 **Host:** Read the theme line, then the three names. Players write the **one** that is not a real Carolinas place (**1 point**). Use **Notes** for host reveals (including “real, but in Texas / Florida / …”).
@@ -35,7 +39,7 @@
 | English-sounding coast (3-up) | **Nags Head** · **Kill Devil Hills** · **Hogsmeade** | Hogsmeade | **Hogsmeade** — *Harry Potter* fiction. Reals NC. |
 | Out-of-state “Twin name” | **Saluda** · **Florence** · **Yuma** | Yuma | **Yuma**, **Arizona**. **Saluda** — town on NC/SC line (both states have Saluda connections). **Florence** — city, **SC**. |
 | Beach / island (coastal) | **Holden Beach** · **Isle of Palms** · **Amity Island** | Amity Island | Dropped from board for **rude names** set; unchanged clues. |
-| Rude names (alternate) | **Horneytown** · **Sugarloaf** · **Blue Ball** | Blue Ball | **NOT Carolinas:** **Blue Ball** — **Blue Ball, Pennsylvania** (Lancaster County). **Real:** **Horneytown** — unincorporated community, **Forsyth County**, NC (Guilford border area; historic name spelling **Horneytown**). **Sugarloaf** — accept if player names a **Carolinas** Sugarloaf (e.g. mountain/hump toponyms); use only with host ready to accept **Blue Ball** as the intended odd-one-out. |
+| Rude names (alternate) | **Horneytown** · **Merry Hill** · **Blue Ball** | Blue Ball | **NOT Carolinas:** **Blue Ball** — **Blue Ball, Pennsylvania** (Lancaster County; near Intercourse / Amish country). **Real:** **Horneytown** — **Forsyth County**, NC (historic spelling). **Merry Hill** — community, **Bertie County**, NC (northeast). |
 
 ## Sources (fact-check Dec 2026)
 

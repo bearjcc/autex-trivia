@@ -1,5 +1,9 @@
 # Carolinaese
 
+**On-air title:** **Got to Be NC**
+
+**Host (intro):** **Got to Be NC** is the state’s official **agriculture and food** marketing brand (NC Department of Agriculture & Consumer Services; [gottobenc.com](https://www.gottobenc.com/)). Fine to say on air before Bear’s dialect round.
+
 **Carolina / Southern US** words and phrases Bear (American, from North Carolina **28 years** in the **Triangle and Asheville** areas plus **one year in South Carolina**, now in NZ) uses in trivia.
 
 **Stages:**
