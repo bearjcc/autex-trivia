@@ -3194,13 +3194,12 @@ window.TRIVIA_DATA = {
     "geometry": {}
   },
   "skipped": [
-    "geometry: stages TBD",
     "music: stage 3 TBD (not in build)",
     "warriors: stage 3 TBD",
     "tongue-twisters: stage 3 TBD",
     "sci-fi-on-screen: stage 3 TBD",
     "superlative-animals: stage 3 TBD",
     "hyper: stages 2–3 TBD",
-    "iso: stages 2–3 TBD"
+    "iso: stage 2 TBD"
   ]
 };

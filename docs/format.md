@@ -69,9 +69,9 @@ Each category file notes anything **awkward on paper** under **Paper answers** (
 
 #### Answer length on paper
 
-Keep answers **easy to write down**. Prefer **one word**; **two or three words** from time to time is fine (think **Jeopardy!**). Note **short accepted forms** in **Notes** when the full fact is longer (e.g. **NRC**, **√2**).
+Answers are **easy to write down**, preferably **one word**, sometimes **two or three** (think **Jeopardy!**). Note **short accepted forms** in **Notes** when the full fact is longer (e.g. **NRC**, **√2**).
 
-**Pick-one** rows (**spot-the-fake** and similar): label options **A**, **B**, **C**, **D** (and **E** if the bank lists five). Players write **only the letter**. The answer key gives **letter + item** (e.g. `C, Piedmont Pelicans`). The host app shows letters on options, **multi-image reveals**, and the answer screen.
+**Pick-one** rows (**spot-the-fake** and similar): label options **A**, **B**, **C**, **D**. Players write **only the letter**. The answer key gives **letter + item** (e.g. `C, Piedmont Pelicans`). The host app shows letters on the question and answer screens, including **multi-image** logo clues.
 
 ## Category families (bank)
 
@@ -93,7 +93,7 @@ Keep answers **easy to write down**. Prefer **one word**; **two or three words**
 | **Animals with human traits** | Tool use, self-awareness, grief | Farms, tool manufacture, rhyme in song | Mutualism with fishers, historic orca | [`human-traits-animals.md`](../ideas/human-traits-animals.md) |
 | **Design deep cuts** | Type, print, UX terms | Acoustics specs, curves, signage | G3 continuity, Class-A surfacing | [`design-deep-cuts.md`](../ideas/design-deep-cuts.md) |
 | **Got to Be NC** (Carolinaese) | Translate: y’all, buggy… | Translate: cattywampus… | Spot the fake (5 sets) | [`carolinaese.md`](../ideas/carolinaese.md) |
-| **In My Mind I'm Going to Carolina** (places) | Spot the fictional (5 place sets + 1 team-logo twist) | — | — | [`carolina-places.md`](../ideas/carolina-places.md) |
+| **In My Mind I'm Going to Carolina** (places) | Spot the fictional (six rows: place sets + team-logo Q6) | — | — | [`carolina-places.md`](../ideas/carolina-places.md) |
 
 Stage 3 **TBD** rows are intentional gaps; the ideas file holds a one-line suggestion until Bear commissions a full set.
 

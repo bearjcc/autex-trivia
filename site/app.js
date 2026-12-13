@@ -684,7 +684,16 @@
     }
     body.appendChild(line);
     const ans = el('p', 'answer-reveal');
-    ans.textContent = q.answer;
+    if (q.answerLetter) {
+      const letter = el('span', 'answer-letter', q.answerLetter);
+      ans.appendChild(letter);
+      const rest = q.answer.replace(/^[A-Z],\s*/, '');
+      if (rest) {
+        ans.appendChild(document.createTextNode(', ' + rest));
+      }
+    } else {
+      ans.textContent = q.answer;
+    }
     body.appendChild(ans);
     const alsoList = (q.accept || []).filter((a) => a.length > 0 && a.length <= 48);
     if (alsoList.length) {

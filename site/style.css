@@ -74,6 +74,13 @@ body {
 .answer-reveal {
   color: var(--answer);
   margin-top: 0.75rem;
+  font-size: clamp(1.5rem, 3vw, 2.25rem);
+  font-weight: 700;
+}
+
+.answer-letter {
+  font-size: 1.35em;
+  margin-right: 0.15em;
 }
 
 .spot-list {
@@ -90,10 +97,10 @@ body {
 
 .team-grid {
   display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 0.75rem 1.25rem;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0.5rem 0.85rem;
   width: 100%;
-  max-width: 52rem;
+  max-width: min(96vw, 76rem);
   flex: 1;
   align-content: center;
   margin: 0 auto;
