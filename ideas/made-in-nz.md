@@ -19,6 +19,7 @@
 | made-in-nz-03 | Kiwi vampire flatmate mockumentary | *What We Do in the Shadows* | 3 | | 2014 film |
 | made-in-nz-04 | Volcano that played Mount Doom | Mount Ngauruhoe | 4 | | Tongariro National Park |
 | made-in-nz-05 | Wairarapa pinnacles in *Return of the King* (Paths of the Dead) | Putangirua Pinnacles | 5 | | **Curve ball** |
+| made-in-nz-06 | *Hobbit* trilogy world première city (2012) | Wellington | 6 | | Promoted from hard spares Dec 2026. Red carpet on **Courtenay Place**. |
 
 **Rebalance (Dec 2026):** Raised upper rungs vs Stage 1 sci-fi; **Matamata** / **Cathedral Cove** → medium spares.
 

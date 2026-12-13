@@ -17,6 +17,7 @@
 | hyper-03 | Opposite of hypothermic | Hyperthermia | 3 | | Accept **hyperthermia** or **hyperthermic** |
 | hyper-04 | High blood pressure | Hypertension | 4 | | |
 | hyper-05 | World's tallest known living tree, a California coast redwood | Hyperion | 5 | | **Curve ball:** **hy-PEER-ee-ən**, not "HY-per-ion". [Wikipedia – Hyperion (tree)](https://en.wikipedia.org/wiki/Hyperion_(tree)) |
+| hyper-06 | Rocket fuels that ignite on contact | Hypergolic | 6 | | Promoted from hard spares Dec 2026. [Wikipedia – Hypergolic propellant](https://en.wikipedia.org/wiki/Hypergolic_propellant) |
 
 **Board tip:** Save **hyper-05** for the reveal curve ball.
 

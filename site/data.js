@@ -4,6 +4,1728 @@ window.TRIVIA_DATA = {
   "gridSize": 9,
   "pointsPerStage": 6,
   "stages": {
+    "countries:s1": {
+      "key": "countries:s1",
+      "familyId": "countries",
+      "stageNum": 1,
+      "tileLabel": "Countries",
+      "hostIntro": null,
+      "questions": [
+        {
+          "prompt": "Name the country",
+          "answer": "Fiji",
+          "answerLetter": null,
+          "accept": [],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [
+            "../assets/flags/fiji.svg"
+          ],
+          "hostNotes": "Pacific warm-up"
+        },
+        {
+          "prompt": "Name the country",
+          "answer": "Malaysia",
+          "answerLetter": null,
+          "accept": [],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [
+            "../assets/flags/malaysia.svg"
+          ],
+          "hostNotes": "Cultural nod"
+        },
+        {
+          "prompt": "Name the country",
+          "answer": "Tuvalu",
+          "answerLetter": null,
+          "accept": [],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [
+            "../assets/flags/tuvalu.svg"
+          ],
+          "hostNotes": ""
+        },
+        {
+          "prompt": "Name the country",
+          "answer": "Papua New Guinea",
+          "answerLetter": null,
+          "accept": [],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [
+            "../assets/flags/papua-new-guinea.svg"
+          ],
+          "hostNotes": ""
+        },
+        {
+          "prompt": "Name this flag (official name)",
+          "answer": "Tino Rangatiratanga",
+          "answerLetter": null,
+          "accept": [],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [
+            "../assets/flags/tino-rangatiratanga.svg"
+          ],
+          "hostNotes": "Curve ball — not a UN state"
+        },
+        {
+          "prompt": "Name the country",
+          "answer": "Nepal",
+          "answerLetter": null,
+          "accept": [],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [
+            "../assets/flags/nepal.svg"
+          ],
+          "hostNotes": "Non-rectangular flag; promoted from Stage 1 hard spares Dec 2026."
+        }
+      ]
+    },
+    "countries:s2": {
+      "key": "countries:s2",
+      "familyId": "countries",
+      "stageNum": 2,
+      "tileLabel": "Countries 2",
+      "hostIntro": null,
+      "questions": [
+        {
+          "prompt": "Name the country (outline)",
+          "answer": "Italy",
+          "answerLetter": null,
+          "accept": [],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [
+            "../assets/flags/outlines/italy.svg"
+          ],
+          "hostNotes": "Boot shape"
+        },
+        {
+          "prompt": "Name the country (outline)",
+          "answer": "Madagascar",
+          "answerLetter": null,
+          "accept": [],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [
+            "../assets/flags/outlines/madagascar.svg"
+          ],
+          "hostNotes": "Not Japan — 日本 reserved for Stage 3"
+        },
+        {
+          "prompt": "Name the state / island (outline)",
+          "answer": "Tasmania",
+          "answerLetter": null,
+          "accept": [],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [
+            "../assets/flags/outlines/tasmania.svg"
+          ],
+          "hostNotes": ""
+        },
+        {
+          "prompt": "Name the country (outline)",
+          "answer": "Cuba",
+          "answerLetter": null,
+          "accept": [],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [
+            "../assets/flags/outlines/cuba.svg"
+          ],
+          "hostNotes": ""
+        },
+        {
+          "prompt": "Name the country (outline)",
+          "answer": "Sri Lanka",
+          "answerLetter": null,
+          "accept": [],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [
+            "../assets/flags/outlines/sri-lanka.svg"
+          ],
+          "hostNotes": "Curve ball"
+        },
+        {
+          "prompt": "Name the country (outline)",
+          "answer": "Malta",
+          "answerLetter": null,
+          "accept": [],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [
+            "../assets/flags/outlines/malta.svg"
+          ],
+          "hostNotes": "Promoted from Stage 2 hard spares Dec 2026."
+        }
+      ]
+    },
+    "countries:s3": {
+      "key": "countries:s3",
+      "familyId": "countries",
+      "stageNum": 3,
+      "tileLabel": "Countries 3",
+      "hostIntro": null,
+      "questions": [
+        {
+          "prompt": "中国",
+          "answer": "China",
+          "answerLetter": null,
+          "accept": [],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": "Cultural nod — Zhōngguó"
+        },
+        {
+          "prompt": "日本",
+          "answer": "Japan",
+          "answerLetter": null,
+          "accept": [],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": "Nippon / Nihon"
+        },
+        {
+          "prompt": "Ελλάδα",
+          "answer": "Greece",
+          "answerLetter": null,
+          "accept": [],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": "Elláda"
+        },
+        {
+          "prompt": "한국",
+          "answer": "Korea",
+          "answerLetter": null,
+          "accept": [],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": "Usually South Korea in NZ context"
+        },
+        {
+          "prompt": "España",
+          "answer": "Spain",
+          "answerLetter": null,
+          "accept": [],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": "Curve ball"
+        },
+        {
+          "prompt": "ישראל",
+          "answer": "Israel",
+          "answerLetter": null,
+          "accept": [],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": "Yisrael; promoted from Stage 3 hard spares Dec 2026."
+        }
+      ]
+    },
+    "counting-roots:s1": {
+      "key": "counting-roots:s1",
+      "familyId": "counting-roots",
+      "stageNum": 1,
+      "tileLabel": "Counting roots",
+      "hostIntro": null,
+      "questions": [
+        {
+          "prompt": "One colour only (design / print)",
+          "answer": "Monochrome",
+          "answerLetter": null,
+          "accept": [],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": "Mono- + chrōma"
+        },
+        {
+          "prompt": "Solo speech on stage",
+          "answer": "Monologue",
+          "answerLetter": null,
+          "accept": [],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": "Mono- + logos"
+        },
+        {
+          "prompt": "Dull, single-tone delivery",
+          "answer": "Monotonous",
+          "answerLetter": null,
+          "accept": [],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": "Mono- + tonos"
+        },
+        {
+          "prompt": "Speaks only one language",
+          "answer": "Monoglot",
+          "answerLetter": null,
+          "accept": [],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": "Mono- + glōtta"
+        },
+        {
+          "prompt": "Cloistered figure; from Greek alone",
+          "answer": "Monk",
+          "answerLetter": null,
+          "accept": [],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": "Monachos ← monos"
+        },
+        {
+          "prompt": "Known by one name only (e.g. Lorde)",
+          "answer": "Mononymous",
+          "answerLetter": null,
+          "accept": [],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": "Promoted from Stage 1 hard spares Dec 2026."
+        }
+      ]
+    },
+    "counting-roots:s2": {
+      "key": "counting-roots:s2",
+      "familyId": "counting-roots",
+      "stageNum": 2,
+      "tileLabel": "Counting roots 2",
+      "hostIntro": null,
+      "questions": [
+        {
+          "prompt": "Dual-prescription field glasses",
+          "answer": "Bifocal binoculars",
+          "answerLetter": null,
+          "accept": [],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": ""
+        },
+        {
+          "prompt": "Vowel slide shared by two languages",
+          "answer": "Bilingual diphthong",
+          "answerLetter": null,
+          "accept": [],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": ""
+        },
+        {
+          "prompt": "Altarpiece showing two body forms",
+          "answer": "Dimorphic diptych",
+          "answerLetter": null,
+          "accept": [],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": ""
+        },
+        {
+          "prompt": "Satirical figure with two party rosettes and two rings",
+          "answer": "Bipartisan bigamist",
+          "answerLetter": null,
+          "accept": [],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": ""
+        },
+        {
+          "prompt": "Cartoon snack walking on two legs (hidden bis-)",
+          "answer": "Bipedal biscuit",
+          "answerLetter": null,
+          "accept": [],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": "Curve ball: bis coctus"
+        },
+        {
+          "prompt": "Plane towing two-language banner",
+          "answer": "Bilingual biplane",
+          "answerLetter": null,
+          "accept": [],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": "Promoted from Stage 2 hard spares Dec 2026."
+        }
+      ]
+    },
+    "counting-roots:s3": {
+      "key": "counting-roots:s3",
+      "familyId": "counting-roots",
+      "stageNum": 3,
+      "tileLabel": "Counting roots 3",
+      "hostIntro": null,
+      "questions": [
+        {
+          "prompt": "Pacific person fluent in many tongues with an open relationship",
+          "answer": "Polynesian polyamorous polyglot",
+          "answerLetter": null,
+          "accept": [],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": "Not a caricature of a real colleague"
+        },
+        {
+          "prompt": "Colonial cnidarian with life-stage shape change",
+          "answer": "Polymorphic polygonal polyp",
+          "answerLetter": null,
+          "accept": [],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": ""
+        },
+        {
+          "prompt": "Shapes pulsing different colours and beats",
+          "answer": "Polychromic polyrhythmic polygons",
+          "answerLetter": null,
+          "accept": [],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [
+            "../assets/poly/polyrhythmic-polygons.gif"
+          ],
+          "hostNotes": ""
+        },
+        {
+          "prompt": "Scholar bust tagged with long words and pantheon",
+          "answer": "Polysyllabic polytheist polymath",
+          "answerLetter": null,
+          "accept": [],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": ""
+        },
+        {
+          "prompt": "Singing Cyclops with many wives (myth cartoon)",
+          "answer": "Polyphonic polygamous Polyphemus",
+          "answerLetter": null,
+          "accept": [],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": "Closer; Odysseus foe; all roots genuine"
+        },
+        {
+          "prompt": "Crystal grain under a microscope",
+          "answer": "Polycrystalline polymer polyhedron",
+          "answerLetter": null,
+          "accept": [],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": "Promoted from Stage 3 hard spares Dec 2026."
+        }
+      ]
+    },
+    "te-reo:s1": {
+      "key": "te-reo:s1",
+      "familyId": "te-reo",
+      "stageNum": 1,
+      "tileLabel": "Te reo",
+      "hostIntro": null,
+      "questions": [
+        {
+          "prompt": "kai",
+          "answer": "food",
+          "answerLetter": null,
+          "accept": [],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": "Te Aka — kai"
+        },
+        {
+          "prompt": "aroha",
+          "answer": "love / compassion",
+          "answerLetter": null,
+          "accept": [
+            "love"
+          ],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": "Accept love. Te Aka — aroha"
+        },
+        {
+          "prompt": "mahi",
+          "answer": "work",
+          "answerLetter": null,
+          "accept": [],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": "Te Aka — mahi"
+        },
+        {
+          "prompt": "waka",
+          "answer": "canoe / vehicle",
+          "answerLetter": null,
+          "accept": [
+            "canoe"
+          ],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": "Accept canoe or vehicle. Te Aka — waka"
+        },
+        {
+          "prompt": "puku",
+          "answer": "stomach / belly",
+          "answerLetter": null,
+          "accept": [],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": "Te Aka — puku"
+        },
+        {
+          "prompt": "hui",
+          "answer": "meeting",
+          "answerLetter": null,
+          "accept": [
+            "gathering"
+          ],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": "Also: gathering. Promoted from Stage 1 hard spares Dec 2026. Te Aka — hui"
+        }
+      ]
+    },
+    "te-reo:s2": {
+      "key": "te-reo:s2",
+      "familyId": "te-reo",
+      "stageNum": 2,
+      "tileLabel": "Te reo 2",
+      "hostIntro": null,
+      "questions": [
+        {
+          "prompt": "Aotearoa",
+          "answer": "New Zealand",
+          "answerLetter": null,
+          "accept": [],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": "Te Aka — Aotearoa"
+        },
+        {
+          "prompt": "Te Whanganui-a-Tara",
+          "answer": "Wellington",
+          "answerLetter": null,
+          "accept": [],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": "Capital. NZ Gazetteer"
+        },
+        {
+          "prompt": "Te Ika-a-Māui",
+          "answer": "North Island",
+          "answerLetter": null,
+          "accept": [],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": "Te Aka — Te Ika-a-Māui"
+        },
+        {
+          "prompt": "Rakiura",
+          "answer": "Stewart Island / Rakiura",
+          "answerLetter": null,
+          "accept": [
+            "Stewart Island"
+          ],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": "Accept Stewart Island or Rakiura."
+        },
+        {
+          "prompt": "Aoraki",
+          "answer": "Aoraki / Mount Cook",
+          "answerLetter": null,
+          "accept": [
+            "Mount Cook"
+          ],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": "Accept Mount Cook."
+        },
+        {
+          "prompt": "Ōtepoti",
+          "answer": "Dunedin",
+          "answerLetter": null,
+          "accept": [],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": "Promoted from Stage 2 easy spares Dec 2026. Te Aka — Ōtepoti"
+        }
+      ]
+    },
+    "te-reo:s3": {
+      "key": "te-reo:s3",
+      "familyId": "te-reo",
+      "stageNum": 3,
+      "tileLabel": "Te reo 3",
+      "hostIntro": null,
+      "questions": [
+        {
+          "prompt": "Rotorua",
+          "answer": "second lake",
+          "answerLetter": null,
+          "accept": [
+            "two lakes"
+          ],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": "Roto (lake) + rua (two). Accept two lakes. Full lake name: Te Rotorua-nui-a-Kahumatamomoe. Te Aka — Rotorua"
+        },
+        {
+          "prompt": "Taupō-nui-a-Tia",
+          "answer": "the great cloak of Tia",
+          "answerLetter": null,
+          "accept": [
+            "great cloak of Tia"
+          ],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": "Lake Taupō / town Taupō; not shoulder (that was a bad gloss). Accept great cloak of Tia. Explorer Tia named the lake. Te Aka — Taupō · Wikipedia – Taupō (literary gloss of Taupō-nui-a-Tia)"
+        },
+        {
+          "prompt": "Whakatāne",
+          "answer": "act like a man",
+          "answerLetter": null,
+          "accept": [
+            "like a man"
+          ],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": "From Wairaka: Kia whakatāne au i ahau (“I will act like a man”). Accept like a man / I will act like a man. Te Aka — Whakatāne · Wikipedia – Whakatāne"
+        },
+        {
+          "prompt": "Waitematā",
+          "answer": "obsidian waters",
+          "answerLetter": null,
+          "accept": [
+            "the obsidian waters"
+          ],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": "Wai (water) + matā (obsidian). Accept the obsidian waters. “Sparkling water” is a common folk gloss; host: score obsidian only unless you warn the room. Te Aka — Waitematā · Wikipedia – Waitematā Harbour"
+        },
+        {
+          "prompt": "Aotearoa",
+          "answer": "land of the long white cloud",
+          "answerLetter": null,
+          "accept": [],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": "Contested etymology; host: accept this phrase only. Te Aka — Aotearoa · NZHistory — Origins of Aotearoa"
+        },
+        {
+          "prompt": "Ōtautahi",
+          "answer": "place of Tautahi",
+          "answerLetter": null,
+          "accept": [],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": "Also Stage 2 → Christchurch. Promoted from Stage 3 hard spares Dec 2026. Te Aka — Ōtautahi"
+        }
+      ]
+    },
+    "named-in-honour:s1": {
+      "key": "named-in-honour:s1",
+      "familyId": "named-in-honour",
+      "stageNum": 1,
+      "tileLabel": "Named in honour",
+      "hostIntro": null,
+      "questions": [
+        {
+          "prompt": "SI unit of force",
+          "answer": "Newton",
+          "answerLetter": null,
+          "accept": [],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": ""
+        },
+        {
+          "prompt": "Strait between NZ's main islands",
+          "answer": "Cook Strait",
+          "answerLetter": null,
+          "accept": [],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": ""
+        },
+        {
+          "prompt": "Snack named after an earl",
+          "answer": "Sandwich",
+          "answerLetter": null,
+          "accept": [],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": ""
+        },
+        {
+          "prompt": "Programming language named after the first programmer",
+          "answer": "Ada",
+          "answerLetter": null,
+          "accept": [],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": ""
+        },
+        {
+          "prompt": "Element 109, named after a physicist who helped discover nuclear fission",
+          "answer": "Meitnerium",
+          "answerLetter": null,
+          "accept": [],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": "Curve ball"
+        },
+        {
+          "prompt": "Meringue dessert named after a Russian ballerina",
+          "answer": "Pavlova",
+          "answerLetter": null,
+          "accept": [],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": "Promoted from Stage 1 cut spares Dec 2026."
+        }
+      ]
+    },
+    "named-in-honour:s2": {
+      "key": "named-in-honour:s2",
+      "familyId": "named-in-honour",
+      "stageNum": 2,
+      "tileLabel": "Named in honour 2",
+      "hostIntro": null,
+      "questions": [
+        {
+          "prompt": "Mocktail of ginger ale and grenadine",
+          "answer": "Shirley Temple",
+          "answerLetter": null,
+          "accept": [],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": ""
+        },
+        {
+          "prompt": "Africa's largest lake",
+          "answer": "Queen Victoria",
+          "answerLetter": null,
+          "accept": [
+            "Lake Victoria"
+          ],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": "Accept Lake Victoria as the place"
+        },
+        {
+          "prompt": "Sound the Interislander sails through to Picton",
+          "answer": "Queen Charlotte",
+          "answerLetter": null,
+          "accept": [],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": "Queen Charlotte Sound"
+        },
+        {
+          "prompt": "1850s women's trousers worn under a skirt",
+          "answer": "Amelia Bloomer",
+          "answerLetter": null,
+          "accept": [],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": "Bloomers"
+        },
+        {
+          "prompt": "Raised-dot writing system for touch reading",
+          "answer": "Louis Braille",
+          "answerLetter": null,
+          "accept": [],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": "Curve ball · Wikipedia – Louis Braille"
+        },
+        {
+          "prompt": "NASA's newest flagship space telescope",
+          "answer": "Nancy Grace Roman",
+          "answerLetter": null,
+          "accept": [],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": "Promoted from hard spares Dec 2026. Roman Space Telescope."
+        }
+      ]
+    },
+    "named-in-honour:s3": {
+      "key": "named-in-honour:s3",
+      "familyId": "named-in-honour",
+      "stageNum": 3,
+      "tileLabel": "Named in honour 3",
+      "hostIntro": null,
+      "questions": [
+        {
+          "prompt": "The acoustics unit sabin measures absorption: one metric sabin equals one square metre of perfectly absorbing surface; the imperial sabin uses one square foot — named for whom?",
+          "answer": "Wallace Sabine",
+          "answerLetter": null,
+          "accept": [
+            "Sabine",
+            "Wallace Clement Sabine"
+          ],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": "Also: Sabine, Wallace Clement Sabine. Father of architectural acoustics (Harvard, 1890s–); sabin = absorption of one unit area of open window. Not NRC (design deep cuts). ASTM / ASA usage; metric vs imperial definitions differ by area basis (m² vs ft²)."
+        },
+        {
+          "prompt": "The non-SI radioactivity unit curie (3.7×10¹⁰ disintegrations per second) was named at the 1910 International Congress of Radiology — for whom?",
+          "answer": "Curie",
+          "answerLetter": null,
+          "accept": [],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": "Accept: Curie, Marie Curie, Pierre Curie, the Curies (any listed form scores). Host: The 1910 Congress voted the name in honour of Pierre Curie (d. 1906); Marie was present; many later accounts treat the unit as memorialising both, and attribution to Marie vs Pierre alone is historically disputed — do not debate at the table; accept any row answer above. Meitnerium is S1-05 (Lise Meitner, element not unit). Quinn (1995) Marie Curie; standard histories of radiology units."
+        },
+        {
+          "prompt": "The bel and decibel used in acoustics and audio are named for which telephone inventor?",
+          "answer": "Alexander Graham Bell",
+          "answerLetter": null,
+          "accept": [
+            "Bell"
+          ],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": "Also: Bell. Bel = log₁₀ power ratio; decibel = one tenth of a bel."
+        },
+        {
+          "prompt": "The Apgar score (0–10) given to newborns minutes after birth honours which American anaesthesiologist?",
+          "answer": "Virginia Apgar",
+          "answerLetter": null,
+          "accept": [
+            "Apgar"
+          ],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": "Also: Apgar. Obstetric quick assessment, 1952."
+        },
+        {
+          "prompt": "ESA’s ExoMars rover, built for Mars drilling, is named for which crystallographer whose Photo 51 helped reveal DNA’s structure?",
+          "answer": "Rosalind Franklin",
+          "answerLetter": null,
+          "accept": [
+            "Franklin"
+          ],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": "Also: Franklin. ESA ExoMars Rosalind Franklin rover; overlaps theme with hard spare but distinct prompt. ESA – ExoMars"
+        },
+        {
+          "prompt": "World's highest mountain, English name",
+          "answer": "George Everest",
+          "answerLetter": null,
+          "accept": [],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": "Promoted from hard spares Dec 2026. Surveyor-general of India; peak renamed in his honour."
+        }
+      ]
+    },
+    "design-deep-cuts:s1": {
+      "key": "design-deep-cuts:s1",
+      "familyId": "design-deep-cuts",
+      "stageNum": 1,
+      "tileLabel": "Design deep cuts",
+      "hostIntro": null,
+      "questions": [
+        {
+          "prompt": "In four-colour print, what does the letter K stand for in CMYK?",
+          "answer": "Key",
+          "answerLetter": null,
+          "accept": [],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": "Not “black plate” alone on the night — K = key (density). ISO 12647 / standard print usage."
+        },
+        {
+          "prompt": "What typographic term means adjusting space between one pair of letters, not the whole line?",
+          "answer": "Kerning",
+          "answerLetter": null,
+          "accept": [],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": "Not tracking (word/line spacing). Bringhurst, The Elements of Typographic Style."
+        },
+        {
+          "prompt": "What design term describes how an object’s shape seems to invite a particular use or grip?",
+          "answer": "Affordance",
+          "answerLetter": null,
+          "accept": [],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": "Don Norman popularised it in The Design of Everyday Things (1988); J. J. Gibson coined affordance in ecological psychology (1979)."
+        },
+        {
+          "prompt": "Which numbered colour system (e.g. 186 C, Pantone 448 C) is the usual print and brand swatch reference?",
+          "answer": "Pantone",
+          "answerLetter": null,
+          "accept": [
+            "PMS (Pantone Matching System)"
+          ],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": "Also: PMS (Pantone Matching System). Company name scores."
+        },
+        {
+          "prompt": "What three-word English phrase is Dieter Rams’s famous Braun design motto?",
+          "answer": "Less but better",
+          "answerLetter": null,
+          "accept": [],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": "Also: Weniger, aber besser (German). Rams, Vitsoe “10 principles” context."
+        },
+        {
+          "prompt": "Who founded the Bauhaus in Weimar in 1919?",
+          "answer": "Walter Gropius",
+          "answerLetter": null,
+          "accept": [
+            "Gropius"
+          ],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": "Also: Gropius. Promoted from hard spares Dec 2026."
+        }
+      ]
+    },
+    "design-deep-cuts:s2": {
+      "key": "design-deep-cuts:s2",
+      "familyId": "design-deep-cuts",
+      "stageNum": 2,
+      "tileLabel": "Design deep cuts 2",
+      "hostIntro": null,
+      "questions": [
+        {
+          "prompt": "On acoustic panel datasheets, what does NRC stand for — a single number from 0 to 1 averaged across test bands?",
+          "answer": "Noise reduction coefficient",
+          "answerLetter": null,
+          "accept": [
+            "noise reduction coefficient (lower case)"
+          ],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": "Also: noise reduction coefficient (lower case). ASTM C423 / ISO 11654 context; Autex-relevant. Not the sabin or Sabine (see named-in-honour S3)."
+        },
+        {
+          "prompt": "ISO A-series paper keeps the same shape when halved; what ratio links long and short sides?",
+          "answer": "Square root of 2",
+          "answerLetter": null,
+          "accept": [
+            "√2",
+            "root 2",
+            "1.414…"
+          ],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": "Also: √2, root 2, 1.414…. ISO 216; each step is half area at same aspect."
+        },
+        {
+          "prompt": "Which French Renault engineer’s name is on the parametric curves now standard in CAD?",
+          "answer": "Pierre Bézier",
+          "answerLetter": null,
+          "accept": [
+            "Bézier (surname only)"
+          ],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": "Also: Bézier (surname only). Renault body design, 1960s; curves formalised with Bernstein polynomials."
+        },
+        {
+          "prompt": "What dummy Latin placeholder text comes from a scrambled passage in Cicero’s De finibus bonorum et malorum?",
+          "answer": "Lorem ipsum",
+          "answerLetter": null,
+          "accept": [],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": "McCorduck (1996) and standard design-history accounts; not classical authors at random."
+        },
+        {
+          "prompt": "Which British designer co-created the Transport typeface and national road-sign pictograms with Jock Kinneir?",
+          "answer": "Margaret Calvert",
+          "answerLetter": null,
+          "accept": [
+            "Calvert"
+          ],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": "Also: Calvert. UK Department for Transport system (1960s–)."
+        },
+        {
+          "prompt": "Who founded the Bauhaus in Weimar in 1919?",
+          "answer": "Walter Gropius",
+          "answerLetter": null,
+          "accept": [
+            "Gropius"
+          ],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": "Also: Gropius. Promoted from hard spares Dec 2026."
+        }
+      ]
+    },
+    "design-deep-cuts:s3": {
+      "key": "design-deep-cuts:s3",
+      "familyId": "design-deep-cuts",
+      "stageNum": 3,
+      "tileLabel": "Design deep cuts 3",
+      "hostIntro": null,
+      "questions": [
+        {
+          "prompt": "In surfacing, what continuity level comes after curvature (G2), favoured for hulls, wings, and Class-A panels?",
+          "answer": "G3",
+          "answerLetter": null,
+          "accept": [],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": "Also: G3 continuity, torsion (continuous), acceleration, curvature rate (CAD UI labels). G0 position · G1 tangent · G2 curvature · G3 = continuous derivative of curvature along the seam (smoother CNC motion in 2D, fairer highlights in 3D). Host: In differential geometry torsion means out-of-plane twist of a space curve; in some surfacing tools the G3 slot is labelled torsion or acceleration for curvature-rate continuity — not the same definition. AutoCAD surface continuity checks are commonly discussed through G0–G2 (e.g. zebra analysis); G3 is typical in Alias, Rhinoceros-class Class-A toolchains."
+        },
+        {
+          "prompt": "Which Citroën mathematician developed the stable de Casteljau algorithm for those curves before Bézier’s public Renault work?",
+          "answer": "Paul de Casteljau",
+          "answerLetter": null,
+          "accept": [
+            "de Casteljau"
+          ],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": "Also: de Casteljau. Citroën internal reports from 1959; publication later than Bézier’s. Pair with s2-03."
+        },
+        {
+          "prompt": "Which Irish modernist designed the E-1027 house and its adjustable side table of the same name?",
+          "answer": "Eileen Gray",
+          "answerLetter": null,
+          "accept": [
+            "Gray"
+          ],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": "Also: Gray. Transat / E-1027 furniture; not Ray Eames (different lineage)."
+        },
+        {
+          "prompt": "What was the typeface Helvetica called on its 1957 release from Haas’s Foundry?",
+          "answer": "Neue Haas Grotesk",
+          "answerLetter": null,
+          "accept": [
+            "Neue Haas Grotesk (no umlaut on paper OK)"
+          ],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": "Also: Neue Haas Grotesk (no umlaut on paper OK). Linotype / Haas history; not “Helvetica” yet."
+        },
+        {
+          "prompt": "Which physicist’s stepped lens pattern squeezes light in lighthouses, headlights, and slim LED luminaires?",
+          "answer": "Fresnel",
+          "answerLetter": null,
+          "accept": [
+            "Augustin-Jean Fresnel"
+          ],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": "Also: Augustin-Jean Fresnel. Annular prismatic “Fresnel” lens; lighting and interiors crossover."
+        },
+        {
+          "prompt": "Who founded the Bauhaus in Weimar in 1919?",
+          "answer": "Walter Gropius",
+          "answerLetter": null,
+          "accept": [
+            "Gropius"
+          ],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": "Also: Gropius. Promoted from hard spares Dec 2026."
+        }
+      ]
+    },
+    "human-traits-animals:s1": {
+      "key": "human-traits-animals:s1",
+      "familyId": "human-traits-animals",
+      "stageNum": 1,
+      "tileLabel": "Animals with human traits",
+      "hostIntro": null,
+      "questions": [
+        {
+          "prompt": "What marine mammal floats on its back and bashes shellfish open with a rock held on its chest?",
+          "answer": "Sea otter",
+          "answerLetter": null,
+          "accept": [],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": "Also southern sea otter. Stone anvil use, not manufacture. Shumaker et al.; classic ethology."
+        },
+        {
+          "prompt": "What animal was the first elephant shown to pass the mirror mark test, touching the mark on its head with its trunk?",
+          "answer": "Asian elephant",
+          "answerLetter": null,
+          "accept": [
+            "Indian elephant"
+          ],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": "Also: Indian elephant. Plotnik, de Waal & Reiss (2006) PNAS."
+        },
+        {
+          "prompt": "What great ape at a Swiss zoo was filmed in 2010 repeatedly carrying and grooming the dried body of its dead infant?",
+          "answer": "Common chimpanzee",
+          "answerLetter": null,
+          "accept": [
+            "chimpanzee",
+            "chimp"
+          ],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": "Also: chimpanzee, chimp. Anderson et al. (2011) Current Biology."
+        },
+        {
+          "prompt": "What New Zealand parrot, born without an upper beak, was seen holding pebbles to preen its feathers (the Willowbank bird Bruce)?",
+          "answer": "Kea",
+          "answerLetter": null,
+          "accept": [],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": "Bastos et al. (2021) Scientific Reports."
+        },
+        {
+          "prompt": "What small reef fish runs cleaning stations where bigger fish queue to have parasites picked from their skin, mouths, and gills?",
+          "answer": "Cleaner wrasse",
+          "answerLetter": null,
+          "accept": [],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": "Also: cleaner fish, Labroides. Grutter (1999) Coral Reefs; Bshary & Grutter (2006) Biology Letters."
+        },
+        {
+          "prompt": "What bird on African mammals removes ticks but also pecks at wound blood?",
+          "answer": "Oxpecker",
+          "answerLetter": null,
+          "accept": [
+            "red-billed or yellow-billed oxpecker"
+          ],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": "Also: red-billed or yellow-billed oxpecker. Promoted from hard spares Dec 2026."
+        }
+      ]
+    },
+    "human-traits-animals:s2": {
+      "key": "human-traits-animals:s2",
+      "familyId": "human-traits-animals",
+      "stageNum": 2,
+      "tileLabel": "Animals with human traits 2",
+      "hostIntro": null,
+      "questions": [
+        {
+          "prompt": "What ant cuts fresh leaves into pieces to grow a underground garden of fungus it eats?",
+          "answer": "Leafcutter ant",
+          "answerLetter": null,
+          "accept": [],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": "Also: Atta, Acromyrmex. Schultz & Brady (2004) PNAS."
+        },
+        {
+          "prompt": "What reef fish keeps a turf-algae garden on the reef, defending its patch, weeding unwanted algae, and biting live coral to clear ground so the lawn can spread?",
+          "answer": "Damselfish",
+          "answerLetter": null,
+          "accept": [],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": "Also: farmerfish, Stegastes (e.g. dusky farmerfish S. nigricans). Defence and selective weeding: Hata & Kato (2002, 2006) Marine Ecology Progress Series. Expanding the garden by cropping live coral and limiting coral within territories: Jones et al. (2006) Marine Ecology Progress Series doi:10.3354/meps328215. Review: Ceccarelli, Jones & McCook (2001) Oceanogr. Mar. Biol. Annu. Rev. Not planting: Stegastes nigricans does not sow or transplant its algae crop (Hata et al. 2010 BMC Evol. Biol.). Related (not required for the clue): longfin damselfish farms mysid swarms as fertiliser (Brooker et al. 2020 Nat. Ecol. Evol.)."
+        },
+        {
+          "prompt": "What bird from New Caledonia cuts pandanus leaves into hooked probes to pull grubs from dead wood?",
+          "answer": "New Caledonian crow",
+          "answerLetter": null,
+          "accept": [
+            "NC crow"
+          ],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": "Also: NC crow. Manufactures tools, per Shumaker et al. Hunt & Gray (2004) Science."
+        },
+        {
+          "prompt": "What whale’s long song repeats rhyme-like themes at the ends of phrases?",
+          "answer": "Humpback whale",
+          "answerLetter": null,
+          "accept": [],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": "“Rhyme” = rhyme-like structure in ethology, not human poetry. Guinee & Payne (1988) Ethology; Arnon et al. (2025) Science doi:10.1126/science.adq7055."
+        },
+        {
+          "prompt": "What European rock ant leads a nest-mate to food by tandem running, pausing until the follower catches up?",
+          "answer": "Rock ant",
+          "answerLetter": null,
+          "accept": [],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": "Also: Temnothorax (e.g. T. albipennis). Franks & Richardson (2006) Nature."
+        },
+        {
+          "prompt": "What fish keeps captive mysid shrimps in its algae farm and eats their swarms as fertilizer?",
+          "answer": "Longfin damselfish",
+          "answerLetter": null,
+          "accept": [],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": "Promoted from hard spares Dec 2026. Brooker et al. (2020) Nat. Ecol. Evol."
+        }
+      ]
+    },
+    "human-traits-animals:s3": {
+      "key": "human-traits-animals:s3",
+      "familyId": "human-traits-animals",
+      "stageNum": 3,
+      "tileLabel": "Animals with human traits 3",
+      "hostIntro": null,
+      "questions": [
+        {
+          "prompt": "What bird guides people to wild bee nests so it can eat wax left when the hive is opened?",
+          "answer": "Greater honeyguide",
+          "answerLetter": null,
+          "accept": [
+            "honeyguide"
+          ],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": "Also: honeyguide. Spottiswoode, Begg & Begg (2016) Science (Hadza mutualism)."
+        },
+        {
+          "prompt": "What dolphins in Laguna, Brazil, work with artisanal net fishers to herd mullet into the nets?",
+          "answer": "Bottlenose dolphin",
+          "answerLetter": null,
+          "accept": [
+            "bottlenose"
+          ],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": "Also: bottlenose. Laguna / Santa Catarina. Daura-Jorge et al. (2012) Biology Letters."
+        },
+        {
+          "prompt": "What dolphin in Myanmar cooperates with cast-net fishers, driving fish toward the thrown nets?",
+          "answer": "Irrawaddy dolphin",
+          "answerLetter": null,
+          "accept": [],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": "Tun (2008) and later cooperative-fishing reports."
+        },
+        {
+          "prompt": "What killer whale was part of the historic Eden, NSW, partnership with shore whalers (including Old Tom at Twofold Bay)?",
+          "answer": "Killer whale",
+          "answerLetter": null,
+          "accept": [
+            "orca"
+          ],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": "Also: orca. Oral history plus documentation; host: historiography, not present-day behaviour."
+        },
+        {
+          "prompt": "What coral-trout species does a headstand and shimmy to signal a moray eel toward prey hiding in the reef?",
+          "answer": "Coral trout",
+          "answerLetter": null,
+          "accept": [],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": "Also: leopard coral trout, Plectropomus leopardus. Coordinated hunting with morays: Bshary, Hohner & Ait-el-Mjdoub (2006) PLoS Biology (grouper–moray); referential signal: Vail, Manica & Bshary (2013) Nature Communications doi:10.1038/ncomms2781."
+        },
+        {
+          "prompt": "What day octopus leads mixed hunting groups with goatfish and groupers in the Red Sea?",
+          "answer": "Day octopus",
+          "answerLetter": null,
+          "accept": [],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": "Also: Octopus cyanea. Promoted from hard spares Dec 2026."
+        }
+      ]
+    },
+    "carolinaese:s1": {
+      "key": "carolinaese:s1",
+      "familyId": "carolinaese",
+      "stageNum": 1,
+      "tileLabel": "Got to Be NC",
+      "hostIntro": "Got to Be NC is the state’s official agriculture and food marketing brand (NC Department of Agriculture & Consumer Services; gottobenc.com). Fine to say on air before Bear’s dialect round.",
+      "questions": [
+        {
+          "prompt": "y’all",
+          "answer": "You (plural)",
+          "answerLetter": null,
+          "accept": [],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": "Also: you all, you lot, youse, you guys. NC/SC everyday. DARE."
+        },
+        {
+          "prompt": "buggy",
+          "answer": "Shopping trolley",
+          "answerLetter": null,
+          "accept": [
+            "shopping cart",
+            "trolley",
+            "cart"
+          ],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": "Also: shopping cart, trolley, cart. Grocery buggy in NC/SC. DARE buggy."
+        },
+        {
+          "prompt": "pocketbook",
+          "answer": "Handbag",
+          "answerLetter": null,
+          "accept": [
+            "purse",
+            "bag"
+          ],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": "Also: purse, bag. DARE pocketbook."
+        },
+        {
+          "prompt": "Coke",
+          "answer": "Fizzy drink",
+          "answerLetter": null,
+          "accept": [],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": "Also: soft drink, soda, pop; lemonade if clearly sweet carbonated (NZ). Generic Coke for soft drinks in the South."
+        },
+        {
+          "prompt": "sweet tea",
+          "answer": "Iced tea",
+          "answerLetter": null,
+          "accept": [
+            "sweet iced tea"
+          ],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": "Also: sweet iced tea. Palate cleanser; promoted from translate spares Dec 2026."
+        },
+        {
+          "prompt": "biscuit (breakfast)",
+          "answer": "Scone",
+          "answerLetter": null,
+          "accept": [
+            "savoury scone (Kiwi)"
+          ],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": "Also: savoury scone (Kiwi). American biscuit ≈ scone, not sweet biscuit. Promoted from translate spares Dec 2026."
+        }
+      ]
+    },
+    "carolinaese:s2": {
+      "key": "carolinaese:s2",
+      "familyId": "carolinaese",
+      "stageNum": 2,
+      "tileLabel": "Got to Be NC 2",
+      "hostIntro": "Got to Be NC is the state’s official agriculture and food marketing brand (NC Department of Agriculture & Consumer Services; gottobenc.com). Fine to say on air before Bear’s dialect round.",
+      "questions": [
+        {
+          "prompt": "cattywampus",
+          "answer": "Askew",
+          "answerLetter": null,
+          "accept": [],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": "Also: crooked, kitty-corner, skew-whiff, on the skew."
+        },
+        {
+          "prompt": "a month of Sundays",
+          "answer": "A long time",
+          "answerLetter": null,
+          "accept": [
+            "ages",
+            "yonks",
+            "donkey’s years."
+          ],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": "Also: ages, yonks, donkey’s years."
+        },
+        {
+          "prompt": "all the way (e.g. “burger all the way”)",
+          "answer": "With everything",
+          "answerLetter": null,
+          "accept": [
+            "fully loaded",
+            "the works",
+            "all toppings/condiments"
+          ],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": "Also: fully loaded, the works, all toppings/condiments. Sandwiches generally in the Carolinas; hot dog example: chilli, slaw, mustard, onions."
+        },
+        {
+          "prompt": "hush puppy",
+          "answer": "Corn fritter",
+          "answerLetter": null,
+          "accept": [],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": "Also: deep-fried cornmeal ball; savoury corn fritter (Kiwi). NC/SC fish camp / BBQ side."
+        },
+        {
+          "prompt": "Get ’er done",
+          "answer": "Get it done",
+          "answerLetter": null,
+          "accept": [],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": "Also: finish it, you got this, kia kaha (host: cheer-on spirit, not literal stay strong). Larry the Cable Guy popularised nationally; Bear heard in NC."
+        },
+        {
+          "prompt": "fixin’ to",
+          "answer": "About to",
+          "answerLetter": null,
+          "accept": [
+            "going to",
+            "bout to."
+          ],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": "Wider Southern; promoted from Deep South spares Dec 2026. Also: going to, bout to."
+        }
+      ]
+    },
+    "carolinaese:s3": {
+      "key": "carolinaese:s3",
+      "familyId": "carolinaese",
+      "stageNum": 3,
+      "tileLabel": "Got to Be NC 3",
+      "hostIntro": "Got to Be NC is the state’s official agriculture and food marketing brand (NC Department of Agriculture & Consumer Services; gottobenc.com). Fine to say on air before Bear’s dialect round.",
+      "questions": [
+        {
+          "prompt": "Tar Heel · chiggerfoot · no-see-um",
+          "answer": "B, chiggerfoot",
+          "answerLetter": "B",
+          "accept": [],
+          "kind": "spot-fake",
+          "spotOptions": [
+            "Tar Heel",
+            "chiggerfoot",
+            "no-see-um"
+          ],
+          "spotImages": [],
+          "images": [],
+          "hostNotes": "Fake: chiggerfoot — no attested Southern/Carolina term (Dec 2026: no DARE-style hit, no credible dialect corpus); resembles chigger (real parasite) + “foot”. Real: Tar Heel = North Carolinian; UNC Tar Heels; Tar Heel State. no-see-um = tiny biting midge / sand gnat (you “no see ’um” but feel the bite)."
+        },
+        {
+          "prompt": "gully washer · frog strangler · ditch-slapper",
+          "answer": "C, ditch-slapper",
+          "answerLetter": "C",
+          "accept": [],
+          "kind": "spot-fake",
+          "spotOptions": [
+            "gully washer",
+            "frog strangler",
+            "ditch-slapper"
+          ],
+          "spotImages": [],
+          "images": [],
+          "hostNotes": "Fake: ditch-slapper — no attested rain idiom (Dec 2026 web/DARE-style search empty). Real: gully washer = torrential downpour that gullies the road. frog strangler = very heavy rain (Southern/colonial American idiom; DARE frog strangler / gullywasher kin). Spelling gully washer (two words)."
+        },
+        {
+          "prompt": "It’s Bo Time · Bo-Berry Biscuit · Cheerwine · Cook Out tray · Bo-Grit pie",
+          "answer": "E, Bo-Grit pie",
+          "answerLetter": "E",
+          "accept": [],
+          "kind": "spot-fake",
+          "spotOptions": [
+            "It’s Bo Time",
+            "Bo-Berry Biscuit",
+            "Cheerwine",
+            "Cook Out tray",
+            "Bo-Grit pie"
+          ],
+          "spotImages": [],
+          "images": [],
+          "hostNotes": "Fake: Bo-Grit pie — not a Bojangles/Carolina chain menu product (Dec 2026: no Bojangles or regional chain item by this name). Real: It’s Bo Time = Bojangles’ slogan (Charlotte, NC, 1977). Bo-Berry Biscuit = Bojangles’ blueberry biscuit. Cheerwine = NC-born cherry soft drink (since 1917). Cook Out tray = order style at Cook Out (NC burger/BBQ chain): tray combo with milkshake, etc."
+        },
+        {
+          "prompt": "might could · liked to · tump over · tump sidewise",
+          "answer": "D, tump sidewise",
+          "answerLetter": "D",
+          "accept": [],
+          "kind": "spot-fake",
+          "spotOptions": [
+            "might could",
+            "liked to",
+            "tump over",
+            "tump sidewise"
+          ],
+          "spotImages": [],
+          "images": [],
+          "hostNotes": "Fake: tump sidewise — no attested dialect phrase (Dec 2026 search empty; joke extension of tump). Real: might could = might be able to (Southern double modal; Bear heard in NC/SC). liked to = nearly / almost (“I liked to have fainted”). tump over = tip over / knock over (DARE tump; upland South)."
+        },
+        {
+          "prompt": "mudcat · crawdad · chow-chow · slough kitten",
+          "answer": "D, slough kitten",
+          "answerLetter": "D",
+          "accept": [],
+          "kind": "spot-fake",
+          "spotOptions": [
+            "mudcat",
+            "crawdad",
+            "chow-chow",
+            "slough kitten"
+          ],
+          "spotImages": [],
+          "images": [],
+          "hostNotes": "Fake: slough kitten — no attested Carolinas food/critter term (Dec 2026 search empty). Real: mudcat = catfish, especially flathead / bullhead, in NC speech; mudcat stew in eastern NC fish-house culture (DARE mud cat). crawdad = crayfish (Southern). chow-chow = tangy relish (cabbage/onion/pepper mix) common in Carolinas pantries."
+        },
+        {
+          "prompt": "livermush · pimento cheese · boiled peanuts · boiled peanut butter",
+          "answer": "D, boiled peanut butter",
+          "answerLetter": "D",
+          "accept": [],
+          "kind": "spot-fake",
+          "spotOptions": [
+            "livermush",
+            "pimento cheese",
+            "boiled peanuts",
+            "boiled peanut butter"
+          ],
+          "spotImages": [],
+          "images": [],
+          "hostNotes": "Promoted from hard spares Dec 2026. Fake: boiled peanut butter — not a Carolina staple name. Real: livermush (NC breakfast mush); pimento cheese; boiled peanuts."
+        }
+      ]
+    },
     "carolina-places:s1": {
       "key": "carolina-places:s1",
       "familyId": "carolina-places",
@@ -113,99 +1835,1365 @@ window.TRIVIA_DATA = {
           "hostNotes": "Carolinas teams — which is made up? (format twist) Fake: Piedmont Pelicans — no MiLB/affiliated team by this name (Dec 2026 corpus check). Real: Burlington Sock Puppets — summer collegiate, Appalachian League, Burlington, NC; name nods to Burlington textile / hosiery — Autex textiles nod if the room wants it. Host: Bear’s brother lives in Burlington and watches the Sock Puppets. Hickory Crawdads — Single-A, Hickory, NC. Host: Bear’s parents live in Hickory. Asheville Tourists — High-A, Asheville, NC; mascot bear with carpetbag. Host: Bear lived in Asheville; sometimes wears a Tourists cap to work — bear + carpetbag, no team name on the hat — optional hint: “look at my hat.”"
         }
       ]
+    },
+    "sci-fi-on-screen:s1": {
+      "key": "sci-fi-on-screen:s1",
+      "familyId": "sci-fi-on-screen",
+      "stageNum": 1,
+      "tileLabel": "Sci-fi on screen",
+      "hostIntro": null,
+      "questions": [
+        {
+          "prompt": "Wookiee co-pilot of the Millennium Falcon",
+          "answer": "Chewbacca",
+          "answerLetter": null,
+          "accept": [],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": ""
+        },
+        {
+          "prompt": "Captain America's best friend",
+          "answer": "Bucky Barnes",
+          "answerLetter": null,
+          "accept": [
+            "Winter Soldier"
+          ],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": "Accept Winter Soldier"
+        },
+        {
+          "prompt": "Catwoman's real name",
+          "answer": "Selina Kyle",
+          "answerLetter": null,
+          "accept": [],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": ""
+        },
+        {
+          "prompt": "Desert planet in Dune",
+          "answer": "Arrakis",
+          "answerLetter": null,
+          "accept": [
+            "Dune"
+          ],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": "Accept Dune"
+        },
+        {
+          "prompt": "Would fail a Voight-Kampff test",
+          "answer": "Replicant",
+          "answerLetter": null,
+          "accept": [
+            "android"
+          ],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": "Blade Runner; accept android (the novel's term)"
+        },
+        {
+          "prompt": "Spacing Guild navigators' drug in Dune",
+          "answer": "Spice",
+          "answerLetter": null,
+          "accept": [
+            "melange"
+          ],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": "Also: melange. Promoted from hard spares Dec 2026."
+        }
+      ]
+    },
+    "sci-fi-on-screen:s2": {
+      "key": "sci-fi-on-screen:s2",
+      "familyId": "sci-fi-on-screen",
+      "stageNum": 2,
+      "tileLabel": "Sci-fi on screen 2",
+      "hostIntro": null,
+      "questions": [
+        {
+          "prompt": "Guided Frodo and Sam into Mordor",
+          "answer": "Gollum",
+          "answerLetter": null,
+          "accept": [
+            "Sméagol"
+          ],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": "Accept Sméagol"
+        },
+        {
+          "prompt": "Elf queen played by Cate Blanchett",
+          "answer": "Galadriel",
+          "answerLetter": null,
+          "accept": [],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": "Lord of the Rings"
+        },
+        {
+          "prompt": "Kiwi vampire flatmate mockumentary",
+          "answer": "What We Do in the Shadows",
+          "answerLetter": null,
+          "accept": [],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": "2014 film"
+        },
+        {
+          "prompt": "Volcano that played Mount Doom",
+          "answer": "Mount Ngauruhoe",
+          "answerLetter": null,
+          "accept": [],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": "Tongariro National Park"
+        },
+        {
+          "prompt": "Wairarapa pinnacles in Return of the King (Paths of the Dead)",
+          "answer": "Putangirua Pinnacles",
+          "answerLetter": null,
+          "accept": [],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": "Curve ball"
+        },
+        {
+          "prompt": "Hobbit trilogy world première city (2012)",
+          "answer": "Wellington",
+          "answerLetter": null,
+          "accept": [],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": "Promoted from hard spares Dec 2026. Red carpet on Courtenay Place."
+        }
+      ]
+    },
+    "superlative-animals:s1": {
+      "key": "superlative-animals:s1",
+      "familyId": "superlative-animals",
+      "stageNum": 1,
+      "tileLabel": "Superlative animals",
+      "hostIntro": null,
+      "questions": [
+        {
+          "prompt": "Fastest land animal",
+          "answer": "Cheetah",
+          "answerLetter": null,
+          "accept": [],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": ""
+        },
+        {
+          "prompt": "Largest animal (by weight)",
+          "answer": "Blue whale",
+          "answerLetter": null,
+          "accept": [],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": ""
+        },
+        {
+          "prompt": "Largest bird",
+          "answer": "Ostrich",
+          "answerLetter": null,
+          "accept": [],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": "Extinct moa excluded by not-extinct rule"
+        },
+        {
+          "prompt": "Longest mammal pregnancy",
+          "answer": "African elephant (~22 months)",
+          "answerLetter": null,
+          "accept": [],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": "Must say mammal; frilled shark and alpine salamander can gestate 3+ years"
+        },
+        {
+          "prompt": "Lightest mammal",
+          "answer": "Etruscan shrew (~2 g)",
+          "answerLetter": null,
+          "accept": [],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": "Must say lightest; by length, bumblebee bat / Kitti's hog-nosed bat wins; decide whether shrew alone scores"
+        },
+        {
+          "prompt": "Fastest marine animal (burst speed)",
+          "answer": "Sailfish",
+          "answerLetter": null,
+          "accept": [],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": "Promoted from hard spares Dec 2026."
+        }
+      ]
+    },
+    "superlative-animals:s2": {
+      "key": "superlative-animals:s2",
+      "familyId": "superlative-animals",
+      "stageNum": 2,
+      "tileLabel": "Superlative animals 2",
+      "hostIntro": null,
+      "questions": [
+        {
+          "prompt": "Alpine parrot",
+          "answer": "Kea",
+          "answerLetter": null,
+          "accept": [],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": ""
+        },
+        {
+          "prompt": "Heaviest parrot",
+          "answer": "Kākāpō",
+          "answerLetter": null,
+          "accept": [],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": "Only flightless parrot"
+        },
+        {
+          "prompt": "Has a third eye",
+          "answer": "Tuatara",
+          "answerLetter": null,
+          "accept": [],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": "Not a lizard"
+        },
+        {
+          "prompt": "Rarest dolphin",
+          "answer": "Māui dolphin",
+          "answerLetter": null,
+          "accept": [],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": "Hector's subspecies"
+        },
+        {
+          "prompt": "'God of ugly things'",
+          "answer": "Wētāpunga",
+          "answerLetter": null,
+          "accept": [],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": "Curve ball"
+        },
+        {
+          "prompt": "Only mammals that can fly",
+          "answer": "Bats",
+          "answerLetter": null,
+          "accept": [],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": "Promoted from hard spares Dec 2026. Two native NZ species."
+        }
+      ]
+    },
+    "world-leaders:s1": {
+      "key": "world-leaders:s1",
+      "familyId": "world-leaders",
+      "stageNum": 1,
+      "tileLabel": "World leaders",
+      "hostIntro": null,
+      "questions": [
+        {
+          "prompt": "Vladimir Putin",
+          "answer": "Russia (President)",
+          "answerLetter": null,
+          "accept": [],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": ""
+        },
+        {
+          "prompt": "Volodymyr Zelensky",
+          "answer": "Ukraine (President)",
+          "answerLetter": null,
+          "accept": [],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": ""
+        },
+        {
+          "prompt": "Giorgia Meloni",
+          "answer": "Italy (Prime Minister)",
+          "answerLetter": null,
+          "accept": [],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": "First woman in the role"
+        },
+        {
+          "prompt": "Pope Leo XIV",
+          "answer": "Vatican City (Pope)",
+          "answerLetter": null,
+          "accept": [],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": "C→L: accept Leo XIV"
+        },
+        {
+          "prompt": "Claudia Sheinbaum",
+          "answer": "Mexico (President)",
+          "answerLetter": null,
+          "accept": [],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": "Curve ball — Mexico's first female president"
+        },
+        {
+          "prompt": "Anthony Albanese",
+          "answer": "Australia (Prime Minister)",
+          "answerLetter": null,
+          "accept": [],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": "m; promoted from hard spares Dec 2026. Recheck incumbent before play."
+        }
+      ]
+    },
+    "world-leaders:s2": {
+      "key": "world-leaders:s2",
+      "familyId": "world-leaders",
+      "stageNum": 2,
+      "tileLabel": "World leaders 2",
+      "hostIntro": null,
+      "questions": [
+        {
+          "prompt": "Russia president",
+          "answer": "Vladimir Putin",
+          "answerLetter": null,
+          "accept": [],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": ""
+        },
+        {
+          "prompt": "Ukraine president",
+          "answer": "Volodymyr Zelensky",
+          "answerLetter": null,
+          "accept": [],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": ""
+        },
+        {
+          "prompt": "Italy prime minister",
+          "answer": "Giorgia Meloni",
+          "answerLetter": null,
+          "accept": [],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": "First woman in the role"
+        },
+        {
+          "prompt": "Vatican City pope",
+          "answer": "Pope Leo XIV",
+          "answerLetter": null,
+          "accept": [],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": "C→L: accept Leo XIV"
+        },
+        {
+          "prompt": "Mexico president",
+          "answer": "Claudia Sheinbaum",
+          "answerLetter": null,
+          "accept": [],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": "Curve ball — Mexico's first female president"
+        },
+        {
+          "prompt": "Australia prime minister",
+          "answer": "Anthony Albanese",
+          "answerLetter": null,
+          "accept": [],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": "m; promoted from hard spares Dec 2026. Recheck incumbent before play."
+        }
+      ]
+    },
+    "world-leaders:s3": {
+      "key": "world-leaders:s3",
+      "familyId": "world-leaders",
+      "stageNum": 3,
+      "tileLabel": "World leaders 3",
+      "hostIntro": null,
+      "questions": [
+        {
+          "prompt": "Nayib Bukele",
+          "answer": "El Salvador (President)",
+          "answerLetter": null,
+          "accept": [],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": "Wikipedia – Nayib Bukele"
+        },
+        {
+          "prompt": "Mette Frederiksen",
+          "answer": "Denmark (Prime Minister)",
+          "answerLetter": null,
+          "accept": [],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": "f"
+        },
+        {
+          "prompt": "Justin Trudeau",
+          "answer": "Canada (Prime Minister)",
+          "answerLetter": null,
+          "accept": [],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": "Recheck incumbent before play"
+        },
+        {
+          "prompt": "Andy Burnham",
+          "answer": "United Kingdom (Prime Minister)",
+          "answerLetter": null,
+          "accept": [],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": "m; promoted from hard spares Dec 2026. Trap: Starmer is incumbent PM."
+        },
+        {
+          "prompt": "Sanae Takaichi",
+          "answer": "Japan (Prime Minister)",
+          "answerLetter": null,
+          "accept": [],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": "f; promoted from hard spares Dec 2026. Recheck incumbent before play."
+        },
+        {
+          "prompt": "Ulf Kristersson",
+          "answer": "Sweden (Prime Minister)",
+          "answerLetter": null,
+          "accept": [],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": "m; promoted from hard spares Dec 2026."
+        }
+      ]
+    },
+    "music:s1": {
+      "key": "music:s1",
+      "familyId": "music",
+      "stageNum": 1,
+      "tileLabel": "Music",
+      "hostIntro": null,
+      "questions": [
+        {
+          "prompt": "Royals (2013)",
+          "answer": "Lorde",
+          "answerLetter": null,
+          "accept": [],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": ""
+        },
+        {
+          "prompt": "How Bizarre (1995)",
+          "answer": "OMC",
+          "answerLetter": null,
+          "accept": [],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": ""
+        },
+        {
+          "prompt": "Crazy in Love (2003)",
+          "answer": "Beyoncé",
+          "answerLetter": null,
+          "accept": [],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": ""
+        },
+        {
+          "prompt": "Don't Dream It's Over (1986)",
+          "answer": "Crowded House",
+          "answerLetter": null,
+          "accept": [],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": ""
+        },
+        {
+          "prompt": "Sway (1997)",
+          "answer": "Bic Runga",
+          "answerLetter": null,
+          "accept": [],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": ""
+        },
+        {
+          "prompt": "Team (2013)",
+          "answer": "Lorde",
+          "answerLetter": null,
+          "accept": [],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": ""
+        }
+      ]
+    },
+    "music:s2": {
+      "key": "music:s2",
+      "familyId": "music",
+      "stageNum": 2,
+      "tileLabel": "Music 2",
+      "hostIntro": null,
+      "questions": [
+        {
+          "prompt": "",
+          "answer": "ring",
+          "answerLetter": null,
+          "accept": [],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": ""
+        },
+        {
+          "prompt": "",
+          "answer": "cut",
+          "answerLetter": null,
+          "accept": [],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": ""
+        },
+        {
+          "prompt": "",
+          "answer": "want",
+          "answerLetter": null,
+          "accept": [],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": "NZ"
+        },
+        {
+          "prompt": "",
+          "answer": "raining",
+          "answerLetter": null,
+          "accept": [],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": ""
+        },
+        {
+          "prompt": "",
+          "answer": "soul",
+          "answerLetter": null,
+          "accept": [],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": "Curve ball — verse, not title"
+        },
+        {
+          "prompt": "",
+          "answer": "life",
+          "answerLetter": null,
+          "accept": [],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": "Promoted from hard spares Dec 2026."
+        }
+      ]
+    },
+    "warriors:s1": {
+      "key": "warriors:s1",
+      "familyId": "warriors",
+      "stageNum": 1,
+      "tileLabel": "Warriors",
+      "hostIntro": null,
+      "questions": [
+        {
+          "prompt": "NRL team based in Penrose, Auckland",
+          "answer": "New Zealand Warriors",
+          "answerLetter": null,
+          "accept": [
+            "Warriors"
+          ],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": "Accept Warriors"
+        },
+        {
+          "prompt": "Sponsored name of the Warriors' home ground",
+          "answer": "Go Media Stadium",
+          "answerLetter": null,
+          "accept": [
+            "Mt Smart Stadium"
+          ],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": "Accept Mt Smart Stadium"
+        },
+        {
+          "prompt": "Acoustics company that owns the Warriors",
+          "answer": "Autex Group",
+          "answerLetter": null,
+          "accept": [
+            "Autex Industries"
+          ],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": "Accept Autex Industries"
+        },
+        {
+          "prompt": "Men's head coach from 2023",
+          "answer": "Andrew Webster",
+          "answerLetter": null,
+          "accept": [],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": ""
+        },
+        {
+          "prompt": "Warriors and Kiwis captain, 2026 Dally M Captain of the Year",
+          "answer": "James Fisher-Harris",
+          "answerLetter": null,
+          "accept": [],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": "Curve ball"
+        },
+        {
+          "prompt": "Year of first ARL/NRL top-grade season",
+          "answer": "1995",
+          "answerLetter": null,
+          "accept": [],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": "Promoted from easy spares Dec 2026. Was r1-02."
+        }
+      ]
+    },
+    "warriors:s2": {
+      "key": "warriors:s2",
+      "familyId": "warriors",
+      "stageNum": 2,
+      "tileLabel": "Warriors 2",
+      "hostIntro": null,
+      "questions": [
+        {
+          "prompt": "Warriors' first NRLW captain",
+          "answer": "Laura Mariu",
+          "answerLetter": null,
+          "accept": [],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": "2018 inaugural season"
+        },
+        {
+          "prompt": "Warriors' first NRLW coach",
+          "answer": "Luisa Avaiki",
+          "answerLetter": null,
+          "accept": [],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": "2018–19"
+        },
+        {
+          "prompt": "Warriors NRLW captain (2025–26)",
+          "answer": "Apii Nicholls-Pualau",
+          "answerLetter": null,
+          "accept": [
+            "Apii Nicholls"
+          ],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": "Accept Apii Nicholls"
+        },
+        {
+          "prompt": "First calendar year Warriors fielded an NRLW team",
+          "answer": "2018",
+          "answerLetter": null,
+          "accept": [],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": ""
+        },
+        {
+          "prompt": "Warriors NRLW ladder finish in 2026",
+          "answer": "7th",
+          "answerLetter": null,
+          "accept": [],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": "Curve ball"
+        },
+        {
+          "prompt": "NRLW seasons missed before the 2025 return",
+          "answer": "4",
+          "answerLetter": null,
+          "accept": [],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": "2021–2024 after 2020. Promoted from hard spares Dec 2026."
+        }
+      ]
+    },
+    "tongue-twisters:s1": {
+      "key": "tongue-twisters:s1",
+      "familyId": "tongue-twisters",
+      "stageNum": 1,
+      "tileLabel": "Tongue twisters",
+      "hostIntro": null,
+      "questions": [
+        {
+          "prompt": "Sally sells six seashells for sixty cents by the seashore, so surely seawater sprays the stand. How many cents does each seashell sell for?",
+          "answer": "10",
+          "answerLetter": null,
+          "accept": [
+            "10 cents"
+          ],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": "Accept 10 cents / ten."
+        },
+        {
+          "prompt": "Fred fed Ted three vitamin-thick bread slices; Ted fed Fred four flat bread slices. How many more slices did Fred receive than he gave?",
+          "answer": "1",
+          "answerLetter": null,
+          "accept": [],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": "Fred only"
+        },
+        {
+          "prompt": "A red lorry and a yellow lorry each load forty-four flour sacks on a tight schedule around a round roundabout. Half the red lorry's load rolls off. How many flour sacks stay on the red lorry?",
+          "answer": "22",
+          "answerLetter": null,
+          "accept": [],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": "Half the load"
+        },
+        {
+          "prompt": "Six sick fish-and-chip shops on Greys Avenue sold sixty zebra-striped tomatoes before Tuesday tea; each shop sold the same tally. How many tomatoes did each shop sell?",
+          "answer": "10",
+          "answerLetter": null,
+          "accept": [],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": "Kiwi-original"
+        },
+        {
+          "prompt": "Peter Piper picked a peck of pickled peppers from the herb patch — fresh herbs, not dried. A bushel holds four pecks. How many pecks fill half a bushel?",
+          "answer": "2",
+          "answerLetter": null,
+          "accept": [],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": "Curve ball"
+        },
+        {
+          "prompt": "Six sleek swans swam swiftly south past six fish-and-chip shops; each shop shelled six small snails for sauce. How many snails shelled?",
+          "answer": "36",
+          "answerLetter": null,
+          "accept": [],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": "Promoted from hard spares Dec 2026."
+        }
+      ]
+    },
+    "tongue-twisters:s2": {
+      "key": "tongue-twisters:s2",
+      "familyId": "tongue-twisters",
+      "stageNum": 2,
+      "tileLabel": "Tongue twisters 2",
+      "hostIntro": null,
+      "questions": [
+        {
+          "prompt": "She sells seashells on the seashore where the water washes worn shells: seven seashells for seventy-seven cents. Cents per seashell?",
+          "answer": "11",
+          "answerLetter": null,
+          "accept": [],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": "Different numbers from Sally"
+        },
+        {
+          "prompt": "Fred fed Ted bread and Ted fed Fred bread, but Tuesday Ted fed Fred five bits while Fred fed Ted two. How many more bits did Fred receive than he gave?",
+          "answer": "3",
+          "answerLetter": null,
+          "accept": [],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": "Asymmetry only"
+        },
+        {
+          "prompt": "Four kererū kept kiwi fruit in a deck-side garage; two trampers on the Kāpiti route took two kiwi fruit each. How many kiwi fruit left?",
+          "answer": "8",
+          "answerLetter": null,
+          "accept": [],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": "Started twelve fruit"
+        },
+        {
+          "prompt": "Peter Piper's peck is one quarter of a bushel. Peck-picker Piper picks two full bushels of peppers. How many pecks?",
+          "answer": "8",
+          "answerLetter": null,
+          "accept": [],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": "4 pecks per bushel"
+        },
+        {
+          "prompt": "Twenty-six zoo floats file past; zebras graze only at the zed float, with zucchini and zero tomatoes. How many floats feed the zebras?",
+          "answer": "1",
+          "answerLetter": null,
+          "accept": [],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": "Curve ball — answer 1, not 26"
+        },
+        {
+          "prompt": "Irish wristwatch shop: three wristwatches for thirty-six euros. Euros each?",
+          "answer": "12",
+          "answerLetter": null,
+          "accept": [],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": "Promoted from hard spares Dec 2026."
+        }
+      ]
+    },
+    "hyper:s1": {
+      "key": "hyper:s1",
+      "familyId": "hyper",
+      "stageNum": 1,
+      "tileLabel": "Hyper",
+      "hostIntro": null,
+      "questions": [
+        {
+          "prompt": "Can't sit still",
+          "answer": "Hyperactive",
+          "answerLetter": null,
+          "accept": [],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": ""
+        },
+        {
+          "prompt": "Clickable text on a web page",
+          "answer": "Hyperlink",
+          "answerLetter": null,
+          "accept": [],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": "Design-adjacent"
+        },
+        {
+          "prompt": "Opposite of hypothermic",
+          "answer": "Hyperthermia",
+          "answerLetter": null,
+          "accept": [
+            "hyperthermia"
+          ],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": "Accept hyperthermia or hyperthermic"
+        },
+        {
+          "prompt": "High blood pressure",
+          "answer": "Hypertension",
+          "answerLetter": null,
+          "accept": [],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": ""
+        },
+        {
+          "prompt": "World's tallest known living tree, a California coast redwood",
+          "answer": "Hyperion",
+          "answerLetter": null,
+          "accept": [],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": "Curve ball: hy-PEER-ee-ən, not \"HY-per-ion\". Wikipedia – Hyperion (tree))"
+        },
+        {
+          "prompt": "Rocket fuels that ignite on contact",
+          "answer": "Hypergolic",
+          "answerLetter": null,
+          "accept": [],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": "Promoted from hard spares Dec 2026. Wikipedia – Hypergolic propellant"
+        }
+      ]
+    },
+    "iso:s1": {
+      "key": "iso:s1",
+      "familyId": "iso",
+      "stageNum": 1,
+      "tileLabel": "Iso",
+      "hostIntro": null,
+      "questions": [
+        {
+          "prompt": "2-propanol, aka rubbing alcohol",
+          "answer": "Isopropyl alcohol",
+          "answerLetter": null,
+          "accept": [
+            "isopropanol"
+          ],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": "Accept isopropanol. Wikipedia – Isopropyl alcohol"
+        },
+        {
+          "prompt": "Triangle with two equal sides",
+          "answer": "Isosceles",
+          "answerLetter": null,
+          "accept": [],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": "Iso- + skelos (leg)."
+        },
+        {
+          "prompt": "Lines on a weather map joining equal pressure",
+          "answer": "Isobar",
+          "answerLetter": null,
+          "accept": [],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": "Iso- + baros (pressure)."
+        },
+        {
+          "prompt": "Camera sensitivity setting (acronym)",
+          "answer": "ISO",
+          "answerLetter": null,
+          "accept": [],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": "Pronounced eye-ess-oh. ISO – About us"
+        },
+        {
+          "prompt": "Different properties in different directions, like wood grain",
+          "answer": "Anisotropic",
+          "answerLetter": null,
+          "accept": [],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": "Curve ball: an- + iso- + tropos."
+        },
+        {
+          "prompt": "Pupils of unequal size",
+          "answer": "Anisocoria",
+          "answerLetter": null,
+          "accept": [],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": "Promoted from hard spares Dec 2026. An- + iso- + korē (pupil)."
+        }
+      ]
+    },
+    "iso:s3": {
+      "key": "iso:s3",
+      "familyId": "iso",
+      "stageNum": 3,
+      "tileLabel": "Iso 3",
+      "hostIntro": null,
+      "questions": [
+        {
+          "prompt": "Map line joining equal temperature",
+          "answer": "Isotherm",
+          "answerLetter": null,
+          "accept": [],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": "Promoted from easy spares Dec 2026."
+        },
+        {
+          "prompt": "Crustacean group including woodlice",
+          "answer": "Isopod",
+          "answerLetter": null,
+          "accept": [],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": ""
+        },
+        {
+          "prompt": "Sports-drink category (e.g. Powerade)",
+          "answer": "Isotonic",
+          "answerLetter": null,
+          "accept": [],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": ""
+        },
+        {
+          "prompt": "Drawing style with 120° axes",
+          "answer": "Isometric",
+          "answerLetter": null,
+          "accept": [],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": ""
+        },
+        {
+          "prompt": "Foam plastic precursor (e.g. MDI)",
+          "answer": "Diisocyanate",
+          "answerLetter": null,
+          "accept": [],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": "Curve ball"
+        },
+        {
+          "prompt": "Atom variant with same element, different neutrons",
+          "answer": "Isotope",
+          "answerLetter": null,
+          "accept": [],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": ""
+        }
+      ]
+    },
+    "geometry:s1": {
+      "key": "geometry:s1",
+      "familyId": "geometry",
+      "stageNum": 1,
+      "tileLabel": "Geometry",
+      "hostIntro": null,
+      "questions": [
+        {
+          "prompt": "Lines in a flat plane that never meet",
+          "answer": "Parallel",
+          "answerLetter": null,
+          "accept": [],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": "If two infinite lines that share a plane never intersect in Euclidean geometry, they must be parallel. (Euclidean rules out spherical/hyperbolic objections; sharing a plane rules out skew lines.)"
+        },
+        {
+          "prompt": "Most influential geometry textbook ever",
+          "answer": "Euclid's Elements",
+          "answerLetter": null,
+          "accept": [],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": "Not strictly the first; earlier Elements (e.g. Hippocrates of Chios) are lost"
+        },
+        {
+          "prompt": "Number of Platonic solids",
+          "answer": "5",
+          "answerLetter": null,
+          "accept": [],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": ""
+        },
+        {
+          "prompt": "Degrees of freedom of an object free to move and rotate in 3D",
+          "answer": "6",
+          "answerLetter": null,
+          "accept": [],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": "Must say 3D; in 2D it is 3"
+        },
+        {
+          "prompt": "Non-parallel lines that never meet",
+          "answer": "Skew lines",
+          "answerLetter": null,
+          "accept": [],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": "Only possible in 3D"
+        },
+        {
+          "prompt": "Angle sum of a Euclidean triangle",
+          "answer": "180°",
+          "answerLetter": null,
+          "accept": [
+            "180 degrees"
+          ],
+          "kind": "standard",
+          "spotOptions": null,
+          "spotImages": null,
+          "images": [],
+          "hostNotes": "Also: 180 degrees. Promoted from hard spares Dec 2026."
+        }
+      ]
     }
   },
   "familyNextStage": {
-    "carolina-places": {}
+    "countries": {
+      "s1": "countries:s2",
+      "s2": "countries:s3"
+    },
+    "counting-roots": {
+      "s1": "counting-roots:s2",
+      "s2": "counting-roots:s3"
+    },
+    "te-reo": {
+      "s1": "te-reo:s2",
+      "s2": "te-reo:s3"
+    },
+    "named-in-honour": {
+      "s1": "named-in-honour:s2",
+      "s2": "named-in-honour:s3"
+    },
+    "design-deep-cuts": {
+      "s1": "design-deep-cuts:s2",
+      "s2": "design-deep-cuts:s3"
+    },
+    "human-traits-animals": {
+      "s1": "human-traits-animals:s2",
+      "s2": "human-traits-animals:s3"
+    },
+    "carolinaese": {
+      "s1": "carolinaese:s2",
+      "s2": "carolinaese:s3"
+    },
+    "carolina-places": {},
+    "sci-fi-on-screen": {
+      "s1": "sci-fi-on-screen:s2"
+    },
+    "superlative-animals": {
+      "s1": "superlative-animals:s2"
+    },
+    "world-leaders": {
+      "s1": "world-leaders:s2",
+      "s2": "world-leaders:s3"
+    },
+    "music": {
+      "s1": "music:s2"
+    },
+    "warriors": {
+      "s1": "warriors:s2"
+    },
+    "tongue-twisters": {
+      "s1": "tongue-twisters:s2"
+    },
+    "hyper": {},
+    "iso": {
+      "s1": "iso:s3"
+    },
+    "geometry": {}
   },
   "skipped": [
-    "countries stage 1: 5 questions (need exactly 6 in countries.md)",
-    "countries stage 1 (no board rows in countries.md)",
-    "countries stage 2: 5 questions (need exactly 6 in countries.md)",
-    "countries stage 2 (no board rows in countries.md)",
-    "countries stage 3: 5 questions (need exactly 6 in countries.md)",
-    "countries stage 3 (no board rows in countries.md)",
-    "countries (no stages)",
-    "counting-roots stage 1: 5 questions (need exactly 6 in counting-roots.md)",
-    "counting-roots stage 1 (no board rows in counting-roots.md)",
-    "counting-roots stage 2: 5 questions (need exactly 6 in counting-roots.md)",
-    "counting-roots stage 2 (no board rows in counting-roots.md)",
-    "counting-roots stage 3: 5 questions (need exactly 6 in counting-roots.md)",
-    "counting-roots stage 3 (no board rows in counting-roots.md)",
-    "counting-roots (no stages)",
-    "te-reo stage 1: 5 questions (need exactly 6 in te-reo.md)",
-    "te-reo stage 1 (no board rows in te-reo.md)",
-    "te-reo stage 2: 5 questions (need exactly 6 in te-reo.md)",
-    "te-reo stage 2 (no board rows in te-reo.md)",
-    "te-reo stage 3: 5 questions (need exactly 6 in te-reo.md)",
-    "te-reo stage 3 (no board rows in te-reo.md)",
-    "te-reo (no stages)",
-    "named-in-honour stage 1: 5 questions (need exactly 6 in named-in-honour.md)",
-    "named-in-honour stage 1 (no board rows in named-in-honour.md)",
-    "named-in-honour stage 2: 5 questions (need exactly 6 in named-in-honour.md)",
-    "named-in-honour stage 2 (no board rows in named-in-honour.md)",
-    "named-in-honour stage 3: 5 questions (need exactly 6 in named-in-honour.md)",
-    "named-in-honour stage 3 (no board rows in named-in-honour.md)",
-    "named-in-honour (no stages)",
-    "design-deep-cuts stage 1: 5 questions (need exactly 6 in design-deep-cuts.md)",
-    "design-deep-cuts stage 1 (no board rows in design-deep-cuts.md)",
-    "design-deep-cuts stage 2: 5 questions (need exactly 6 in design-deep-cuts.md)",
-    "design-deep-cuts stage 2 (no board rows in design-deep-cuts.md)",
-    "design-deep-cuts stage 3: 5 questions (need exactly 6 in design-deep-cuts.md)",
-    "design-deep-cuts stage 3 (no board rows in design-deep-cuts.md)",
-    "design-deep-cuts (no stages)",
-    "human-traits-animals stage 1: 5 questions (need exactly 6 in human-traits-animals.md)",
-    "human-traits-animals stage 1 (no board rows in human-traits-animals.md)",
-    "human-traits-animals stage 2: 5 questions (need exactly 6 in human-traits-animals.md)",
-    "human-traits-animals stage 2 (no board rows in human-traits-animals.md)",
-    "human-traits-animals stage 3: 5 questions (need exactly 6 in human-traits-animals.md)",
-    "human-traits-animals stage 3 (no board rows in human-traits-animals.md)",
-    "human-traits-animals (no stages)",
-    "carolinaese stage 1: 4 questions (need exactly 6 in carolinaese.md)",
-    "carolinaese stage 1 (no board rows in carolinaese.md)",
-    "carolinaese stage 2: 5 questions (need exactly 6 in carolinaese.md)",
-    "carolinaese stage 2 (no board rows in carolinaese.md)",
-    "carolinaese stage 3: 5 questions (need exactly 6 in carolinaese.md)",
-    "carolinaese stage 3 (no board rows in carolinaese.md)",
-    "carolinaese (no stages)",
-    "sci-fi-on-screen stage 1: 5 questions (need exactly 6 in sci-fi-fantasy.md)",
-    "sci-fi-on-screen stage 1 (no board rows in sci-fi-fantasy.md)",
-    "sci-fi-on-screen stage 2: 5 questions (need exactly 6 in made-in-nz.md)",
-    "sci-fi-on-screen stage 2 (no board rows in made-in-nz.md)",
-    "sci-fi-on-screen (no stages)",
-    "superlative-animals stage 1: 5 questions (need exactly 6 in superlative-animals.md)",
-    "superlative-animals stage 1 (no board rows in superlative-animals.md)",
-    "superlative-animals stage 2: 5 questions (need exactly 6 in nz-animals.md)",
-    "superlative-animals stage 2 (no board rows in nz-animals.md)",
-    "superlative-animals (no stages)",
-    "world-leaders stage 1: 5 questions (need exactly 6 in world-leaders.md)",
-    "world-leaders stage 1 (no board rows in world-leaders.md)",
-    "world-leaders stage 2: 5 questions (need exactly 6 in world-leaders.md)",
-    "world-leaders stage 2 (no board rows in world-leaders.md)",
-    "world-leaders stage 3: 3 questions (need exactly 6 in world-leaders.md)",
-    "world-leaders stage 3 (no board rows in world-leaders.md)",
-    "world-leaders (no stages)",
-    "music stage 1: 5 questions (need exactly 6 in music.md)",
-    "music stage 1 (no board rows in music.md)",
-    "music stage 2: 5 questions (need exactly 6 in music.md)",
-    "music stage 2 (no board rows in music.md)",
-    "music (no stages)",
-    "warriors stage 1: 5 questions (need exactly 6 in warriors.md)",
-    "warriors stage 1 (no board rows in warriors.md)",
-    "warriors stage 2: 5 questions (need exactly 6 in warriors.md)",
-    "warriors stage 2 (no board rows in warriors.md)",
-    "warriors (no stages)",
-    "tongue-twisters stage 1: 5 questions (need exactly 6 in tongue-twisters.md)",
-    "tongue-twisters stage 1 (no board rows in tongue-twisters.md)",
-    "tongue-twisters stage 2: 5 questions (need exactly 6 in tongue-twisters.md)",
-    "tongue-twisters stage 2 (no board rows in tongue-twisters.md)",
-    "tongue-twisters (no stages)",
-    "hyper stage 1: 5 questions (need exactly 6 in hyper.md)",
-    "hyper stage 1 (no board rows in hyper.md)",
-    "hyper (no stages)",
-    "iso stage 1: 5 questions (need exactly 6 in iso.md)",
-    "iso stage 1 (no board rows in iso.md)",
-    "iso (no stages)",
     "geometry: stages TBD",
     "music: stage 3 TBD (not in build)",
     "warriors: stage 3 TBD",

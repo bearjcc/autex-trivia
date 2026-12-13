@@ -38,6 +38,7 @@ Host or designated reader reads the twister aloud to the room (may repeat once o
 | tongue-twisters-r1-03 | A red lorry and a yellow lorry each load forty-four flour sacks on a tight schedule around a round roundabout. Half the red lorry's load rolls off. How many flour sacks stay on the red lorry? | 22 | 3 | | 44 ÷ 2 = 22 | **schedule**, **lorry** | **Half the load** |
 | tongue-twisters-r1-04 | Six sick fish-and-chip shops on Greys Avenue sold sixty zebra-striped tomatoes before Tuesday tea; each shop sold the same tally. How many tomatoes did each shop sell? | 10 | 4 | | 60 ÷ 6 = 10 | **fish and chips**, **tomato**, **Tuesday**, **tea** | Kiwi-original |
 | tongue-twisters-r1-05 | Peter Piper picked a peck of pickled peppers from the herb patch — fresh **herbs**, not dried. A bushel holds four pecks. How many pecks fill half a bushel? | 2 | 5 | | 4 × ½ = 2 | **herbs**, **peck** / **bushel** | **Curve ball** |
+| tongue-twisters-r1-06 | Six sleek swans swam swiftly south past six fish-and-chip shops; each shop shelled six small snails for sauce. How many snails shelled? | 36 | 6 | | 6 × 6 = 36 | **fish and chips**, **six** | Promoted from hard spares Dec 2026. |
 
 ## Stage 2 set
 
@@ -50,6 +51,7 @@ Host or designated reader reads the twister aloud to the room (may repeat once o
 | tongue-twisters-r2-03 | Four kererū kept kiwi fruit in a deck-side garage; two trampers on the Kāpiti **route** took two kiwi fruit each. How many kiwi fruit left? | 8 | 3 | | 12 − 4 = 8 | **deck**, **garage**, **route** | Started **twelve** fruit |
 | tongue-twisters-r2-04 | Peter Piper's peck is one quarter of a bushel. Peck-picker Piper picks two full bushels of peppers. How many pecks? | 8 | 4 | | 4 × 2 = 8 | **peck** | 4 pecks per bushel |
 | tongue-twisters-r2-05 | Twenty-six zoo floats file past; zebras graze only at the **zed** float, with zucchini and zero tomatoes. How many floats feed the zebras? | 1 | 5 | | Only the **zed** float | **zed** vs **zee**, **zebra** | **Curve ball** — answer **1**, not 26 |
+| tongue-twisters-r2-06 | Irish wristwatch shop: three wristwatches for thirty-six euros. Euros each? | 12 | 6 | | 36 ÷ 3 = 12 | **garage**, **schedule** | Promoted from hard spares Dec 2026. |
 
 ## Stage 3 — TBD
 

@@ -33,7 +33,7 @@
 
 ## Stage 1 set — translate it
 
-Four phrases · easiest first (**max five**; Tar Heel moved to Stage 3 spot-the-fake).
+**Six** phrases · easiest first (Tar Heel on Stage 3 spot-the-fake).
 
 | ID | Prompt (Bear reads) | Answer | Diff | Used | Notes |
 |----|---------------------|--------|------|------|-------|
@@ -41,6 +41,8 @@ Four phrases · easiest first (**max five**; Tar Heel moved to Stage 3 spot-the-
 | carolinaese-s1-02 | **buggy** | Shopping trolley | 2 | | **Also:** shopping cart, trolley, cart. Grocery **buggy** in NC/SC. DARE *buggy*. |
 | carolinaese-s1-03 | **pocketbook** | Handbag | 3 | | **Also:** purse, bag. DARE *pocketbook*. |
 | carolinaese-s1-04 | **Coke** | Fizzy drink | 4 | | **Also:** soft drink, soda, pop; **lemonade** if clearly sweet carbonated (NZ). Generic **Coke** for soft drinks in the South. |
+| carolinaese-s1-05 | **sweet tea** | Iced tea | 5 | | **Also:** sweet iced tea. Palate cleanser; promoted from translate spares Dec 2026. |
+| carolinaese-s1-06 | **biscuit** (breakfast) | Scone | 6 | | **Also:** savoury scone (Kiwi). American **biscuit** ≈ scone, not sweet biscuit. Promoted from translate spares Dec 2026. |
 
 ## Stage 2 set — translate it
 
@@ -53,6 +55,7 @@ Five phrases · harder.
 | carolinaese-s2-03 | **all the way** (e.g. “burger **all the way**”) | With everything | 3 | | **Also:** fully loaded, the works, all toppings/condiments. Sandwiches generally in the Carolinas; hot dog example: chilli, slaw, mustard, onions. |
 | carolinaese-s2-04 | **hush puppy** | Corn fritter | 4 | | **Also:** deep-fried cornmeal ball; savoury **corn fritter** (Kiwi). NC/SC fish camp / BBQ side. |
 | carolinaese-s2-05 | **Get ’er done** | Get it done | 5 | | **Also:** finish it, you got this, **kia kaha** (**host:** cheer-on spirit, not literal *stay strong*). Larry the Cable Guy popularised nationally; Bear heard in NC. |
+| carolinaese-s2-06 | **fixin’ to** | About to | 6 | | Wider Southern; promoted from Deep South spares Dec 2026. **Also:** going to, bout to. |
 
 ## Stage 3 set — spot the fake
 
@@ -65,6 +68,7 @@ Five phrases · harder.
 | carolinaese-s3-03 | **It’s Bo Time** · **Bo-Berry Biscuit** · **Cheerwine** · **Cook Out tray** · **Bo-Grit pie** | Bo-Grit pie | 3 | | **Fake:** **Bo-Grit pie** — not a Bojangles/Carolina chain menu product (Dec 2026: no Bojangles or regional chain item by this name). **Real:** **It’s Bo Time** = Bojangles’ slogan (Charlotte, NC, 1977). **Bo-Berry Biscuit** = Bojangles’ blueberry biscuit. **Cheerwine** = NC-born cherry soft drink (since 1917). **Cook Out tray** = order style at **Cook Out** (NC burger/BBQ chain): tray combo with milkshake, etc. |
 | carolinaese-s3-04 | **might could** · **liked to** · **tump over** · **tump sidewise** | tump sidewise | 4 | | **Fake:** **tump sidewise** — no attested dialect phrase (Dec 2026 search empty; joke extension of **tump**). **Real:** **might could** = might be able to (Southern double modal; Bear heard in NC/SC). **liked to** = nearly / almost (“I liked to have fainted”). **tump over** = tip over / knock over (DARE *tump*; upland South). |
 | carolinaese-s3-05 | **mudcat** · **crawdad** · **chow-chow** · **slough kitten** | slough kitten | 5 | | **Fake:** **slough kitten** — no attested Carolinas food/critter term (Dec 2026 search empty). **Real:** **mudcat** = **catfish**, especially **flathead** / **bullhead**, in NC speech; **mudcat stew** in eastern NC fish-house culture (DARE *mud cat*). **crawdad** = **crayfish** (Southern). **chow-chow** = tangy **relish** (cabbage/onion/pepper mix) common in Carolinas pantries. |
+| carolinaese-s3-06 | **livermush** · **pimento cheese** · **boiled peanuts** · **boiled peanut butter** | boiled peanut butter | 6 | | Promoted from hard spares Dec 2026. **Fake:** **boiled peanut butter** — not a Carolina staple name. **Real:** **livermush** (NC breakfast mush); **pimento cheese**; **boiled peanuts**. |
 
 ## Deep South / rural (not Bear’s Carolinas)
 

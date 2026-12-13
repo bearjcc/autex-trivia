@@ -23,6 +23,7 @@
 | counting-roots-s1-03 | Dull, single-tone delivery | Monotonous | 3 | | **Mono-** + *tonos* |
 | counting-roots-s1-04 | Speaks only one language | Monoglot | 4 | | **Mono-** + *glōtta* |
 | counting-roots-s1-05 | Cloistered figure; from Greek *alone* | Monk | 5 | | *Monachos* ← *monos* |
+| counting-roots-s1-06 | Known by one name only (e.g. Lorde) | Mononymous | 6 | | Promoted from Stage 1 hard spares Dec 2026. |
 
 **Host traps (Stage 1):** **monsoon**, **money**, **Monday**, **lemon**, **harmony**. **Carbon monoxide** — off this stage (two words; *mono-* buried).
 
@@ -50,6 +51,7 @@
 | counting-roots-s2-03 | Altarpiece showing two body forms | **Dimorphic** **diptych** | Two-panel artwork; larva/adult or similar | 3 | | |
 | counting-roots-s2-04 | Satirical figure with two party rosettes and two rings | **Bipartisan** **bigamist** | Light cartoon; no real people | 4 | | |
 | counting-roots-s2-05 | Cartoon snack walking on two legs (hidden *bis-*) | **Bipedal** **biscuit** | Gingerbread person biscuit | 5 | | **Curve ball:** *bis coctus* |
+| counting-roots-s2-06 | Plane towing two-language banner | **Bilingual** **biplane** | Vintage biplane + dual flags | 6 | | Promoted from Stage 2 hard spares Dec 2026. |
 
 **Host traps (Stage 2):** **biology** (*bios*), **biopic**, **bin**, **bird**, **bible**, **digital**, **dinosaur**, **diet**, **dial**, **bikini** (Bikini Atoll — not **bi-** two), **disaster** (Latin **dis-** ill + **astrum** star, not **di-**), **diorama** and **diagram** (Greek **dia-** through/across, not **di-** two).
 
@@ -80,6 +82,7 @@ Accept **Bifocal binoculars** capitalisation either way on paper.
 | counting-roots-s3-03 | Shapes pulsing different colours and beats | **Polychromic** **polyrhythmic** **polygons** | [GIF](../assets/poly/SOURCES.md) multicolour polygons | 3 | `assets/poly/polyrhythmic-polygons.gif` | | |
 | counting-roots-s3-04 | Scholar bust tagged with long words and pantheon | **Polysyllabic** **polytheist** **polymath** | Statue covered in labels / deity icons | 4 | | | |
 | counting-roots-s3-05 | Singing Cyclops with many wives (myth cartoon) | **Polyphonic** **polygamous** **Polyphemus** | One-eyed giant with choir notes + multiple wedding rings; comic, not grotesque | 5 | | | **Closer**; Odysseus foe; all roots genuine |
+| counting-roots-s3-06 | Crystal grain under a microscope | **Polycrystalline** **polymer** **polyhedron** | SEM-style graphic | 6 | | | Promoted from Stage 3 hard spares Dec 2026. |
 
 ### Stage 3 hard spares (three-word phrases)
 

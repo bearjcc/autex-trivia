@@ -17,6 +17,7 @@
 | iso-03 | Lines on a weather map joining equal pressure | Isobar | 3 | | **Iso-** + *baros* (pressure). |
 | iso-04 | Camera sensitivity setting (acronym) | ISO | 4 | | Pronounced **eye-ess-oh**. [ISO – About us](https://www.iso.org/about) |
 | iso-05 | Different properties in different directions, like wood grain | Anisotropic | 5 | | **Curve ball:** *an-* + **iso-** + *tropos*. |
+| iso-06 | Pupils of unequal size | Anisocoria | 6 | | Promoted from hard spares Dec 2026. *An-* + **iso-** + *korē* (pupil). |
 
 **Board tip:** Save **iso-05** for the reveal (equal vs *unequal* directions).
 
@@ -28,12 +29,16 @@
 
 ## Stage 3 set — buried iso (optional)
 
-Host may run **up to five** if the room did well. Mid-word **iso-** morphemes.
+Host may run **six** if the room did well. Mid-word **iso-** morphemes. **Diff** easiest first.
 
-| Prompt | Answer | Notes |
-|--------|--------|-------|
-| Pupils of unequal size | Anisocoria | *An-* + **iso-** + *korē* |
-| Foam plastic precursor (e.g. MDI) | Diisocyanate | *Di-* + **iso-**cyanate group |
+| ID | Prompt | Answer | Diff | Used | Notes |
+|----|--------|--------|------|------|-------|
+| iso-s3-01 | Map line joining equal temperature | Isotherm | 1 | | Promoted from easy spares Dec 2026. |
+| iso-s3-02 | Crustacean group including woodlice | Isopod | 2 | | |
+| iso-s3-03 | Sports-drink category (e.g. Powerade) | Isotonic | 3 | | |
+| iso-s3-04 | Drawing style with 120° axes | Isometric | 4 | | |
+| iso-s3-05 | Foam plastic precursor (e.g. MDI) | Diisocyanate | 5 | | **Curve ball** |
+| iso-s3-06 | Atom variant with same element, different neutrons | Isotope | 6 | | |
 
 ## Hard spares (tie-breakers / head-to-head)
 

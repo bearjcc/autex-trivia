@@ -27,6 +27,7 @@ Five clues · easiest first.
 | design-deep-s1-03 | What design term describes how an object’s shape seems to invite a particular use or grip? | Affordance | 3 | | Don Norman popularised it in *The Design of Everyday Things* (1988); J. J. Gibson coined *affordance* in ecological psychology (1979). |
 | design-deep-s1-04 | Which numbered colour system (e.g. **186 C**, **Pantone 448 C**) is the usual print and brand swatch reference? | Pantone | 4 | | **Also:** PMS (Pantone Matching System). Company name scores. |
 | design-deep-s1-05 | What three-word English phrase is Dieter Rams’s famous Braun design motto? | Less but better | 5 | | **Also:** *Weniger, aber besser* (German). Rams, Vitsoe “10 principles” context. |
+| design-deep-s1-06 | Who founded the **Bauhaus** in Weimar in 1919? | Walter Gropius | 6 | | **Also:** Gropius. Promoted from hard spares Dec 2026. |
 
 ## Stage 2 set
 
@@ -39,6 +40,7 @@ Five clues · harder.
 | design-deep-s2-03 | Which French **Renault** engineer’s name is on the parametric curves now standard in CAD? | Pierre Bézier | 3 | | **Also:** Bézier (surname only). Renault body design, 1960s; curves formalised with Bernstein polynomials. |
 | design-deep-s2-04 | What dummy Latin placeholder text comes from a scrambled passage in Cicero’s *De finibus bonorum et malorum*? | Lorem ipsum | 4 | | McCorduck (1996) and standard design-history accounts; not classical authors at random. |
 | design-deep-s2-05 | Which British designer co-created the **Transport** typeface and national road-sign pictograms with Jock Kinneir? | Margaret Calvert | 5 | | **Also:** Calvert. UK Department for Transport system (1960s–). |
+| design-deep-s2-06 | Who founded the **Bauhaus** in Weimar in 1919? | Walter Gropius | 6 | | **Also:** Gropius. Promoted from hard spares Dec 2026. |
 
 ## Stage 3 set — optional
 
@@ -51,6 +53,7 @@ Five clues · harder.
 | design-deep-s3-03 | Which Irish modernist designed the **E-1027** house and its adjustable side table of the same name? | Eileen Gray | 3 | | **Also:** Gray. Transat / E-1027 furniture; not Ray Eames (different lineage). |
 | design-deep-s3-04 | What was the typeface **Helvetica** called on its 1957 release from Haas’s Foundry? | Neue Haas Grotesk | 4 | | **Also:** Neue Haas Grotesk (no umlaut on paper OK). Linotype / Haas history; not “Helvetica” yet. |
 | design-deep-s3-05 | Which physicist’s **stepped lens** pattern squeezes light in lighthouses, headlights, and slim LED luminaires? | Fresnel | 5 | | **Also:** Augustin-Jean Fresnel. Annular prismatic “Fresnel” lens; lighting and interiors crossover. |
+| design-deep-s3-06 | Who founded the **Bauhaus** in Weimar in 1919? | Walter Gropius | 6 | | **Also:** Gropius. Promoted from hard spares Dec 2026. |
 
 ## Hard spares (tie-breakers / head-to-head)
 

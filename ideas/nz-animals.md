@@ -15,6 +15,7 @@
 | nz-animals-03 | Has a third eye | Tuatara | 3 | | Not a lizard |
 | nz-animals-04 | Rarest dolphin | Māui dolphin | 4 | | Hector's subspecies |
 | nz-animals-05 | 'God of ugly things' | Wētāpunga | 5 | | **Curve ball** |
+| nz-animals-06 | Only mammals that can fly | Bats | 6 | | Promoted from hard spares Dec 2026. Two native NZ species. |
 
 ## Hard spares (tie-breakers / head-to-head)
 

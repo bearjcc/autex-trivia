@@ -23,6 +23,7 @@
 | countries-s1-03 | Name the country | Tuvalu | `assets/flags/tuvalu.svg` | 3 | | |
 | countries-s1-04 | Name the country | Papua New Guinea | `assets/flags/papua-new-guinea.svg` | 4 | | |
 | countries-s1-05 | Name this flag (official name) | Tino Rangatiratanga | `assets/flags/tino-rangatiratanga.svg` | 5 | | **Curve ball** — not a UN state |
+| countries-s1-06 | Name the country | Nepal | `assets/flags/nepal.svg` | 6 | | Non-rectangular flag; promoted from Stage 1 hard spares Dec 2026. |
 
 ### Stage 1 hard spares (flags)
 
@@ -60,6 +61,7 @@ Silhouette on screen; **English** country/territory name. **No overlap** with St
 | countries-s2-03 | Name the state / island (outline) | Tasmania | `assets/flags/outlines/tasmania.svg` | 3 | | |
 | countries-s2-04 | Name the country (outline) | Cuba | `assets/flags/outlines/cuba.svg` | 4 | | |
 | countries-s2-05 | Name the country (outline) | Sri Lanka | `assets/flags/outlines/sri-lanka.svg` | 5 | | **Curve ball** |
+| countries-s2-06 | Name the country (outline) | Malta | `assets/flags/outlines/malta.svg` | 6 | | Promoted from Stage 2 hard spares Dec 2026. |
 
 ### Stage 2 hard spares (outlines)
 
@@ -83,6 +85,7 @@ Show **native name in script**; write **country in English**. **Up to five** on 
 | countries-s3-03 | Ελλάδα | Greece | 3 | | **Elláda** |
 | countries-s3-04 | 한국 | Korea | 4 | | Usually **South Korea** in NZ context |
 | countries-s3-05 | España | Spain | 5 | | **Curve ball** |
+| countries-s3-06 | ישראל | Israel | 6 | | **Yisrael**; promoted from Stage 3 hard spares Dec 2026. |
 
 ### Stage 3 hard spares (endonyms)
 

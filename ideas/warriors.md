@@ -23,6 +23,7 @@ NRL rugby league club. Autex and the Warriors share payroll, parties, marketing,
 | warriors-r1-03 | Acoustics company that owns the Warriors | Autex Group | 3 | | Accept **Autex Industries** |
 | warriors-r1-04 | Men's head coach from 2023 | Andrew Webster | 4 | | |
 | warriors-r1-05 | Warriors and Kiwis captain, 2026 Dally M Captain of the Year | James Fisher-Harris | 5 | | **Curve ball** |
+| warriors-r1-06 | Year of first ARL/NRL top-grade season | 1995 | 6 | | Promoted from easy spares Dec 2026. Was **r1-02**. |
 
 ## Stage 2 set — Warriors NRLW
 
@@ -35,6 +36,7 @@ NRL rugby league club. Autex and the Warriors share payroll, parties, marketing,
 | warriors-r2-03 | Warriors NRLW captain (2025–26) | Apii Nicholls-Pualau | 3 | | Accept **Apii Nicholls** |
 | warriors-r2-04 | First calendar year Warriors fielded an NRLW team | 2018 | 4 | | |
 | warriors-r2-05 | Warriors NRLW ladder finish in 2026 | 7th | 5 | | **Curve ball** |
+| warriors-r2-06 | NRLW seasons missed before the 2025 return | 4 | 6 | | **2021–2024** after **2020**. Promoted from hard spares Dec 2026. |
 
 ## Stage 3 — TBD
 

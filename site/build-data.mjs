@@ -170,6 +170,7 @@ function pickPromptAnswer(row, stageNum, familyId) {
     'Prompt (te reo)',
     'Prompt (on screen)',
     'Prompt (place name)',
+    'Prompt (the thing)',
     'L→C prompt',
     'R1 prompt',
     'R2 prompt',
@@ -180,6 +181,7 @@ function pickPromptAnswer(row, stageNum, familyId) {
     'Answer (fake)',
     'Answer (English)',
     'Answer (gloss)',
+    'Answer (phrase)',
     'L→C answer',
     'C→L answer',
     'R1 answer (thing)',
@@ -344,10 +346,11 @@ const FAMILIES = [
   { id: 'warriors', title: 'Warriors', files: [['warriors.md', 1], ['warriors.md', 2]] },
   { id: 'tongue-twisters', title: 'Tongue twisters', files: [['tongue-twisters.md', 1], ['tongue-twisters.md', 2]] },
   { id: 'hyper', title: 'Hyper', files: [['hyper.md', 1]] },
-  { id: 'iso', title: 'Iso', files: [['iso.md', 1]] },
+  { id: 'iso', title: 'Iso', files: [['iso.md', 1], ['iso.md', 3]] },
+  { id: 'geometry', title: 'Geometry', files: [['geometry.md', 1]] },
 ];
 
-const SKIP_FAMILIES = new Set(['geometry', 'poly', 'flags', 'place-names']);
+const SKIP_FAMILIES = new Set(['poly', 'flags', 'place-names']);
 
 const stages = {};
 const familyNextStage = {};
@@ -376,14 +379,13 @@ for (const fam of FAMILIES) {
 }
 
 [
-  ['geometry', 'stages TBD'],
   ['music', 'stage 3 TBD (not in build)'],
   ['warriors', 'stage 3 TBD'],
   ['tongue-twisters', 'stage 3 TBD'],
   ['sci-fi-on-screen', 'stage 3 TBD'],
   ['superlative-animals', 'stage 3 TBD'],
   ['hyper', 'stages 2–3 TBD'],
-  ['iso', 'stages 2–3 TBD'],
+  ['iso', 'stage 2 TBD'],
 ].forEach(([f, r]) => SKIPPED.push(`${f}: ${r}`));
 
 const out = {

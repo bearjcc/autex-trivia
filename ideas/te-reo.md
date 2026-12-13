@@ -21,6 +21,7 @@
 | te-reo-s1-03 | mahi | work | 3 | | [Te Aka — mahi](https://maoridictionary.co.nz/word/mahi) |
 | te-reo-s1-04 | waka | canoe / vehicle | 4 | | Accept **canoe** or **vehicle**. [Te Aka — waka](https://maoridictionary.co.nz/word/waka) |
 | te-reo-s1-05 | puku | stomach / belly | 5 | | [Te Aka — puku](https://maoridictionary.co.nz/word/puku) |
+| te-reo-s1-06 | hui | meeting | 6 | | **Also:** gathering. Promoted from Stage 1 hard spares Dec 2026. [Te Aka — hui](https://maoridictionary.co.nz/word/hui) |
 
 ### Stage 1 hard spares (tie-breakers / head-to-head)
 
@@ -44,6 +45,7 @@ Te reo **place name** → **English** name (city, island, country). **Diff** eas
 | te-reo-s2-03 | Te Ika-a-Māui | North Island | 3 | | [Te Aka — Te Ika-a-Māui](https://maoridictionary.co.nz/word/te-ika-a-māui) |
 | te-reo-s2-04 | Rakiura | Stewart Island / Rakiura | 4 | | Accept **Stewart Island** or **Rakiura**. |
 | te-reo-s2-05 | Aoraki | Aoraki / Mount Cook | 5 | | Accept **Mount Cook**. |
+| te-reo-s2-06 | Ōtepoti | Dunedin | 6 | | Promoted from Stage 2 easy spares Dec 2026. [Te Aka — Ōtepoti](https://maoridictionary.co.nz/word/ōtepoti) |
 
 ### Stage 2 easy or medium spares (off board)
 
@@ -77,6 +79,7 @@ Te reo **place name** → **English** name (city, island, country). **Diff** eas
 | te-reo-s3-03 | Whakatāne | act like a man | 3 | | From Wairaka: *Kia whakatāne au i ahau* (“I will act like a man”). Accept **like a man** / **I will act like a man**. [Te Aka — Whakatāne](https://maoridictionary.co.nz/word/whakatāne) · [Wikipedia – Whakatāne](https://en.wikipedia.org/wiki/Whakat%C4%81ne) |
 | te-reo-s3-04 | Waitematā | obsidian waters | 4 | | *Wai* (water) + *matā* (obsidian). Accept **the obsidian waters**. “Sparkling water” is a common folk gloss; host: score **obsidian** only unless you warn the room. [Te Aka — Waitematā](https://maoridictionary.co.nz/word/waitematā) · [Wikipedia – Waitematā Harbour](https://en.wikipedia.org/wiki/Waitemat%C4%81_Harbour) |
 | te-reo-s3-05 | Aotearoa | land of the long white cloud | 5 | | **Contested** etymology; host: accept this phrase only. [Te Aka — Aotearoa](https://maoridictionary.co.nz/word/aotearoa) · [NZHistory — Origins of Aotearoa](https://nzhistory.govt.nz/culture/maori-new-zealanders/origins-of-aotearoa) |
+| te-reo-s3-06 | Ōtautahi | place of Tautahi | 6 | | **Also Stage 2** → **Christchurch**. Promoted from Stage 3 hard spares Dec 2026. [Te Aka — Ōtautahi](https://maoridictionary.co.nz/word/ōtautahi) |
 
 ### Stage 3 hard spares (tie-breakers / head-to-head)
 

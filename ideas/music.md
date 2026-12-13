@@ -29,6 +29,7 @@ Prompt = **song title** (year optional). Answer = **artist** (accept featured ar
 | music-r1-03 | *Crazy in Love* (2003) | Beyoncé | f | 3 | | Global staple | [Genius](https://genius.com/Beyonce-crazy-in-love-lyrics) |
 | music-r1-04 | *Don't Dream It's Over* (1986) | Crowded House | m | 4 | | NZ heritage | [Genius](https://genius.com/Crowded-house-dont-dream-its-over-lyrics) |
 | music-r1-05 | *Sway* (1997) | Bic Runga | f | 5 | | **Curve ball** | [Genius](https://genius.com/Bic-runga-sway-lyrics) |
+| music-r1-06 | *Team* (2013) | Lorde | f | 6 | | Promoted from hard spares Dec 2026 (second Lorde slot off default R1). | [Genius](https://genius.com/Lorde-team-lyrics) |
 
 ## Stage 2 set — complete the lyrics
 
@@ -43,6 +44,7 @@ Prompt = **song title** (year optional). Answer = **artist** (accept featured ar
 | music-r2-03 | I got you, and that's all I ___ | want | *I Got You* — Split Enz | m | 3 | | NZ | [Genius](https://genius.com/Split-enz-i-got-you-lyrics) |
 | music-r2-04 | Thunder only happens when it's ___ | raining | *Dreams* — Fleetwood Mac | f | 4 | | | [Genius](https://genius.com/Fleetwood-mac-dreams-lyrics) |
 | music-r2-05 | When I was a broken ___ | soul | *Sway* — Bic Runga | f | 5 | | **Curve ball** — verse, not title | [Genius](https://genius.com/Bic-runga-sway-lyrics) |
+| music-r2-06 | You can dance, you can jive, having the time of your ___ | life | *Dancing Queen* — ABBA | f | 6 | | Promoted from hard spares Dec 2026. | [Genius](https://genius.com/Abba-dancing-queen-lyrics) |
 
 ### Stage 2 lyric verification (full source lines)
 

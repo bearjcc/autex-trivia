@@ -19,6 +19,7 @@ Short prompts; plane and solid geometry.
 | geometry-03 | Number of Platonic solids | 5 | 3 | | |
 | geometry-04 | Degrees of freedom of an object free to move and rotate in 3D | 6 | 4 | | Must say **3D**; in 2D it is 3 |
 | geometry-05 | Non-parallel lines that never meet | Skew lines | 5 | | Only possible in 3D |
+| geometry-06 | Angle sum of a Euclidean triangle | 180° | 6 | | **Also:** 180 degrees. Promoted from hard spares Dec 2026. |
 
 ## Hard spares (tie-breakers / head-to-head)
 

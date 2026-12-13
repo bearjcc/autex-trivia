@@ -26,6 +26,7 @@ Eponyms: things named after people.
 | named-in-honour-03 | Snack named after an earl | Sandwich | John Montagu, 4th Earl of Sandwich (m) | 3 | | |
 | named-in-honour-04 | Programming language named after the first programmer | Ada | Ada Lovelace (f) | 4 | | |
 | named-in-honour-05 | Element 109, named after a physicist who helped discover nuclear fission | Meitnerium | Lise Meitner (f) | 5 | | **Curve ball** |
+| named-in-honour-06 | Meringue dessert named after a Russian ballerina | Pavlova | Anna Pavlova (f) | 6 | | Promoted from Stage 1 cut spares Dec 2026. |
 
 ## Stage 2 set — name the person
 
@@ -38,6 +39,7 @@ Eponyms: things named after people.
 | named-in-honour-r2-03 | Sound the Interislander sails through to Picton | Queen Charlotte | f | 3 | | **Queen Charlotte Sound** |
 | named-in-honour-r2-04 | 1850s women's trousers worn under a skirt | Amelia Bloomer | f | 4 | | **Bloomers** |
 | named-in-honour-r2-05 | Raised-dot writing system for touch reading | Louis Braille | m | 5 | | **Curve ball** · [Wikipedia – Louis Braille](https://en.wikipedia.org/wiki/Louis_Braille) |
+| named-in-honour-r2-06 | NASA's newest flagship space telescope | Nancy Grace Roman | f | 6 | | Promoted from hard spares Dec 2026. Roman Space Telescope. |
 
 ## Stage 3 set — optional
 
@@ -50,6 +52,7 @@ Eponyms: things named after people.
 | named-in-honour-s3-03 | The **bel** and **decibel** used in acoustics and audio are named for which telephone inventor? | Alexander Graham Bell | m | 3 | | **Also:** Bell. Bel = log₁₀ power ratio; decibel = one tenth of a bel. |
 | named-in-honour-s3-04 | The **Apgar score** (0–10) given to newborns minutes after birth honours which American anaesthesiologist? | Virginia Apgar | f | 4 | | **Also:** Apgar. Obstetric quick assessment, 1952. |
 | named-in-honour-s3-05 | ESA’s **ExoMars** rover, built for Mars drilling, is named for which crystallographer whose Photo 51 helped reveal DNA’s structure? | Rosalind Franklin | f | 5 | | **Also:** Franklin. ESA ExoMars **Rosalind Franklin** rover; overlaps theme with hard spare but distinct prompt. [ESA – ExoMars](https://www.esa.int/Science_Exploration/Human_and_Robotic_Exploration/Exploration/ExoMars) |
+| named-in-honour-s3-06 | World's highest mountain, English name | George Everest | m | 6 | | Promoted from hard spares Dec 2026. Surveyor-general of India; peak renamed in his honour. |
 
 ### Stage 1 cut spares (off board)
 

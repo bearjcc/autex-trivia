@@ -36,6 +36,7 @@ Same table rows as Stage 1; read **C→L** prompt → answer with **C→L** lead
 | world-leaders-03 | Giorgia Meloni | Italy (Prime Minister) | Italy prime minister | Giorgia Meloni | 3 | | First woman in the role |
 | world-leaders-04 | Pope Leo XIV | Vatican City (Pope) | Vatican City pope | Pope Leo XIV | 4 | | C→L: accept Leo XIV |
 | world-leaders-05 | Claudia Sheinbaum | Mexico (President) | Mexico president | Claudia Sheinbaum | 5 | | **Curve ball** — Mexico's first female president |
+| world-leaders-06 | Anthony Albanese | Australia (Prime Minister) | Australia prime minister | Anthony Albanese | 6 | | m; promoted from hard spares Dec 2026. Recheck incumbent before play. |
 
 ## Stage 3 set — hard leaders
 
@@ -46,6 +47,9 @@ Optional **up to five** if the room did well. Use **both** L→C and C→L as fo
 | world-leaders-s3-01 | Nayib Bukele | El Salvador (President) | El Salvador president | Nayib Bukele | 1 | | [Wikipedia – Nayib Bukele](https://en.wikipedia.org/wiki/Nayib_Bukele) |
 | world-leaders-s3-02 | Mette Frederiksen | Denmark (Prime Minister) | Denmark prime minister | Mette Frederiksen | 2 | | f |
 | world-leaders-s3-03 | Justin Trudeau | Canada (Prime Minister) | Canada prime minister | Justin Trudeau | 3 | | Recheck incumbent before play |
+| world-leaders-s3-04 | Andy Burnham | United Kingdom (Prime Minister) | UK prime minister | Andy Burnham | 4 | | m; promoted from hard spares Dec 2026. **Trap:** Starmer is incumbent PM. |
+| world-leaders-s3-05 | Sanae Takaichi | Japan (Prime Minister) | Japan prime minister | Sanae Takaichi | 5 | | f; promoted from hard spares Dec 2026. Recheck incumbent before play. |
+| world-leaders-s3-06 | Ulf Kristersson | Sweden (Prime Minister) | Sweden prime minister | Ulf Kristersson | 6 | | m; promoted from hard spares Dec 2026. |
 
 ## Hard spares (tie-breakers / head-to-head)
 

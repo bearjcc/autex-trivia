@@ -29,6 +29,7 @@ Five clues · easiest first.
 | human-traits-s1-03 | What great ape at a Swiss zoo was filmed in 2010 repeatedly carrying and grooming the dried body of its dead infant? | Common chimpanzee | 3 | | **Also:** chimpanzee, chimp. Anderson et al. (2011) *Current Biology*. |
 | human-traits-s1-04 | What New Zealand parrot, born without an upper beak, was seen holding pebbles to preen its feathers (the Willowbank bird Bruce)? | Kea | 4 | | Bastos et al. (2021) *Scientific Reports*. |
 | human-traits-s1-05 | What small reef fish runs cleaning stations where bigger fish queue to have parasites picked from their skin, mouths, and gills? | Cleaner wrasse | 5 | | **Also:** cleaner fish, *Labroides*. Grutter (1999) *Coral Reefs*; Bshary & Grutter (2006) *Biology Letters*. |
+| human-traits-s1-06 | What bird on African mammals removes ticks but also pecks at wound blood? | Oxpecker | 6 | | **Also:** red-billed or yellow-billed oxpecker. Promoted from hard spares Dec 2026. |
 
 ## Stage 2 set
 
@@ -41,6 +42,7 @@ Five clues · harder.
 | human-traits-s2-03 | What bird from New Caledonia cuts pandanus leaves into hooked probes to pull grubs from dead wood? | New Caledonian crow | 3 | | **Also:** NC crow. Manufactures tools, per Shumaker et al. Hunt & Gray (2004) *Science*. |
 | human-traits-s2-04 | What whale’s long song repeats rhyme-like themes at the ends of phrases? | Humpback whale | 4 | | “Rhyme” = rhyme-like structure in ethology, not human poetry. Guinee & Payne (1988) *Ethology*; Arnon et al. (2025) *Science* [doi:10.1126/science.adq7055](https://doi.org/10.1126/science.adq7055). |
 | human-traits-s2-05 | What European rock ant leads a nest-mate to food by tandem running, pausing until the follower catches up? | Rock ant | 5 | | **Also:** *Temnothorax* (e.g. *T. albipennis*). Franks & Richardson (2006) *Nature*. |
+| human-traits-s2-06 | What fish keeps captive mysid shrimps in its algae farm and eats their swarms as fertilizer? | Longfin damselfish | 6 | | Promoted from hard spares Dec 2026. Brooker et al. (2020) *Nat. Ecol. Evol.* |
 
 ## Stage 3 set — optional
 
@@ -53,6 +55,7 @@ Five clues · harder.
 | human-traits-s3-03 | What dolphin in Myanmar cooperates with cast-net fishers, driving fish toward the thrown nets? | Irrawaddy dolphin | 3 | | Tun (2008) and later cooperative-fishing reports. |
 | human-traits-s3-04 | What killer whale was part of the historic Eden, NSW, partnership with shore whalers (including Old Tom at Twofold Bay)? | Killer whale | 4 | | **Also:** orca. Oral history plus documentation; host: historiography, not present-day behaviour. |
 | human-traits-s3-05 | What coral-trout species does a headstand and shimmy to signal a moray eel toward prey hiding in the reef? | Coral trout | 5 | | **Also:** leopard coral trout, *Plectropomus leopardus*. Coordinated hunting with morays: Bshary, Hohner & Ait-el-Mjdoub (2006) *PLoS Biology* (grouper–moray); referential signal: Vail, Manica & Bshary (2013) *Nature Communications* [doi:10.1038/ncomms2781](https://doi.org/10.1038/ncomms2781). |
+| human-traits-s3-06 | What day octopus leads mixed hunting groups with goatfish and groupers in the Red Sea? | Day octopus | 6 | | **Also:** *Octopus cyanea*. Promoted from hard spares Dec 2026. |
 
 ## Stage 3 — TBD
 

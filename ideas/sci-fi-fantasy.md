@@ -19,6 +19,7 @@ Short prompts; mix of film, TV, and literature.
 | sci-fi-fantasy-03 | Catwoman's real name | Selina Kyle | 3 | | |
 | sci-fi-fantasy-04 | Desert planet in *Dune* | Arrakis | 4 | | Accept **Dune** |
 | sci-fi-fantasy-05 | Would fail a Voight-Kampff test | Replicant | 5 | | *Blade Runner*; accept **android** (the novel's term) |
+| sci-fi-fantasy-06 | Spacing Guild navigators' drug in *Dune* | Spice | 6 | | **Also:** melange. Promoted from hard spares Dec 2026. |
 
 ## Stage 3 — TBD
 
