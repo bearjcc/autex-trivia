@@ -77,6 +77,9 @@ body {
 }
 
 .question-body--centered {
+  flex: 1;
+  width: 100%;
+  min-height: 0;
   justify-content: center;
   align-items: center;
   text-align: center;
@@ -89,6 +92,9 @@ body {
 }
 
 .question-body--pickone {
+  flex: 1;
+  width: 100%;
+  min-height: 0;
   justify-content: center;
   align-items: center;
 }
@@ -103,6 +109,9 @@ body {
 }
 
 .question-body--answer {
+  flex: 1;
+  width: 100%;
+  min-height: 0;
   justify-content: center;
   align-items: center;
   text-align: center;
@@ -178,7 +187,7 @@ body {
 
 .team-grid {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 0.45rem 0.65rem;
   width: 100%;
   max-width: min(98vw, 80rem);
@@ -189,24 +198,25 @@ body {
 }
 
 .team-grid-item {
-  display: grid;
-  grid-template-rows: 1fr auto;
-  grid-template-columns: 1fr;
-  align-items: end;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  justify-content: flex-end;
   min-width: 0;
-  min-height: 0;
 }
 
 .team-logo-slot {
-  width: 100%;
-  aspect-ratio: 1;
-  max-height: min(24vh, calc((100vh - 11rem) / 2.2));
+  --logo-box: min(100%, 21vh, calc((100vh - 10.5rem) / 2.4));
+  width: var(--logo-box);
+  height: var(--logo-box);
+  flex: 0 0 auto;
+  align-self: center;
   display: flex;
   align-items: center;
   justify-content: center;
   background: #ffffff;
   padding: 0.3rem;
-  min-height: 0;
+  overflow: hidden;
 }
 
 .team-logo-slot--blank {
@@ -228,13 +238,13 @@ body {
   font-size: max(2.4vh, clamp(0.75rem, 1.2vw, 1.05rem));
   font-weight: var(--hero-weight);
   line-height: 1.2;
-  margin: 0.3rem 0 0;
+  margin: 0.35rem 0 0;
   letter-spacing: var(--letter-space);
   max-width: 100%;
-  min-height: 2.4em;
-  display: -webkit-box;
-  -webkit-box-orient: vertical;
-  -webkit-line-clamp: 2;
+  height: 2.5em;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
   overflow: hidden;
   align-self: stretch;
 }
@@ -822,9 +832,5 @@ body.chrome-visible .toolbar,
 @media (max-width: 900px) {
   .team-grid {
     grid-template-columns: repeat(2, 1fr);
-  }
-
-  .team-grid-item img {
-    min-height: 180px;
   }
 }
