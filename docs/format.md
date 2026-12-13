@@ -9,9 +9,9 @@ Autex design team trivia uses **category families**: each family has **three sta
 1. Host introduces the family (column title may stay secret for [hidden-word](#category-type-hidden-category-word) types).
 2. **Stage 1** — **up to 5** clues, easiest first; host reads **in order** (no picking from a grid).
 3. **Stage 2** — **up to 5** harder clues; same family theme or twist; **fresh answers** (no repeated scored answer from Stage 1 in that family), except [Animals with human traits](#animals-with-human-traits-answer-style) where the same species may recur when the clue describes different behaviour.
-4. **Stage 3** — **optional**, **up to 5** really hard clues. Host plays Stage 3 **only if the room did well** on Stages 1–2; otherwise skip. Extra rungs stay in the bank as **spares**.
+4. **Stage 3** — **optional**, **up to 5** really hard clues. Host plays Stage 3 **only if the room did well** on Stages 1–2; otherwise skip. Extra rungs stay in the bank as **spares**. Some families use a different **stage format** in Stage 3 only (see [Spot the fake](#stage-format-spot-the-fake)); Stages 1–2 stay on that family’s usual format.
 
-**Board cap:** Every stage of every family keeps a **maximum of five** clues on the default board (see [`ideas/`](ideas/) — cut rows move to that family's spares, not deleted).
+**Board cap:** Every stage of every family keeps a **maximum of five** clues on the default board (see [`ideas/`](ideas/) — cut rows move to that family's spares, not deleted). A **spot-the-fake** row counts as **one clue** even though the host reads several terms.
 
 Everyone writes on **paper** (pens; no phones), **solo** or in **2-person teams** (one combined score per pair). Host collects or marks sheets after each stage (or each family).
 
@@ -72,9 +72,21 @@ Each category file notes anything **awkward on paper** under **Paper answers** (
 | **World leaders** | Leader → country | Country + role → leader | Hard leaders | [`world-leaders.md`](../ideas/world-leaders.md) (Stage 3 in file) |
 | **Animals with human traits** | Tool use, self-awareness, grief | Farms, tool manufacture, rhyme in song | Mutualism with fishers, historic orca | [`human-traits-animals.md`](../ideas/human-traits-animals.md) |
 | **Design deep cuts** | Type, print, UX terms | Acoustics specs, curves, signage | G3 continuity, Class-A surfacing | [`design-deep-cuts.md`](../ideas/design-deep-cuts.md) |
-| **Carolinaese** | y’all, buggy, Tar Heel… | cattywampus, hush puppy… | Bo Time, might could… | [`carolinaese.md`](../ideas/carolinaese.md) |
+| **Carolinaese** | Translate: y’all, buggy… | Translate: cattywampus… | Spot the fake (5 sets) | [`carolinaese.md`](../ideas/carolinaese.md) |
 
 Stage 3 **TBD** rows are intentional gaps; the ideas file holds a one-line suggestion until Bear commissions a full set.
+
+### Stage format: Spot the fake
+
+Reusable **stage** mechanic (any family; first use: [Carolinaese](../ideas/carolinaese.md) Stage 3).
+
+1. Host reads **3–4** items aloud (terms, titles, names — whatever the bank specifies).
+2. **Exactly one** item is **invented** or not attested; the rest are real within the category rules.
+3. Players write **only the fake** (spelling close enough to identify it).
+4. **1 point** per row if correct; no partial credit for listing reals.
+5. Bank **Notes** must include: verification that the fake is **not** a real term/product; **one-line host reveal** for each real item (meaning, who/what it is).
+
+Document fakes with how they were checked (e.g. DARE, product menu, web corpus). Other families may adopt the same format in Stage 2 or 3 by stating it in the category file header.
 
 ### Animals with human traits (answer style)
 
