@@ -1,52 +1,51 @@
 # Carolina places: spot the fictional
 
-**North Carolina** geography: each clue is a **[spot the fake](../docs/format.md#stage-format-spot-the-fake)** list — **three real** NC places plus **one genuinely fictional** place (sci-fi, fantasy, or on set 1 only **Mayberry**-style TV). Players who know the reference should **recognise** the fiction; **sound-matching** stops the fake shouting its name.
+**The Carolinas** (North Carolina + South Carolina). Each clue is a **themed list of three** names. Bear asks: **Which one is NOT a real place in the Carolinas?** The odd one out is either **fictional** or a **real place outside NC/SC** (still only one correct answer per row).
 
-**Sound-matching:** Pair **English-sounding fiction** (**Hogsmeade**, **Rivendell**, **Sunnydale**, **Tree Hill**) with **English-named** NC places (e.g. **Nags Head**, **Kill Devil Hills**, **Boone**, **Fuquay-Varina**, **Wrightsville Beach**, **Morehead City**, **Blowing Rock**, **Topsail**). Pair **exotic-sounding fiction** (**Dagobah**, **Naboo**, **Gallifrey**, **Lothlórien**) with **Native-derived** NC toponyms (e.g. **Hatteras**, **Ocracoke**, **Neuse**, **Pamlico**, **Cullowhee**, **Swannanoa**, **Watauga**, **Nantahala**). **One LOTR answer on the default board** only (**Rivendell**); **Lothlórien** lives in spares.
+**Host:** Read the theme line, then the three names. Players write the **one** that is not a real Carolinas place (**1 point**). Use **Notes** for host reveals (including “real, but in Texas / Florida / …”).
 
-**Red herring (hardest set):** One **real** NC place whose name is **also famous fiction** (not generic **Rock Hill** / **Greenville** types) sits in a list so the scored fake is still a **made-up** locale. **Host reveal:** name the red herring and that it is **real** (e.g. “**Bat Cave** is real!”).
+**Respect (Bear):** Do **not** use **tribe or nation names** as list items. **Occoneechee** here means the **state natural area** near Hillsborough, NC — the documented **place name**, not a nation trivia clue.
 
-**Host:** Bear reads four names; players write the **fictional** one (**1 point**). Then **Notes** (reals + fiction source + red herring if any).
+**No diacritics** in prompts or answers.
 
-**Respect (Bear):** No **tribe or nation names** as items, no **invented pseudo-Native** words, no fiction **named for real nations** (e.g. *Pawnee*).
+**Cross-family:** Avoid reusing [`sci-fi-fantasy.md`](sci-fi-fantasy.md) board answers as the odd-one-out (e.g. **Arrakis**).
 
-**Cross-family:** No [`sci-fi-fantasy.md`](sci-fi-fantasy.md) board answers (e.g. **Arrakis**). Fiction must not be a real NC community (**Avon**, NC is real — unused).
-
-**Paper answers:** Place name; **Lothlorien** without macron OK.
-
-**Verified as of:** 13 December 2026.
+**Verified as of:** 13 December 2026 (Bear brief).
 
 **Event assignment:** none yet.
 
-**Stages:** **Stage 1 only** (five sets).
+**Stages:** **Stage 1 only** — five sets, easiest first.
 
-## Stage 1 set — spot the fictional
+## Stage 1 set — which is NOT in the Carolinas?
 
-Five sets · easiest first.
-
-| ID | Prompt (Bear reads the list) | Answer (fictional) | Diff | Used | Notes |
-|----|------------------------------|-------------------|------|------|-------|
-| carolina-places-s1-01 | **Asheville** · **Wilmington** · **Mayberry** · **Raleigh** | Mayberry | 1 | | **Sound:** English / Anglo place names + TV gimme. **Fiction:** **Mayberry**, NC — *The Andy Griffith Show*; inspired by **Mount Airy**, NC. **Real:** **Asheville** — Buncombe County city. **Wilmington** — Cape Fear port. **Raleigh** — capital. |
-| carolina-places-s1-02 | **Hatteras** · **Ocracoke** · **Pamlico** · **Dagobah** | Dagobah | 2 | | **Sound:** Native-derived coast + exotic. **Fiction:** **Dagobah** — *Star Wars: The Empire Strikes Back* (1980). **Real:** **Hatteras** — Outer Banks island / cape. **Ocracoke** — Hyde County island community. **Pamlico** — Pamlico Sound / river. |
-| carolina-places-s1-03 | **Nags Head** · **Kill Devil Hills** · **Topsail** · **Hogsmeade** | Hogsmeade | 3 | | **Sound:** English Outer Banks / coast + English fantasy. **Fiction:** **Hogsmeade** — *Harry Potter* (Rowling). **Real:** **Nags Head** — Dare County. **Kill Devil Hills** — Dare County town. **Topsail** — Topsail Island, Onslow/Pender. |
-| carolina-places-s1-04 | **Fuquay-Varina** · **Wrightsville Beach** · **Morehead City** · **Tree Hill** | Tree Hill | 4 | | **Sound:** English Piedmont / coast towns + English TV fiction. **Fiction:** **Tree Hill**, NC — *One Tree Hill* (filmed Wilmington area). **Real:** **Fuquay-Varina** — Wake County town. **Wrightsville Beach** — New Hanover beach town. **Morehead City** — Carteret County port. |
-| carolina-places-s1-05 | **Bat Cave** · **Cullowhee** · **Swannanoa** · **Rivendell** | Rivendell | 5 | | **Sound:** Native-derived western NC + English LOTR (only board LOTR answer). **Red herring:** **Bat Cave** is **real** — unincorporated community, **Henderson County**, NC (ZIP **28710**); name predates Batman; players may wrongly cross it off as “comic fiction.” **Host:** “**Bat Cave** is real!” **Fiction:** **Rivendell** — Tolkien, *The Lord of the Rings*. **Real:** **Cullowhee** — Jackson County (WCU). **Swannanoa** — Buncombe County community on Swannanoa River. |
+| ID | Theme (host says) | Prompt (three names) | Answer | Diff | Used | Notes |
+|----|-------------------|----------------------|--------|------|------|-------|
+| carolina-places-s1-01 | Alliterative **-ville / -berry** | **Mooresville** · **Morrisville** · **Mayberry** | Mayberry | 1 | | **NOT Carolinas:** **Mayberry** — fictional NC town, *The Andy Griffith Show*; tone based on real **Mount Airy**, NC. **Real:** **Mooresville** — Iredell County, NC (Lake Norman area). **Morrisville** — Wake County, NC (Triangle). |
+| carolina-places-s1-02 | Same suffix **Hill** | **Rock Hill** · **Chapel Hill** · **Blue Hill** | Blue Hill | 2 | | **NOT Carolinas:** **Blue Hill** — well-known as **Blue Hill, Maine** (and other US Blues); **not** an attested NC/SC town name in GNIS/postal lists (Dec 2026). **Host:** not **Blue Ridge** (real mountains); players may joke about “Blue Hill apartments” — still score **Blue Hill**. **Real:** **Rock Hill** — city, York County, **SC**. **Chapel Hill** — Orange County, **NC** (UNC). |
+| carolina-places-s1-03 | Native American–derived names | **Occoneechee** · **Ocracoke** · **Okeechobee** | Okeechobee | 3 | | **NOT Carolinas:** **Okeechobee** — lake / city in **Florida** (Seminole country). **Real:** **Occoneechee** — **Occoneechee Mountain State Natural Area**, Orange County, **NC** (Hillsborough area; place name on state park). **Ocracoke** — island / village, Hyde County, **NC**, Outer Banks. |
+| carolina-places-s1-04 | Weird names (sound made-up) | **Bat Cave** · **Lizard Lick** · **Possum Kingdom** | Possum Kingdom | 4 | | **NOT Carolinas:** **Possum Kingdom** — reservoir / community name in **Texas** (not NC/SC). **Real:** **Bat Cave** — unincorporated community, **Henderson County**, NC (ZIP 28710; named for a cave). **Lizard Lick** — unincorporated community, **Wake County**, NC (east of Raleigh; pop-culture fame from *Lizard Lick Towing*). |
+| carolina-places-s1-05 | Beach / island (coastal) | **Holden Beach** · **Isle of Palms** · **Amity Island** | Amity Island | 5 | | **NOT Carolinas:** **Amity Island** — fictional setting of *Jaws* (filmed on Martha’s Vineyard, **Massachusetts**; not a real Carolinas beach). **Real:** **Holden Beach** — Brunswick County, **NC**. **Isle of Palms** — city on barrier island, Charleston County, **SC**. |
 
 ## Hard spares (tie-breakers)
 
-| Prompt (list) | Answer (fictional) | Notes |
-|---------------|-------------------|-------|
-| **Tuckasegee** · **Watauga** · **Nantahala** · **Lothlórien** | Lothlórien | **Sound:** exotic + native western. **Fiction:** **Lothlórien** (accept **Lothlorien**) — *LOTR* spare (not on default board with **Rivendell**). **Real:** rivers / gorge / county names in western NC. |
-| **Neuse** · **Currituck** · **Endor** · **Naboo** | Naboo | **Sound:** native + exotic SW. **Red herring spare:** **Endor** is **real** — **Endor Iron Furnace** historic area / community name, **Lee County**, NC (state historic site); biblical toponym, *Star Wars* forest moon is unrelated fiction. **Host:** “**Endor** is real!” **Fiction:** **Naboo** — *Star Wars* prequels. **Real:** **Neuse** river; **Currituck** sound / county. |
-| **Boone** · **Blowing Rock** · **Banner Elk** · **Sunnydale** | Sunnydale | **Sound:** English mountain towns + English TV. **Fiction:** **Sunnydale** — *Buffy the Vampire Slayer*. **Real:** **Boone**, **Blowing Rock**, **Banner Elk** — Avery/Watauga/Caldwell high country. |
-| **Hatteras** · **Ocracoke** · **Neuse** · **Gallifrey** | Gallifrey | **Sound:** native + exotic *Doctor Who*. **Fiction:** **Gallifrey**. **Real:** as named (all NC). |
+| Theme | Prompt (three names) | Answer | Notes |
+|-------|----------------------|--------|-------|
+| Also famous as fiction (real NC red herring) | **Endor** · **Hatteras** · **Gotham City** | Gotham City | **NOT Carolinas:** **Gotham City** — Batman fiction. **Real:** **Endor** — **Endor Iron Furnace** / community name, **Lee County**, NC (historic site; biblical toponym; unrelated to *Star Wars* moon). **Hatteras** — Dare County, NC. |
+| Exotic-sounding (old bank, 3-up) | **Hatteras** · **Ocracoke** · **Dagobah** | Dagobah | **Dagobah** — fictional; *Empire Strikes Back*. Reals both NC. |
+| English-sounding coast (3-up) | **Nags Head** · **Kill Devil Hills** · **Hogsmeade** | Hogsmeade | **Hogsmeade** — *Harry Potter* fiction. Reals NC. |
+| Out-of-state “Twin name” | **Saluda** · **Florence** · **Yuma** | Yuma | **Yuma**, **Arizona**. **Saluda** — town on NC/SC line (both states have Saluda connections). **Florence** — city, **SC**. |
 
 ## Sources (fact-check Dec 2026)
 
 | Topic | Reference |
 |-------|-----------|
-| NC places | NC GNIS; USPS / postal city lists (**Bat Cave**, NC **28710**); tourism / gazetteer for towns named in sets |
-| Bat Cave, NC | Henderson County community; [NCpedia / local histories](https://www.ncpedia.org/) (cave name; not Batman) |
-| Endor, NC | Endor Iron Furnace, Lee County — NC State Historic Sites / local histories |
-| Fiction | *Andy Griffith*; *Star Wars*; *Harry Potter*; *LOTR*; *One Tree Hill*; *Buffy*; *Doctor Who* (spares) |
-| Exclusions | No tribal nation names; no **Arrakis** (sci-fi family); sound-matching per family header |
+| NC/SC places | USGS GNIS; USPS city files; NC/SC tourism and county sites |
+| Mayberry / Mount Airy | *The Andy Griffith Show*; Mount Airy, NC |
+| Blue Hill | Not listed as NC/SC municipality; **Blue Hill, ME** (benchmark contrast) |
+| Okeechobee | State of Florida / USGS (lake & city) |
+| Occoneechee | NC State Parks — Occoneechee Mountain State Natural Area |
+| Bat Cave / Lizard Lick | Henderson & Wake County references; USPS **28710** (Bat Cave) |
+| Possum Kingdom | Texas Parks & Wildlife / GNIS (Texas) |
+| Holden Beach / Isle of Palms | Brunswick County NC; City of Isle of Palms SC |
+| Amity Island | *Jaws* production history (fiction) |
+| Endor spare | NC Historic Sites — Endor Iron Furnace, Lee County |
