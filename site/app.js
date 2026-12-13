@@ -417,14 +417,7 @@
   }
 
   function renderTeamSetup(root) {
-    root.appendChild(el('h1', 'screen-title', 'Teams'));
-    root.appendChild(
-      el(
-        'p',
-        'screen-sub',
-        'Solo players or pairs — add a row for each team. Press Continue when ready.',
-      ),
-    );
+    root.appendChild(el('h1', 'screen-title screen-title--stage', 'Teams'));
     const list = el('div', 'team-setup-list');
     progress.teams.forEach((team, index) => {
       const row = el('div', 'team-setup-row');
@@ -472,14 +465,13 @@
         e.preventDefault();
         const next = inputs[index + 1];
         if (next) next.focus();
-        else document.getElementById('scores-continue')?.focus();
+        else finishScoresRound();
       }
     });
   }
 
   function renderScores(root, sess, st) {
-    root.appendChild(el('h1', 'screen-title', 'Scores'));
-    root.appendChild(el('p', 'screen-sub scores-round-label', st.tileLabel));
+    root.appendChild(el('h1', 'screen-title screen-title--stage', st.tileLabel));
     const totals = nightTotalsBeforeDraft(false);
     const rows = progress.teams
       .map((t) => ({
@@ -526,17 +518,6 @@
     });
     inputs.forEach((inp, i) => attachScoreInputNav(inp, inputs, i));
     root.appendChild(wrap);
-    const legend = el(
-      'p',
-      'scores-legend nav-hint',
-      'Sorted by night total. Tab or Enter moves down the list.',
-    );
-    root.appendChild(legend);
-    const cont = el('button', 'primary-action', 'Continue');
-    cont.type = 'button';
-    cont.id = 'scores-continue';
-    cont.addEventListener('click', finishScoresRound);
-    root.appendChild(cont);
 
     root.__scoresRefresh = () => {
       const t2 = nightTotalsBeforeDraft(false);
@@ -561,12 +542,6 @@
 
   function renderGrid(root) {
     const playable = progress.teamsReady && progress.openingRevealDone && !needsGridReveal();
-    const h = el(
-      'h1',
-      'screen-title',
-      playable ? 'Pick a category' : 'Categories',
-    );
-    root.appendChild(h);
     const grid = el('div', 'grid grid--9');
     progress.slots.forEach((key, i) => {
       if (!key) {
@@ -596,30 +571,13 @@
       grid.appendChild(btn);
     });
     root.appendChild(grid);
-    let hint = 'Choose any tile to begin.';
-    const seq = gridSeq();
-    if (R.splashActive(seq)) {
-      hint = '';
-    } else if (!progress.openingRevealDone) {
-      hint = 'Press space or click to reveal the next category.';
-    } else if (progress.pendingRevealSlot !== null) {
-      hint = 'Press space or click to reveal the new category in that slot.';
-    }
-    if (hint) root.appendChild(el('p', 'nav-hint', hint));
   }
 
   function renderIntro(root, st) {
-    root.appendChild(el('h1', 'screen-title', st.tileLabel));
+    root.appendChild(el('h1', 'screen-title screen-title--stage', st.tileLabel));
     if (st.hostIntro) {
-      root.appendChild(el('p', 'screen-sub', st.hostIntro));
+      root.appendChild(el('p', 'screen-intro', st.hostIntro));
     }
-    root.appendChild(
-      el(
-        'p',
-        'nav-hint',
-        `${st.questions.length} question${st.questions.length === 1 ? '' : 's'}, ${Math.min(st.questions.length, POINTS_PER_STAGE)} point${Math.min(st.questions.length, POINTS_PER_STAGE) === 1 ? '' : 's'}. Press space or right arrow when ready.`,
-      ),
-    );
   }
 
   function appendPickOneLead(body, q) {
@@ -629,7 +587,7 @@
   }
 
   function renderQuestion(root, st, q, sess) {
-    root.appendChild(el('h1', 'screen-title', st.tileLabel));
+    root.appendChild(el('h1', 'screen-title screen-title--stage', st.tileLabel));
     const hasTeamGrid = isMultiImageQuestion(q);
     const hasImage = q.images?.length && !hasTeamGrid;
     const isPickOne = (q.kind === 'spot-fake' && q.spotOptions?.length) || hasTeamGrid;
@@ -690,7 +648,7 @@
   }
 
   function renderAnswer(root, st, q) {
-    root.appendChild(el('h1', 'screen-title', st.tileLabel));
+    root.appendChild(el('h1', 'screen-title screen-title--stage', st.tileLabel));
     const body = el('div', 'question-body');
     const line = el('p', 'question-text question-text--small', null);
     if (q.spotOptions?.length) {
@@ -713,7 +671,7 @@
     body.appendChild(ans);
     const alsoList = (q.accept || []).filter((a) => a.length > 0 && a.length <= 48);
     if (alsoList.length) {
-      const also = el('p', 'screen-sub');
+      const also = el('p', 'answer-also');
       also.textContent = 'Also: ' + alsoList.join(', ');
       body.appendChild(also);
     }
@@ -721,7 +679,6 @@
     if (showHostNotes && q.hostNotes) {
       root.appendChild(el('div', 'host-notes', q.hostNotes));
     }
-    root.appendChild(el('p', 'nav-hint', 'Space or right arrow: next answer or scores.'));
   }
 
   function render() {
@@ -777,13 +734,6 @@
     const q = st.questions[sess.qIndex];
     if (sess.phase === 'question') {
       renderQuestion(app, st, q, sess);
-      if (questionNeedsRevealStep()) {
-        app.appendChild(
-          el('p', 'nav-hint', 'Press space or click to reveal the next logo or name.'),
-        );
-      } else {
-        app.appendChild(el('p', 'nav-hint', 'Space or right arrow: next. Left arrow: back.'));
-      }
       return;
     }
     if (sess.phase === 'answers') {
@@ -838,6 +788,10 @@
 
   function advance() {
     if (showTeamSetup()) return;
+    if (progress.session?.phase === 'scores') {
+      finishScoresRound();
+      return;
+    }
     if (progress.session) {
       advanceCategory();
       return;
@@ -934,11 +888,34 @@
     panel.appendChild(wrap);
   }
 
+  function syncChromeVisibility() {
+    document.body.classList.toggle('chrome-visible', panelOpen);
+  }
+
   function renderSettingsPanel() {
     const panel = document.getElementById('settings-panel');
     if (!panel) return;
     panel.replaceChildren();
     panel.appendChild(el('h2', null, 'Settings'));
+
+    const kb = el('div', 'panel-keyboard');
+    kb.appendChild(el('h3', null, 'Keyboard (host)'));
+    const kbList = el('ul', 'panel-kb-list');
+    [
+      'Space or Right arrow: next',
+      'Left arrow: back',
+      'Click empty area: next (grid, questions, logo reveal)',
+      'H: open or close Settings',
+      'Escape: close Settings',
+      'Scores: Space when done editing round points',
+      'Team setup: Continue when names are ready',
+    ].forEach((line) => {
+      const li = document.createElement('li');
+      li.textContent = line;
+      kbList.appendChild(li);
+    });
+    kb.appendChild(kbList);
+    panel.appendChild(kb);
 
     const notesLabel = el('label');
     const notesCb = document.createElement('input');
@@ -1014,6 +991,7 @@
     settingsBtn.addEventListener('click', () => {
       panelOpen = !panelOpen;
       document.getElementById('settings-panel')?.classList.toggle('open', panelOpen);
+      syncChromeVisibility();
     });
     toolbar.appendChild(settingsBtn);
     document.body.appendChild(toolbar);
@@ -1055,11 +1033,13 @@
     if (e.key === 'h' || e.key === 'H') {
       panelOpen = !panelOpen;
       document.getElementById('settings-panel')?.classList.toggle('open', panelOpen);
+      syncChromeVisibility();
       return;
     }
     if (panelOpen && e.key === 'Escape') {
       panelOpen = false;
       document.getElementById('settings-panel')?.classList.remove('open');
+      syncChromeVisibility();
       return;
     }
     if (e.key === 'ArrowRight' || e.key === ' ' || e.key === 'PageDown') {
@@ -1075,7 +1055,7 @@
   document.addEventListener('click', (e) => {
     if (
       e.target.closest(
-        '.tile--filled, .toolbar, .panel, .dialog-backdrop, .team-setup-list, .scores-board, .primary-action, input, button, label',
+        '.tile--filled, .toolbar, .panel, .dialog-backdrop, .team-setup-list, .scores-board, .scores-table, .primary-action, input, button, label',
       )
     ) {
       return;
