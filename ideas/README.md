@@ -71,6 +71,7 @@ See [docs/format.md](../docs/format.md#category-families-bank). **Stage 1 → 2 
 | [named-in-honour.md](named-in-honour.md) | Named in honour | S1 thing · S2 person · S3 person (hard) |
 | [design-deep-cuts.md](design-deep-cuts.md) | **Design deep cuts** | S1 familiar · S2 harder · S3 surfacing / print |
 | [carolinaese.md](carolinaese.md) | **Carolinaese** | S1 easy phrases · S2 · S3 (Bear reads aloud) |
+| [carolina-places.md](carolina-places.md) | **Carolina places** | S1 spot the fictional (5 sets) |
 | [warriors.md](warriors.md) | Warriors | S1 men's · S2 NRLW |
 | [music.md](music.md) | Music | S1 artist · S2 lyrics |
 | [world-leaders.md](world-leaders.md) | World leaders | S1 L→C · S2 C→L |
