@@ -7,7 +7,7 @@ Autex design team trivia uses **category families** in the bank: many families h
 ## How a night runs
 
 1. A **category grid** is on screen. **Someone picks a tile** (any unused slot).
-2. The host reads **all of that category’s questions one by one** (**up to five** per stage; see [stage rules](#stage-rules-within-a-category)) while players write answers on **paper** (pens; no phones), **solo** or in **2-person teams** (one combined score per pair).
+2. The host reads **all of that category’s questions one by one** (**six** per stage in the bank and host build; see [stage rules](#stage-rules-within-a-category)) while players write answers on **paper** (pens; no phones), **solo** or in **2-person teams** (one combined score per pair).
 3. When that category **stage** is finished, the host goes through the answers; **players score their own sheets** (host confirms disputes if needed).
 4. Back at the grid, the **played tile is removed**. If that family has a **next stage** (S1 → S2, or S2 → S3), put the **sequel tile** in the **same slot**. If there is no next stage, fill the slot with a **fresh category** from the pool (another family’s Stage 1, or an unplayed stage already queued).
 5. **Repeat** until the grid is empty or time runs out.
@@ -25,9 +25,9 @@ When a tile is picked, the host runs **that stage only**:
 1. Host introduces the category (column title may stay secret for [hidden-word](#category-type-hidden-category-word) types until the pattern emerges).
 2. Read **six** clues **in difficulty order** (`Diff` 1 → higher) from the bank row for that **stage** only (families with fewer than six ready rows are omitted from the host data until the bank is filled).
 3. **Stage 2** (sequel tile): harder twist on the same family; **fresh scored answers** (no repeat from Stage 1 in that family), except [Animals with human traits](#animals-with-human-traits-answer-style) where the same species may recur when the clue describes different behaviour.
-4. **Stage 3** (sequel tile, optional): **up to five** very hard clues; host offers this tile **only if the room did well** on S1–S2; otherwise leave it unpicked or swap the slot. Unused Stage 3 rungs stay in the bank as **spares**. Some families use a different **stage format** in Stage 3 only (see [Spot the fake](#stage-format-spot-the-fake)); Stages 1–2 keep that family’s usual format.
+4. **Stage 3** (sequel tile, optional): **six** very hard clues when that stage is in the build; host offers this tile **only if the room did well** on S1–S2; otherwise leave it unpicked or swap the slot. Unused Stage 3 rungs stay in the bank as **spares**. Some families use a different **stage format** in Stage 3 only (see [Spot the fake](#stage-format-spot-the-fake)); Stages 1–2 keep that family’s usual format.
 
-**Board cap:** Every stage keeps a **maximum of five** clues on the default board (see [`ideas/`](ideas/) — cut rows move to that family's spares, not deleted). A **spot-the-fake** row counts as **one clue** even though the host reads several terms.
+**Board size:** Every playable stage in the host data has **exactly six** clues on the default board (see [`ideas/`](ideas/) — extra rows move to that family's spares, not deleted). A **spot-the-fake** row counts as **one clue** even though the host reads several terms.
 
 ### Scoring (default)
 
