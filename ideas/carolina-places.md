@@ -1,51 +1,52 @@
 # Carolina places: spot the fictional
 
-**North Carolina** geography: each clue is a **[spot the fake](../docs/format.md#stage-format-spot-the-fake)** list — **three real** NC places (towns, rivers, islands, mountains, counties) and **one fictional** place from **sci-fi, fantasy, or (on the easiest set only) well-known TV** — names that could **pass as NC toponyms** at a glance, so players who know the reference can **spot** the outsider (quiz, not guess).
+**North Carolina** geography: each clue is a **[spot the fake](../docs/format.md#stage-format-spot-the-fake)** list — **three real** NC places plus **one genuinely fictional** place (sci-fi, fantasy, or on set 1 only **Mayberry**-style TV). Players who know the reference should **recognise** the fiction; **sound-matching** stops the fake shouting its name.
 
-**Host:** Bear reads the four names; players write the **fictional** one only (**1 point**). Then read **Notes** (real-place gloss + fiction title).
+**Sound-matching:** Pair **English-sounding fiction** (**Hogsmeade**, **Rivendell**, **Sunnydale**, **Tree Hill**) with **English-named** NC places (e.g. **Nags Head**, **Kill Devil Hills**, **Boone**, **Fuquay-Varina**, **Wrightsville Beach**, **Morehead City**, **Blowing Rock**, **Topsail**). Pair **exotic-sounding fiction** (**Dagobah**, **Naboo**, **Gallifrey**, **Lothlórien**) with **Native-derived** NC toponyms (e.g. **Hatteras**, **Ocracoke**, **Neuse**, **Pamlico**, **Cullowhee**, **Swannanoa**, **Watauga**, **Nantahala**). **One LOTR answer on the default board** only (**Rivendell**); **Lothlórien** lives in spares.
 
-**Respect (Bear):** No **tribe or nation names** as items, no **invented pseudo-Native** place words, no fiction **named for real nations** (e.g. *Pawnee* in *Parks and Rec*). Attested NC names with Native etymologies (e.g. **Neuse**, **Ocracoke**) are fine as **documented places**.
+**Red herring (hardest set):** One **real** NC place whose name is **also famous fiction** (not generic **Rock Hill** / **Greenville** types) sits in a list so the scored fake is still a **made-up** locale. **Host reveal:** name the red herring and that it is **real** (e.g. “**Bat Cave** is real!”).
 
-**Cross-family:** Do **not** reuse scored answers from [`sci-fi-fantasy.md`](sci-fi-fantasy.md) on the default board (e.g. **Arrakis**). Fictional answers here must **not** be real NC communities (checked Dec 2026 against NC place lists / GNIS-style sources; e.g. **Avon** is a real OBX community — not used as fiction in this bank).
+**Host:** Bear reads four names; players write the **fictional** one (**1 point**). Then **Notes** (reals + fiction source + red herring if any).
+
+**Respect (Bear):** No **tribe or nation names** as items, no **invented pseudo-Native** words, no fiction **named for real nations** (e.g. *Pawnee*).
+
+**Cross-family:** No [`sci-fi-fantasy.md`](sci-fi-fantasy.md) board answers (e.g. **Arrakis**). Fiction must not be a real NC community (**Avon**, NC is real — unused).
 
 **Paper answers:** Place name; **Lothlorien** without macron OK.
-
-**Gender balance:** not applicable.
 
 **Verified as of:** 13 December 2026.
 
 **Event assignment:** none yet.
 
-**Stages:** **Stage 1 only** (five sets). Stages 2–3 unused.
+**Stages:** **Stage 1 only** (five sets).
 
 ## Stage 1 set — spot the fictional
 
-Five sets · easiest first (**max five**).
+Five sets · easiest first.
 
 | ID | Prompt (Bear reads the list) | Answer (fictional) | Diff | Used | Notes |
 |----|------------------------------|-------------------|------|------|-------|
-| carolina-places-s1-01 | **Asheville** · **Wilmington** · **Mayberry** · **Raleigh** | Mayberry | 1 | | **Fiction:** **Mayberry**, North Carolina — *The Andy Griffith Show* (1960s TV); inspired by **Mount Airy**, NC (realistic-fiction gimme). **Real:** **Asheville** — city, Buncombe County. **Wilmington** — port city, Cape Fear River. **Raleigh** — state capital. |
-| carolina-places-s1-02 | **Hatteras** · **Ocracoke** · **Dagobah** · **Nags Head** | Dagobah | 2 | | **Fiction:** **Dagobah** — swamp world in *Star Wars: The Empire Strikes Back* (1980). **Real:** **Hatteras** — Outer Banks island / cape. **Ocracoke** — Ocracoke Island, Hyde County. **Nags Head** — Dare County town, Outer Banks. |
-| carolina-places-s1-03 | **Neuse** · **Pamlico** · **Hogsmeade** · **Currituck** | Hogsmeade | 3 | | **Fiction:** **Hogsmeade** — wizarding village in J. K. Rowling’s *Harry Potter* books and films. **Real:** **Neuse** — Neuse River. **Pamlico** — Pamlico Sound / river region. **Currituck** — Currituck County / Sound, northeast NC. |
-| carolina-places-s1-04 | **Tuckasegee** · **Cullowhee** · **Rivendell** · **Swannanoa** | Rivendell | 4 | | **Fiction:** **Rivendell** — elven refuge in J. R. R. Tolkien’s *The Lord of the Rings*. **Real:** **Tuckasegee** — river, Jackson County (western NC). **Cullowhee** — town, Jackson County. **Swannanoa** — community on Swannanoa River, Buncombe County. |
-| carolina-places-s1-05 | **Fuquay-Varina** · **Watauga** · **Lothlórien** · **Kill Devil Hills** | Lothlórien | 5 | | **Fiction:** **Lothlórien** (accept **Lothlorien**) — elven realm in *The Lord of the Rings* (less household than Rivendell; paired with tricky reals). **Real:** **Fuquay-Varina** — town, Wake County. **Watauga** — Watauga County / river, western NC (place name). **Kill Devil Hills** — Dare County, Outer Banks. |
+| carolina-places-s1-01 | **Asheville** · **Wilmington** · **Mayberry** · **Raleigh** | Mayberry | 1 | | **Sound:** English / Anglo place names + TV gimme. **Fiction:** **Mayberry**, NC — *The Andy Griffith Show*; inspired by **Mount Airy**, NC. **Real:** **Asheville** — Buncombe County city. **Wilmington** — Cape Fear port. **Raleigh** — capital. |
+| carolina-places-s1-02 | **Hatteras** · **Ocracoke** · **Pamlico** · **Dagobah** | Dagobah | 2 | | **Sound:** Native-derived coast + exotic. **Fiction:** **Dagobah** — *Star Wars: The Empire Strikes Back* (1980). **Real:** **Hatteras** — Outer Banks island / cape. **Ocracoke** — Hyde County island community. **Pamlico** — Pamlico Sound / river. |
+| carolina-places-s1-03 | **Nags Head** · **Kill Devil Hills** · **Topsail** · **Hogsmeade** | Hogsmeade | 3 | | **Sound:** English Outer Banks / coast + English fantasy. **Fiction:** **Hogsmeade** — *Harry Potter* (Rowling). **Real:** **Nags Head** — Dare County. **Kill Devil Hills** — Dare County town. **Topsail** — Topsail Island, Onslow/Pender. |
+| carolina-places-s1-04 | **Fuquay-Varina** · **Wrightsville Beach** · **Morehead City** · **Tree Hill** | Tree Hill | 4 | | **Sound:** English Piedmont / coast towns + English TV fiction. **Fiction:** **Tree Hill**, NC — *One Tree Hill* (filmed Wilmington area). **Real:** **Fuquay-Varina** — Wake County town. **Wrightsville Beach** — New Hanover beach town. **Morehead City** — Carteret County port. |
+| carolina-places-s1-05 | **Bat Cave** · **Cullowhee** · **Swannanoa** · **Rivendell** | Rivendell | 5 | | **Sound:** Native-derived western NC + English LOTR (only board LOTR answer). **Red herring:** **Bat Cave** is **real** — unincorporated community, **Henderson County**, NC (ZIP **28710**); name predates Batman; players may wrongly cross it off as “comic fiction.” **Host:** “**Bat Cave** is real!” **Fiction:** **Rivendell** — Tolkien, *The Lord of the Rings*. **Real:** **Cullowhee** — Jackson County (WCU). **Swannanoa** — Buncombe County community on Swannanoa River. |
 
 ## Hard spares (tie-breakers)
 
 | Prompt (list) | Answer (fictional) | Notes |
 |---------------|-------------------|-------|
-| **Boone** · **Blowing Rock** · **Tree Hill** · **Banner Elk** | Tree Hill | **Fiction:** **Tree Hill**, NC — *One Tree Hill* (TV); filmed Wilmington area. **Real:** **Boone**, **Blowing Rock**, **Banner Elk** — western NC towns. |
-| **Nantahala** · **Topsail** · **Gallifrey** · **Catawba** | Gallifrey | **Fiction:** **Gallifrey** — Time Lords’ planet in *Doctor Who*. **Real:** **Nantahala**, **Topsail**, **Catawba** (river / county place names). |
-| **Roanoke** · **Edenton** · **Naboo** · **Tryon** | Naboo | **Fiction:** **Naboo** — planet in *Star Wars* prequel trilogy. **Real:** **Roanoke** — Roanoke Island / river names in NC; **Edenton** — town, Chowan County; **Tryon** — Polk County town. |
-| **Kitty Hawk** · **Manteo** · **Sunnydale** · **Beaufort** | Sunnydale | **Fiction:** **Sunnydale** — *Buffy the Vampire Slayer* (fictional California town). **Hawkins** (*Stranger Things*) omitted — not verified clear of NC homonyms. **Real:** **Kitty Hawk**, **Manteo**, **Beaufort** — Dare / Carteret County towns. |
+| **Tuckasegee** · **Watauga** · **Nantahala** · **Lothlórien** | Lothlórien | **Sound:** exotic + native western. **Fiction:** **Lothlórien** (accept **Lothlorien**) — *LOTR* spare (not on default board with **Rivendell**). **Real:** rivers / gorge / county names in western NC. |
+| **Neuse** · **Currituck** · **Endor** · **Naboo** | Naboo | **Sound:** native + exotic SW. **Red herring spare:** **Endor** is **real** — **Endor Iron Furnace** historic area / community name, **Lee County**, NC (state historic site); biblical toponym, *Star Wars* forest moon is unrelated fiction. **Host:** “**Endor** is real!” **Fiction:** **Naboo** — *Star Wars* prequels. **Real:** **Neuse** river; **Currituck** sound / county. |
+| **Boone** · **Blowing Rock** · **Banner Elk** · **Sunnydale** | Sunnydale | **Sound:** English mountain towns + English TV. **Fiction:** **Sunnydale** — *Buffy the Vampire Slayer*. **Real:** **Boone**, **Blowing Rock**, **Banner Elk** — Avery/Watauga/Caldwell high country. |
+| **Hatteras** · **Ocracoke** · **Neuse** · **Gallifrey** | Gallifrey | **Sound:** native + exotic *Doctor Who*. **Fiction:** **Gallifrey**. **Real:** as named (all NC). |
 
 ## Sources (fact-check Dec 2026)
 
 | Topic | Reference |
 |-------|-----------|
-| NC places | NC GNIS / state maps (rivers, towns, counties named in sets) |
-| Mayberry | *The Andy Griffith Show*; Mount Airy, NC inspiration |
-| Sci-fi / fantasy | *Star Wars* (Dagobah, Naboo spare); *Harry Potter* (Hogsmeade); Tolkien (*The Lord of the Rings*: Rivendell, Lothlórien); *Doctor Who* (Gallifrey spare); *Buffy* (Sunnydale spare) |
-| Realistic spare | *One Tree Hill* (Tree Hill spare) |
-| Exclusions | No tribal nation names as list items; no **Arrakis** (see sci-fi family); **Avon**, NC real — not used as fiction |
-| Toponym ethics | Bear respect note in header |
+| NC places | NC GNIS; USPS / postal city lists (**Bat Cave**, NC **28710**); tourism / gazetteer for towns named in sets |
+| Bat Cave, NC | Henderson County community; [NCpedia / local histories](https://www.ncpedia.org/) (cave name; not Batman) |
+| Endor, NC | Endor Iron Furnace, Lee County — NC State Historic Sites / local histories |
+| Fiction | *Andy Griffith*; *Star Wars*; *Harry Potter*; *LOTR*; *One Tree Hill*; *Buffy*; *Doctor Who* (spares) |
+| Exclusions | No tribal nation names; no **Arrakis** (sci-fi family); sound-matching per family header |
