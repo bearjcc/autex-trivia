@@ -1,0 +1,268 @@
+:root {
+  --bg: #0c1d3a;
+  --tile: #163a6b;
+  --tile-hover: #1e4d8c;
+  --text: #f5f5f5;
+  --title: #ffdd57;
+  --answer: #ffdd57;
+  --muted: #a8c4e8;
+  --font: "Segoe UI", system-ui, -apple-system, Arial, sans-serif;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font);
+}
+
+#app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  padding: 2rem 3rem 3rem;
+}
+
+.screen-title {
+  color: var(--title);
+  font-size: clamp(2rem, 4vw, 3.25rem);
+  font-weight: 700;
+  margin: 0 0 1.5rem;
+  line-height: 1.15;
+}
+
+.screen-sub {
+  font-size: clamp(1.25rem, 2.5vw, 1.75rem);
+  line-height: 1.45;
+  max-width: 52rem;
+  margin: 0 0 2rem;
+  color: var(--muted);
+}
+
+.question-body {
+  font-size: clamp(2rem, 5vw, 4rem);
+  font-weight: 700;
+  line-height: 1.2;
+  max-width: 60rem;
+  flex: 1;
+}
+
+.answer-reveal {
+  color: var(--answer);
+}
+
+.spot-list {
+  list-style: none;
+  padding: 0;
+  margin: 1rem 0 0;
+  font-size: clamp(1.5rem, 3.5vw, 2.75rem);
+  line-height: 1.35;
+}
+
+.spot-list li {
+  margin: 0.35em 0;
+}
+
+.logo-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  margin-top: 2rem;
+  align-items: center;
+  justify-content: flex-start;
+}
+
+.logo-row img {
+  max-height: clamp(5rem, 18vh, 10rem);
+  max-width: min(22vw, 14rem);
+  object-fit: contain;
+  background: #fff;
+  padding: 0.35rem;
+}
+
+.flag-img {
+  display: block;
+  margin-top: 1.5rem;
+  max-height: min(45vh, 22rem);
+  max-width: min(70vw, 36rem);
+  background: #fff;
+  padding: 0.5rem;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.25rem;
+  flex: 1;
+  align-content: center;
+  max-width: 72rem;
+  width: 100%;
+  margin: 0 auto;
+}
+
+.tile {
+  appearance: none;
+  border: none;
+  background: var(--tile);
+  color: var(--text);
+  font: inherit;
+  font-size: clamp(1.1rem, 2vw, 1.65rem);
+  font-weight: 700;
+  line-height: 1.25;
+  min-height: clamp(6rem, 18vh, 9rem);
+  padding: 1.25rem;
+  cursor: pointer;
+  text-align: center;
+  transition: background 0.15s ease;
+}
+
+.tile:hover,
+.tile:focus-visible {
+  background: var(--tile-hover);
+  outline: 2px solid var(--title);
+  outline-offset: 2px;
+}
+
+.tile.empty {
+  visibility: hidden;
+  pointer-events: none;
+}
+
+.host-notes {
+  margin-top: auto;
+  padding-top: 1.5rem;
+  font-size: 1.1rem;
+  line-height: 1.45;
+  color: var(--muted);
+  max-width: 52rem;
+}
+
+.nav-hint {
+  margin-top: 1rem;
+  font-size: 1.05rem;
+  color: var(--muted);
+  opacity: 0.9;
+}
+
+.toolbar {
+  position: fixed;
+  top: 0.75rem;
+  right: 0.75rem;
+  z-index: 20;
+}
+
+.toolbar button {
+  background: var(--tile);
+  color: var(--text);
+  border: none;
+  font: inherit;
+  font-size: 0.95rem;
+  padding: 0.45rem 0.75rem;
+  cursor: pointer;
+}
+
+.toolbar button:focus-visible {
+  outline: 2px solid var(--title);
+}
+
+.panel {
+  position: fixed;
+  top: 0;
+  right: 0;
+  width: min(22rem, 100vw);
+  max-height: 100vh;
+  overflow: auto;
+  background: #0a1628;
+  padding: 1rem 1.25rem 1.5rem;
+  z-index: 30;
+  transform: translateX(100%);
+  transition: transform 0.2s ease;
+}
+
+.panel.open {
+  transform: translateX(0);
+}
+
+.panel h2 {
+  font-size: 1.15rem;
+  margin: 0 0 1rem;
+  color: var(--title);
+}
+
+.panel label {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+  font-size: 0.95rem;
+}
+
+.panel button,
+.panel input[type="file"] {
+  display: block;
+  width: 100%;
+  margin: 0.5rem 0;
+  font: inherit;
+  font-size: 0.95rem;
+}
+
+.panel button {
+  background: var(--tile);
+  color: var(--text);
+  border: none;
+  padding: 0.55rem;
+  cursor: pointer;
+}
+
+.dialog-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.55);
+  z-index: 40;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+}
+
+.dialog {
+  background: #0a1628;
+  padding: 1.5rem;
+  max-width: 22rem;
+  width: 100%;
+}
+
+.dialog p {
+  margin: 0 0 1rem;
+}
+
+.dialog-actions {
+  display: flex;
+  gap: 0.75rem;
+  justify-content: flex-end;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tile,
+  .panel {
+    transition: none;
+  }
+}
+
+@media (max-width: 720px) {
+  #app {
+    padding: 1.25rem;
+  }
+
+  .grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
