@@ -1956,13 +1956,13 @@ window.TRIVIA_DATA = {
             "../assets/teams/real/burlington-sock-puppets.png",
             "../assets/teams/real/hickory-crawdads.svg",
             "../assets/teams/real/asheville-tourists.svg",
-            "../assets/teams/fake/piedmont-pelicans.jpg"
+            "../assets/teams/fake/piedmont-pelicans-marked.jpg"
           ],
           "images": [
             "../assets/teams/real/burlington-sock-puppets.png",
             "../assets/teams/real/hickory-crawdads.svg",
             "../assets/teams/real/asheville-tourists.svg",
-            "../assets/teams/fake/piedmont-pelicans.jpg"
+            "../assets/teams/fake/piedmont-pelicans-marked.jpg"
           ],
           "hostNotes": "Carolinas teams — which is made up? (format twist) Fake: Piedmont Pelicans — no MiLB/affiliated team by this name (Dec 2026 corpus check). Real: Burlington Sock Puppets — summer collegiate, Appalachian League, Burlington, NC; name nods to Burlington textile / hosiery — Autex textiles nod if the room wants it. Host: Bear’s brother lives in Burlington and watches the Sock Puppets. Hickory Crawdads — Single-A, Hickory, NC. Host: Bear’s parents live in Hickory. Asheville Tourists — High-A, Asheville, NC; mascot bear with carpetbag. Host: Bear lived in Asheville; sometimes wears a Tourists cap to work — bear + carpetbag, no team name on the hat — optional hint: “look at my hat.”"
         }

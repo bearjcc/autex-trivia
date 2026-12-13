@@ -1,6 +1,6 @@
 # Team logo assets — sources
 
-Fake: `fake/piedmont-pelicans.jpg` (AI-generated decoy). Real marks are **trademarks**; **private Autex office quiz** only.
+Fake: `fake/piedmont-pelicans.jpg` (AI-generated decoy; source only). Display: `fake/piedmont-pelicans-marked.jpg` (™ added to match real MiLB marks). Real marks are **trademarks**; **private Autex office quiz** only.
 
 ## Board teams
 

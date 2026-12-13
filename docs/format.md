@@ -106,6 +106,7 @@ Reusable **stage** mechanic (any family; first use: [Carolinaese](../ideas/carol
 3. Players write **only the letter** of the fake ([answer length on paper](#answer-length-on-paper)).
 4. **1 point** per row if correct; no partial credit for listing reals.
 5. Bank **Notes** must include: verification that the fake is **not** a real term/product; **one-line host reveal** for each real item (meaning, who/what it is).
+6. **Fakes must match the real items' tells** so nothing gives them away: **™** marks, wordmark style, image format and background, and similar production cues. If reals show a small trademark, the fake needs one in the same place and scale.
 
 Document fakes with how they were checked (e.g. DARE, product menu, web corpus). Other families may adopt the same format in Stage 2 or 3 by stating it in the category file header.
 
