@@ -4,7 +4,7 @@ Eponyms: things named after people.
 
 **Family:** Named in honour — **Stage 1** name the thing · **Stage 2** name the person · **Stage 3** (optional) name the person, hard eponyms.
 
-**People / gender (bank):** Person-answer rows across S2 + S3 + hard spares: **≥30% male and ≥30% female** (Dec 2026 audit: **9 female / 8 male** on person rows).
+**People / gender (bank):** Person-answer rows across S2 + S3 + hard spares: **≥30% male and ≥30% female** (Dec 2026 audit: **8 female / 8 male** counted; **S3-02 curie** = **shared/neutral**, not counted). See **S3-02** host note.
 
 | Stage | Host gives | Players answer |
 |-------|------------|----------------|
@@ -41,12 +41,12 @@ Eponyms: things named after people.
 
 ## Stage 3 set — optional
 
-**Up to five** if the room did well. Same direction as Stage 2: host describes the **thing**; players name the **person**. Board: **3 women / 2 men** (**Diff** easiest first).
+**Up to five** if the room did well. Same direction as Stage 2: host describes the **thing**; players name the **person**. Board: **2 women / 2 men** + **1 shared/neutral** (**curie**) (**Diff** easiest first).
 
 | ID | R3 prompt | R3 answer (person) | Gender | Diff | Used | Notes |
 |----|-----------|-------------------|--------|------|------|-------|
 | named-in-honour-s3-01 | The acoustics unit **sabin** measures absorption: one **metric sabin** equals one square metre of perfectly absorbing surface; the **imperial sabin** uses one square foot — named for whom? | Wallace Sabine | m | 1 | | **Also:** Sabine, Wallace Clement Sabine. Father of architectural acoustics (Harvard, 1890s–); sabin = absorption of one unit area of open window. **Not** **NRC** (design deep cuts). ASTM / ASA usage; metric vs imperial definitions differ by area basis (m² vs ft²). |
-| named-in-honour-s3-02 | The non-SI radioactivity unit **curie** (3.7×10¹⁰ disintegrations per second) honours which physicist who helped articulate nuclear fission? | Marie Curie | f | 2 | | **Also:** Marie Skłodowska-Curie. The unit memorialises Pierre and Marie Curie’s work; accept **Curie** if the room allows surname-only. **Meitnerium** is **S1-05** (different honouree). |
+| named-in-honour-s3-02 | The non-SI radioactivity unit **curie** (3.7×10¹⁰ disintegrations per second) was named at the **1910 International Congress of Radiology** — for whom? | Curie | — | 2 | | **Accept:** **Curie**, **Marie Curie**, **Pierre Curie**, **the Curies** (any listed form scores). **Host:** The 1910 Congress voted the name in honour of **Pierre Curie** (d. 1906); Marie was present; many later accounts treat the unit as memorialising **both**, and attribution to Marie vs Pierre alone is **historically disputed** — do not debate at the table; accept any row answer above. **Meitnerium** is **S1-05** (Lise Meitner, element not unit). Quinn (1995) *Marie Curie*; standard histories of radiology units. |
 | named-in-honour-s3-03 | The **bel** and **decibel** used in acoustics and audio are named for which telephone inventor? | Alexander Graham Bell | m | 3 | | **Also:** Bell. Bel = log₁₀ power ratio; decibel = one tenth of a bel. |
 | named-in-honour-s3-04 | The **Apgar score** (0–10) given to newborns minutes after birth honours which American anaesthesiologist? | Virginia Apgar | f | 4 | | **Also:** Apgar. Obstetric quick assessment, 1952. |
 | named-in-honour-s3-05 | ESA’s **ExoMars** rover, built for Mars drilling, is named for which crystallographer whose Photo 51 helped reveal DNA’s structure? | Rosalind Franklin | f | 5 | | **Also:** Franklin. ESA ExoMars **Rosalind Franklin** rover; overlaps theme with hard spare but distinct prompt. [ESA – ExoMars](https://www.esa.int/Science_Exploration/Human_and_Robotic_Exploration/Exploration/ExoMars) |

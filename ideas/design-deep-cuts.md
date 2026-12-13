@@ -25,7 +25,7 @@ Five clues · easiest first.
 | design-deep-s1-01 | In four-colour print, what does the letter **K** stand for in **CMYK**? | Key | 1 | | **Not** “black plate” alone on the night — **K** = **key** (density). ISO 12647 / standard print usage. |
 | design-deep-s1-02 | What typographic term means adjusting space **between one pair of letters**, not the whole line? | Kerning | 2 | | **Not** **tracking** (word/line spacing). Bringhurst, *The Elements of Typographic Style*. |
 | design-deep-s1-03 | What design term describes how an object’s shape seems to invite a particular use or grip? | Affordance | 3 | | Don Norman popularised it in *The Design of Everyday Things* (1988); J. J. Gibson coined *affordance* in ecological psychology (1979). |
-| design-deep-s1-04 | What was the typeface **Helvetica** called on its 1957 release from Haas’s Foundry? | Neue Haas Grotesk | 4 | | **Also:** Neue Haas Grotesk (no umlaut on paper OK). Linotype / Haas history; not “Helvetica” yet. |
+| design-deep-s1-04 | Which numbered colour system (e.g. **186 C**, **Pantone 448 C**) is the usual print and brand swatch reference? | Pantone | 4 | | **Also:** PMS (Pantone Matching System). Company name scores. |
 | design-deep-s1-05 | What three-word English phrase is Dieter Rams’s famous Braun design motto? | Less but better | 5 | | **Also:** *Weniger, aber besser* (German). Rams, Vitsoe “10 principles” context. |
 
 ## Stage 2 set
@@ -49,7 +49,7 @@ Five clues · harder.
 | design-deep-s3-01 | In surfacing, what continuity level comes **after curvature (G2)**, favoured for hulls, wings, and Class-A panels? | G3 | 1 | | **Also:** G3 continuity, **torsion** (continuous), **acceleration**, **curvature rate** (CAD UI labels). **G0** position · **G1** tangent · **G2** curvature · **G3** = continuous derivative of curvature along the seam (smoother CNC motion in 2D, fairer highlights in 3D). **Host:** In differential geometry **torsion** means out-of-plane twist of a space curve; in some surfacing tools the **G3** slot is labelled **torsion** or **acceleration** for **curvature-rate** continuity — not the same definition. **AutoCAD** surface continuity checks are commonly discussed through **G0–G2** (e.g. zebra analysis); **G3** is typical in **Alias**, **Rhinoceros**-class Class-A toolchains. |
 | design-deep-s3-02 | Which **Citroën** mathematician developed the stable de Casteljau algorithm for those curves before Bézier’s public Renault work? | Paul de Casteljau | 2 | | **Also:** de Casteljau. Citroën internal reports from 1959; publication later than Bézier’s. Pair with **s2-03**. |
 | design-deep-s3-03 | Which Irish modernist designed the **E-1027** house and its adjustable side table of the same name? | Eileen Gray | 3 | | **Also:** Gray. Transat / E-1027 furniture; not Ray Eames (different lineage). |
-| design-deep-s3-04 | Which numbered colour system (e.g. **186 C**, **Pantone 448 C**) is the usual print and brand swatch reference? | Pantone | 4 | | **Also:** PMS (Pantone Matching System). Company name scores. |
+| design-deep-s3-04 | What was the typeface **Helvetica** called on its 1957 release from Haas’s Foundry? | Neue Haas Grotesk | 4 | | **Also:** Neue Haas Grotesk (no umlaut on paper OK). Linotype / Haas history; not “Helvetica” yet. |
 | design-deep-s3-05 | Which physicist’s **stepped lens** pattern squeezes light in lighthouses, headlights, and slim LED luminaires? | Fresnel | 5 | | **Also:** Augustin-Jean Fresnel. Annular prismatic “Fresnel” lens; lighting and interiors crossover. |
 
 ## Hard spares (tie-breakers / head-to-head)
