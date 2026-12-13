@@ -12,7 +12,7 @@ Autex design team trivia uses **category families** in the bank: many families h
 4. Back at the grid, the **played tile is removed**. If that family has a **next stage** (S1 → S2, or S2 → S3), put the **sequel tile** in the **same slot**. If there is no next stage, fill the slot with a **fresh category** from the pool (another family’s Stage 1, or an unplayed stage already queued).
 5. **Repeat** until the grid is empty or time runs out.
 
-**Grid size** is configurable when you build the slide deck. A **default suggestion** is **six tiles** (3×2); treat that as a repo default, not a fixed Bear decision.
+**Grid size** is configurable in the host app and slide deck. A **default suggestion** is **nine tiles** (3×3); treat that as a repo default, not a fixed Bear decision.
 
 **Tile labels:** Each tile shows that stage’s **on-air title** from the category file (see [`ideas/README.md`](../ideas/README.md)). **Sequel** stages append the stage number, e.g. **Got to Be NC 2**, **Countries 3**.
 

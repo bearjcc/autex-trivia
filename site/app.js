@@ -1,10 +1,18 @@
 (function () {
   const DATA = window.TRIVIA_DATA;
   const STORAGE_KEY = 'autex-trivia-host-v1';
-  const GRID_SIZE = DATA.gridSize || 6;
+  const GRID_SIZE = DATA.gridSize || 9;
+  const R = window.TriviaReveal;
 
   let showHostNotes = false;
   let panelOpen = false;
+  const revealTimer = R.createTimerHost();
+  let teamSetupFromSettings = false;
+  let settingsRoundEdit = null;
+
+  function newTeamId() {
+    return `t${Date.now().toString(36)}${Math.random().toString(36).slice(2, 6)}`;
+  }
 
   function allStageOneKeys() {
     return Object.keys(DATA.stages)
@@ -21,18 +29,55 @@
     return a;
   }
 
+  function emptyRevealState() {
+    return {
+      revealed: Array(GRID_SIZE).fill(false),
+      openingRevealDone: false,
+      openingNext: 0,
+      pendingRevealSlot: null,
+      splashSlot: null,
+      splashTitle: null,
+    };
+  }
+
   function freshProgress() {
     const s1 = shuffle(allStageOneKeys());
     const slots = s1.slice(0, GRID_SIZE);
     while (slots.length < GRID_SIZE) slots.push(null);
     const pool = s1.slice(GRID_SIZE);
     return {
-      version: 1,
+      version: 3,
       slots,
       pool,
       playedStages: {},
       session: null,
+      teams: [],
+      teamsReady: false,
+      rounds: [],
+      archives: [],
+      questionReveals: {},
+      teamSetupMode: false,
+      ...emptyRevealState(),
     };
+  }
+
+  function ensureProgress(p) {
+    if (!p.revealed || p.revealed.length !== GRID_SIZE) {
+      const wasPlaying = p.openingRevealDone === true;
+      p.revealed = Array(GRID_SIZE).fill(wasPlaying);
+      p.openingRevealDone = wasPlaying;
+      p.openingNext = wasPlaying ? GRID_SIZE : 0;
+      p.pendingRevealSlot = null;
+      p.splashSlot = null;
+      p.splashTitle = null;
+    }
+    if (!p.teams) p.teams = [];
+    if (!p.rounds) p.rounds = [];
+    if (!p.archives) p.archives = [];
+    if (!p.questionReveals) p.questionReveals = {};
+    if (p.teamsReady == null) p.teamsReady = false;
+    if (p.teamSetupMode == null) p.teamSetupMode = false;
+    p.version = 3;
   }
 
   function loadProgress() {
@@ -41,6 +86,7 @@
       if (!raw) return freshProgress();
       const p = JSON.parse(raw);
       if (!p.slots || p.slots.length !== GRID_SIZE) return freshProgress();
+      ensureProgress(p);
       return p;
     } catch {
       return freshProgress();
@@ -55,8 +101,7 @@
 
   function nextStageKey(stageKey) {
     const [fam, st] = stageKey.split(':');
-    const n = DATA.familyNextStage[fam]?.[st];
-    return n || null;
+    return DATA.familyNextStage[fam]?.[st] || null;
   }
 
   function refillSlot(index) {
@@ -67,16 +112,262 @@
     }
   }
 
-  function completeStage(slotIndex, stageKey) {
+  function tileLabel(slotIndex) {
+    const key = progress.slots[slotIndex];
+    return key ? DATA.stages[key]?.tileLabel || 'Category' : '';
+  }
+
+  function gridSeq() {
+    return {
+      revealed: progress.revealed,
+      next: progress.openingNext,
+      splash:
+        progress.splashSlot != null && progress.splashTitle
+          ? { index: progress.splashSlot, title: progress.splashTitle }
+          : null,
+    };
+  }
+
+  function syncGridSplash(seq) {
+    if (seq.splash) {
+      progress.splashSlot = seq.splash.index;
+      progress.splashTitle = seq.splash.title;
+    } else {
+      progress.splashSlot = null;
+      progress.splashTitle = null;
+    }
+  }
+
+  function finishGridSettle(seq, landingIndex) {
+    if (!progress.openingRevealDone) {
+      progress.openingNext = R.nextUnrevealed(seq, landingIndex + 1);
+      if (progress.openingNext === -1) progress.openingRevealDone = true;
+    }
+    if (progress.pendingRevealSlot === landingIndex) {
+      progress.pendingRevealSlot = null;
+    }
+    syncGridSplash(seq);
+    save();
+    revealTimer.markLanding(landingIndex, render);
+    render();
+  }
+
+  function settleGridSplash() {
+    const seq = gridSeq();
+    const result = R.settleSplash(seq);
+    if (!result) return;
+    syncGridSplash(seq);
+    finishGridSettle(seq, result.landingIndex);
+  }
+
+  function startGridReveal(slotIndex) {
+    revealTimer.clear();
+    const title = tileLabel(slotIndex);
+    if (!title) return;
+    const seq = gridSeq();
+    R.startSplash(seq, slotIndex, { title });
+    syncGridSplash(seq);
+    save();
+    render();
+    revealTimer.scheduleAutoSettle(settleGridSplash);
+  }
+
+  function needsGridReveal() {
+    const seq = gridSeq();
+    if (R.splashActive(seq)) return true;
+    if (!progress.openingRevealDone && R.nextUnrevealed(seq, progress.openingNext) >= 0) {
+      return true;
+    }
+    if (progress.pendingRevealSlot !== null) return true;
+    return false;
+  }
+
+  function triggerGridReveal() {
+    const seq = gridSeq();
+    if (R.splashActive(seq)) {
+      settleGridSplash();
+      return;
+    }
+    if (!progress.openingRevealDone) {
+      const idx = R.nextUnrevealed(seq, progress.openingNext);
+      if (idx >= 0) startGridReveal(idx);
+      return;
+    }
+    if (progress.pendingRevealSlot !== null) {
+      startGridReveal(progress.pendingRevealSlot);
+    }
+  }
+
+  function isMultiImageQuestion(q) {
+    return (
+      q &&
+      q.spotImages?.length >= 2 &&
+      q.spotOptions?.length >= 2 &&
+      q.spotImages.every((src) => src && src.length > 0)
+    );
+  }
+
+  function questionRevealKey(stageKey, qIndex) {
+    return `${stageKey}:${qIndex}`;
+  }
+
+  function getQuestionSeq(stageKey, qIndex, count) {
+    const key = questionRevealKey(stageKey, qIndex);
+    const existing = progress.questionReveals[key];
+    if (!existing || existing.revealed.length !== count) {
+      progress.questionReveals[key] = R.createSequence(count);
+    }
+    return progress.questionReveals[key];
+  }
+
+  function activeQuestionSplash() {
+    const sess = progress.session;
+    if (!sess || sess.phase !== 'question') return null;
+    const st = stage();
+    if (!st) return null;
+    const q = st.questions[sess.qIndex];
+    if (!isMultiImageQuestion(q)) return null;
+    const seq = getQuestionSeq(sess.stageKey, sess.qIndex, q.spotOptions.length);
+    return seq.splash;
+  }
+
+  function settleQuestionSplash() {
+    const sess = progress.session;
+    if (!sess || sess.phase !== 'question') return;
+    const st = stage();
+    const q = st.questions[sess.qIndex];
+    const seq = getQuestionSeq(sess.stageKey, sess.qIndex, q.spotOptions.length);
+    const result = R.settleSplash(seq);
+    if (!result) return;
+    save();
+    revealTimer.markLanding(result.landingIndex, render);
+    render();
+  }
+
+  function startQuestionReveal() {
+    const sess = progress.session;
+    if (!sess || sess.phase !== 'question') return false;
+    const st = stage();
+    const q = st.questions[sess.qIndex];
+    if (!isMultiImageQuestion(q)) return false;
+    const seq = getQuestionSeq(sess.stageKey, sess.qIndex, q.spotOptions.length);
+    if (R.splashActive(seq)) {
+      settleQuestionSplash();
+      return true;
+    }
+    if (R.allRevealed(seq)) return false;
+    const idx = R.nextUnrevealed(seq, seq.next);
+    if (idx < 0) return false;
+    R.startSplash(seq, idx, {
+      imageSrc: q.spotImages[idx],
+      caption: q.spotOptions[idx],
+    });
+    save();
+    render();
+    revealTimer.scheduleAutoSettle(settleQuestionSplash);
+    return true;
+  }
+
+  function questionNeedsRevealStep() {
+    const sess = progress.session;
+    if (!sess || sess.phase !== 'question') return false;
+    const st = stage();
+    const q = st.questions[sess.qIndex];
+    if (!isMultiImageQuestion(q)) return false;
+    const seq = getQuestionSeq(sess.stageKey, sess.qIndex, q.spotOptions.length);
+    return R.needsRevealStep(seq);
+  }
+
+  function nightTotalsBeforeDraft(excludeDraft) {
+    const totals = Object.fromEntries(progress.teams.map((t) => [t.id, 0]));
+    progress.rounds.forEach((round) => {
+      progress.teams.forEach((t) => {
+        totals[t.id] += Number(round.scores[t.id]) || 0;
+      });
+    });
+    if (!excludeDraft && progress.session?.phase === 'scores' && progress.session.draftScores) {
+      progress.teams.forEach((t) => {
+        totals[t.id] += Number(progress.session.draftScores[t.id]) || 0;
+      });
+    }
+    return totals;
+  }
+
+  function showTeamSetup() {
+    return !progress.teamsReady || progress.teamSetupMode || teamSetupFromSettings;
+  }
+
+  function completeStageAfterScores(sess) {
+    const slotIndex = sess.slotIndex;
+    const stageKey = sess.stageKey;
     progress.playedStages[stageKey] = true;
     const sequel = nextStageKey(stageKey);
     if (sequel) progress.slots[slotIndex] = sequel;
     else refillSlot(slotIndex);
     progress.session = null;
+    if (progress.slots[slotIndex]) {
+      progress.revealed[slotIndex] = false;
+      progress.pendingRevealSlot = slotIndex;
+    }
     save();
   }
 
+  function completeStage(slotIndex, stageKey) {
+    const st = DATA.stages[stageKey];
+    progress.session = {
+      slotIndex,
+      stageKey,
+      phase: 'scores',
+      draftScores: Object.fromEntries(progress.teams.map((t) => [t.id, 0])),
+    };
+    save();
+  }
+
+  function finishScoresRound() {
+    const sess = progress.session;
+    if (!sess || sess.phase !== 'scores') return;
+    const st = stage();
+    progress.rounds.push({
+      id: `r${Date.now()}`,
+      stageKey: sess.stageKey,
+      tileLabel: st?.tileLabel || 'Category',
+      scores: { ...sess.draftScores },
+    });
+    completeStageAfterScores(sess);
+    render();
+  }
+
+  function archiveCurrentNight() {
+    if (progress.teams.length === 0 && progress.rounds.length === 0) return;
+    progress.archives.push({
+      id: `n${Date.now()}`,
+      archivedAt: Date.now(),
+      teams: JSON.parse(JSON.stringify(progress.teams)),
+      rounds: JSON.parse(JSON.stringify(progress.rounds)),
+    });
+  }
+
+  function startNewNightReveal() {
+    archiveCurrentNight();
+    progress.rounds = [];
+    progress.session = null;
+    progress.revealed = Array(GRID_SIZE).fill(false);
+    progress.openingRevealDone = false;
+    progress.openingNext = 0;
+    progress.pendingRevealSlot = null;
+    progress.splashSlot = null;
+    progress.splashTitle = null;
+    progress.teamsReady = false;
+    progress.teamSetupMode = false;
+    teamSetupFromSettings = false;
+    revealTimer.clear();
+    save();
+    render();
+  }
+
   function startStage(slotIndex, stageKey) {
+    if (!progress.teamsReady || showTeamSetup()) return;
+    if (!progress.revealed[slotIndex] || needsGridReveal()) return;
     progress.session = {
       slotIndex,
       stageKey,
@@ -99,27 +390,205 @@
     return e;
   }
 
+  function pruneTeams() {
+    progress.teams = progress.teams.filter((t) => t.name.trim().length > 0);
+    if (progress.teams.length === 0) {
+      progress.teams.push({ id: newTeamId(), name: 'Team 1' });
+    }
+  }
+
+  function finishTeamSetup() {
+    pruneTeams();
+    progress.teamsReady = true;
+    progress.teamSetupMode = false;
+    teamSetupFromSettings = false;
+    save();
+    render();
+  }
+
+  function renderTeamSetup(root) {
+    root.appendChild(el('h1', 'screen-title', 'Teams'));
+    root.appendChild(
+      el(
+        'p',
+        'screen-sub',
+        'Solo players or pairs — add a row for each team. Press Continue when ready.',
+      ),
+    );
+    const list = el('div', 'team-setup-list');
+    progress.teams.forEach((team, index) => {
+      const row = el('div', 'team-setup-row');
+      const input = document.createElement('input');
+      input.type = 'text';
+      input.className = 'team-setup-name';
+      input.value = team.name;
+      input.placeholder = `Team ${index + 1}`;
+      input.addEventListener('input', () => {
+        team.name = input.value;
+        save();
+      });
+      row.appendChild(input);
+      const remove = el('button', 'team-setup-remove', 'Remove');
+      remove.type = 'button';
+      remove.addEventListener('click', () => {
+        progress.teams = progress.teams.filter((t) => t.id !== team.id);
+        if (progress.teams.length === 0) {
+          progress.teams.push({ id: newTeamId(), name: '' });
+        }
+        save();
+        render();
+      });
+      row.appendChild(remove);
+      list.appendChild(row);
+    });
+    root.appendChild(list);
+    const add = el('button', 'team-setup-add', 'Add team');
+    add.type = 'button';
+    add.addEventListener('click', () => {
+      progress.teams.push({ id: newTeamId(), name: '' });
+      save();
+      render();
+    });
+    root.appendChild(add);
+    const go = el('button', 'primary-action', 'Continue');
+    go.type = 'button';
+    go.addEventListener('click', finishTeamSetup);
+    root.appendChild(go);
+  }
+
+  function attachScoreInputNav(input, inputs, index) {
+    input.addEventListener('keydown', (e) => {
+      if (e.key === 'Enter') {
+        e.preventDefault();
+        const next = inputs[index + 1];
+        if (next) next.focus();
+        else document.getElementById('scores-continue')?.focus();
+      }
+    });
+  }
+
+  function renderScores(root, sess, st) {
+    root.appendChild(el('h1', 'screen-title', 'Scores'));
+    root.appendChild(el('p', 'screen-sub scores-round-label', st.tileLabel));
+    const totals = nightTotalsBeforeDraft(false);
+    const rows = progress.teams
+      .map((t) => ({
+        team: t,
+        roundPts: Number(sess.draftScores[t.id]) || 0,
+        total: totals[t.id] || 0,
+      }))
+      .sort((a, b) => b.total - a.total || a.team.name.localeCompare(b.team.name));
+    const leaderTotal = rows.length ? rows[0].total : 0;
+    const board = el('div', 'scores-board');
+    board.style.setProperty('--score-rows', String(rows.length));
+    const inputs = [];
+    rows.forEach((row, index) => {
+      const line = el('div', 'scores-row');
+      if (row.total === leaderTotal && leaderTotal > 0) {
+        line.classList.add('scores-row--leader');
+      }
+      line.appendChild(el('span', 'scores-name', row.team.name));
+      const roundInput = document.createElement('input');
+      roundInput.type = 'number';
+      roundInput.className = 'scores-round-input';
+      roundInput.min = '0';
+      roundInput.step = '1';
+      roundInput.inputMode = 'numeric';
+      roundInput.value = String(sess.draftScores[row.team.id] ?? 0);
+      roundInput.addEventListener('input', () => {
+        sess.draftScores[row.team.id] = roundInput.value === '' ? 0 : Number(roundInput.value);
+        save();
+        renderScoresTotalsOnly();
+      });
+      inputs.push(roundInput);
+      line.appendChild(roundInput);
+      const totalEl = el('span', 'scores-total', String(row.total));
+      totalEl.dataset.teamId = row.team.id;
+      line.appendChild(totalEl);
+      board.appendChild(line);
+    });
+    inputs.forEach((inp, i) => attachScoreInputNav(inp, inputs, i));
+    root.appendChild(board);
+    const head = el(
+      'p',
+      'scores-legend nav-hint',
+      'Round points · Night total (sorted). Tab or Enter moves down the list.',
+    );
+    root.appendChild(head);
+    const cont = el('button', 'primary-action', 'Continue');
+    cont.type = 'button';
+    cont.id = 'scores-continue';
+    cont.addEventListener('click', finishScoresRound);
+    root.appendChild(cont);
+
+    root.__scoresRefresh = () => {
+      const t2 = nightTotalsBeforeDraft(false);
+      const sorted = progress.teams
+        .map((t) => ({ id: t.id, total: t2[t.id] || 0, name: t.name }))
+        .sort((a, b) => b.total - a.total || a.name.localeCompare(b.name));
+      const lead = sorted.length ? sorted[0].total : 0;
+      board.querySelectorAll('.scores-row').forEach((line) => {
+        const tid = line.querySelector('.scores-total')?.dataset.teamId;
+        const val = t2[tid] || 0;
+        const totalSpan = line.querySelector('.scores-total');
+        if (totalSpan) totalSpan.textContent = String(val);
+        line.classList.toggle('scores-row--leader', val === lead && lead > 0);
+      });
+    };
+  }
+
+  function renderScoresTotalsOnly() {
+    const app = document.getElementById('app');
+    if (app && typeof app.__scoresRefresh === 'function') app.__scoresRefresh();
+  }
+
   function renderGrid(root) {
-    const h = el('h1', 'screen-title', 'Pick a category');
+    const playable = progress.teamsReady && progress.openingRevealDone && !needsGridReveal();
+    const h = el(
+      'h1',
+      'screen-title',
+      playable ? 'Pick a category' : 'Categories',
+    );
     root.appendChild(h);
-    const grid = el('div', 'grid');
+    const grid = el('div', 'grid grid--9');
     progress.slots.forEach((key, i) => {
       if (!key) {
-        const ph = el('div', 'tile empty');
-        grid.appendChild(ph);
+        grid.appendChild(el('div', 'tile tile--blank tile--empty'));
+        return;
+      }
+      const shown = progress.revealed[i];
+      const landing = revealTimer.landing === i;
+      if (!shown) {
+        const blank = el('div', 'tile tile--blank');
+        if (landing) blank.classList.add('tile--landing');
+        grid.appendChild(blank);
         return;
       }
       const st = DATA.stages[key];
-      const btn = el('button', 'tile', st?.tileLabel || 'Category');
+      const btn = el('button', 'tile tile--filled', st?.tileLabel || 'Category');
+      if (landing) btn.classList.add('tile--landing');
       btn.type = 'button';
-      btn.addEventListener('click', () => {
-        startStage(i, key);
-        render();
+      btn.disabled = !playable;
+      btn.addEventListener('click', (ev) => {
+        ev.stopPropagation();
+        if (playable) {
+          startStage(i, key);
+          render();
+        }
       });
       grid.appendChild(btn);
     });
     root.appendChild(grid);
-    root.appendChild(el('p', 'nav-hint', 'Choose any tile to begin.'));
+    let hint = 'Choose any tile to begin.';
+    const seq = gridSeq();
+    if (R.splashActive(seq)) {
+      hint = '';
+    } else if (!progress.openingRevealDone) {
+      hint = 'Press space or click to reveal the next category.';
+    } else if (progress.pendingRevealSlot !== null) {
+      hint = 'Press space or click to reveal the new category in that slot.';
+    }
+    if (hint) root.appendChild(el('p', 'nav-hint', hint));
   }
 
   function renderIntro(root, st) {
@@ -136,47 +605,69 @@
     );
   }
 
-  function renderQuestion(root, st, q) {
+  function renderQuestion(root, st, q, sess) {
     root.appendChild(el('h1', 'screen-title', st.tileLabel));
-    const body = el('div', 'question-body');
-    if (q.kind === 'spot-fake' && q.spotOptions?.length) {
-      const ul = el('ul', 'spot-list');
-      q.spotOptions.forEach((opt) => {
-        ul.appendChild(el('li', null, opt));
-      });
-      body.appendChild(ul);
-      if (q.spotImages?.length) {
-        const row = el('div', 'logo-row');
-        q.spotImages.forEach((src, idx) => {
-          const img = document.createElement('img');
-          img.src = src;
-          img.alt = '';
-          row.appendChild(img);
-        });
-        body.appendChild(row);
-      }
-    } else {
-      body.textContent = q.prompt;
-      if (q.images?.length && q.kind !== 'spot-fake') {
+    const hasTeamGrid = isMultiImageQuestion(q);
+    const hasImage = q.images?.length && !hasTeamGrid;
+    const body = el(
+      'div',
+      hasTeamGrid || hasImage ? 'question-body question-body--visual' : 'question-body',
+    );
+
+    if (hasTeamGrid) {
+      const seq = getQuestionSeq(sess.stageKey, sess.qIndex, q.spotOptions.length);
+      const grid = el('div', 'team-grid');
+      q.spotOptions.forEach((opt, idx) => {
+        const landing = revealTimer.landing === idx;
+        if (!seq.revealed[idx]) {
+          const blank = el('div', 'team-grid-item team-grid-item--blank');
+          if (landing) blank.classList.add('tile--landing');
+          grid.appendChild(blank);
+          return;
+        }
+        const cell = el('div', 'team-grid-item');
+        if (landing) cell.classList.add('tile--landing');
         const img = document.createElement('img');
-        img.className = 'flag-img';
+        img.src = q.spotImages[idx] || q.spotImages[0];
+        img.alt = '';
+        cell.appendChild(img);
+        cell.appendChild(el('span', null, opt));
+        grid.appendChild(cell);
+      });
+      body.appendChild(grid);
+    } else if (q.kind === 'spot-fake' && q.spotOptions?.length) {
+      const ul = el('ul', 'spot-list');
+      q.spotOptions.forEach((opt) => ul.appendChild(el('li', null, opt)));
+      body.appendChild(ul);
+    } else {
+      const prompt = el('p', 'question-text', q.prompt);
+      body.appendChild(prompt);
+      if (hasImage) {
+        const stageEl = el('div', 'visual-stage');
+        const img = document.createElement('img');
+        img.className = 'hero-img';
         img.src = q.images[0];
         img.alt = '';
-        body.appendChild(img);
+        stageEl.appendChild(img);
+        body.appendChild(stageEl);
       }
     }
+
     root.appendChild(body);
     if (showHostNotes && q.hostNotes) {
       root.appendChild(el('div', 'host-notes', q.hostNotes));
     }
-    root.appendChild(el('p', 'nav-hint', 'Space or right arrow: next. Left arrow: back.'));
   }
 
   function renderAnswer(root, st, q) {
     root.appendChild(el('h1', 'screen-title', st.tileLabel));
     const body = el('div', 'question-body');
-    const line = el('p', null);
-    line.textContent = q.prompt.length > 120 ? q.prompt.slice(0, 80) + '…' : q.prompt;
+    const line = el('p', 'question-text question-text--small', null);
+    if (q.spotOptions?.length) {
+      line.textContent = q.spotOptions.join(' · ');
+    } else {
+      line.textContent = q.prompt.length > 120 ? q.prompt.slice(0, 80) + '…' : q.prompt;
+    }
     body.appendChild(line);
     const ans = el('p', 'answer-reveal');
     ans.textContent = q.answer;
@@ -191,14 +682,34 @@
     if (showHostNotes && q.hostNotes) {
       root.appendChild(el('div', 'host-notes', q.hostNotes));
     }
-    root.appendChild(el('p', 'nav-hint', 'Space or right arrow: next answer or back to grid.'));
+    root.appendChild(el('p', 'nav-hint', 'Space or right arrow: next answer or scores.'));
   }
 
   function render() {
     const app = document.getElementById('app') || document.createElement('div');
     app.id = 'app';
     app.replaceChildren();
+    delete app.__scoresRefresh;
     document.body.prepend(app);
+
+    const qSplash = activeQuestionSplash();
+    const seq = gridSeq();
+    if (qSplash) {
+      R.mountSplashOverlay(app, el, qSplash);
+      return;
+    }
+    if (R.splashActive(seq) && progress.splashTitle) {
+      R.mountSplashOverlay(app, el, seq.splash);
+      return;
+    }
+
+    if (showTeamSetup()) {
+      if (progress.teams.length === 0) {
+        progress.teams.push({ id: newTeamId(), name: '' });
+      }
+      renderTeamSetup(app);
+      return;
+    }
 
     const sess = progress.session;
     if (!sess) {
@@ -214,6 +725,11 @@
       return;
     }
 
+    if (sess.phase === 'scores') {
+      renderScores(app, sess, st);
+      return;
+    }
+
     if (sess.phase === 'intro') {
       renderIntro(app, st);
       return;
@@ -221,18 +737,25 @@
 
     const q = st.questions[sess.qIndex];
     if (sess.phase === 'question') {
-      renderQuestion(app, st, q);
+      renderQuestion(app, st, q, sess);
+      if (questionNeedsRevealStep()) {
+        app.appendChild(
+          el('p', 'nav-hint', 'Press space or click to reveal the next logo or name.'),
+        );
+      } else {
+        app.appendChild(el('p', 'nav-hint', 'Space or right arrow: next. Left arrow: back.'));
+      }
       return;
     }
     if (sess.phase === 'answers') {
-      const aq = st.questions[sess.answerIndex];
-      renderAnswer(app, st, aq);
+      renderAnswer(app, st, st.questions[sess.answerIndex]);
     }
   }
 
-  function advance() {
+  function advanceCategory() {
     const sess = progress.session;
     if (!sess) return;
+    if (sess.phase === 'scores') return;
     const st = stage();
     if (!st) return;
 
@@ -245,6 +768,10 @@
     }
 
     if (sess.phase === 'question') {
+      if (questionNeedsRevealStep()) {
+        startQuestionReveal();
+        return;
+      }
       if (sess.qIndex < st.questions.length - 1) {
         sess.qIndex++;
         save();
@@ -270,9 +797,21 @@
     }
   }
 
+  function advance() {
+    if (showTeamSetup()) return;
+    if (progress.session) {
+      advanceCategory();
+      return;
+    }
+    if (needsGridReveal() || !progress.openingRevealDone) {
+      triggerGridReveal();
+    }
+  }
+
   function back() {
     const sess = progress.session;
     if (!sess) return;
+    if (sess.phase === 'scores') return;
     const st = stage();
     if (!st) return;
 
@@ -291,6 +830,14 @@
     }
 
     if (sess.phase === 'question') {
+      const q = st.questions[sess.qIndex];
+      if (isMultiImageQuestion(q)) {
+        const seq = getQuestionSeq(sess.stageKey, sess.qIndex, q.spotOptions.length);
+        if (R.splashActive(seq)) {
+          settleQuestionSplash();
+          return;
+        }
+      }
       if (sess.qIndex > 0) {
         sess.qIndex--;
         save();
@@ -310,19 +857,48 @@
     }
   }
 
-  function buildChrome() {
-    const toolbar = el('div', 'toolbar');
-    const settingsBtn = el('button', null, 'Settings');
-    settingsBtn.type = 'button';
-    settingsBtn.addEventListener('click', () => {
-      panelOpen = !panelOpen;
-      document.getElementById('settings-panel')?.classList.toggle('open', panelOpen);
+  function renderPastRoundsEditor(panel) {
+    const wrap = el('div', 'panel-rounds');
+    wrap.appendChild(el('h3', null, 'Past round scores'));
+    if (progress.rounds.length === 0) {
+      wrap.appendChild(el('p', 'panel-muted', 'No rounds scored yet this night.'));
+      panel.appendChild(wrap);
+      return;
+    }
+    progress.rounds.forEach((round, ri) => {
+      const block = el('div', 'panel-round');
+      const title = el('button', 'panel-round-title', round.tileLabel);
+      title.type = 'button';
+      title.addEventListener('click', () => {
+        settingsRoundEdit = settingsRoundEdit === round.id ? null : round.id;
+        renderSettingsPanel();
+      });
+      block.appendChild(title);
+      if (settingsRoundEdit === round.id) {
+        progress.teams.forEach((t) => {
+          const row = el('label', 'panel-round-row');
+          row.appendChild(document.createTextNode(t.name));
+          const inp = document.createElement('input');
+          inp.type = 'number';
+          inp.className = 'panel-round-input';
+          inp.value = String(round.scores[t.id] ?? 0);
+          inp.addEventListener('change', () => {
+            round.scores[t.id] = inp.value === '' ? 0 : Number(inp.value);
+            save();
+          });
+          row.appendChild(inp);
+          block.appendChild(row);
+        });
+      }
+      wrap.appendChild(block);
     });
-    toolbar.appendChild(settingsBtn);
-    document.body.appendChild(toolbar);
+    panel.appendChild(wrap);
+  }
 
-    const panel = el('aside', 'panel');
-    panel.id = 'settings-panel';
+  function renderSettingsPanel() {
+    const panel = document.getElementById('settings-panel');
+    if (!panel) return;
+    panel.replaceChildren();
     panel.appendChild(el('h2', null, 'Settings'));
 
     const notesLabel = el('label');
@@ -336,6 +912,21 @@
     notesLabel.appendChild(notesCb);
     notesLabel.appendChild(document.createTextNode('Show host notes on screen'));
     panel.appendChild(notesLabel);
+
+    const editTeamsBtn = el('button', null, 'Edit teams');
+    editTeamsBtn.addEventListener('click', () => {
+      teamSetupFromSettings = true;
+      panelOpen = false;
+      panel.classList.remove('open');
+      render();
+    });
+    panel.appendChild(editTeamsBtn);
+
+    const newNightBtn = el('button', null, 'Start a new night');
+    newNightBtn.addEventListener('click', () => startNewNightReveal());
+    panel.appendChild(newNightBtn);
+
+    renderPastRoundsEditor(panel);
 
     const exportBtn = el('button', null, 'Export progress');
     exportBtn.addEventListener('click', () => {
@@ -359,7 +950,9 @@
       reader.onload = () => {
         try {
           progress = JSON.parse(reader.result);
+          ensureProgress(progress);
           save();
+          renderSettingsPanel();
           render();
         } catch {
           alert('Could not read that file.');
@@ -373,8 +966,23 @@
     const resetBtn = el('button', null, 'Reset game');
     resetBtn.addEventListener('click', () => showResetDialog());
     panel.appendChild(resetBtn);
+  }
 
+  function buildChrome() {
+    const toolbar = el('div', 'toolbar');
+    const settingsBtn = el('button', null, 'Settings');
+    settingsBtn.type = 'button';
+    settingsBtn.addEventListener('click', () => {
+      panelOpen = !panelOpen;
+      document.getElementById('settings-panel')?.classList.toggle('open', panelOpen);
+    });
+    toolbar.appendChild(settingsBtn);
+    document.body.appendChild(toolbar);
+
+    const panel = el('aside', 'panel');
+    panel.id = 'settings-panel';
     document.body.appendChild(panel);
+    renderSettingsPanel();
   }
 
   function showResetDialog() {
@@ -386,9 +994,12 @@
     const ok = el('button', null, 'Reset');
     cancel.addEventListener('click', () => backdrop.remove());
     ok.addEventListener('click', () => {
+      revealTimer.clear();
       progress = freshProgress();
+      teamSetupFromSettings = false;
       save();
       backdrop.remove();
+      renderSettingsPanel();
       render();
     });
     actions.appendChild(cancel);
@@ -399,8 +1010,10 @@
   }
 
   document.addEventListener('keydown', (e) => {
+    if (e.target.tagName === 'INPUT' || e.target.tagName === 'TEXTAREA') {
+      if (e.key !== 'Escape') return;
+    }
     if (e.key === 'h' || e.key === 'H') {
-      if (e.target.tagName === 'INPUT' || e.target.tagName === 'TEXTAREA') return;
       panelOpen = !panelOpen;
       document.getElementById('settings-panel')?.classList.toggle('open', panelOpen);
       return;
@@ -421,9 +1034,26 @@
   });
 
   document.addEventListener('click', (e) => {
-    if (e.target.closest('.tile, .toolbar, .panel, .dialog-backdrop, input, button, label')) return;
-    if (!progress.session) return;
-    advance();
+    if (
+      e.target.closest(
+        '.tile--filled, .toolbar, .panel, .dialog-backdrop, .team-setup-list, .scores-board, .primary-action, input, button, label',
+      )
+    ) {
+      return;
+    }
+    if (showTeamSetup()) return;
+    if (progress.session?.phase === 'scores') return;
+    if (progress.session) {
+      if (progress.session.phase === 'question' && questionNeedsRevealStep()) {
+        startQuestionReveal();
+        return;
+      }
+      advanceCategory();
+      return;
+    }
+    if (needsGridReveal() || !progress.openingRevealDone) {
+      triggerGridReveal();
+    }
   });
 
   buildChrome();

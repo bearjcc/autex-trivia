@@ -352,7 +352,7 @@ for (const fam of FAMILIES) {
 
 const out = {
   version: 1,
-  gridSize: 6,
+  gridSize: 9,
   stages,
   familyNextStage,
   skipped: SKIPPED,

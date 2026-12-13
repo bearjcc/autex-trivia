@@ -20,4 +20,4 @@ Plain Markdown workspace for **Autex** design team trivia nights. Edit the bank 
 
 ## Format in brief
 
-**Category grid** (default six tiles): pick a stage, host reads up to five clues, self-score, sequel or refill. **Families** may run up to three stages. Written answers on paper (solo or pairs). **1 point** per answer by default. Details: [docs/format.md](docs/format.md).
+**Category grid** (default nine tiles, 3×3): pick a stage, host reads up to five clues, self-score, sequel or refill. **Families** may run up to three stages. Written answers on paper (solo or pairs). **1 point** per answer by default. Details: [docs/format.md](docs/format.md).
