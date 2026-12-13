@@ -36,7 +36,7 @@ Five phrases · easiest first.
 
 ## Stage 2 set
 
-Four phrases · harder (Bear’s Carolinas).
+Five phrases · harder (Bear’s Carolinas).
 
 | ID | Prompt (Bear reads) | Answer | Diff | Used | Notes |
 |----|---------------------|--------|------|------|-------|
