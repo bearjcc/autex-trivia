@@ -60,7 +60,7 @@ Five phrases · harder.
 | carolinaese-s3-02 | **gully washer** · **frog strangler** · **ditch-slapper** | ditch-slapper | 2 | | **Fake:** **ditch-slapper** — no attested rain idiom (Dec 2026 web/DARE-style search empty). **Real:** **gully washer** = torrential downpour that gullies the road. **frog strangler** = very heavy rain (Southern/colonial American idiom; DARE *frog strangler* / *gullywasher* kin). Spelling **gully washer** (two words). |
 | carolinaese-s3-03 | **It’s Bo Time** · **Bo-Berry Biscuit** · **Cheerwine** · **Cook Out tray** · **Bo-Grit pie** | Bo-Grit pie | 3 | | **Fake:** **Bo-Grit pie** — not a Bojangles/Carolina chain menu product (Dec 2026: no Bojangles or regional chain item by this name). **Real:** **It’s Bo Time** = Bojangles’ slogan (Charlotte, NC, 1977). **Bo-Berry Biscuit** = Bojangles’ blueberry biscuit. **Cheerwine** = NC-born cherry soft drink (since 1917). **Cook Out tray** = order style at **Cook Out** (NC burger/BBQ chain): tray combo with milkshake, etc. |
 | carolinaese-s3-04 | **might could** · **liked to** · **tump over** · **tump sidewise** | tump sidewise | 4 | | **Fake:** **tump sidewise** — no attested dialect phrase (Dec 2026 search empty; joke extension of **tump**). **Real:** **might could** = might be able to (Southern double modal; Bear heard in NC/SC). **liked to** = nearly / almost (“I liked to have fainted”). **tump over** = tip over / knock over (DARE *tump*; upland South). |
-| carolinaese-s3-05 | **livermush** · **pimento cheese** · **boiled peanuts** · **boiled peanut butter** | boiled peanut butter | 5 | | **Fake:** **boiled peanut butter** — not a regional food product (**boiled peanuts** are real roadside snack; no standard “boiled peanut butter”). **Real:** **livermush** = NC Piedmont breakfast meat (cornmeal + liver loaf, fried). **pimento cheese** = Southern spread (cheddar + pimento peppers). **boiled peanuts** = salty boiled-in-shell peanuts, common at NC convenience stores. |
+| carolinaese-s3-05 | **mudcat** · **crawdad** · **chow-chow** · **slough kitten** | slough kitten | 5 | | **Fake:** **slough kitten** — no attested Carolinas food/critter term (Dec 2026 search empty). **Real:** **mudcat** = **catfish**, especially **flathead** / **bullhead**, in NC speech; **mudcat stew** in eastern NC fish-house culture (DARE *mud cat*). **crawdad** = **crayfish** (Southern). **chow-chow** = tangy **relish** (cabbage/onion/pepper mix) common in Carolinas pantries. |
 
 ## Deep South / rural (not Bear’s Carolinas)
 
@@ -89,6 +89,7 @@ Translate swap-ins only.
 |---------------|---------------|-------|
 | **holler** · **redd up** · **branch-slammer** | branch-slammer | **Fake:** no attested term. **Real:** **holler** = small valley (western NC) or shout. **redd up** = tidy up (Appalachian/Pittsburgh spillover into upland NC). |
 | **chigger** · **redbug** · **chiggerheel** | chiggerheel | **Fake:** **chiggerheel** invented. **Real:** **chigger** / **redbug** = same harvest mite; itchy summer bites. |
+| **livermush** · **pimento cheese** · **boiled peanuts** · **boiled peanut butter** | boiled peanut butter | Dropped for **s3-05** **mudcat** set (Dec 2026). |
 
 ## Sources (fact-check Dec 2026)
 
@@ -98,4 +99,5 @@ Translate swap-ins only.
 | NC symbols | Tar Heel; UNC athletics |
 | Weather idioms | *frog strangler*, *gully washer* — Southern colloquial, DARE-adjacent summaries |
 | Food / brands | Bojangles.com; Cheerwine.com; Cook Out menu culture |
+| **mudcat** / **chow-chow** | DARE *mud cat*; Carolina foodways (mudcat stew; chow-chow relish) |
 | Bear board | NC Triangle, Asheville, SC personal usage on translate stages |
