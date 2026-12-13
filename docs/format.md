@@ -23,7 +23,7 @@ Autex design team trivia uses **category families** in the bank: many families h
 When a tile is picked, the host runs **that stage only**:
 
 1. Host introduces the category (column title may stay secret for [hidden-word](#category-type-hidden-category-word) types until the pattern emerges).
-2. Read **up to five** clues **in difficulty order** (`Diff` 1 → higher) from the bank row for that **stage** only.
+2. Read **six** clues **in difficulty order** (`Diff` 1 → higher) from the bank row for that **stage** only (families with fewer than six ready rows are omitted from the host data until the bank is filled).
 3. **Stage 2** (sequel tile): harder twist on the same family; **fresh scored answers** (no repeat from Stage 1 in that family), except [Animals with human traits](#animals-with-human-traits-answer-style) where the same species may recur when the clue describes different behaviour.
 4. **Stage 3** (sequel tile, optional): **up to five** very hard clues; host offers this tile **only if the room did well** on S1–S2; otherwise leave it unpicked or swap the slot. Unused Stage 3 rungs stay in the bank as **spares**. Some families use a different **stage format** in Stage 3 only (see [Spot the fake](#stage-format-spot-the-fake)); Stages 1–2 keep that family’s usual format.
 
