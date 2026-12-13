@@ -1,6 +1,6 @@
 # autex-trivia
 
-Plain Markdown workspace for **Autex** design team trivia nights. No app, no build step: edit on GitHub, host reads from the event file.
+Plain Markdown workspace for **Autex** design team trivia nights. Edit the bank in GitHub; host from **[site/index.html](site/index.html)** on a projector laptop or read from the event file.
 
 ## Quick links
 
@@ -10,6 +10,7 @@ Plain Markdown workspace for **Autex** design team trivia nights. No app, no bui
 | Question bank | [ideas/](ideas/) |
 | Nights and lineups | [events/](events/) |
 | First night (draft) | [events/event1.md](events/event1.md) |
+| Projector host (static) | [site/](site/) — open `index.html`; regen data: `node site/build-data.mjs` |
 
 ## Workflow
 
@@ -19,4 +20,4 @@ Plain Markdown workspace for **Autex** design team trivia nights. No app, no bui
 
 ## Format in brief
 
-**Families** of **three stages** (easy → harder → optional very hard). Host reads clues **in order**; everyone writes on paper (solo or pairs). **1 point** per correct answer by default (per-word for Double Poly). Not a player-picked grid. Broadcast **Jeopardy!** uses three TV rounds with a buzzer; Autex nights do not. People categories: ≥30% male and ≥30% female. Details: [docs/format.md](docs/format.md).
+**Category grid** (default six tiles): pick a stage, host reads up to five clues, self-score, sequel or refill. **Families** may run up to three stages. Written answers on paper (solo or pairs). **1 point** per answer by default. Details: [docs/format.md](docs/format.md).
