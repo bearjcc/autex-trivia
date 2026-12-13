@@ -489,8 +489,15 @@
       }))
       .sort((a, b) => b.total - a.total || a.team.name.localeCompare(b.team.name));
     const leaderTotal = rows.length ? rows[0].total : 0;
+    const wrap = el('div', 'scores-table');
+    const head = el('div', 'scores-header');
+    head.appendChild(el('span', 'scores-name', ''));
+    head.appendChild(el('span', 'scores-col-label', 'Round'));
+    head.appendChild(el('span', 'scores-col-label', 'Total'));
+    wrap.appendChild(head);
     const board = el('div', 'scores-board');
     board.style.setProperty('--score-rows', String(rows.length));
+    wrap.appendChild(board);
     const inputs = [];
     rows.forEach((row, index) => {
       const line = el('div', 'scores-row');
@@ -518,13 +525,13 @@
       board.appendChild(line);
     });
     inputs.forEach((inp, i) => attachScoreInputNav(inp, inputs, i));
-    root.appendChild(board);
-    const head = el(
+    root.appendChild(wrap);
+    const legend = el(
       'p',
       'scores-legend nav-hint',
-      'Round points · Night total (sorted). Tab or Enter moves down the list.',
+      'Sorted by night total. Tab or Enter moves down the list.',
     );
-    root.appendChild(head);
+    root.appendChild(legend);
     const cont = el('button', 'primary-action', 'Continue');
     cont.type = 'button';
     cont.id = 'scores-continue';
@@ -615,14 +622,23 @@
     );
   }
 
+  function appendPickOneLead(body, q) {
+    if (q.spotLead) {
+      body.appendChild(el('p', 'question-text pick-question-lead', q.spotLead));
+    }
+  }
+
   function renderQuestion(root, st, q, sess) {
     root.appendChild(el('h1', 'screen-title', st.tileLabel));
     const hasTeamGrid = isMultiImageQuestion(q);
     const hasImage = q.images?.length && !hasTeamGrid;
+    const isPickOne = (q.kind === 'spot-fake' && q.spotOptions?.length) || hasTeamGrid;
     const body = el(
       'div',
       hasTeamGrid || hasImage ? 'question-body question-body--visual' : 'question-body',
     );
+
+    if (isPickOne) appendPickOneLead(body, q);
 
     if (hasTeamGrid) {
       const seq = getQuestionSeq(sess.stageKey, sess.qIndex, q.spotOptions.length);

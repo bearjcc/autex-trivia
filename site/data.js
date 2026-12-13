@@ -13,6 +13,7 @@ window.TRIVIA_DATA = {
       "questions": [
         {
           "prompt": "Name the country",
+          "spotLead": null,
           "answer": "Fiji",
           "answerLetter": null,
           "accept": [],
@@ -26,6 +27,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "Name the country",
+          "spotLead": null,
           "answer": "Malaysia",
           "answerLetter": null,
           "accept": [],
@@ -39,6 +41,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "Name the country",
+          "spotLead": null,
           "answer": "Tuvalu",
           "answerLetter": null,
           "accept": [],
@@ -52,6 +55,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "Name the country",
+          "spotLead": null,
           "answer": "Papua New Guinea",
           "answerLetter": null,
           "accept": [],
@@ -65,6 +69,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "Name this flag (official name)",
+          "spotLead": null,
           "answer": "Tino Rangatiratanga",
           "answerLetter": null,
           "accept": [],
@@ -78,6 +83,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "Name the country",
+          "spotLead": null,
           "answer": "Nepal",
           "answerLetter": null,
           "accept": [],
@@ -100,6 +106,7 @@ window.TRIVIA_DATA = {
       "questions": [
         {
           "prompt": "Name the country (outline)",
+          "spotLead": null,
           "answer": "Italy",
           "answerLetter": null,
           "accept": [],
@@ -113,6 +120,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "Name the country (outline)",
+          "spotLead": null,
           "answer": "Madagascar",
           "answerLetter": null,
           "accept": [],
@@ -126,6 +134,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "Name the state / island (outline)",
+          "spotLead": null,
           "answer": "Tasmania",
           "answerLetter": null,
           "accept": [],
@@ -139,6 +148,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "Name the country (outline)",
+          "spotLead": null,
           "answer": "Cuba",
           "answerLetter": null,
           "accept": [],
@@ -152,6 +162,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "Name the country (outline)",
+          "spotLead": null,
           "answer": "Sri Lanka",
           "answerLetter": null,
           "accept": [],
@@ -165,6 +176,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "Name the country (outline)",
+          "spotLead": null,
           "answer": "Malta",
           "answerLetter": null,
           "accept": [],
@@ -187,6 +199,7 @@ window.TRIVIA_DATA = {
       "questions": [
         {
           "prompt": "中国",
+          "spotLead": null,
           "answer": "China",
           "answerLetter": null,
           "accept": [],
@@ -198,6 +211,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "日本",
+          "spotLead": null,
           "answer": "Japan",
           "answerLetter": null,
           "accept": [],
@@ -209,6 +223,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "Ελλάδα",
+          "spotLead": null,
           "answer": "Greece",
           "answerLetter": null,
           "accept": [],
@@ -220,6 +235,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "한국",
+          "spotLead": null,
           "answer": "Korea",
           "answerLetter": null,
           "accept": [],
@@ -231,6 +247,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "España",
+          "spotLead": null,
           "answer": "Spain",
           "answerLetter": null,
           "accept": [],
@@ -242,6 +259,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "ישראל",
+          "spotLead": null,
           "answer": "Israel",
           "answerLetter": null,
           "accept": [],
@@ -262,6 +280,7 @@ window.TRIVIA_DATA = {
       "questions": [
         {
           "prompt": "One colour only (design / print)",
+          "spotLead": null,
           "answer": "Monochrome",
           "answerLetter": null,
           "accept": [],
@@ -273,6 +292,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "Solo speech on stage",
+          "spotLead": null,
           "answer": "Monologue",
           "answerLetter": null,
           "accept": [],
@@ -284,6 +304,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "Dull, single-tone delivery",
+          "spotLead": null,
           "answer": "Monotonous",
           "answerLetter": null,
           "accept": [],
@@ -295,6 +316,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "Speaks only one language",
+          "spotLead": null,
           "answer": "Monoglot",
           "answerLetter": null,
           "accept": [],
@@ -306,6 +328,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "Cloistered figure; from Greek alone",
+          "spotLead": null,
           "answer": "Monk",
           "answerLetter": null,
           "accept": [],
@@ -317,6 +340,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "Known by one name only (e.g. Lorde)",
+          "spotLead": null,
           "answer": "Mononymous",
           "answerLetter": null,
           "accept": [],
@@ -337,6 +361,7 @@ window.TRIVIA_DATA = {
       "questions": [
         {
           "prompt": "Dual-prescription field glasses",
+          "spotLead": null,
           "answer": "Bifocal binoculars",
           "answerLetter": null,
           "accept": [],
@@ -348,6 +373,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "Vowel slide shared by two languages",
+          "spotLead": null,
           "answer": "Bilingual diphthong",
           "answerLetter": null,
           "accept": [],
@@ -359,6 +385,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "Altarpiece showing two body forms",
+          "spotLead": null,
           "answer": "Dimorphic diptych",
           "answerLetter": null,
           "accept": [],
@@ -370,6 +397,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "Satirical figure with two party rosettes and two rings",
+          "spotLead": null,
           "answer": "Bipartisan bigamist",
           "answerLetter": null,
           "accept": [],
@@ -381,6 +409,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "Cartoon snack walking on two legs (hidden bis-)",
+          "spotLead": null,
           "answer": "Bipedal biscuit",
           "answerLetter": null,
           "accept": [],
@@ -392,6 +421,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "Plane towing two-language banner",
+          "spotLead": null,
           "answer": "Bilingual biplane",
           "answerLetter": null,
           "accept": [],
@@ -412,6 +442,7 @@ window.TRIVIA_DATA = {
       "questions": [
         {
           "prompt": "Pacific person fluent in many tongues with an open relationship",
+          "spotLead": null,
           "answer": "Polynesian polyamorous polyglot",
           "answerLetter": null,
           "accept": [],
@@ -423,6 +454,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "Colonial cnidarian with life-stage shape change",
+          "spotLead": null,
           "answer": "Polymorphic polygonal polyp",
           "answerLetter": null,
           "accept": [],
@@ -434,6 +466,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "Shapes pulsing different colours and beats",
+          "spotLead": null,
           "answer": "Polychromic polyrhythmic polygons",
           "answerLetter": null,
           "accept": [],
@@ -447,6 +480,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "Scholar bust tagged with long words and pantheon",
+          "spotLead": null,
           "answer": "Polysyllabic polytheist polymath",
           "answerLetter": null,
           "accept": [],
@@ -458,6 +492,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "Singing Cyclops with many wives (myth cartoon)",
+          "spotLead": null,
           "answer": "Polyphonic polygamous Polyphemus",
           "answerLetter": null,
           "accept": [],
@@ -469,6 +504,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "Crystal grain under a microscope",
+          "spotLead": null,
           "answer": "Polycrystalline polymer polyhedron",
           "answerLetter": null,
           "accept": [],
@@ -489,6 +525,7 @@ window.TRIVIA_DATA = {
       "questions": [
         {
           "prompt": "kai",
+          "spotLead": null,
           "answer": "food",
           "answerLetter": null,
           "accept": [],
@@ -500,6 +537,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "aroha",
+          "spotLead": null,
           "answer": "love / compassion",
           "answerLetter": null,
           "accept": [
@@ -513,6 +551,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "mahi",
+          "spotLead": null,
           "answer": "work",
           "answerLetter": null,
           "accept": [],
@@ -524,6 +563,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "waka",
+          "spotLead": null,
           "answer": "canoe / vehicle",
           "answerLetter": null,
           "accept": [
@@ -537,6 +577,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "puku",
+          "spotLead": null,
           "answer": "stomach / belly",
           "answerLetter": null,
           "accept": [],
@@ -548,6 +589,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "hui",
+          "spotLead": null,
           "answer": "meeting",
           "answerLetter": null,
           "accept": [
@@ -570,6 +612,7 @@ window.TRIVIA_DATA = {
       "questions": [
         {
           "prompt": "Aotearoa",
+          "spotLead": null,
           "answer": "New Zealand",
           "answerLetter": null,
           "accept": [],
@@ -581,6 +624,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "Te Whanganui-a-Tara",
+          "spotLead": null,
           "answer": "Wellington",
           "answerLetter": null,
           "accept": [],
@@ -592,6 +636,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "Te Ika-a-Māui",
+          "spotLead": null,
           "answer": "North Island",
           "answerLetter": null,
           "accept": [],
@@ -603,6 +648,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "Rakiura",
+          "spotLead": null,
           "answer": "Stewart Island / Rakiura",
           "answerLetter": null,
           "accept": [
@@ -616,6 +662,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "Aoraki",
+          "spotLead": null,
           "answer": "Aoraki / Mount Cook",
           "answerLetter": null,
           "accept": [
@@ -629,6 +676,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "Ōtepoti",
+          "spotLead": null,
           "answer": "Dunedin",
           "answerLetter": null,
           "accept": [],
@@ -649,6 +697,7 @@ window.TRIVIA_DATA = {
       "questions": [
         {
           "prompt": "Rotorua",
+          "spotLead": null,
           "answer": "second lake",
           "answerLetter": null,
           "accept": [
@@ -662,6 +711,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "Taupō-nui-a-Tia",
+          "spotLead": null,
           "answer": "the great cloak of Tia",
           "answerLetter": null,
           "accept": [
@@ -675,6 +725,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "Whakatāne",
+          "spotLead": null,
           "answer": "act like a man",
           "answerLetter": null,
           "accept": [
@@ -688,6 +739,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "Waitematā",
+          "spotLead": null,
           "answer": "obsidian waters",
           "answerLetter": null,
           "accept": [
@@ -701,6 +753,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "Aotearoa",
+          "spotLead": null,
           "answer": "land of the long white cloud",
           "answerLetter": null,
           "accept": [],
@@ -712,6 +765,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "Ōtautahi",
+          "spotLead": null,
           "answer": "place of Tautahi",
           "answerLetter": null,
           "accept": [],
@@ -732,6 +786,7 @@ window.TRIVIA_DATA = {
       "questions": [
         {
           "prompt": "SI unit of force",
+          "spotLead": null,
           "answer": "Newton",
           "answerLetter": null,
           "accept": [],
@@ -743,6 +798,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "Strait between NZ's main islands",
+          "spotLead": null,
           "answer": "Cook Strait",
           "answerLetter": null,
           "accept": [],
@@ -754,6 +810,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "Snack named after an earl",
+          "spotLead": null,
           "answer": "Sandwich",
           "answerLetter": null,
           "accept": [],
@@ -765,6 +822,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "Programming language named after the first programmer",
+          "spotLead": null,
           "answer": "Ada",
           "answerLetter": null,
           "accept": [],
@@ -776,6 +834,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "Element 109, named after a physicist who helped discover nuclear fission",
+          "spotLead": null,
           "answer": "Meitnerium",
           "answerLetter": null,
           "accept": [],
@@ -787,6 +846,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "Meringue dessert named after a Russian ballerina",
+          "spotLead": null,
           "answer": "Pavlova",
           "answerLetter": null,
           "accept": [],
@@ -807,6 +867,7 @@ window.TRIVIA_DATA = {
       "questions": [
         {
           "prompt": "Mocktail of ginger ale and grenadine",
+          "spotLead": null,
           "answer": "Shirley Temple",
           "answerLetter": null,
           "accept": [],
@@ -818,6 +879,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "Africa's largest lake",
+          "spotLead": null,
           "answer": "Queen Victoria",
           "answerLetter": null,
           "accept": [
@@ -831,6 +893,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "Sound the Interislander sails through to Picton",
+          "spotLead": null,
           "answer": "Queen Charlotte",
           "answerLetter": null,
           "accept": [],
@@ -842,6 +905,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "1850s women's trousers worn under a skirt",
+          "spotLead": null,
           "answer": "Amelia Bloomer",
           "answerLetter": null,
           "accept": [],
@@ -853,6 +917,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "Raised-dot writing system for touch reading",
+          "spotLead": null,
           "answer": "Louis Braille",
           "answerLetter": null,
           "accept": [],
@@ -864,6 +929,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "NASA's newest flagship space telescope",
+          "spotLead": null,
           "answer": "Nancy Grace Roman",
           "answerLetter": null,
           "accept": [],
@@ -884,6 +950,7 @@ window.TRIVIA_DATA = {
       "questions": [
         {
           "prompt": "The acoustics unit sabin measures absorption: one metric sabin equals one square metre of perfectly absorbing surface; the imperial sabin uses one square foot — named for whom?",
+          "spotLead": null,
           "answer": "Wallace Sabine",
           "answerLetter": null,
           "accept": [
@@ -898,6 +965,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "The non-SI radioactivity unit curie (3.7×10¹⁰ disintegrations per second) was named at the 1910 International Congress of Radiology — for whom?",
+          "spotLead": null,
           "answer": "Curie",
           "answerLetter": null,
           "accept": [],
@@ -909,6 +977,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "The bel and decibel used in acoustics and audio are named for which telephone inventor?",
+          "spotLead": null,
           "answer": "Alexander Graham Bell",
           "answerLetter": null,
           "accept": [
@@ -922,6 +991,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "The Apgar score (0–10) given to newborns minutes after birth honours which American anaesthesiologist?",
+          "spotLead": null,
           "answer": "Virginia Apgar",
           "answerLetter": null,
           "accept": [
@@ -935,6 +1005,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "ESA’s ExoMars rover, built for Mars drilling, is named for which crystallographer whose Photo 51 helped reveal DNA’s structure?",
+          "spotLead": null,
           "answer": "Rosalind Franklin",
           "answerLetter": null,
           "accept": [
@@ -948,6 +1019,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "World's highest mountain, English name",
+          "spotLead": null,
           "answer": "George Everest",
           "answerLetter": null,
           "accept": [],
@@ -968,6 +1040,7 @@ window.TRIVIA_DATA = {
       "questions": [
         {
           "prompt": "In four-colour print, what does the letter K stand for in CMYK?",
+          "spotLead": null,
           "answer": "Key",
           "answerLetter": null,
           "accept": [],
@@ -979,6 +1052,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "What typographic term means adjusting space between one pair of letters, not the whole line?",
+          "spotLead": null,
           "answer": "Kerning",
           "answerLetter": null,
           "accept": [],
@@ -990,6 +1064,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "What design term describes how an object’s shape seems to invite a particular use or grip?",
+          "spotLead": null,
           "answer": "Affordance",
           "answerLetter": null,
           "accept": [],
@@ -1001,6 +1076,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "Which numbered colour system (e.g. 186 C, Pantone 448 C) is the usual print and brand swatch reference?",
+          "spotLead": null,
           "answer": "Pantone",
           "answerLetter": null,
           "accept": [
@@ -1014,6 +1090,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "What three-word English phrase is Dieter Rams’s famous Braun design motto?",
+          "spotLead": null,
           "answer": "Less but better",
           "answerLetter": null,
           "accept": [],
@@ -1025,6 +1102,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "Who founded the Bauhaus in Weimar in 1919?",
+          "spotLead": null,
           "answer": "Walter Gropius",
           "answerLetter": null,
           "accept": [
@@ -1047,6 +1125,7 @@ window.TRIVIA_DATA = {
       "questions": [
         {
           "prompt": "On acoustic panel datasheets, what does NRC stand for — a single number from 0 to 1 averaged across test bands?",
+          "spotLead": null,
           "answer": "Noise reduction coefficient",
           "answerLetter": null,
           "accept": [
@@ -1060,6 +1139,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "ISO A-series paper keeps the same shape when halved; what ratio links long and short sides?",
+          "spotLead": null,
           "answer": "Square root of 2",
           "answerLetter": null,
           "accept": [
@@ -1075,6 +1155,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "Which French Renault engineer’s name is on the parametric curves now standard in CAD?",
+          "spotLead": null,
           "answer": "Pierre Bézier",
           "answerLetter": null,
           "accept": [
@@ -1088,6 +1169,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "What dummy Latin placeholder text comes from a scrambled passage in Cicero’s De finibus bonorum et malorum?",
+          "spotLead": null,
           "answer": "Lorem ipsum",
           "answerLetter": null,
           "accept": [],
@@ -1099,6 +1181,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "Which British designer co-created the Transport typeface and national road-sign pictograms with Jock Kinneir?",
+          "spotLead": null,
           "answer": "Margaret Calvert",
           "answerLetter": null,
           "accept": [
@@ -1112,6 +1195,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "Who founded the Bauhaus in Weimar in 1919?",
+          "spotLead": null,
           "answer": "Walter Gropius",
           "answerLetter": null,
           "accept": [
@@ -1134,6 +1218,7 @@ window.TRIVIA_DATA = {
       "questions": [
         {
           "prompt": "In surfacing, what continuity level comes after curvature (G2), favoured for hulls, wings, and Class-A panels?",
+          "spotLead": null,
           "answer": "G3",
           "answerLetter": null,
           "accept": [],
@@ -1145,6 +1230,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "Which Citroën mathematician developed the stable de Casteljau algorithm for those curves before Bézier’s public Renault work?",
+          "spotLead": null,
           "answer": "Paul de Casteljau",
           "answerLetter": null,
           "accept": [
@@ -1158,6 +1244,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "Which Irish modernist designed the E-1027 house and its adjustable side table of the same name?",
+          "spotLead": null,
           "answer": "Eileen Gray",
           "answerLetter": null,
           "accept": [
@@ -1171,6 +1258,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "What was the typeface Helvetica called on its 1957 release from Haas’s Foundry?",
+          "spotLead": null,
           "answer": "Neue Haas Grotesk",
           "answerLetter": null,
           "accept": [
@@ -1184,6 +1272,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "Which physicist’s stepped lens pattern squeezes light in lighthouses, headlights, and slim LED luminaires?",
+          "spotLead": null,
           "answer": "Fresnel",
           "answerLetter": null,
           "accept": [
@@ -1197,6 +1286,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "Who founded the Bauhaus in Weimar in 1919?",
+          "spotLead": null,
           "answer": "Walter Gropius",
           "answerLetter": null,
           "accept": [
@@ -1219,6 +1309,7 @@ window.TRIVIA_DATA = {
       "questions": [
         {
           "prompt": "What marine mammal floats on its back and bashes shellfish open with a rock held on its chest?",
+          "spotLead": null,
           "answer": "Sea otter",
           "answerLetter": null,
           "accept": [],
@@ -1230,6 +1321,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "What animal was the first elephant shown to pass the mirror mark test, touching the mark on its head with its trunk?",
+          "spotLead": null,
           "answer": "Asian elephant",
           "answerLetter": null,
           "accept": [
@@ -1243,6 +1335,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "What great ape at a Swiss zoo was filmed in 2010 repeatedly carrying and grooming the dried body of its dead infant?",
+          "spotLead": null,
           "answer": "Common chimpanzee",
           "answerLetter": null,
           "accept": [
@@ -1257,6 +1350,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "What New Zealand parrot, born without an upper beak, was seen holding pebbles to preen its feathers (the Willowbank bird Bruce)?",
+          "spotLead": null,
           "answer": "Kea",
           "answerLetter": null,
           "accept": [],
@@ -1268,6 +1362,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "What small reef fish runs cleaning stations where bigger fish queue to have parasites picked from their skin, mouths, and gills?",
+          "spotLead": null,
           "answer": "Cleaner wrasse",
           "answerLetter": null,
           "accept": [],
@@ -1279,6 +1374,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "What bird on African mammals removes ticks but also pecks at wound blood?",
+          "spotLead": null,
           "answer": "Oxpecker",
           "answerLetter": null,
           "accept": [
@@ -1301,6 +1397,7 @@ window.TRIVIA_DATA = {
       "questions": [
         {
           "prompt": "What ant cuts fresh leaves into pieces to grow a underground garden of fungus it eats?",
+          "spotLead": null,
           "answer": "Leafcutter ant",
           "answerLetter": null,
           "accept": [],
@@ -1312,6 +1409,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "What reef fish keeps a turf-algae garden on the reef, defending its patch, weeding unwanted algae, and biting live coral to clear ground so the lawn can spread?",
+          "spotLead": null,
           "answer": "Damselfish",
           "answerLetter": null,
           "accept": [],
@@ -1323,6 +1421,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "What bird from New Caledonia cuts pandanus leaves into hooked probes to pull grubs from dead wood?",
+          "spotLead": null,
           "answer": "New Caledonian crow",
           "answerLetter": null,
           "accept": [
@@ -1336,6 +1435,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "What whale’s long song repeats rhyme-like themes at the ends of phrases?",
+          "spotLead": null,
           "answer": "Humpback whale",
           "answerLetter": null,
           "accept": [],
@@ -1347,6 +1447,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "What European rock ant leads a nest-mate to food by tandem running, pausing until the follower catches up?",
+          "spotLead": null,
           "answer": "Rock ant",
           "answerLetter": null,
           "accept": [],
@@ -1358,6 +1459,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "What fish keeps captive mysid shrimps in its algae farm and eats their swarms as fertilizer?",
+          "spotLead": null,
           "answer": "Longfin damselfish",
           "answerLetter": null,
           "accept": [],
@@ -1378,6 +1480,7 @@ window.TRIVIA_DATA = {
       "questions": [
         {
           "prompt": "What bird guides people to wild bee nests so it can eat wax left when the hive is opened?",
+          "spotLead": null,
           "answer": "Greater honeyguide",
           "answerLetter": null,
           "accept": [
@@ -1391,6 +1494,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "What dolphins in Laguna, Brazil, work with artisanal net fishers to herd mullet into the nets?",
+          "spotLead": null,
           "answer": "Bottlenose dolphin",
           "answerLetter": null,
           "accept": [
@@ -1404,6 +1508,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "What dolphin in Myanmar cooperates with cast-net fishers, driving fish toward the thrown nets?",
+          "spotLead": null,
           "answer": "Irrawaddy dolphin",
           "answerLetter": null,
           "accept": [],
@@ -1415,6 +1520,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "What killer whale was part of the historic Eden, NSW, partnership with shore whalers (including Old Tom at Twofold Bay)?",
+          "spotLead": null,
           "answer": "Killer whale",
           "answerLetter": null,
           "accept": [
@@ -1428,6 +1534,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "What coral-trout species does a headstand and shimmy to signal a moray eel toward prey hiding in the reef?",
+          "spotLead": null,
           "answer": "Coral trout",
           "answerLetter": null,
           "accept": [],
@@ -1439,6 +1546,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "What day octopus leads mixed hunting groups with goatfish and groupers in the Red Sea?",
+          "spotLead": null,
           "answer": "Day octopus",
           "answerLetter": null,
           "accept": [],
@@ -1459,6 +1567,7 @@ window.TRIVIA_DATA = {
       "questions": [
         {
           "prompt": "y’all",
+          "spotLead": null,
           "answer": "You (plural)",
           "answerLetter": null,
           "accept": [],
@@ -1470,6 +1579,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "buggy",
+          "spotLead": null,
           "answer": "Shopping trolley",
           "answerLetter": null,
           "accept": [
@@ -1485,6 +1595,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "pocketbook",
+          "spotLead": null,
           "answer": "Handbag",
           "answerLetter": null,
           "accept": [
@@ -1499,6 +1610,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "Coke",
+          "spotLead": null,
           "answer": "Fizzy drink",
           "answerLetter": null,
           "accept": [],
@@ -1510,6 +1622,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "sweet tea",
+          "spotLead": null,
           "answer": "Iced tea",
           "answerLetter": null,
           "accept": [
@@ -1523,6 +1636,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "biscuit (breakfast)",
+          "spotLead": null,
           "answer": "Scone",
           "answerLetter": null,
           "accept": [
@@ -1545,6 +1659,7 @@ window.TRIVIA_DATA = {
       "questions": [
         {
           "prompt": "cattywampus",
+          "spotLead": null,
           "answer": "Askew",
           "answerLetter": null,
           "accept": [],
@@ -1556,6 +1671,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "a month of Sundays",
+          "spotLead": null,
           "answer": "A long time",
           "answerLetter": null,
           "accept": [
@@ -1571,6 +1687,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "all the way (e.g. “burger all the way”)",
+          "spotLead": null,
           "answer": "With everything",
           "answerLetter": null,
           "accept": [
@@ -1586,6 +1703,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "hush puppy",
+          "spotLead": null,
           "answer": "Corn fritter",
           "answerLetter": null,
           "accept": [],
@@ -1597,6 +1715,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "Get ’er done",
+          "spotLead": null,
           "answer": "Get it done",
           "answerLetter": null,
           "accept": [],
@@ -1608,6 +1727,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "fixin’ to",
+          "spotLead": null,
           "answer": "About to",
           "answerLetter": null,
           "accept": [
@@ -1631,6 +1751,7 @@ window.TRIVIA_DATA = {
       "questions": [
         {
           "prompt": "Tar Heel · chiggerfoot · no-see-um",
+          "spotLead": "Which one is made up?",
           "answer": "B, chiggerfoot",
           "answerLetter": "B",
           "accept": [],
@@ -1646,6 +1767,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "gully washer · frog strangler · ditch-slapper",
+          "spotLead": "Which one is made up?",
           "answer": "C, ditch-slapper",
           "answerLetter": "C",
           "accept": [],
@@ -1661,6 +1783,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "It’s Bo Time · Bo-Berry Biscuit · Cheerwine · Cook Out tray · Bo-Grit pie",
+          "spotLead": "Which one is made up?",
           "answer": "E, Bo-Grit pie",
           "answerLetter": "E",
           "accept": [],
@@ -1678,6 +1801,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "might could · liked to · tump over · tump sidewise",
+          "spotLead": "Which one is made up?",
           "answer": "D, tump sidewise",
           "answerLetter": "D",
           "accept": [],
@@ -1694,6 +1818,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "mudcat · crawdad · chow-chow · slough kitten",
+          "spotLead": "Which one is made up?",
           "answer": "D, slough kitten",
           "answerLetter": "D",
           "accept": [],
@@ -1710,6 +1835,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "livermush · pimento cheese · boiled peanuts · boiled peanut butter",
+          "spotLead": "Which one is made up?",
           "answer": "D, boiled peanut butter",
           "answerLetter": "D",
           "accept": [],
@@ -1735,6 +1861,7 @@ window.TRIVIA_DATA = {
       "questions": [
         {
           "prompt": "Mooresville · Morrisville · Mayberry",
+          "spotLead": "Which one is not a real place in the Carolinas?",
           "answer": "C, Mayberry",
           "answerLetter": "C",
           "accept": [],
@@ -1750,6 +1877,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "Rock Hill · Chapel Hill · Blue Hill",
+          "spotLead": "Which one is not a real place in the Carolinas?",
           "answer": "C, Blue Hill",
           "answerLetter": "C",
           "accept": [],
@@ -1765,6 +1893,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "Occoneechee · Ocracoke · Okeechobee",
+          "spotLead": "Which one is not a real place in the Carolinas?",
           "answer": "C, Okeechobee",
           "answerLetter": "C",
           "accept": [],
@@ -1780,6 +1909,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "Bat Cave · Lizard Lick · Possum Kingdom",
+          "spotLead": "Which one is not a real place in the Carolinas?",
           "answer": "C, Possum Kingdom",
           "answerLetter": "C",
           "accept": [],
@@ -1795,6 +1925,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "Middlesex · Climax · Intercourse",
+          "spotLead": "Which one is not a real place in the Carolinas?",
           "answer": "C, Intercourse",
           "answerLetter": "C",
           "accept": [],
@@ -1810,6 +1941,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "Burlington Sock Puppets · Hickory Crawdads · Asheville Tourists · Piedmont Pelicans",
+          "spotLead": "Carolinas teams — which is made up?",
           "answer": "D, Piedmont Pelicans",
           "answerLetter": "D",
           "accept": [],
@@ -1845,6 +1977,7 @@ window.TRIVIA_DATA = {
       "questions": [
         {
           "prompt": "Wookiee co-pilot of the Millennium Falcon",
+          "spotLead": null,
           "answer": "Chewbacca",
           "answerLetter": null,
           "accept": [],
@@ -1856,6 +1989,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "Captain America's best friend",
+          "spotLead": null,
           "answer": "Bucky Barnes",
           "answerLetter": null,
           "accept": [
@@ -1869,6 +2003,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "Catwoman's real name",
+          "spotLead": null,
           "answer": "Selina Kyle",
           "answerLetter": null,
           "accept": [],
@@ -1880,6 +2015,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "Desert planet in Dune",
+          "spotLead": null,
           "answer": "Arrakis",
           "answerLetter": null,
           "accept": [
@@ -1893,6 +2029,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "Would fail a Voight-Kampff test",
+          "spotLead": null,
           "answer": "Replicant",
           "answerLetter": null,
           "accept": [
@@ -1906,6 +2043,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "Spacing Guild navigators' drug in Dune",
+          "spotLead": null,
           "answer": "Spice",
           "answerLetter": null,
           "accept": [
@@ -1928,6 +2066,7 @@ window.TRIVIA_DATA = {
       "questions": [
         {
           "prompt": "Guided Frodo and Sam into Mordor",
+          "spotLead": null,
           "answer": "Gollum",
           "answerLetter": null,
           "accept": [
@@ -1941,6 +2080,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "Elf queen played by Cate Blanchett",
+          "spotLead": null,
           "answer": "Galadriel",
           "answerLetter": null,
           "accept": [],
@@ -1952,6 +2092,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "Kiwi vampire flatmate mockumentary",
+          "spotLead": null,
           "answer": "What We Do in the Shadows",
           "answerLetter": null,
           "accept": [],
@@ -1963,6 +2104,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "Volcano that played Mount Doom",
+          "spotLead": null,
           "answer": "Mount Ngauruhoe",
           "answerLetter": null,
           "accept": [],
@@ -1974,6 +2116,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "Wairarapa pinnacles in Return of the King (Paths of the Dead)",
+          "spotLead": null,
           "answer": "Putangirua Pinnacles",
           "answerLetter": null,
           "accept": [],
@@ -1985,6 +2128,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "Hobbit trilogy world première city (2012)",
+          "spotLead": null,
           "answer": "Wellington",
           "answerLetter": null,
           "accept": [],
@@ -2005,6 +2149,7 @@ window.TRIVIA_DATA = {
       "questions": [
         {
           "prompt": "Fastest land animal",
+          "spotLead": null,
           "answer": "Cheetah",
           "answerLetter": null,
           "accept": [],
@@ -2016,6 +2161,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "Largest animal (by weight)",
+          "spotLead": null,
           "answer": "Blue whale",
           "answerLetter": null,
           "accept": [],
@@ -2027,6 +2173,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "Largest bird",
+          "spotLead": null,
           "answer": "Ostrich",
           "answerLetter": null,
           "accept": [],
@@ -2038,6 +2185,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "Longest mammal pregnancy",
+          "spotLead": null,
           "answer": "African elephant (~22 months)",
           "answerLetter": null,
           "accept": [],
@@ -2049,6 +2197,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "Lightest mammal",
+          "spotLead": null,
           "answer": "Etruscan shrew (~2 g)",
           "answerLetter": null,
           "accept": [],
@@ -2060,6 +2209,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "Fastest marine animal (burst speed)",
+          "spotLead": null,
           "answer": "Sailfish",
           "answerLetter": null,
           "accept": [],
@@ -2080,6 +2230,7 @@ window.TRIVIA_DATA = {
       "questions": [
         {
           "prompt": "Alpine parrot",
+          "spotLead": null,
           "answer": "Kea",
           "answerLetter": null,
           "accept": [],
@@ -2091,6 +2242,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "Heaviest parrot",
+          "spotLead": null,
           "answer": "Kākāpō",
           "answerLetter": null,
           "accept": [],
@@ -2102,6 +2254,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "Has a third eye",
+          "spotLead": null,
           "answer": "Tuatara",
           "answerLetter": null,
           "accept": [],
@@ -2113,6 +2266,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "Rarest dolphin",
+          "spotLead": null,
           "answer": "Māui dolphin",
           "answerLetter": null,
           "accept": [],
@@ -2124,6 +2278,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "'God of ugly things'",
+          "spotLead": null,
           "answer": "Wētāpunga",
           "answerLetter": null,
           "accept": [],
@@ -2135,6 +2290,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "Only mammals that can fly",
+          "spotLead": null,
           "answer": "Bats",
           "answerLetter": null,
           "accept": [],
@@ -2155,6 +2311,7 @@ window.TRIVIA_DATA = {
       "questions": [
         {
           "prompt": "Vladimir Putin",
+          "spotLead": null,
           "answer": "Russia (President)",
           "answerLetter": null,
           "accept": [],
@@ -2166,6 +2323,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "Volodymyr Zelensky",
+          "spotLead": null,
           "answer": "Ukraine (President)",
           "answerLetter": null,
           "accept": [],
@@ -2177,6 +2335,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "Giorgia Meloni",
+          "spotLead": null,
           "answer": "Italy (Prime Minister)",
           "answerLetter": null,
           "accept": [],
@@ -2188,6 +2347,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "Pope Leo XIV",
+          "spotLead": null,
           "answer": "Vatican City (Pope)",
           "answerLetter": null,
           "accept": [],
@@ -2199,6 +2359,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "Claudia Sheinbaum",
+          "spotLead": null,
           "answer": "Mexico (President)",
           "answerLetter": null,
           "accept": [],
@@ -2210,6 +2371,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "Anthony Albanese",
+          "spotLead": null,
           "answer": "Australia (Prime Minister)",
           "answerLetter": null,
           "accept": [],
@@ -2230,6 +2392,7 @@ window.TRIVIA_DATA = {
       "questions": [
         {
           "prompt": "Russia president",
+          "spotLead": null,
           "answer": "Vladimir Putin",
           "answerLetter": null,
           "accept": [],
@@ -2241,6 +2404,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "Ukraine president",
+          "spotLead": null,
           "answer": "Volodymyr Zelensky",
           "answerLetter": null,
           "accept": [],
@@ -2252,6 +2416,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "Italy prime minister",
+          "spotLead": null,
           "answer": "Giorgia Meloni",
           "answerLetter": null,
           "accept": [],
@@ -2263,6 +2428,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "Vatican City pope",
+          "spotLead": null,
           "answer": "Pope Leo XIV",
           "answerLetter": null,
           "accept": [],
@@ -2274,6 +2440,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "Mexico president",
+          "spotLead": null,
           "answer": "Claudia Sheinbaum",
           "answerLetter": null,
           "accept": [],
@@ -2285,6 +2452,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "Australia prime minister",
+          "spotLead": null,
           "answer": "Anthony Albanese",
           "answerLetter": null,
           "accept": [],
@@ -2305,6 +2473,7 @@ window.TRIVIA_DATA = {
       "questions": [
         {
           "prompt": "Nayib Bukele",
+          "spotLead": null,
           "answer": "El Salvador (President)",
           "answerLetter": null,
           "accept": [],
@@ -2316,6 +2485,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "Mette Frederiksen",
+          "spotLead": null,
           "answer": "Denmark (Prime Minister)",
           "answerLetter": null,
           "accept": [],
@@ -2327,6 +2497,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "Justin Trudeau",
+          "spotLead": null,
           "answer": "Canada (Prime Minister)",
           "answerLetter": null,
           "accept": [],
@@ -2338,6 +2509,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "Andy Burnham",
+          "spotLead": null,
           "answer": "United Kingdom (Prime Minister)",
           "answerLetter": null,
           "accept": [],
@@ -2349,6 +2521,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "Sanae Takaichi",
+          "spotLead": null,
           "answer": "Japan (Prime Minister)",
           "answerLetter": null,
           "accept": [],
@@ -2360,6 +2533,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "Ulf Kristersson",
+          "spotLead": null,
           "answer": "Sweden (Prime Minister)",
           "answerLetter": null,
           "accept": [],
@@ -2380,6 +2554,7 @@ window.TRIVIA_DATA = {
       "questions": [
         {
           "prompt": "Royals (2013)",
+          "spotLead": null,
           "answer": "Lorde",
           "answerLetter": null,
           "accept": [],
@@ -2391,6 +2566,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "How Bizarre (1995)",
+          "spotLead": null,
           "answer": "OMC",
           "answerLetter": null,
           "accept": [],
@@ -2402,6 +2578,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "Crazy in Love (2003)",
+          "spotLead": null,
           "answer": "Beyoncé",
           "answerLetter": null,
           "accept": [],
@@ -2413,6 +2590,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "Don't Dream It's Over (1986)",
+          "spotLead": null,
           "answer": "Crowded House",
           "answerLetter": null,
           "accept": [],
@@ -2424,6 +2602,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "Sway (1997)",
+          "spotLead": null,
           "answer": "Bic Runga",
           "answerLetter": null,
           "accept": [],
@@ -2435,6 +2614,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "Team (2013)",
+          "spotLead": null,
           "answer": "Lorde",
           "answerLetter": null,
           "accept": [],
@@ -2455,6 +2635,7 @@ window.TRIVIA_DATA = {
       "questions": [
         {
           "prompt": "",
+          "spotLead": null,
           "answer": "ring",
           "answerLetter": null,
           "accept": [],
@@ -2466,6 +2647,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "",
+          "spotLead": null,
           "answer": "cut",
           "answerLetter": null,
           "accept": [],
@@ -2477,6 +2659,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "",
+          "spotLead": null,
           "answer": "want",
           "answerLetter": null,
           "accept": [],
@@ -2488,6 +2671,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "",
+          "spotLead": null,
           "answer": "raining",
           "answerLetter": null,
           "accept": [],
@@ -2499,6 +2683,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "",
+          "spotLead": null,
           "answer": "soul",
           "answerLetter": null,
           "accept": [],
@@ -2510,6 +2695,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "",
+          "spotLead": null,
           "answer": "life",
           "answerLetter": null,
           "accept": [],
@@ -2530,6 +2716,7 @@ window.TRIVIA_DATA = {
       "questions": [
         {
           "prompt": "NRL team based in Penrose, Auckland",
+          "spotLead": null,
           "answer": "New Zealand Warriors",
           "answerLetter": null,
           "accept": [
@@ -2543,6 +2730,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "Sponsored name of the Warriors' home ground",
+          "spotLead": null,
           "answer": "Go Media Stadium",
           "answerLetter": null,
           "accept": [
@@ -2556,6 +2744,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "Acoustics company that owns the Warriors",
+          "spotLead": null,
           "answer": "Autex Group",
           "answerLetter": null,
           "accept": [
@@ -2569,6 +2758,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "Men's head coach from 2023",
+          "spotLead": null,
           "answer": "Andrew Webster",
           "answerLetter": null,
           "accept": [],
@@ -2580,6 +2770,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "Warriors and Kiwis captain, 2026 Dally M Captain of the Year",
+          "spotLead": null,
           "answer": "James Fisher-Harris",
           "answerLetter": null,
           "accept": [],
@@ -2591,6 +2782,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "Year of first ARL/NRL top-grade season",
+          "spotLead": null,
           "answer": "1995",
           "answerLetter": null,
           "accept": [],
@@ -2611,6 +2803,7 @@ window.TRIVIA_DATA = {
       "questions": [
         {
           "prompt": "Warriors' first NRLW captain",
+          "spotLead": null,
           "answer": "Laura Mariu",
           "answerLetter": null,
           "accept": [],
@@ -2622,6 +2815,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "Warriors' first NRLW coach",
+          "spotLead": null,
           "answer": "Luisa Avaiki",
           "answerLetter": null,
           "accept": [],
@@ -2633,6 +2827,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "Warriors NRLW captain (2025–26)",
+          "spotLead": null,
           "answer": "Apii Nicholls-Pualau",
           "answerLetter": null,
           "accept": [
@@ -2646,6 +2841,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "First calendar year Warriors fielded an NRLW team",
+          "spotLead": null,
           "answer": "2018",
           "answerLetter": null,
           "accept": [],
@@ -2657,6 +2853,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "Warriors NRLW ladder finish in 2026",
+          "spotLead": null,
           "answer": "7th",
           "answerLetter": null,
           "accept": [],
@@ -2668,6 +2865,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "NRLW seasons missed before the 2025 return",
+          "spotLead": null,
           "answer": "4",
           "answerLetter": null,
           "accept": [],
@@ -2688,6 +2886,7 @@ window.TRIVIA_DATA = {
       "questions": [
         {
           "prompt": "Sally sells six seashells for sixty cents by the seashore, so surely seawater sprays the stand. How many cents does each seashell sell for?",
+          "spotLead": null,
           "answer": "10",
           "answerLetter": null,
           "accept": [
@@ -2701,6 +2900,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "Fred fed Ted three vitamin-thick bread slices; Ted fed Fred four flat bread slices. How many more slices did Fred receive than he gave?",
+          "spotLead": null,
           "answer": "1",
           "answerLetter": null,
           "accept": [],
@@ -2712,6 +2912,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "A red lorry and a yellow lorry each load forty-four flour sacks on a tight schedule around a round roundabout. Half the red lorry's load rolls off. How many flour sacks stay on the red lorry?",
+          "spotLead": null,
           "answer": "22",
           "answerLetter": null,
           "accept": [],
@@ -2723,6 +2924,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "Six sick fish-and-chip shops on Greys Avenue sold sixty zebra-striped tomatoes before Tuesday tea; each shop sold the same tally. How many tomatoes did each shop sell?",
+          "spotLead": null,
           "answer": "10",
           "answerLetter": null,
           "accept": [],
@@ -2734,6 +2936,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "Peter Piper picked a peck of pickled peppers from the herb patch — fresh herbs, not dried. A bushel holds four pecks. How many pecks fill half a bushel?",
+          "spotLead": null,
           "answer": "2",
           "answerLetter": null,
           "accept": [],
@@ -2745,6 +2948,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "Six sleek swans swam swiftly south past six fish-and-chip shops; each shop shelled six small snails for sauce. How many snails shelled?",
+          "spotLead": null,
           "answer": "36",
           "answerLetter": null,
           "accept": [],
@@ -2765,6 +2969,7 @@ window.TRIVIA_DATA = {
       "questions": [
         {
           "prompt": "She sells seashells on the seashore where the water washes worn shells: seven seashells for seventy-seven cents. Cents per seashell?",
+          "spotLead": null,
           "answer": "11",
           "answerLetter": null,
           "accept": [],
@@ -2776,6 +2981,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "Fred fed Ted bread and Ted fed Fred bread, but Tuesday Ted fed Fred five bits while Fred fed Ted two. How many more bits did Fred receive than he gave?",
+          "spotLead": null,
           "answer": "3",
           "answerLetter": null,
           "accept": [],
@@ -2787,6 +2993,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "Four kererū kept kiwi fruit in a deck-side garage; two trampers on the Kāpiti route took two kiwi fruit each. How many kiwi fruit left?",
+          "spotLead": null,
           "answer": "8",
           "answerLetter": null,
           "accept": [],
@@ -2798,6 +3005,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "Peter Piper's peck is one quarter of a bushel. Peck-picker Piper picks two full bushels of peppers. How many pecks?",
+          "spotLead": null,
           "answer": "8",
           "answerLetter": null,
           "accept": [],
@@ -2809,6 +3017,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "Twenty-six zoo floats file past; zebras graze only at the zed float, with zucchini and zero tomatoes. How many floats feed the zebras?",
+          "spotLead": null,
           "answer": "1",
           "answerLetter": null,
           "accept": [],
@@ -2820,6 +3029,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "Irish wristwatch shop: three wristwatches for thirty-six euros. Euros each?",
+          "spotLead": null,
           "answer": "12",
           "answerLetter": null,
           "accept": [],
@@ -2840,6 +3050,7 @@ window.TRIVIA_DATA = {
       "questions": [
         {
           "prompt": "Can't sit still",
+          "spotLead": null,
           "answer": "Hyperactive",
           "answerLetter": null,
           "accept": [],
@@ -2851,6 +3062,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "Clickable text on a web page",
+          "spotLead": null,
           "answer": "Hyperlink",
           "answerLetter": null,
           "accept": [],
@@ -2862,6 +3074,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "Opposite of hypothermic",
+          "spotLead": null,
           "answer": "Hyperthermia",
           "answerLetter": null,
           "accept": [
@@ -2875,6 +3088,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "High blood pressure",
+          "spotLead": null,
           "answer": "Hypertension",
           "answerLetter": null,
           "accept": [],
@@ -2886,6 +3100,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "World's tallest known living tree, a California coast redwood",
+          "spotLead": null,
           "answer": "Hyperion",
           "answerLetter": null,
           "accept": [],
@@ -2897,6 +3112,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "Rocket fuels that ignite on contact",
+          "spotLead": null,
           "answer": "Hypergolic",
           "answerLetter": null,
           "accept": [],
@@ -2917,6 +3133,7 @@ window.TRIVIA_DATA = {
       "questions": [
         {
           "prompt": "2-propanol, aka rubbing alcohol",
+          "spotLead": null,
           "answer": "Isopropyl alcohol",
           "answerLetter": null,
           "accept": [
@@ -2930,6 +3147,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "Triangle with two equal sides",
+          "spotLead": null,
           "answer": "Isosceles",
           "answerLetter": null,
           "accept": [],
@@ -2941,6 +3159,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "Lines on a weather map joining equal pressure",
+          "spotLead": null,
           "answer": "Isobar",
           "answerLetter": null,
           "accept": [],
@@ -2952,6 +3171,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "Camera sensitivity setting (acronym)",
+          "spotLead": null,
           "answer": "ISO",
           "answerLetter": null,
           "accept": [],
@@ -2963,6 +3183,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "Different properties in different directions, like wood grain",
+          "spotLead": null,
           "answer": "Anisotropic",
           "answerLetter": null,
           "accept": [],
@@ -2974,6 +3195,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "Pupils of unequal size",
+          "spotLead": null,
           "answer": "Anisocoria",
           "answerLetter": null,
           "accept": [],
@@ -2994,6 +3216,7 @@ window.TRIVIA_DATA = {
       "questions": [
         {
           "prompt": "Map line joining equal temperature",
+          "spotLead": null,
           "answer": "Isotherm",
           "answerLetter": null,
           "accept": [],
@@ -3005,6 +3228,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "Crustacean group including woodlice",
+          "spotLead": null,
           "answer": "Isopod",
           "answerLetter": null,
           "accept": [],
@@ -3016,6 +3240,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "Sports-drink category (e.g. Powerade)",
+          "spotLead": null,
           "answer": "Isotonic",
           "answerLetter": null,
           "accept": [],
@@ -3027,6 +3252,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "Drawing style with 120° axes",
+          "spotLead": null,
           "answer": "Isometric",
           "answerLetter": null,
           "accept": [],
@@ -3038,6 +3264,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "Foam plastic precursor (e.g. MDI)",
+          "spotLead": null,
           "answer": "Diisocyanate",
           "answerLetter": null,
           "accept": [],
@@ -3049,6 +3276,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "Atom variant with same element, different neutrons",
+          "spotLead": null,
           "answer": "Isotope",
           "answerLetter": null,
           "accept": [],
@@ -3069,6 +3297,7 @@ window.TRIVIA_DATA = {
       "questions": [
         {
           "prompt": "Lines in a flat plane that never meet",
+          "spotLead": null,
           "answer": "Parallel",
           "answerLetter": null,
           "accept": [],
@@ -3080,6 +3309,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "Most influential geometry textbook ever",
+          "spotLead": null,
           "answer": "Euclid's Elements",
           "answerLetter": null,
           "accept": [],
@@ -3091,6 +3321,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "Number of Platonic solids",
+          "spotLead": null,
           "answer": "5",
           "answerLetter": null,
           "accept": [],
@@ -3102,6 +3333,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "Degrees of freedom of an object free to move and rotate in 3D",
+          "spotLead": null,
           "answer": "6",
           "answerLetter": null,
           "accept": [],
@@ -3113,6 +3345,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "Non-parallel lines that never meet",
+          "spotLead": null,
           "answer": "Skew lines",
           "answerLetter": null,
           "accept": [],
@@ -3124,6 +3357,7 @@ window.TRIVIA_DATA = {
         },
         {
           "prompt": "Angle sum of a Euclidean triangle",
+          "spotLead": null,
           "answer": "180°",
           "answerLetter": null,
           "accept": [

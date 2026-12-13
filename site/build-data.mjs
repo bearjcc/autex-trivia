@@ -142,6 +142,30 @@ function col(row, names) {
   return '';
 }
 
+function deriveSpotLead(row, familyId, stageNum) {
+  const hostPrompt = stripMd(
+    col(row, ['Host prompt (optional)', 'Host prompt', 'Prompt (the thing)']),
+  );
+  if (hostPrompt) return hostPrompt;
+  const theme = stripMd(col(row, ['Theme (host says)']));
+  if (theme) {
+    const questionInTheme = theme.match(/[^.!?]*\?/);
+    if (questionInTheme) return questionInTheme[0].trim();
+    const which = theme.match(/\bwhich\b[^.!?]*/i);
+    if (which) {
+      const chunk = which[0].trim();
+      return chunk.endsWith('?') ? chunk : `${chunk}?`;
+    }
+  }
+  if (familyId === 'carolina-places') {
+    return 'Which one is not a real place in the Carolinas?';
+  }
+  if (familyId === 'carolinaese' && stageNum === 3) {
+    return 'Which one is made up?';
+  }
+  return 'Which one is made up?';
+}
+
 function pickPromptAnswer(row, stageNum, familyId) {
   if (familyId === 'named-in-honour') {
     const n = stageNum;
@@ -237,9 +261,14 @@ function rowToQuestion(row, ctx) {
     answer = col(row, ['Answer (fake)']);
   }
 
+  let spotLead = null;
+  if (kind === 'spot-fake' && spotOptions?.length) {
+    spotLead = deriveSpotLead(row, familyId, stageNum);
+  }
+
   let displayPrompt = stripMd(prompt);
-  if (theme) {
-    displayPrompt = parseSpotOptions(prompt).join(' · ');
+  if (kind === 'spot-fake' && spotOptions?.length) {
+    displayPrompt = spotOptions.join(' · ');
   }
 
   if (image && !displayPrompt) displayPrompt = 'What country is this?';
@@ -254,6 +283,7 @@ function rowToQuestion(row, ctx) {
 
   return {
     prompt: displayPrompt,
+    spotLead,
     answer: answerDisplay,
     answerLetter,
     accept: parseAccept(notes),
