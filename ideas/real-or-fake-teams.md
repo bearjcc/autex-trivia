@@ -6,7 +6,7 @@
 
 **Verified as of:** December 2026 (MLB/MiLB public team lists; fakes checked for absence at pro/collegiate summer levels).
 
-**Note:** **Carolina Mudcats** (Zebulon, NC) were **not** used — Bear asked to drop them; use other Carolinas clubs below. **Sock Puppets:** Bear’s brother cites a nearby **Sock Puppets** club; **not verified** on MLB/MiLB 2025–26 rosters or stable web sources (Dec 2026) — **not on board**; revisit if Bear supplies city/league.
+**Note:** **Carolina Mudcats** (Zebulon, NC) are **not** on the default board (Bear asked to drop them); see spares if needed.
 
 **Stages:** Stage 1 only — five sets.
 
