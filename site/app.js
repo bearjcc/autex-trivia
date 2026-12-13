@@ -591,10 +591,13 @@
     const hasTeamGrid = isMultiImageQuestion(q);
     const hasImage = q.images?.length && !hasTeamGrid;
     const isPickOne = (q.kind === 'spot-fake' && q.spotOptions?.length) || hasTeamGrid;
-    const body = el(
-      'div',
-      hasTeamGrid || hasImage ? 'question-body question-body--visual' : 'question-body',
-    );
+    let bodyClass = 'question-body';
+    if (hasTeamGrid) bodyClass += ' question-body--visual question-body--logos';
+    else if (q.kind === 'spot-fake' && q.spotOptions?.length) {
+      bodyClass += ' question-body--visual question-body--pickone';
+    } else if (hasImage) bodyClass += ' question-body--visual';
+    else bodyClass += ' question-body--centered';
+    const body = el('div', bodyClass);
 
     if (isPickOne) appendPickOneLead(body, q);
 
@@ -603,18 +606,18 @@
       const grid = el('div', 'team-grid');
       q.spotOptions.forEach((opt, idx) => {
         const landing = revealTimer.landing === idx;
-        if (!seq.revealed[idx]) {
-          const blank = el('div', 'team-grid-item team-grid-item--blank');
-          if (landing) blank.classList.add('tile--landing');
-          grid.appendChild(blank);
-          return;
-        }
         const cell = el('div', 'team-grid-item');
         if (landing) cell.classList.add('tile--landing');
-        const img = document.createElement('img');
-        img.src = q.spotImages[idx] || q.spotImages[0];
-        img.alt = '';
-        cell.appendChild(img);
+        const slot = el('div', 'team-logo-slot');
+        if (!seq.revealed[idx]) {
+          slot.classList.add('team-logo-slot--blank');
+        } else {
+          const img = document.createElement('img');
+          img.src = q.spotImages[idx] || q.spotImages[0];
+          img.alt = '';
+          slot.appendChild(img);
+        }
+        cell.appendChild(slot);
         cell.appendChild(el('span', 'pick-label', labeledOption(idx, opt)));
         grid.appendChild(cell);
       });
@@ -649,7 +652,7 @@
 
   function renderAnswer(root, st, q) {
     root.appendChild(el('h1', 'screen-title screen-title--stage', st.tileLabel));
-    const body = el('div', 'question-body');
+    const body = el('div', 'question-body question-body--answer');
     const line = el('p', 'question-text question-text--small', null);
     if (q.spotOptions?.length) {
       line.textContent = q.spotOptions.map((opt, idx) => labeledOption(idx, opt)).join(' · ');
