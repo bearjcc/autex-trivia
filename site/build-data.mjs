@@ -191,7 +191,6 @@ function rowToQuestion(row, ctx) {
 
   if (
     logosRaw ||
-    familyId === 'real-or-fake-teams' ||
     (prompt && prompt.includes('·') && col(row, ['Answer (fake)']))
   ) {
     const optText = prompt;
@@ -202,7 +201,13 @@ function rowToQuestion(row, ctx) {
       answer = col(row, ['Answer (fake)', 'Answer']);
     }
   }
-  if (familyId === 'carolina-places' && prompt.includes('·')) {
+  if (familyId === 'carolina-places' && logosRaw) {
+    kind = 'spot-fake';
+    spotOptions = parseSpotOptions(prompt);
+    spotImages = parseLogoPaths(logosRaw);
+    answer = col(row, ['Answer (fake)', 'Answer']);
+    prompt = spotOptions.join(' · ');
+  } else if (familyId === 'carolina-places' && prompt.includes('·')) {
     kind = 'spot-fake';
     spotOptions = parseSpotOptions(prompt);
     prompt = spotOptions.join(' · ');
@@ -274,11 +279,18 @@ function buildStage(familyId, baseTitle, file, stageNum, meta) {
         onAirTitle: meta.onAirTitle,
       }),
     )
-    .sort((a, b) => a.diff - b.diff)
-    .slice(0, 5)
-    .map(({ diff, ...q }) => q);
+    .sort((a, b) => a.diff - b.diff);
 
-  if (!questions.length) return null;
+  if (questions.length !== 6) {
+    SKIPPED.push(
+      `${familyId} stage ${stageNum}: ${questions.length} questions (need exactly 6 in ${file})`,
+    );
+    return null;
+  }
+
+  const board = questions.map(({ diff, ...q }) => q);
+
+  if (!board.length) return null;
 
   const key = `${familyId}:s${stageNum}`;
   return {
@@ -287,7 +299,7 @@ function buildStage(familyId, baseTitle, file, stageNum, meta) {
     stageNum,
     tileLabel: titleForStage(fileMeta.onAirTitle || meta.onAirTitle, baseTitle, stageNum),
     hostIntro: fileMeta.hostIntro || meta.hostIntro || null,
-    questions,
+    questions: board,
   };
 }
 
@@ -300,7 +312,6 @@ const FAMILIES = [
   { id: 'human-traits-animals', title: 'Animals with human traits', files: [['human-traits-animals.md', 1], ['human-traits-animals.md', 2], ['human-traits-animals.md', 3]] },
   { id: 'carolinaese', title: 'Got to Be NC', files: [['carolinaese.md', 1], ['carolinaese.md', 2], ['carolinaese.md', 3]], onAirTitle: 'Got to Be NC' },
   { id: 'carolina-places', title: 'In My Mind I\'m Going to Carolina', files: [['carolina-places.md', 1]], onAirTitle: "In My Mind I'm Going to Carolina" },
-  { id: 'real-or-fake-teams', title: 'Real or made up? US teams', files: [['real-or-fake-teams.md', 1]] },
   { id: 'sci-fi-on-screen', title: 'Sci-fi on screen', files: [['sci-fi-fantasy.md', 1], ['made-in-nz.md', 2]] },
   { id: 'superlative-animals', title: 'Superlative animals', files: [['superlative-animals.md', 1], ['nz-animals.md', 2]] },
   { id: 'world-leaders', title: 'World leaders', files: [['world-leaders.md', 1], ['world-leaders.md', 2], ['world-leaders.md', 3]] },
