@@ -4,7 +4,7 @@
 
 **Board rule:** Default board clues use only terms **Bear has heard used in NC/SC** himself — not every DARE entry for “the South.”
 
-**Family:** Carolinaese — **Stage 1** (easiest) · **Stage 2** · **Stage 3** (optional, hardest). **Fewer than five per stage is fine** on this board (Bear-curated).
+**Family:** Carolinaese — **Stage 1** (easiest) · **Stage 2** · **Stage 3** (optional, hardest). Stages may run **fewer than five** where noted (Stage 3 default is four); **Stage 2** is five on the Bear board.
 
 **Host:** Read only the **Prompt** phrase in Bear’s voice — **accent is part of the fun**; do not translate on the mic. Default **1 point** per clue ([format.md](../docs/format.md#scoring-default)). Mark any answer listed in **Notes** (including Kiwi forms).
 
@@ -44,6 +44,7 @@ Five phrases · harder (Bear’s Carolinas).
 | carolinaese-s2-02 | **a month of Sundays** | A long time | 2 | | **Also:** ages, forever, donkey’s years, yonks. Idiom Bear heard in the Carolinas. |
 | carolinaese-s2-03 | **all the way** (e.g. “I’ll take my burger **all the way**”) | With everything | 3 | | **Also:** fully loaded, **the works**, all the toppings, all the condiments, the lot. In the Carolinas, **all the way** = all usual toppings/condiments on the sandwich (burgers, BBQ, subs, hot dogs, etc.). **Example:** hot dog **all the way** often = chilli, slaw, mustard, onions (shop-specific). [Our State – NC hot dogs](https://www.ourstate.com/north-carolina-hot-dog-styles/) (one example). |
 | carolinaese-s2-04 | **hush puppy** | Corn fritter | 4 | | **Also:** deep-fried cornmeal ball, fried cornbread ball, **corn dumpling**. savoury **corn fritter** is the closest Kiwi analogue (not sweet). Staple at NC/SC fish camps and BBQ joints. Southern foodways; DARE / regional cookery. |
+| carolinaese-s2-05 | **Get ’er done** | Get it done | 5 | | **Also:** git-r-done (spelling OK), finish it, **you got this**, **kia kaha**. Cheer to push through and finish the job. **Host:** **kia kaha** literally means **stay strong** in te reo Māori; Bear accepts it here for the same **cheer-on** spirit — not a literal translation. Popularised nationally by comedian **Larry the Cable Guy**; phrase Bear has heard in **NC**. |
 
 ## Stage 3 set — optional
 
