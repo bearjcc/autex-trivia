@@ -36,7 +36,7 @@ Five phrases · harder.
 | carolinaese-s2-02 | **a month of Sundays** | A long time | 2 | | **Also:** ages, forever, donkey’s years, yonks. Idiom, widespread American English with strong Southern use. |
 | carolinaese-s2-03 | **carry** (someone to the store) | Give a lift | 3 | | **Also:** drive, take, drop off, **give someone a ride**. “I’ll carry Mama to the Piggly Wiggly” = drive. Southern *carry* for transport by car. DARE *carry* (vehicle sense); Carolinas usage attested in regional collections. |
 | carolinaese-s2-04 | **mash** (the button) | Press | 4 | | **Also:** push, hit. “Mash zero” for dial phones → now “mash” a key. Appalachian / Southern, including western Carolina foothills. DARE *mash* (operate by pressure). |
-| carolinaese-s2-05 | **all the way** (on a hot dog) | With everything | 5 | | **Also:** fully loaded, the lot, with all the toppings. Carolina / Piedmont hot-dog order: chilli, slaw, mustard, onions (shop-specific). Bear may say “fully loaded”; **all the way** is the Carolina menu phrase — accept either if the answer names “everything/all toppings”. [Our State – NC hot dogs](https://www.ourstate.com/north-carolina-hot-dog-styles/); regional foodways. |
+| carolinaese-s2-05 | **all the way** (e.g. “I’ll take my burger **all the way**”) | With everything | 5 | | **Also:** fully loaded, **the works**, all the toppings, all the condiments, the lot. In the Carolinas, **all the way** means with **all the usual toppings/condiments** on the sandwich — burgers, BBQ sandwiches, subs, hot dogs, etc. (not one item only). **Example:** Carolina hot dog **all the way** often = chilli, slaw, mustard, onions (shop-specific). Bear may answer “fully loaded”; **all the way** is the regional order phrase. [Our State – NC hot dogs](https://www.ourstate.com/north-carolina-hot-dog-styles/) (one familiar example); regional foodways. |
 
 ## Stage 3 set — optional
 
@@ -72,5 +72,5 @@ Five phrases · harder.
 |-------|-----------|
 | Regional lexicon | *Dictionary of American Regional English* (DARE) — senses cited per row |
 | Southern / NC context | NC State “language of the South” popular summaries; UNC / NC folklore collections (holler, carry, fixin’ to) |
-| Foodways | Our State (NC hot dog **all the way**); Bojangles corporate history (Charlotte 1977, **It’s Bo Time**) |
+| Foodways | Carolina **all the way** (sandwich order); Our State (hot dog as example); Bojangles corporate history (Charlotte 1977, **It’s Bo Time**) |
 | General Southern English | Wolfram & Schilling-Estes, *American English*; modal *might could* in SAE descriptions |
