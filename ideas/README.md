@@ -68,7 +68,8 @@ See [docs/format.md](../docs/format.md#category-families-bank). **Stage 1 → 2 
 | [flags.md](flags.md) · [place-names.md](place-names.md) | Legacy redirects | → [countries.md](countries.md) / [te-reo.md](te-reo.md) |
 | [superlative-animals.md](superlative-animals.md) · [nz-animals.md](nz-animals.md) | Superlatives | S1 · S2 |
 | [sci-fi-fantasy.md](sci-fi-fantasy.md) · [made-in-nz.md](made-in-nz.md) | Sci-fi on screen | S1 · S2 |
-| [named-in-honour.md](named-in-honour.md) | Named in honour | S1 thing · S2 person |
+| [named-in-honour.md](named-in-honour.md) | Named in honour | S1 thing · S2 person · S3 person (hard) |
+| [design-deep-cuts.md](design-deep-cuts.md) | **Design deep cuts** | S1 familiar · S2 harder · S3 surfacing / print |
 | [warriors.md](warriors.md) | Warriors | S1 men's · S2 NRLW |
 | [music.md](music.md) | Music | S1 artist · S2 lyrics |
 | [world-leaders.md](world-leaders.md) | World leaders | S1 L→C · S2 C→L |

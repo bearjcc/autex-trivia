@@ -2,7 +2,9 @@
 
 Eponyms: things named after people.
 
-**Family:** Named in honour — **Stage 1** name the thing · **Stage 2** name the person · **Stage 3** *TBD*.
+**Family:** Named in honour — **Stage 1** name the thing · **Stage 2** name the person · **Stage 3** (optional) name the person, hard eponyms.
+
+**People / gender (bank):** Person-answer rows across S2 + S3 + hard spares: **≥30% male and ≥30% female** (Dec 2026 audit: **9 female / 8 male** on person rows).
 
 | Stage | Host gives | Players answer |
 |-------|------------|----------------|
@@ -37,9 +39,17 @@ Eponyms: things named after people.
 | named-in-honour-r2-04 | 1850s women's trousers worn under a skirt | Amelia Bloomer | f | 4 | | **Bloomers** |
 | named-in-honour-r2-05 | Raised-dot writing system for touch reading | Louis Braille | m | 5 | | **Curve ball** · [Wikipedia – Louis Braille](https://en.wikipedia.org/wiki/Louis_Braille) |
 
-## Stage 3 — TBD
+## Stage 3 set — optional
 
-**Suggestion:** Flip both ways on one hard eponym, or board up to five **hard spares** below.
+**Up to five** if the room did well. Same direction as Stage 2: host describes the **thing**; players name the **person**. Board: **3 women / 2 men** (**Diff** easiest first).
+
+| ID | R3 prompt | R3 answer (person) | Gender | Diff | Used | Notes |
+|----|-----------|-------------------|--------|------|------|-------|
+| named-in-honour-s3-01 | The acoustics unit **sabin** measures absorption: one **metric sabin** equals one square metre of perfectly absorbing surface; the **imperial sabin** uses one square foot — named for whom? | Wallace Sabine | m | 1 | | **Also:** Sabine, Wallace Clement Sabine. Father of architectural acoustics (Harvard, 1890s–); sabin = absorption of one unit area of open window. **Not** **NRC** (design deep cuts). ASTM / ASA usage; metric vs imperial definitions differ by area basis (m² vs ft²). |
+| named-in-honour-s3-02 | The non-SI radioactivity unit **curie** (3.7×10¹⁰ disintegrations per second) honours which physicist who helped articulate nuclear fission? | Marie Curie | f | 2 | | **Also:** Marie Skłodowska-Curie. The unit memorialises Pierre and Marie Curie’s work; accept **Curie** if the room allows surname-only. **Meitnerium** is **S1-05** (different honouree). |
+| named-in-honour-s3-03 | The **bel** and **decibel** used in acoustics and audio are named for which telephone inventor? | Alexander Graham Bell | m | 3 | | **Also:** Bell. Bel = log₁₀ power ratio; decibel = one tenth of a bel. |
+| named-in-honour-s3-04 | The **Apgar score** (0–10) given to newborns minutes after birth honours which American anaesthesiologist? | Virginia Apgar | f | 4 | | **Also:** Apgar. Obstetric quick assessment, 1952. |
+| named-in-honour-s3-05 | ESA’s **ExoMars** rover, built for Mars drilling, is named for which crystallographer whose Photo 51 helped reveal DNA’s structure? | Rosalind Franklin | f | 5 | | **Also:** Franklin. ESA ExoMars **Rosalind Franklin** rover; overlaps theme with hard spare but distinct prompt. [ESA – ExoMars](https://www.esa.int/Science_Exploration/Human_and_Robotic_Exploration/Exploration/ExoMars) |
 
 ### Stage 1 cut spares (off board)
 
@@ -55,7 +65,7 @@ Eponyms: things named after people.
 | R2 prompt | R2 answer (person) | Gender | Notes / source |
 |-----------|-------------------|--------|----------------|
 | NASA's newest flagship space telescope | Nancy Grace Roman | f | Roman Space Telescope launched 30 Aug 2026; was **r2-09** | [NASA – Roman mission](https://www.nasa.gov/mission_pages/roman/index.html) |
-| European Space Agency's Mars rover | Rosalind Franklin | f | **Rosalind Franklin** rover | [ESA – ExoMars Rosalind Franklin](https://www.esa.int/Science_Exploration/Human_and_Robotic_Exploration/Exploration/ExoMars) |
+| European Space Agency's Mars rover | Rosalind Franklin | f | Same rover as **S3-05**; swap-in only if Stage 3 skipped | [ESA – ExoMars Rosalind Franklin](https://www.esa.int/Science_Exploration/Human_and_Robotic_Exploration/Exploration/ExoMars) |
 | NZ's capital | Duke of Wellington | m | Was **r2-03** |
 | World's highest mountain, English name | George Everest | m | Was **r2-04** |
 | NZ's largest city | Lord Auckland | m | Was **r2-06** |

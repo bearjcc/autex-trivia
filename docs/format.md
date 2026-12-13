@@ -63,7 +63,7 @@ Each category file notes anything **awkward on paper** under **Paper answers** (
 | **Superlative animals** | Global extremes | NZ animals | *TBD* | [`superlative-animals.md`](../ideas/superlative-animals.md), [`nz-animals.md`](../ideas/nz-animals.md) |
 | **Sci-fi on screen** | Sci-fi & fantasy | Made in NZ | *TBD* | [`sci-fi-fantasy.md`](../ideas/sci-fi-fantasy.md), [`made-in-nz.md`](../ideas/made-in-nz.md) |
 | **Geometry** | Vocabulary | *TBD* | *TBD* | [`geometry.md`](../ideas/geometry.md) |
-| **Named in honour** | Name the thing | Name the person | *TBD* | [`named-in-honour.md`](../ideas/named-in-honour.md) |
+| **Named in honour** | Name the thing | Name the person | Hard eponyms (person) | [`named-in-honour.md`](../ideas/named-in-honour.md) |
 | **Warriors** | Men's NRL | NRLW | *TBD* | [`warriors.md`](../ideas/warriors.md) |
 | **Music** | Name artist | Lyric blank | *TBD* | [`music.md`](../ideas/music.md) |
 | **Hyper** | hyper- words | *TBD* (hypo-) | *TBD* | [`hyper.md`](../ideas/hyper.md) |
@@ -71,6 +71,8 @@ Each category file notes anything **awkward on paper** under **Paper answers** (
 | **Tongue twisters** | Host reads | Team reader twist | *TBD* | [`tongue-twisters.md`](../ideas/tongue-twisters.md) |
 | **World leaders** | Leader → country | Country + role → leader | Hard leaders | [`world-leaders.md`](../ideas/world-leaders.md) (Stage 3 in file) |
 | **Animals with human traits** | Tool use, self-awareness, grief | Farms, tool manufacture, rhyme in song | Mutualism with fishers, historic orca | [`human-traits-animals.md`](../ideas/human-traits-animals.md) |
+| **Design deep cuts** | Type, print, UX terms | Acoustics specs, curves, signage | G3 continuity, Class-A surfacing | [`design-deep-cuts.md`](../ideas/design-deep-cuts.md) |
+| **Named in honour** (S3) | (Stages 1–2 as before) | | Sabin, curie, bel, Apgar, ExoMars | [`named-in-honour.md`](../ideas/named-in-honour.md) |
 
 Stage 3 **TBD** rows are intentional gaps; the ideas file holds a one-line suggestion until Bear commissions a full set.
 
