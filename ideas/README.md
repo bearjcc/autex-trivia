@@ -20,7 +20,7 @@ Record **source** and **licence** per image in the category file or [`assets/<ca
 
 ## Families and stages
 
-Each **family** runs **Stage 1 → Stage 2 → optional Stage 3** (host reads in order). **Default board: up to five clues per stage**; extras live in that family's spares. See [docs/format.md](../docs/format.md#how-a-family-runs).
+In the bank, each **family** may have **Stage 1 → Stage 2 → optional Stage 3** (difficulty ramp). On the night, each **grid tile** is **one stage**; sequels replace the same slot after that stage is scored (see [How a night runs](../docs/format.md#how-a-night-runs)). **Default board: up to five clues per stage**; extras live in that family's spares. **On-air title** on the tile; sequels labelled **Title 2**, **Title 3** (e.g. **Got to Be NC 2**).
 
 ## Paper answers
 
@@ -57,7 +57,7 @@ Hard spares count toward the [30% gender rule](../docs/format.md#people-in-categ
 
 ## Family index
 
-See [docs/format.md](../docs/format.md#category-families-bank). **Stage 1 → 2 → 3** per family.
+See [docs/format.md](../docs/format.md#category-families-bank). Tiles are **one stage each**; sequels follow the same family order when earned.
 
 | File | Family / category | Stages |
 |------|-------------------|--------|

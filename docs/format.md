@@ -1,19 +1,33 @@
 # Game format
 
-Autex design team trivia uses **category families**: each family has **three stages** (easy → harder → very hard), played **in order** within that family before moving to the next family on the night.
+Autex design team trivia uses **category families** in the bank: many families have **three stages** (easy → harder → very hard). On the night, a **category grid** drives play; each tile is one **stage** of one family (not the whole family at once).
 
-**Historical note:** Broadcast **Jeopardy!** uses three televised segments (**Jeopardy!**, **Double Jeopardy!**, **Final Jeopardy!**) with a buzzer and player-chosen grid. Autex nights are **not** that format; we use written answers and **host-led** progression (see below).
+**Historical note:** Broadcast **Jeopardy!** uses buzzers, dollars, and answer-as-question rules. Autex nights use **written answers**, **self-scoring**, and a **host-led** grid (see below). We are closer to a pub quiz than televised Jeopardy!.
 
-## How a family runs
+## How a night runs
 
-1. Host introduces the family (column title may stay secret for [hidden-word](#category-type-hidden-category-word) types).
-2. **Stage 1** — **up to 5** clues, easiest first; host reads **in order** (no picking from a grid).
-3. **Stage 2** — **up to 5** harder clues; same family theme or twist; **fresh answers** (no repeated scored answer from Stage 1 in that family), except [Animals with human traits](#animals-with-human-traits-answer-style) where the same species may recur when the clue describes different behaviour.
-4. **Stage 3** — **optional**, **up to 5** really hard clues. Host plays Stage 3 **only if the room did well** on Stages 1–2; otherwise skip. Extra rungs stay in the bank as **spares**. Some families use a different **stage format** in Stage 3 only (see [Spot the fake](#stage-format-spot-the-fake)); Stages 1–2 stay on that family’s usual format.
+1. A **category grid** is on screen. **Someone picks a tile** (any unused slot).
+2. The host reads **all of that category’s questions one by one** (**up to five** per stage; see [stage rules](#stage-rules-within-a-category)) while players write answers on **paper** (pens; no phones), **solo** or in **2-person teams** (one combined score per pair).
+3. When that category **stage** is finished, the host goes through the answers; **players score their own sheets** (host confirms disputes if needed).
+4. Back at the grid, the **played tile is removed**. If that family has a **next stage** (S1 → S2, or S2 → S3), put the **sequel tile** in the **same slot**. If there is no next stage, fill the slot with a **fresh category** from the pool (another family’s Stage 1, or an unplayed stage already queued).
+5. **Repeat** until the grid is empty or time runs out.
 
-**Board cap:** Every stage of every family keeps a **maximum of five** clues on the default board (see [`ideas/`](ideas/) — cut rows move to that family's spares, not deleted). A **spot-the-fake** row counts as **one clue** even though the host reads several terms.
+**Grid size** is configurable when you build the slide deck. A **default suggestion** is **six tiles** (3×2); treat that as a repo default, not a fixed Bear decision.
 
-Everyone writes on **paper** (pens; no phones), **solo** or in **2-person teams** (one combined score per pair). Host collects or marks sheets after each stage (or each family).
+**Tile labels:** Each tile shows that stage’s **on-air title** from the category file (see [`ideas/README.md`](../ideas/README.md)). **Sequel** stages append the stage number, e.g. **Got to Be NC 2**, **Countries 3**.
+
+**Stage 3 optional:** If S2 goes well, the **S3 sequel tile** can appear in that slot; if the room struggled, skip S3 and refill with something else. An **S3 sequel tile may sit unpicked** on the grid; that is fine.
+
+## Stage rules (within a category)
+
+When a tile is picked, the host runs **that stage only**:
+
+1. Host introduces the category (column title may stay secret for [hidden-word](#category-type-hidden-category-word) types until the pattern emerges).
+2. Read **up to five** clues **in difficulty order** (`Diff` 1 → higher) from the bank row for that **stage** only.
+3. **Stage 2** (sequel tile): harder twist on the same family; **fresh scored answers** (no repeat from Stage 1 in that family), except [Animals with human traits](#animals-with-human-traits-answer-style) where the same species may recur when the clue describes different behaviour.
+4. **Stage 3** (sequel tile, optional): **up to five** very hard clues; host offers this tile **only if the room did well** on S1–S2; otherwise leave it unpicked or swap the slot. Unused Stage 3 rungs stay in the bank as **spares**. Some families use a different **stage format** in Stage 3 only (see [Spot the fake](#stage-format-spot-the-fake)); Stages 1–2 keep that family’s usual format.
+
+**Board cap:** Every stage keeps a **maximum of five** clues on the default board (see [`ideas/`](ideas/) — cut rows move to that family's spares, not deleted). A **spot-the-fake** row counts as **one clue** even though the host reads several terms.
 
 ### Scoring (default)
 
@@ -112,9 +126,9 @@ When the room includes players from specific home countries, tuck a **gimme** in
 
 ## What we do not do
 
-- No **player-chosen** category/difficulty grid (no Autex Jeopardy board).
-- No **answer-as-question** inversion.
-- Answers in normal written English (pub-night: **written** unless a twist says otherwise).
+- No **answer-as-question** inversion (Jeopardy-style).
+- No buzzer race; clues are **heard** and **written** unless a category twist says otherwise (e.g. tongue twisters).
+- Answers in normal written English unless the category defines otherwise.
 
 ## Clues
 
