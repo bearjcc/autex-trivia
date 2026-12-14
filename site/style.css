@@ -141,17 +141,26 @@ body {
   border: none;
   border-bottom: 3px solid var(--title);
   width: 100%;
-  margin: 0 auto 1.35rem;
+  margin: 0 auto 0.65rem;
 }
 
-.question-body--pickone .pick-grid {
-  flex: 1;
+.question-options-region {
+  flex: 1 1 0;
   min-height: 0;
-  width: min(92vw, 56rem);
-  margin-left: auto;
-  margin-right: auto;
-  align-content: start;
-  padding-bottom: 0.35rem;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  padding: 0.35rem 0 0.5rem;
+}
+
+.question-body--pickone .question-prompt-block {
+  margin-bottom: 0;
+}
+
+.question-body--pickone .question-divider {
+  margin-bottom: 0;
 }
 
 .question-body--text .question-prompt-block,
@@ -167,9 +176,16 @@ body {
   padding-bottom: min(14vh, 7.25rem);
 }
 
-.question-body--image .visual-stage,
+.question-body--image .visual-stage {
+  flex: 1 1 0;
+  min-height: 0;
+  max-height: none;
+  align-items: center;
+  justify-content: center;
+}
+
 .question-body--image .hero-img {
-  max-height: min(40vh, 21rem);
+  max-height: min(48vh, 26rem);
 }
 
 .answer-build-slot {
@@ -347,28 +363,31 @@ body {
 .pick-grid {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
-  row-gap: max(2.85vh, 2.1rem);
-  column-gap: 2.25rem;
-  width: min(92vw, 56rem);
-  margin: 0 auto;
-  align-content: start;
+  row-gap: max(4vh, 3rem);
+  column-gap: max(3.25rem, 5vw);
+  width: min(88vw, 54rem);
+  margin: 0;
+  align-content: center;
+  justify-items: center;
 }
 
 .pick-grid--3 .pick-option:last-child {
   grid-column: 1 / -1;
   justify-self: center;
-  max-width: calc(50% - 0.75rem);
+  max-width: calc(50% - 1.1rem);
 }
 
 .pick-option {
-  font-size: max(6.5vh, clamp(1.45rem, 3.25vw, 2.75rem));
+  font-size: max(7vh, clamp(1.55rem, 3.6vw, 3rem));
   font-weight: 400;
-  line-height: 1.16;
+  line-height: 1.18;
   letter-spacing: var(--letter-space);
   text-align: center;
   white-space: normal;
-  padding: 0.45rem 0.35rem;
+  padding: 0.55rem 0.45rem;
   color: #ffffff;
+  width: 100%;
+  max-width: 26rem;
 }
 
 .pick-option.pick-build-correct {
@@ -380,13 +399,12 @@ body {
 }
 
 .visual-stage {
-  flex: 1;
+  flex: 1 1 0;
   display: flex;
   align-items: center;
   justify-content: center;
   width: 100%;
   min-height: 0;
-  max-height: min(46vh, 24rem);
   margin: 0 auto;
   overflow: hidden;
 }
@@ -394,7 +412,7 @@ body {
 .hero-img {
   display: block;
   max-width: min(92vw, 56rem);
-  max-height: min(46vh, 24rem);
+  max-height: min(48vh, 26rem);
   width: auto;
   height: auto;
   object-fit: contain;

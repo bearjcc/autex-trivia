@@ -1113,6 +1113,7 @@ window.TriviaHostBoot = function () {
       body.appendChild(grid);
     } else if (isPickOneText) {
       appendQuestionPromptBlock(body, q.spotLead);
+      const optionsRegion = el('div', 'question-options-region');
       const grid = el('div', 'pick-grid');
       if (q.spotOptions.length === 3) grid.classList.add('pick-grid--3');
       q.spotOptions.forEach((opt, idx) => {
@@ -1126,7 +1127,8 @@ window.TriviaHostBoot = function () {
         }
         grid.appendChild(cell);
       });
-      body.appendChild(grid);
+      optionsRegion.appendChild(grid);
+      body.appendChild(optionsRegion);
     } else {
       appendQuestionPromptBlock(body, q.prompt);
       if (hasImage) {
