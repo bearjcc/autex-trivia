@@ -779,6 +779,38 @@ window.TriviaHostBoot = function () {
     gridEl.dataset.tileLabelFontPx = String(fontPx);
   }
 
+  function pickOptionsFit(grid, region, options, fontPx) {
+    options.forEach((el) => {
+      el.style.fontSize = `${fontPx}px`;
+    });
+    void grid.offsetWidth;
+    return grid.getBoundingClientRect().width <= region.clientWidth + 1;
+  }
+
+  function fitUniformPickOptions(bodyEl) {
+    const grid = bodyEl.querySelector('.pick-grid');
+    const region = bodyEl.querySelector('.question-options-region');
+    if (!grid || !region) return;
+    const options = [...grid.querySelectorAll('.pick-option')];
+    if (!options.length) return;
+    options.forEach((el) => {
+      el.style.fontSize = '';
+    });
+    const maxPx = Math.floor(parseFloat(getComputedStyle(options[0]).fontSize));
+    const minPx = 14;
+    let chosen = minPx;
+    for (let size = maxPx; size >= minPx; size--) {
+      if (pickOptionsFit(grid, region, options, size)) {
+        chosen = size;
+        break;
+      }
+    }
+    options.forEach((el) => {
+      el.style.fontSize = `${chosen}px`;
+    });
+    grid.dataset.pickOptionFontPx = String(chosen);
+  }
+
   function pruneTeams() {
     progress.teams = progress.teams.filter((t) => t.name.trim().length > 0);
     if (progress.teams.length === 0) {
@@ -1144,6 +1176,11 @@ window.TriviaHostBoot = function () {
     }
 
     root.appendChild(body);
+    if (isPickOneText) {
+      requestAnimationFrame(() => {
+        requestAnimationFrame(() => fitUniformPickOptions(body));
+      });
+    }
     if (showHostNotes && q.hostNotes) {
       root.appendChild(el('div', 'host-notes', q.hostNotes));
     }

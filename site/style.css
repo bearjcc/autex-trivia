@@ -362,19 +362,20 @@ body {
 
 .pick-grid {
   display: grid;
-  grid-template-columns: repeat(2, 1fr);
+  grid-template-columns: repeat(2, max-content);
   row-gap: max(4vh, 3rem);
-  column-gap: max(3.25rem, 5vw);
-  width: min(88vw, 54rem);
+  column-gap: max(3.5rem, 6vw);
+  width: max-content;
+  max-width: min(85vw, 100%);
   margin: 0;
   align-content: center;
+  justify-content: center;
   justify-items: center;
 }
 
 .pick-grid--3 .pick-option:last-child {
   grid-column: 1 / -1;
   justify-self: center;
-  max-width: calc(50% - 1.1rem);
 }
 
 .pick-option {
@@ -383,11 +384,11 @@ body {
   line-height: 1.18;
   letter-spacing: var(--letter-space);
   text-align: center;
-  white-space: normal;
+  white-space: nowrap;
   padding: 0.55rem 0.45rem;
   color: #ffffff;
-  width: 100%;
-  max-width: 26rem;
+  width: auto;
+  max-width: none;
 }
 
 .pick-option.pick-build-correct {
