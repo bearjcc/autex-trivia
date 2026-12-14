@@ -1,0 +1,144 @@
+#!/usr/bin/env node
+/**
+ * Optional validator for category JSON (not used at runtime).
+ * Run from repo root: node tools/check-data.mjs
+ */
+import fs from 'fs';
+import path from 'path';
+import { fileURLToPath } from 'url';
+import vm from 'vm';
+
+const REPO = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+const CATEGORIES_DIR = path.join(REPO, 'data/categories');
+const MANIFEST_PATH = path.join(REPO, 'data/categories.json');
+const OPTION_LETTERS = 'ABCDEFGHIJ';
+
+const sandbox = { globalThis: {} };
+sandbox.globalThis.window = sandbox.globalThis;
+vm.runInNewContext(fs.readFileSync(path.join(REPO, 'site/compile-data.js'), 'utf8'), sandbox);
+const { compileCategories } = sandbox.globalThis.TriviaCompile;
+
+const errors = [];
+
+function err(msg) {
+  errors.push(msg);
+}
+
+function readJson(filePath, label) {
+  let text;
+  try {
+    text = fs.readFileSync(filePath, 'utf8');
+  } catch (e) {
+    err(`${label}: cannot read (${e.message})`);
+    return null;
+  }
+  try {
+    return JSON.parse(text);
+  } catch (e) {
+    err(`${label}: invalid JSON (${e.message})`);
+    return null;
+  }
+}
+
+function stageQuestions(block) {
+  if (Array.isArray(block)) return block;
+  if (block?.questions) return block.questions;
+  return [];
+}
+
+function checkQuestion(q, ctx) {
+  const { file, stageId, qi } = ctx;
+  const loc = `${file} ${stageId} q${qi + 1}`;
+  const kind = q.kind || 'standard';
+  if (kind === 'pick-one' || kind === 'spot-the-fake') {
+    const options = q.options || [];
+    if (options.length < 2) err(`${loc}: pick-one needs at least 2 options`);
+    const letters = options.map((o, i) =>
+      (typeof o === 'object' && o.letter ? o.letter : OPTION_LETTERS[i]).toUpperCase(),
+    );
+    let ans = String(q.answer || '').trim().toUpperCase();
+    if (ans.length > 1 && /^[A-J],/.test(ans)) ans = ans.charAt(0);
+    if (ans && letters.length && !letters.includes(ans)) {
+      err(`${loc}: answer letter ${ans} not in options (${letters.join(', ')})`);
+    }
+    if (kind === 'spot-the-fake') {
+      options.forEach((o, i) => {
+        if (typeof o === 'object' && o.image) {
+          const imgPath = path.join(REPO, o.image);
+          if (!fs.existsSync(imgPath)) err(`${loc}: missing image ${o.image}`);
+        }
+      });
+    }
+    return;
+  }
+  if (!q.prompt) err(`${loc}: missing prompt`);
+  if (!q.answer) err(`${loc}: missing answer`);
+  (q.images || []).forEach((img) => {
+    if (!fs.existsSync(path.join(REPO, img))) err(`${loc}: missing image ${img}`);
+  });
+}
+
+function main() {
+  const manifest = readJson(MANIFEST_PATH, 'data/categories.json');
+  if (!manifest?.files) return finish();
+
+  const listed = new Set(manifest.files.map(String));
+  const onDisk = new Set(
+    fs
+      .readdirSync(CATEGORIES_DIR)
+      .filter((f) => f.endsWith('.json') && !f.startsWith('_')),
+  );
+
+  for (const f of listed) {
+    if (!onDisk.has(f)) err(`data/categories.json lists ${f} but file is missing`);
+  }
+  for (const f of onDisk) {
+    if (!listed.has(f)) err(`data/categories/${f} is not listed in data/categories.json`);
+  }
+
+  const categories = [];
+  const ids = new Set();
+
+  for (const file of [...listed].sort()) {
+    const cat = readJson(path.join(CATEGORIES_DIR, file), `data/categories/${file}`);
+    if (!cat) continue;
+    if (!cat.id) err(`${file}: missing id`);
+    else if (ids.has(cat.id)) err(`duplicate category id ${cat.id}`);
+    else ids.add(cat.id);
+    if (!cat.title) err(`${file}: missing title`);
+
+    Object.entries(cat.stages || {}).forEach(([stageId, block]) => {
+      const qs = stageQuestions(block);
+      if (qs.length !== 6) {
+        err(`${file} stage ${stageId}: expected 6 questions, got ${qs.length}`);
+      }
+      qs.forEach((q, qi) => checkQuestion(q, { file, stageId, qi }));
+    });
+
+    ['hard', 'easy'].forEach((bucket) => {
+      (cat.spares?.[bucket] || []).forEach((q, qi) => {
+        checkQuestion(q, { file, stageId: `spares.${bucket}`, qi });
+      });
+    });
+
+    categories.push(cat);
+  }
+
+  try {
+    compileCategories(categories);
+  } catch (e) {
+    err(`compile: ${e.message}`);
+  }
+
+  finish();
+}
+
+function finish() {
+  if (errors.length) {
+    console.error(errors.join('\n'));
+    process.exit(1);
+  }
+  console.log('check-data: OK');
+}
+
+main();

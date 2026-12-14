@@ -1,6 +1,6 @@
 # autex-trivia
 
-Plain Markdown workspace for **Autex** design team trivia nights. Edit the bank in GitHub; host from **[site/index.html](site/index.html)** on a projector laptop or read from the event file.
+Plain Markdown workspace for **Autex** design team trivia nights. Edit question data in **`data/categories/`**; host from the repo root on GitHub Pages or a local static server.
 
 ## Quick links
 
@@ -10,7 +10,8 @@ Plain Markdown workspace for **Autex** design team trivia nights. Edit the bank 
 | Question bank | [ideas/](ideas/) |
 | Nights and lineups | [events/](events/) |
 | First night (draft) | [events/event1.md](events/event1.md) |
-| Projector host (static) | [site/](site/) — open `index.html`; regen data: `node site/build-data.mjs` |
+| Projector host (static) | [index.html](index.html) — JSON in [data/categories/](data/categories/); see [docs/editing.md](docs/editing.md) |
+| Optional data check | `node tools/check-data.mjs` |
 
 ## Workflow
 

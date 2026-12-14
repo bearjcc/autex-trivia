@@ -1,0 +1,296 @@
+{
+  "id": "countries",
+  "title": "Countries",
+  "stages": {
+    "s1": [
+      {
+        "prompt": "Name the country",
+        "answer": "Fiji",
+        "images": [
+          "assets/flags/fiji.svg"
+        ],
+        "hostNotes": "Pacific warm-up"
+      },
+      {
+        "prompt": "Name the country",
+        "answer": "Malaysia",
+        "images": [
+          "assets/flags/malaysia.svg"
+        ],
+        "hostNotes": "Cultural nod"
+      },
+      {
+        "prompt": "Name the country",
+        "answer": "Tuvalu",
+        "images": [
+          "assets/flags/tuvalu.svg"
+        ]
+      },
+      {
+        "prompt": "Name the country",
+        "answer": "Papua New Guinea",
+        "images": [
+          "assets/flags/papua-new-guinea.svg"
+        ]
+      },
+      {
+        "prompt": "Name this flag (official name)",
+        "answer": "Tino Rangatiratanga",
+        "images": [
+          "assets/flags/tino-rangatiratanga.svg"
+        ],
+        "hostNotes": "Curve ball — not a UN state"
+      },
+      {
+        "prompt": "Name the country",
+        "answer": "Nepal",
+        "images": [
+          "assets/flags/nepal.svg"
+        ],
+        "hostNotes": "Non-rectangular flag; promoted from Stage 1 hard spares Dec 2026."
+      }
+    ],
+    "s2": [
+      {
+        "prompt": "Name the country (outline)",
+        "answer": "Italy",
+        "images": [
+          "assets/flags/outlines/italy.svg"
+        ],
+        "hostNotes": "Boot shape"
+      },
+      {
+        "prompt": "Name the country (outline)",
+        "answer": "Madagascar",
+        "images": [
+          "assets/flags/outlines/madagascar.svg"
+        ],
+        "hostNotes": "Not Japan — 日本 reserved for Stage 3"
+      },
+      {
+        "prompt": "Name the state / island (outline)",
+        "answer": "Tasmania",
+        "images": [
+          "assets/flags/outlines/tasmania.svg"
+        ]
+      },
+      {
+        "prompt": "Name the country (outline)",
+        "answer": "Cuba",
+        "images": [
+          "assets/flags/outlines/cuba.svg"
+        ]
+      },
+      {
+        "prompt": "Name the country (outline)",
+        "answer": "Sri Lanka",
+        "images": [
+          "assets/flags/outlines/sri-lanka.svg"
+        ],
+        "hostNotes": "Curve ball"
+      },
+      {
+        "prompt": "Name the country (outline)",
+        "answer": "Malta",
+        "images": [
+          "assets/flags/outlines/malta.svg"
+        ],
+        "hostNotes": "Promoted from Stage 2 hard spares Dec 2026."
+      }
+    ],
+    "s3": [
+      {
+        "prompt": "中国",
+        "answer": "China",
+        "hostNotes": "Cultural nod — Zhōngguó"
+      },
+      {
+        "prompt": "日本",
+        "answer": "Japan",
+        "hostNotes": "Nippon / Nihon"
+      },
+      {
+        "prompt": "Ελλάδα",
+        "answer": "Greece",
+        "hostNotes": "Elláda"
+      },
+      {
+        "prompt": "한국",
+        "answer": "Korea",
+        "hostNotes": "Usually South Korea in NZ context"
+      },
+      {
+        "prompt": "España",
+        "answer": "Spain",
+        "hostNotes": "Curve ball"
+      },
+      {
+        "prompt": "ישראל",
+        "answer": "Israel",
+        "hostNotes": "Yisrael; promoted from Stage 3 hard spares Dec 2026."
+      }
+    ]
+  },
+  "spares": {
+    "hard": [
+      {
+        "prompt": "Name the country",
+        "answer": "Nepal",
+        "images": [
+          "assets/flags/nepal.svg"
+        ],
+        "hostNotes": "Non-rectangular flag"
+      },
+      {
+        "prompt": "Name the country",
+        "answer": "Mozambique",
+        "images": [
+          "assets/flags/mozambique.svg"
+        ]
+      },
+      {
+        "prompt": "Name the country",
+        "answer": "Kiribati",
+        "images": [
+          "assets/flags/kiribati.svg"
+        ]
+      },
+      {
+        "prompt": "Name the territory",
+        "answer": "Tokelau",
+        "images": [
+          "assets/flags/tokelau.svg"
+        ],
+        "hostNotes": "NZ territory"
+      },
+      {
+        "prompt": "Name the country",
+        "answer": "Solomon Islands",
+        "images": [
+          "assets/flags/solomon-islands.svg"
+        ]
+      },
+      {
+        "prompt": "Name the country",
+        "answer": "Bhutan",
+        "images": [
+          "assets/flags/bhutan.svg"
+        ],
+        "hostNotes": "Flag spare only — not on Stage 2 board (outline spare is Malta/Bahrain)"
+      },
+      {
+        "prompt": "Name the people",
+        "answer": "Torres Strait Islander peoples",
+        "images": [
+          "assets/flags/torres-strait.svg"
+        ],
+        "hostNotes": "SOURCES.md"
+      },
+      {
+        "prompt": "Name the country (trap)",
+        "answer": "Republic of the Congo",
+        "images": [
+          "assets/flags/congo-republic.svg"
+        ],
+        "hostNotes": "Not DRC"
+      },
+      {
+        "prompt": "Name the people",
+        "answer": "Australian Aboriginal peoples",
+        "images": [
+          "assets/flags/aboriginal.svg"
+        ]
+      },
+      {
+        "prompt": "Host prompt",
+        "answer": "Answer"
+      },
+      {
+        "prompt": "-------------",
+        "answer": "--------"
+      },
+      {
+        "prompt": "Name the country",
+        "answer": "Samoa"
+      },
+      {
+        "prompt": "Name the country",
+        "answer": "Tonga"
+      },
+      {
+        "prompt": "Name the country or territory",
+        "answer": "Cook Islands"
+      },
+      {
+        "prompt": "Name the country",
+        "answer": "Brazil",
+        "images": [
+          "assets/flags/brazil.svg"
+        ],
+        "hostNotes": "Was s1-02"
+      },
+      {
+        "prompt": "Name the country",
+        "answer": "Niue",
+        "images": [
+          "assets/flags/niue.svg"
+        ],
+        "hostNotes": "Was s1-04"
+      },
+      {
+        "prompt": "Name the country",
+        "answer": "Vanuatu",
+        "images": [
+          "assets/flags/vanuatu.svg"
+        ],
+        "hostNotes": "Was s1-06"
+      },
+      {
+        "prompt": "Name the country (outline)",
+        "answer": "Malta",
+        "images": [
+          "assets/flags/outlines/malta.svg"
+        ]
+      },
+      {
+        "prompt": "Name the country (outline)",
+        "answer": "Bahrain",
+        "images": [
+          "assets/flags/outlines/bahrain.svg"
+        ]
+      },
+      {
+        "prompt": "Name the country (outline)",
+        "answer": "Tonga",
+        "images": [
+          "assets/flags/outlines/tonga.svg"
+        ],
+        "hostNotes": "Add fetch when needed; not Fiji"
+      },
+      {
+        "prompt": "Name the country (outline)",
+        "answer": "Samoa",
+        "images": [
+          "assets/flags/outlines/samoa.svg"
+        ],
+        "hostNotes": "Was s2-04"
+      },
+      {
+        "prompt": "Name the country (outline)",
+        "answer": "Chile",
+        "images": [
+          "assets/flags/outlines/chile.svg"
+        ],
+        "hostNotes": "Was s2-06"
+      },
+      {
+        "prompt": "Name the country (outline)",
+        "answer": "Iceland",
+        "images": [
+          "assets/flags/outlines/iceland.svg"
+        ],
+        "hostNotes": "Was s2-07"
+      }
+    ]
+  }
+}

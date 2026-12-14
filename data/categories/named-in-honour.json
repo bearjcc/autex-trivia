@@ -1,0 +1,113 @@
+{
+  "id": "named-in-honour",
+  "title": "Named in honour",
+  "stages": {
+    "s1": [
+      {
+        "prompt": "SI unit of force",
+        "answer": "Newton"
+      },
+      {
+        "prompt": "Strait between NZ's main islands",
+        "answer": "Cook Strait"
+      },
+      {
+        "prompt": "Snack named after an earl",
+        "answer": "Sandwich"
+      },
+      {
+        "prompt": "Programming language named after the first programmer",
+        "answer": "Ada"
+      },
+      {
+        "prompt": "Element 109, named after a physicist who helped discover nuclear fission",
+        "answer": "Meitnerium",
+        "hostNotes": "Curve ball"
+      },
+      {
+        "prompt": "Meringue dessert named after a Russian ballerina",
+        "answer": "Pavlova",
+        "hostNotes": "Promoted from Stage 1 cut spares Dec 2026."
+      }
+    ],
+    "s2": [
+      {
+        "prompt": "Mocktail of ginger ale and grenadine",
+        "answer": "Shirley Temple"
+      },
+      {
+        "prompt": "Africa's largest lake",
+        "answer": "Queen Victoria",
+        "accept": [
+          "Lake Victoria"
+        ],
+        "hostNotes": "Accept Lake Victoria as the place"
+      },
+      {
+        "prompt": "Sound the Interislander sails through to Picton",
+        "answer": "Queen Charlotte",
+        "hostNotes": "Queen Charlotte Sound"
+      },
+      {
+        "prompt": "1850s women's trousers worn under a skirt",
+        "answer": "Amelia Bloomer",
+        "hostNotes": "Bloomers"
+      },
+      {
+        "prompt": "Raised-dot writing system for touch reading",
+        "answer": "Louis Braille",
+        "hostNotes": "Curve ball · Wikipedia – Louis Braille"
+      },
+      {
+        "prompt": "NASA's newest flagship space telescope",
+        "answer": "Nancy Grace Roman",
+        "hostNotes": "Promoted from hard spares Dec 2026. Roman Space Telescope."
+      }
+    ],
+    "s3": [
+      {
+        "prompt": "The acoustics unit sabin measures absorption: one metric sabin equals one square metre of perfectly absorbing surface; the imperial sabin uses one square foot — named for whom?",
+        "answer": "Wallace Sabine",
+        "accept": [
+          "Sabine",
+          "Wallace Clement Sabine"
+        ],
+        "hostNotes": "Also: Sabine, Wallace Clement Sabine. Father of architectural acoustics (Harvard, 1890s–); sabin = absorption of one unit area of open window. Not NRC (design deep cuts). ASTM / ASA usage; metric vs imperial definitions differ by area basis (m² vs ft²)."
+      },
+      {
+        "prompt": "The non-SI radioactivity unit curie (3.7×10¹⁰ disintegrations per second) was named at the 1910 International Congress of Radiology — for whom?",
+        "answer": "Curie",
+        "hostNotes": "Accept: Curie, Marie Curie, Pierre Curie, the Curies (any listed form scores). Host: The 1910 Congress voted the name in honour of Pierre Curie (d. 1906); Marie was present; many later accounts treat the unit as memorialising both, and attribution to Marie vs Pierre alone is historically disputed — do not debate at the table; accept any row answer above. Meitnerium is S1-05 (Lise Meitner, element not unit). Quinn (1995) Marie Curie; standard histories of radiology units."
+      },
+      {
+        "prompt": "The bel and decibel used in acoustics and audio are named for which telephone inventor?",
+        "answer": "Alexander Graham Bell",
+        "accept": [
+          "Bell"
+        ],
+        "hostNotes": "Also: Bell. Bel = log₁₀ power ratio; decibel = one tenth of a bel."
+      },
+      {
+        "prompt": "The Apgar score (0–10) given to newborns minutes after birth honours which American anaesthesiologist?",
+        "answer": "Virginia Apgar",
+        "accept": [
+          "Apgar"
+        ],
+        "hostNotes": "Also: Apgar. Obstetric quick assessment, 1952."
+      },
+      {
+        "prompt": "ESA’s ExoMars rover, built for Mars drilling, is named for which crystallographer whose Photo 51 helped reveal DNA’s structure?",
+        "answer": "Rosalind Franklin",
+        "accept": [
+          "Franklin"
+        ],
+        "hostNotes": "Also: Franklin. ESA ExoMars Rosalind Franklin rover; overlaps theme with hard spare but distinct prompt. ESA – ExoMars"
+      },
+      {
+        "prompt": "World's highest mountain, English name",
+        "answer": "George Everest",
+        "hostNotes": "Promoted from hard spares Dec 2026. Surveyor-general of India; peak renamed in his honour."
+      }
+    ]
+  }
+}

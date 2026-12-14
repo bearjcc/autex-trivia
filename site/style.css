@@ -34,6 +34,17 @@ body {
   padding: 0.65rem 1.15rem 0.85rem;
 }
 
+.load-error {
+  margin: auto;
+  max-width: 42rem;
+  padding: 1.5rem;
+  font-size: clamp(1.1rem, 2.5vh, 1.5rem);
+  font-weight: 700;
+  line-height: 1.4;
+  color: var(--title);
+  text-align: center;
+}
+
 .screen-title {
   color: var(--title);
   font-size: clamp(1.35rem, 2.8vh, 2rem);

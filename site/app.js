@@ -1,5 +1,13 @@
-(function () {
+window.TriviaHostBoot = function () {
   const DATA = window.TRIVIA_DATA;
+  if (!DATA) return;
+
+  function assetUrl(src) {
+    if (!src) return '';
+    if (/^https?:\/\//.test(src) || src.startsWith('/')) return src;
+    const base = window.TRIVIA_REPO_BASE || '';
+    return base + src;
+  }
   const STORAGE_KEY = 'autex-trivia-host-v1';
   const GRID_SIZE = DATA.gridSize || 9;
   const POINTS_PER_STAGE = DATA.pointsPerStage || 6;
@@ -870,7 +878,7 @@
           slot.classList.add('team-logo-slot--blank');
         } else {
           const img = document.createElement('img');
-          img.src = q.spotImages[idx] || q.spotImages[0];
+          img.src = assetUrl(q.spotImages[idx] || q.spotImages[0]);
           img.alt = '';
           slot.appendChild(img);
         }
@@ -894,7 +902,7 @@
         const stageEl = el('div', 'visual-stage');
         const img = document.createElement('img');
         img.className = 'hero-img';
-        img.src = q.images[0];
+        img.src = assetUrl(q.images[0]);
         img.alt = '';
         stageEl.appendChild(img);
         body.appendChild(stageEl);
@@ -1355,4 +1363,8 @@
   buildChrome();
   render();
   resumeShuffleRouletteIfNeeded();
-})();
+};
+
+if (window.TRIVIA_DATA) {
+  window.TriviaHostBoot();
+}
