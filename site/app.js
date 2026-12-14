@@ -694,24 +694,95 @@ window.TriviaHostBoot = function () {
     tileEl.appendChild(el('div', 'tile-bottom-band'));
   }
 
-  function fitTileLabels(gridEl) {
-    const buttons = gridEl.querySelectorAll('.tile--filled');
+  const TILE_BAND_PRESETS = [
+    { pip: '4vh', gap: '1.1rem' },
+    { pip: '3.5vh', gap: '0.65rem' },
+  ];
+
+  function measureLabelWrapped(label, slot, fontPx) {
+    label.style.fontSize = `${fontPx}px`;
+    label.style.maxWidth = '100%';
+    label.style.whiteSpace = 'normal';
+    return label.scrollHeight <= slot.clientHeight + 1;
+  }
+
+  function labelWrapFits(label, slot) {
+    label.style.maxWidth = '100%';
+    label.style.whiteSpace = 'nowrap';
+    const fits =
+      label.scrollWidth <= slot.clientWidth + 1 && label.scrollHeight <= slot.clientHeight + 1;
+    label.style.whiteSpace = 'normal';
+    return fits;
+  }
+
+  function setLabelWrap(label, slot) {
+    if (labelWrapFits(label, slot)) label.style.whiteSpace = 'nowrap';
+    else label.style.whiteSpace = 'normal';
+  }
+
+  function allTileLabelsFit(buttons, fontPx) {
+    for (const btn of buttons) {
+      const slot = btn.querySelector('.tile-label-slot');
+      const label = btn.querySelector('.tile-label');
+      if (!slot || !label) continue;
+      if (!measureLabelWrapped(label, slot, fontPx)) return false;
+    }
+    return true;
+  }
+
+  function maxUniformTileFont(buttons, minPx, maxPx) {
+    let hi = Math.floor(maxPx);
+    const lo = Math.floor(minPx);
+    if (!allTileLabelsFit(buttons, hi)) {
+      for (let size = hi; size >= lo; size--) {
+        if (allTileLabelsFit(buttons, size)) return size;
+      }
+      for (let size = lo - 1; size >= 10; size--) {
+        if (allTileLabelsFit(buttons, size)) return size;
+      }
+      return lo;
+    }
+    return hi;
+  }
+
+  function applyTileBandPreset(gridEl, preset) {
+    gridEl.style.setProperty('--tile-pip-size', preset.pip);
+    gridEl.style.setProperty('--tile-pip-gap', preset.gap);
+    void gridEl.offsetHeight;
+  }
+
+  function fitUniformTileLabels(gridEl) {
+    const buttons = [...gridEl.querySelectorAll('.tile--filled')];
+    if (!buttons.length) return;
+    buttons.forEach((btn) => {
+      const label = btn.querySelector('.tile-label');
+      if (label) {
+        label.style.fontSize = '';
+        label.style.whiteSpace = '';
+      }
+    });
+    const maxPx = parseFloat(getComputedStyle(buttons[0]).fontSize);
+    const minPx = (window.innerHeight * 5.5) / 100;
+    let chosenPreset = TILE_BAND_PRESETS[0];
+    let chosenFont = minPx;
+    for (const preset of TILE_BAND_PRESETS) {
+      applyTileBandPreset(gridEl, preset);
+      const fit = maxUniformTileFont(buttons, minPx, maxPx);
+      if (fit > chosenFont) {
+        chosenFont = fit;
+        chosenPreset = preset;
+      }
+    }
+    applyTileBandPreset(gridEl, chosenPreset);
+    const fontPx = Math.round(chosenFont * 10) / 10;
     buttons.forEach((btn) => {
       const slot = btn.querySelector('.tile-label-slot');
       const label = btn.querySelector('.tile-label');
       if (!slot || !label) return;
-      label.style.fontSize = '';
-      const base = parseFloat(getComputedStyle(btn).fontSize);
-      const min = Math.max(base * 0.38, 11);
-      let size = base;
-      let guard = 0;
-      while (guard < 120 && size >= min) {
-        label.style.fontSize = `${size}px`;
-        if (label.scrollHeight <= slot.clientHeight + 1) break;
-        size -= 1;
-        guard += 1;
-      }
+      label.style.fontSize = `${fontPx}px`;
+      setLabelWrap(label, slot);
     });
+    gridEl.dataset.tileLabelFontPx = String(fontPx);
   }
 
   function pruneTeams() {
@@ -900,7 +971,7 @@ window.TriviaHostBoot = function () {
       grid.appendChild(btn);
     });
     wrap.appendChild(grid);
-    requestAnimationFrame(() => fitTileLabels(grid));
+    requestAnimationFrame(() => fitUniformTileLabels(grid));
     if (progress.teamsReady && !progress.session) {
       const shuffleBtn = el('button', 'shuffle-bar', 'Shuffle');
       shuffleBtn.type = 'button';

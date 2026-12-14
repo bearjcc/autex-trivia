@@ -462,7 +462,6 @@ body {
   --tile-pip-size: 4vh;
   --tile-pip-gap: 1.1rem;
   --tile-pip-band: calc(var(--tile-pip-size) + var(--tile-pip-gap));
-  --tile-pip-col: calc(3 * var(--tile-pip-size) + 2 * 0.5rem);
   appearance: none;
   border: none;
   font: inherit;
@@ -515,8 +514,6 @@ body {
   justify-content: center;
   overflow: hidden;
   width: 100%;
-  padding-inline: max(0.35rem, var(--tile-pip-col));
-  box-sizing: border-box;
 }
 
 .tile-label {
