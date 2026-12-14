@@ -643,6 +643,33 @@ window.TriviaHostBoot = function () {
     return e;
   }
 
+  function stageDifficulty(stageKey) {
+    const n = DATA.stages[stageKey]?.stageNum;
+    return Math.min(3, Math.max(1, n || 1));
+  }
+
+  function buildDifficultyPips(count, inverted) {
+    const wrap = el('div', inverted ? 'difficulty-pips difficulty-pips--inverted' : 'difficulty-pips');
+    const n = Math.min(3, Math.max(1, count));
+    for (let i = 0; i < n; i++) {
+      wrap.appendChild(el('span', 'difficulty-pip'));
+    }
+    return wrap;
+  }
+
+  function appendStageScreenTitle(root, stageKey) {
+    const st = DATA.stages[stageKey];
+    const h = el('h1', 'screen-title screen-title--stage stage-header');
+    h.appendChild(buildDifficultyPips(stageDifficulty(stageKey), false));
+    h.appendChild(el('span', 'stage-title-text', st?.tileLabel || 'Category'));
+    root.appendChild(h);
+  }
+
+  function appendTileLabel(tileEl, stageKey, rouletteHighlight) {
+    tileEl.appendChild(buildDifficultyPips(stageDifficulty(stageKey), rouletteHighlight));
+    tileEl.appendChild(el('span', 'tile-label', DATA.stages[stageKey]?.tileLabel || 'Category'));
+  }
+
   function pruneTeams() {
     progress.teams = progress.teams.filter((t) => t.name.trim().length > 0);
     if (progress.teams.length === 0) {
@@ -714,7 +741,7 @@ window.TriviaHostBoot = function () {
   }
 
   function renderScores(root, sess, st) {
-    root.appendChild(el('h1', 'screen-title screen-title--stage', st.tileLabel));
+    appendStageScreenTitle(root, sess.stageKey);
     const totals = nightTotalsBeforeDraft(false);
     const rows = progress.teams
       .map((t) => ({
@@ -813,8 +840,8 @@ window.TriviaHostBoot = function () {
         grid.appendChild(blank);
         return;
       }
-      const st = DATA.stages[key];
-      const btn = el('button', 'tile tile--filled', st?.tileLabel || 'Category');
+      const btn = el('button', 'tile tile--filled');
+      appendTileLabel(btn, key, rouletteHere);
       if (landing) btn.classList.add('tile--landing');
       if (rouletteHere) btn.classList.add('tile--roulette');
       btn.type = 'button';
@@ -850,7 +877,11 @@ window.TriviaHostBoot = function () {
 
   function renderIntro(root, st) {
     const body = el('div', 'intro-body');
-    body.appendChild(el('h1', 'intro-title', st.tileLabel));
+    const introHead = el('h1', 'intro-title stage-header');
+    const sk = progress.session?.stageKey;
+    if (sk) introHead.appendChild(buildDifficultyPips(stageDifficulty(sk), false));
+    introHead.appendChild(el('span', 'stage-title-text', st.tileLabel));
+    body.appendChild(introHead);
     if (st.hostIntro) {
       body.appendChild(el('p', 'intro-host-note', st.hostIntro));
     }
@@ -910,7 +941,7 @@ window.TriviaHostBoot = function () {
     const showStandardReveal = inAnswers && answerBuildStep === 1;
     const seqQIndex = inAnswers ? sess.answerIndex : sess.qIndex;
 
-    root.appendChild(el('h1', 'screen-title screen-title--stage', st.tileLabel));
+    appendStageScreenTitle(root, sess.stageKey);
     const hasTeamGrid = isMultiImageQuestion(q);
     const hasImage = q.images?.length && !hasTeamGrid;
     const isPickOne = (q.kind === 'spot-fake' && q.spotOptions?.length) || hasTeamGrid;

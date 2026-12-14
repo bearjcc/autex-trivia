@@ -14,9 +14,7 @@
     if (block && typeof block === 'object' && !Array.isArray(block) && block.label) {
       return block.label;
     }
-    const n = parseInt(stageId.replace(/^s/, ''), 10) || 1;
-    if (n === 1) return cat.title;
-    return `${cat.title} ${n}`;
+    return cat.title;
   }
 
   function stageQuestions(block) {
