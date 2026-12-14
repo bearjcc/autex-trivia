@@ -26,21 +26,6 @@
     return `t${Date.now().toString(36)}${Math.random().toString(36).slice(2, 6)}`;
   }
 
-  function allStageOneKeys() {
-    return Object.keys(DATA.stages)
-      .filter((k) => /:s1$/.test(k))
-      .sort();
-  }
-
-  function shuffle(arr) {
-    const a = [...arr];
-    for (let i = a.length - 1; i > 0; i--) {
-      const j = Math.floor(Math.random() * (i + 1));
-      [a[i], a[j]] = [a[j], a[i]];
-    }
-    return a;
-  }
-
   function emptyRevealState() {
     return {
       revealed: Array(GRID_SIZE).fill(false),
@@ -53,15 +38,20 @@
   }
 
   function freshProgress() {
-    const s1 = shuffle(allStageOneKeys());
-    const slots = s1.slice(0, GRID_SIZE);
-    while (slots.length < GRID_SIZE) slots.push(null);
-    const pool = s1.slice(GRID_SIZE);
+    const playedStages = {};
+    const eligible = SD.freshNightEligibleKeys(playedStages, DATA.stages, DATA.familyNextStage);
+    const { slots, pool } = SD.dealSlotsFromPool(
+      eligible,
+      GRID_SIZE,
+      DATA.stages,
+      playedStages,
+      DATA.familyNextStage,
+    );
     return {
       version: 3,
       slots,
       pool,
-      playedStages: {},
+      playedStages,
       session: null,
       teams: [],
       teamsReady: false,
@@ -91,6 +81,9 @@
     if (p.teamSetupMode == null) p.teamSetupMode = false;
     if (p.shuffleRoulette === undefined) p.shuffleRoulette = null;
     else if (p.shuffleRoulette && !p.shuffleRoulette.schedule) p.shuffleRoulette = null;
+    if (p.pool && DATA.familyNextStage) {
+      p.pool = SD.sanitizePool(p.pool, p.playedStages || {}, DATA.stages, DATA.familyNextStage);
+    }
     p.version = 3;
   }
 
@@ -122,21 +115,6 @@
     return DATA.familyNextStage[fam]?.[st] || null;
   }
 
-  function validStageKey(key) {
-    return !!(key && DATA.stages[key] && !progress.playedStages[key]);
-  }
-
-  function dedupePool(keys) {
-    const seen = new Set();
-    const out = [];
-    keys.forEach((key) => {
-      if (!validStageKey(key) || seen.has(key)) return;
-      seen.add(key);
-      out.push(key);
-    });
-    return out;
-  }
-
   /** Unplayed board tile returns to pool (sequel stage kept as-is; played stages never return). */
   function boardKeyForPool(key) {
     if (!key || progress.playedStages[key]) return null;
@@ -148,7 +126,7 @@
   }
 
   function shuffleEligibleKeys() {
-    return SD.shuffleEligibleKeys(progress, DATA.stages, GRID_SIZE);
+    return SD.shuffleEligibleKeys(progress, DATA.stages, GRID_SIZE, DATA.familyNextStage);
   }
 
   function shuffleEnabled() {
@@ -156,7 +134,13 @@
   }
 
   function dealSlotsFromPool(pool) {
-    return SD.dealSlotsFromPool(pool, GRID_SIZE, DATA.stages, progress.playedStages);
+    return SD.dealSlotsFromPool(
+      pool,
+      GRID_SIZE,
+      DATA.stages,
+      progress.playedStages,
+      DATA.familyNextStage,
+    );
   }
 
   function filledSlotIndices() {
@@ -204,7 +188,7 @@
     if (!r || r.phase !== 'landed') return;
     clearRouletteTimer();
     const slot = r.targetSlot;
-    const key = r.landKey || progress.slots[slot];
+    const key = r.targetStageKey || r.landKey || progress.slots[slot];
     progress.shuffleRoulette = null;
     save();
     if (key) startStage(slot, key);
@@ -216,7 +200,7 @@
     if (!r) return;
     clearRouletteTimer();
     const slot = r.targetSlot;
-    const key = progress.slots[slot];
+    const key = r.targetStageKey || progress.slots[slot];
     r.phase = 'landed';
     r.highlight = slot;
     r.landKey = key;
@@ -303,6 +287,7 @@
     const filled = slots.map((k, i) => (k ? i : -1)).filter((i) => i >= 0);
     if (!filled.length) return;
     const targetSlot = filled[Math.floor(Math.random() * filled.length)];
+    const targetStageKey = slots[targetSlot];
     revealTimer.clear();
     clearRouletteTimer();
     progress.slots = slots;
@@ -317,6 +302,7 @@
     progress.shuffleRoulette = {
       phase: 'reveal',
       targetSlot,
+      targetStageKey,
       schedule: buildRouletteSchedule(targetSlot, filled),
       step: 0,
       highlight: null,
@@ -332,11 +318,27 @@
   }
 
   function refillSlot(index) {
-    if (progress.pool.length) {
-      progress.slots[index] = progress.pool.shift();
-    } else {
-      progress.slots[index] = null;
+    progress.pool = SD.sanitizePool(
+      progress.pool,
+      progress.playedStages,
+      DATA.stages,
+      DATA.familyNextStage,
+    );
+    const onBoard = new Set(
+      progress.slots.map((key, i) => (i !== index && key ? stageFamily(key) : null)).filter(Boolean),
+    );
+    while (progress.pool.length) {
+      const key = progress.pool.shift();
+      if (
+        !SD.isEligibleStageKey(key, progress.playedStages, DATA.familyNextStage, DATA.stages)
+      ) {
+        continue;
+      }
+      if (onBoard.has(stageFamily(key))) continue;
+      progress.slots[index] = key;
+      return;
     }
+    progress.slots[index] = null;
   }
 
   function tileLabel(slotIndex) {

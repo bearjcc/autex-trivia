@@ -16,40 +16,89 @@
     return !!(key && stages[key] && !playedStages[key]);
   }
 
-  function dedupePool(keys, stages, playedStages) {
+  function familiesInBuild(stages) {
+    const fams = new Set();
+    Object.keys(stages).forEach((key) => fams.add(stageFamily(key)));
+    return [...fams];
+  }
+
+  function familyStageChain(fam, familyNextStage, stages) {
+    const chain = [];
+    let key = `${fam}:s1`;
+    if (!stages[key]) return chain;
+    chain.push(key);
+    for (let guard = 0; guard < 8; guard++) {
+      const st = key.split(':')[1];
+      const next = familyNextStage[fam]?.[st];
+      if (!next || !stages[next]) break;
+      chain.push(next);
+      key = next;
+    }
+    return chain;
+  }
+
+  /** Next unplayed stage for this family (S1 until played, then S2, etc.). */
+  function nextStageKeyForFamily(fam, playedStages, familyNextStage, stages) {
+    for (const key of familyStageChain(fam, familyNextStage, stages)) {
+      if (!playedStages[key]) return key;
+    }
+    return null;
+  }
+
+  function isEligibleStageKey(key, playedStages, familyNextStage, stages) {
+    if (!validStageKey(key, stages, playedStages)) return false;
+    const fam = stageFamily(key);
+    return nextStageKeyForFamily(fam, playedStages, familyNextStage, stages) === key;
+  }
+
+  function dedupePool(keys, stages, playedStages, familyNextStage) {
     const seen = new Set();
     const out = [];
     keys.forEach((key) => {
-      if (!validStageKey(key, stages, playedStages) || seen.has(key)) return;
+      if (!isEligibleStageKey(key, playedStages, familyNextStage, stages) || seen.has(key)) return;
       seen.add(key);
       out.push(key);
     });
     return out;
   }
 
-  /** Unplayed board + pool + every other unplayed stage in the build (not on board). */
-  function shuffleEligibleKeys(progress, stages, gridSize) {
+  function sanitizePool(pool, playedStages, stages, familyNextStage) {
+    return dedupePool(pool || [], stages, playedStages, familyNextStage);
+  }
+
+  function allNextStageKeys(playedStages, stages, familyNextStage) {
+    return familiesInBuild(stages)
+      .map((fam) => nextStageKeyForFamily(fam, playedStages, familyNextStage, stages))
+      .filter(Boolean);
+  }
+
+  /** Unplayed board + pool + each family's next stage (one key per family). */
+  function shuffleEligibleKeys(progress, stages, gridSize, familyNextStage) {
     const playedStages = progress.playedStages || {};
-    const slots = progress.slots || [];
     const eligible = [];
+    const famSeen = new Set();
     const add = (key) => {
-      if (!validStageKey(key, stages, playedStages)) return;
-      if (eligible.includes(key)) return;
+      if (!isEligibleStageKey(key, playedStages, familyNextStage, stages)) return;
+      const fam = stageFamily(key);
+      if (famSeen.has(fam)) return;
+      famSeen.add(fam);
       eligible.push(key);
     };
-    (progress.pool || []).forEach(add);
-    slots.forEach((key) => {
-      if (key && !playedStages[key]) add(key);
+    sanitizePool(progress.pool, playedStages, stages, familyNextStage).forEach(add);
+    (progress.slots || []).forEach((key) => {
+      if (key) add(key);
     });
-    Object.keys(stages).forEach((key) => {
-      if (slots.includes(key)) return;
-      add(key);
+    familiesInBuild(stages).forEach((fam) => {
+      const next = nextStageKeyForFamily(fam, playedStages, familyNextStage, stages);
+      if (next) add(next);
     });
     return eligible;
   }
 
-  function dealSlotsFromPool(pool, gridSize, stages, playedStages) {
-    const bag = shuffle([...pool]);
+  function dealSlotsFromPool(pool, gridSize, stages, playedStages, familyNextStage) {
+    const bag = shuffle(
+      dedupePool(pool, stages, playedStages, familyNextStage || {}),
+    );
     const picked = [];
     const familiesUsed = new Set();
     for (const key of bag) {
@@ -64,19 +113,28 @@
       slots[i] = key;
     });
     const pickedSet = new Set(picked);
-    const rest = dedupePool(
-      pool.filter((k) => !pickedSet.has(k)),
-      stages,
-      playedStages,
-    );
+    const restSource = pool.filter((k) => !pickedSet.has(k));
+    const rest = familyNextStage
+      ? dedupePool(restSource, stages, playedStages, familyNextStage)
+      : dedupePool(restSource, stages, playedStages, {});
     return { slots, pool: rest, picked };
+  }
+
+  function freshNightEligibleKeys(playedStages, stages, familyNextStage) {
+    return allNextStageKeys(playedStages || {}, stages, familyNextStage);
   }
 
   global.ShuffleDeal = {
     stageFamily,
     shuffle,
+    familyStageChain,
+    nextStageKeyForFamily,
+    isEligibleStageKey,
     shuffleEligibleKeys,
     dealSlotsFromPool,
     dedupePool,
+    sanitizePool,
+    freshNightEligibleKeys,
+    allNextStageKeys,
   };
 })(typeof window !== 'undefined' ? window : globalThis);
