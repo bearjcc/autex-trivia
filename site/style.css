@@ -319,8 +319,46 @@ body {
   min-height: 0;
 }
 
+.grid-screen {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-height: 0;
+  width: 100%;
+}
+
 .grid--9 {
   flex: 1;
+  min-height: 0;
+}
+
+.shuffle-bar {
+  appearance: none;
+  border: none;
+  flex-shrink: 0;
+  width: 100%;
+  margin-top: 0.55rem;
+  padding: 0.7rem 1rem;
+  background: #102848;
+  color: var(--text);
+  font: inherit;
+  font-size: max(5.5vh, clamp(1.15rem, 2.5vw, 1.85rem));
+  font-weight: var(--hero-weight);
+  letter-spacing: var(--letter-space);
+  cursor: pointer;
+  transition: background 0.15s ease;
+}
+
+.shuffle-bar:hover:not(:disabled),
+.shuffle-bar:focus-visible:not(:disabled) {
+  background: #163254;
+  outline: 2px solid var(--title);
+  outline-offset: 2px;
+}
+
+.shuffle-bar:disabled {
+  opacity: 0.38;
+  cursor: default;
 }
 
 .tile {
@@ -372,6 +410,12 @@ body {
 
 .tile--landing {
   animation: tile-land 0.45s ease-out;
+}
+
+.tile--roulette {
+  background: var(--tile-hover);
+  outline: 3px solid var(--title);
+  outline-offset: 2px;
 }
 
 .reveal-overlay {

@@ -87,6 +87,8 @@
     if (!p.questionReveals) p.questionReveals = {};
     if (p.teamsReady == null) p.teamsReady = false;
     if (p.teamSetupMode == null) p.teamSetupMode = false;
+    if (p.shuffleRoulette === undefined) p.shuffleRoulette = null;
+    else if (p.shuffleRoulette && !p.shuffleRoulette.schedule) p.shuffleRoulette = null;
     p.version = 3;
   }
 
@@ -109,9 +111,218 @@
     localStorage.setItem(STORAGE_KEY, JSON.stringify(progress));
   }
 
+  function stageFamily(stageKey) {
+    return stageKey.split(':')[0];
+  }
+
   function nextStageKey(stageKey) {
     const [fam, st] = stageKey.split(':');
     return DATA.familyNextStage[fam]?.[st] || null;
+  }
+
+  function validStageKey(key) {
+    return !!(key && DATA.stages[key] && !progress.playedStages[key]);
+  }
+
+  function dedupePool(keys) {
+    const seen = new Set();
+    const out = [];
+    keys.forEach((key) => {
+      if (!validStageKey(key) || seen.has(key)) return;
+      seen.add(key);
+      out.push(key);
+    });
+    return out;
+  }
+
+  /** Unplayed board tile returns to pool (sequel stage kept as-is; played stages never return). */
+  function boardKeyForPool(key) {
+    if (!key || progress.playedStages[key]) return null;
+    return key;
+  }
+
+  function unplayedBoardKeys() {
+    return progress.slots.map((key) => boardKeyForPool(key)).filter(Boolean);
+  }
+
+  function shufflePoolIfReturned() {
+    return dedupePool([...progress.pool, ...unplayedBoardKeys()]);
+  }
+
+  function shuffleEnabled() {
+    return shufflePoolIfReturned().length > 0;
+  }
+
+  function dealSlotsFromPool(pool) {
+    const bag = shuffle([...pool]);
+    const slots = Array(GRID_SIZE).fill(null);
+    const familiesUsed = new Set();
+    const dealt = [];
+    let bi = 0;
+    for (let i = 0; i < GRID_SIZE; i++) {
+      while (bi < bag.length) {
+        const key = bag[bi++];
+        const fam = stageFamily(key);
+        if (familiesUsed.has(fam)) continue;
+        familiesUsed.add(fam);
+        slots[i] = key;
+        dealt.push(key);
+        break;
+      }
+    }
+    const rest = bag.filter((k) => !dealt.includes(k));
+    return { slots, pool: dedupePool(rest) };
+  }
+
+  function filledSlotIndices() {
+    const out = [];
+    progress.slots.forEach((key, i) => {
+      if (key) out.push(i);
+    });
+    return out;
+  }
+
+  function buildRouletteSchedule(targetSlot, filled) {
+    const list = filled.length ? filled : [targetSlot];
+    const hops = 14 + Math.floor(Math.random() * 10);
+    const schedule = [];
+    let cur = list[Math.floor(Math.random() * list.length)];
+    for (let i = 0; i < hops - 1; i++) {
+      const choices = list.filter((idx) => list.length === 1 || idx !== cur);
+      cur = choices[Math.floor(Math.random() * choices.length)];
+      schedule.push(cur);
+    }
+    schedule.push(targetSlot);
+    return schedule;
+  }
+
+  let rouletteTimer = null;
+
+  function clearRouletteTimer() {
+    if (rouletteTimer) {
+      clearTimeout(rouletteTimer);
+      rouletteTimer = null;
+    }
+  }
+
+  function rouletteActive() {
+    const r = progress.shuffleRoulette;
+    return !!(r && r.phase === 'roulette' && r.step < r.schedule.length);
+  }
+
+  function landShufflePick() {
+    const r = progress.shuffleRoulette;
+    if (!r) return;
+    clearRouletteTimer();
+    const slot = r.targetSlot;
+    const key = progress.slots[slot];
+    r.highlight = slot;
+    r.step = r.schedule.length;
+    r.phase = 'done';
+    progress.shuffleRoulette = null;
+    save();
+    revealTimer.markLanding(slot, () => {
+      if (key) startStage(slot, key);
+      render();
+    });
+    render();
+  }
+
+  function rouletteTick() {
+    const r = progress.shuffleRoulette;
+    if (!r || r.phase !== 'roulette') return;
+    if (r.step >= r.schedule.length) {
+      landShufflePick();
+      return;
+    }
+    r.highlight = r.schedule[r.step];
+    r.step += 1;
+    save();
+    render();
+    if (r.step >= r.schedule.length) {
+      const delay = window.TriviaReveal.prefersReducedMotion() ? 60 : 420;
+      rouletteTimer = setTimeout(landShufflePick, delay);
+      return;
+    }
+    const delay = window.TriviaReveal.prefersReducedMotion()
+      ? 40
+      : 70 + r.step * 38;
+    rouletteTimer = setTimeout(rouletteTick, delay);
+  }
+
+  function beginShuffleRoulette() {
+    const r = progress.shuffleRoulette;
+    if (!r || r.phase !== 'reveal') return;
+    r.phase = 'roulette';
+    r.step = 0;
+    r.highlight = null;
+    save();
+    if (window.TriviaReveal.prefersReducedMotion()) {
+      r.highlight = r.targetSlot;
+      r.step = r.schedule.length;
+      save();
+      landShufflePick();
+      return;
+    }
+    rouletteTick();
+  }
+
+  function maybeStartShuffleRoulette() {
+    if (
+      progress.shuffleRoulette?.phase === 'reveal' &&
+      progress.openingRevealDone &&
+      !needsGridReveal()
+    ) {
+      beginShuffleRoulette();
+    }
+  }
+
+  function resumeShuffleRouletteIfNeeded() {
+    const r = progress.shuffleRoulette;
+    if (!r || r.phase !== 'roulette') return;
+    if (!progress.openingRevealDone || needsGridReveal()) return;
+    if (r.step >= r.schedule.length) {
+      landShufflePick();
+      return;
+    }
+    clearRouletteTimer();
+    rouletteTick();
+  }
+
+  function performShuffle() {
+    if (!progress.teamsReady || progress.session || showTeamSetup()) return;
+    if (!shuffleEnabled() || needsGridReveal() || rouletteActive()) return;
+    const merged = shufflePoolIfReturned();
+    const { slots, pool } = dealSlotsFromPool(merged);
+    const filled = slots.map((k, i) => (k ? i : -1)).filter((i) => i >= 0);
+    if (!filled.length) return;
+    const targetSlot = filled[Math.floor(Math.random() * filled.length)];
+    revealTimer.clear();
+    clearRouletteTimer();
+    progress.slots = slots;
+    progress.pool = pool;
+    progress.session = null;
+    progress.pendingRevealSlot = null;
+    progress.splashSlot = null;
+    progress.splashTitle = null;
+    progress.revealed = Array(GRID_SIZE).fill(false);
+    progress.openingRevealDone = false;
+    progress.openingNext = 0;
+    progress.shuffleRoulette = {
+      phase: 'reveal',
+      targetSlot,
+      schedule: buildRouletteSchedule(targetSlot, filled),
+      step: 0,
+      highlight: null,
+    };
+    save();
+    render();
+    triggerGridReveal();
+  }
+
+  function skipShuffleRoulette() {
+    if (!rouletteActive()) return;
+    landShufflePick();
   }
 
   function refillSlot(index) {
@@ -160,6 +371,7 @@
     save();
     revealTimer.markLanding(landingIndex, render);
     render();
+    maybeStartShuffleRoulette();
   }
 
   function settleGridSplash() {
@@ -183,6 +395,7 @@
   }
 
   function needsGridReveal() {
+    if (rouletteActive()) return false;
     const seq = gridSeq();
     if (R.splashActive(seq)) return true;
     if (!progress.openingRevealDone && R.nextUnrevealed(seq, progress.openingNext) >= 0) {
@@ -367,10 +580,12 @@
     progress.pendingRevealSlot = null;
     progress.splashSlot = null;
     progress.splashTitle = null;
+    progress.shuffleRoulette = null;
     progress.teamsReady = false;
     progress.teamSetupMode = false;
     teamSetupFromSettings = false;
     revealTimer.clear();
+    clearRouletteTimer();
     save();
     render();
   }
@@ -541,7 +756,16 @@
   }
 
   function renderGrid(root) {
-    const playable = progress.teamsReady && progress.openingRevealDone && !needsGridReveal();
+    const r = progress.shuffleRoulette;
+    const rouletteOn = r?.phase === 'roulette';
+    const highlight = r?.highlight;
+    const playable =
+      progress.teamsReady &&
+      progress.openingRevealDone &&
+      !needsGridReveal() &&
+      !rouletteOn &&
+      !rouletteActive();
+    const wrap = el('div', 'grid-screen');
     const grid = el('div', 'grid grid--9');
     progress.slots.forEach((key, i) => {
       if (!key) {
@@ -550,15 +774,18 @@
       }
       const shown = progress.revealed[i];
       const landing = revealTimer.landing === i;
+      const rouletteHere = highlight === i && rouletteOn;
       if (!shown) {
         const blank = el('div', 'tile tile--blank');
         if (landing) blank.classList.add('tile--landing');
+        if (rouletteHere) blank.classList.add('tile--roulette');
         grid.appendChild(blank);
         return;
       }
       const st = DATA.stages[key];
       const btn = el('button', 'tile tile--filled', st?.tileLabel || 'Category');
       if (landing) btn.classList.add('tile--landing');
+      if (rouletteHere) btn.classList.add('tile--roulette');
       btn.type = 'button';
       btn.disabled = !playable;
       btn.addEventListener('click', (ev) => {
@@ -570,7 +797,20 @@
       });
       grid.appendChild(btn);
     });
-    root.appendChild(grid);
+    wrap.appendChild(grid);
+    if (progress.teamsReady && !progress.session) {
+      const shuffleBtn = el('button', 'shuffle-bar', 'Shuffle');
+      shuffleBtn.type = 'button';
+      const canShuffle =
+        shuffleEnabled() && !needsGridReveal() && !rouletteActive() && !rouletteOn;
+      shuffleBtn.disabled = !canShuffle;
+      shuffleBtn.addEventListener('click', (ev) => {
+        ev.stopPropagation();
+        performShuffle();
+      });
+      wrap.appendChild(shuffleBtn);
+    }
+    root.appendChild(wrap);
   }
 
   function renderIntro(root, st) {
@@ -791,6 +1031,10 @@
 
   function advance() {
     if (showTeamSetup()) return;
+    if (rouletteActive()) {
+      skipShuffleRoulette();
+      return;
+    }
     if (progress.session?.phase === 'scores') {
       finishScoresRound();
       return;
@@ -912,6 +1156,7 @@
       'Escape: close Settings',
       'Scores: Space when done editing round points',
       'Team setup: Continue when names are ready',
+      'S or 0: Shuffle (grid, when available)',
     ].forEach((line) => {
       const li = document.createElement('li');
       li.textContent = line;
@@ -1015,6 +1260,7 @@
     cancel.addEventListener('click', () => backdrop.remove());
     ok.addEventListener('click', () => {
       revealTimer.clear();
+      clearRouletteTimer();
       progress = freshProgress();
       teamSetupFromSettings = false;
       save();
@@ -1045,6 +1291,17 @@
       syncChromeVisibility();
       return;
     }
+    if (
+      (e.key === 's' || e.key === 'S' || e.key === '0') &&
+      !panelOpen &&
+      !progress.session &&
+      progress.teamsReady &&
+      !showTeamSetup()
+    ) {
+      e.preventDefault();
+      performShuffle();
+      return;
+    }
     if (e.key === 'ArrowRight' || e.key === ' ' || e.key === 'PageDown') {
       e.preventDefault();
       advance();
@@ -1058,7 +1315,7 @@
   document.addEventListener('click', (e) => {
     if (
       e.target.closest(
-        '.tile--filled, .toolbar, .panel, .dialog-backdrop, .team-setup-list, .scores-board, .scores-table, .primary-action, input, button, label',
+        '.tile--filled, .shuffle-bar, .toolbar, .panel, .dialog-backdrop, .team-setup-list, .scores-board, .scores-table, .primary-action, input, button, label',
       )
     ) {
       return;
@@ -1080,4 +1337,5 @@
 
   buildChrome();
   render();
+  resumeShuffleRouletteIfNeeded();
 })();

@@ -115,6 +115,7 @@
   global.TriviaReveal = {
     REVEAL_BEAT_MS,
     beatDuration,
+    prefersReducedMotion,
     createSequence,
     nextUnrevealed,
     allRevealed,

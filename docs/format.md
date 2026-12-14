@@ -12,6 +12,8 @@ Autex design team trivia uses **category families** in the bank: many families h
 4. Back at the grid, the **played tile is removed**. If that family has a **next stage** (S1 → S2, or S2 → S3), put the **sequel tile** in the **same slot**. If there is no next stage, fill the slot with a **fresh category** from the pool (another family’s Stage 1, or an unplayed stage already queued).
 5. **Repeat** until the grid is empty or time runs out.
 
+**Shuffle:** On the grid, the host can choose **Shuffle** (bar under the tiles, or **S** / **0**). Every **unplayed** category on the board goes back into the pool (sequel tiles return as their stage, e.g. Stage 2, so sequels are not lost). Played stages never return. The app deals a fresh set of up to nine from the pool (no two stages from the same family on one board), runs the usual category reveal for the new board, then **randomly picks** one of those tiles (roulette highlight) and opens that category. Shuffle is off when nothing is available beyond the current board.
+
 **Grid size** is configurable in the host app and slide deck. A **default suggestion** is **nine tiles** (3×3); treat that as a repo default, not a fixed Bear decision.
 
 **Tile labels:** Each tile shows that stage’s **on-air title** from the category file (see [`ideas/README.md`](../ideas/README.md)). **Sequel** stages append the stage number, e.g. **Got to Be NC 2**, **Countries 3**.
