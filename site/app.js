@@ -786,12 +786,10 @@
       const shown = progress.revealed[i];
       const landing = revealTimer.landing === i;
       const rouletteHere = highlight === i && highlightPick;
-      const dimOthers = highlightPick && highlight != null && highlight !== i;
       if (!shown) {
         const blank = el('div', 'tile tile--blank');
         if (landing) blank.classList.add('tile--landing');
         if (rouletteHere) blank.classList.add('tile--roulette');
-        else if (dimOthers) blank.classList.add('tile--dim');
         grid.appendChild(blank);
         return;
       }
@@ -799,7 +797,6 @@
       const btn = el('button', 'tile tile--filled', st?.tileLabel || 'Category');
       if (landing) btn.classList.add('tile--landing');
       if (rouletteHere) btn.classList.add('tile--roulette');
-      else if (dimOthers) btn.classList.add('tile--dim');
       btn.type = 'button';
       btn.disabled = !playable;
       btn.addEventListener('click', (ev) => {
@@ -816,7 +813,11 @@
       const shuffleBtn = el('button', 'shuffle-bar', 'Shuffle');
       shuffleBtn.type = 'button';
       const canShuffle =
-        shuffleEnabled() && !needsGridReveal() && !rouletteActive() && !rouletteOn;
+        shuffleEnabled() &&
+        !needsGridReveal() &&
+        !rouletteActive() &&
+        !rouletteOn &&
+        !landedOn;
       shuffleBtn.disabled = !canShuffle;
       shuffleBtn.addEventListener('click', (ev) => {
         ev.stopPropagation();

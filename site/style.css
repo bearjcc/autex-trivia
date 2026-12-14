@@ -413,8 +413,13 @@ body {
   animation: tile-land 0.45s ease-out;
 }
 
-.grid-screen--roulette .tile--dim {
-  opacity: 0.42;
+.grid-screen--roulette .shuffle-bar:disabled {
+  opacity: 1;
+  color: var(--text);
+}
+
+.grid-screen--roulette .tile--filled:disabled:not(.tile--roulette) {
+  opacity: 1;
 }
 
 .tile--roulette {
