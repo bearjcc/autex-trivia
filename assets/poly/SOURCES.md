@@ -18,4 +18,6 @@
 
 **Licence:** Autex internal / CC-BY-SA if Bear publishes; note author and tool in commit message when the binary is added.
 
-**Repo path:** `assets/poly/polyrhythmic-polygons.gif` (verbal clue works without GIF).
+**Repo path:** `assets/poly/polyrhythmic-polygons.gif` — **committed Dec 2026**: Pillow-generated loop (three coloured polygons, independent pulse rhythms) for projector host; replace with a designer export when available.
+
+**Authorship (binary in repo):** Generated for Autex internal trivia (agent/Pillow script, Dec 2026).

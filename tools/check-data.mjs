@@ -71,8 +71,12 @@ function checkQuestion(q, ctx) {
     }
     return;
   }
-  if (!q.prompt) err(`${loc}: missing prompt`);
-  if (!q.answer) err(`${loc}: missing answer`);
+  if (q.answer === undefined || q.answer === null || q.answer === '') {
+    err(`${loc}: missing answer`);
+  }
+  if (!String(q.prompt || '').trim() && !(q.images?.length)) {
+    err(`${loc}: missing prompt (and no images)`);
+  }
   (q.images || []).forEach((img) => {
     if (!fs.existsSync(path.join(REPO, img))) err(`${loc}: missing image ${img}`);
   });

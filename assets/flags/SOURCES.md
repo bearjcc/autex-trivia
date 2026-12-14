@@ -1,6 +1,6 @@
 # Flag assets — sources and licences
 
-Files are produced by [`fetch-from-commons.sh`](fetch-from-commons.sh). **Dec 2026:** binaries may be absent in git until that script is run (Cloud Agent egress blocked `upload.wikimedia.org`).
+Files are produced by [`fetch-from-commons.sh`](fetch-from-commons.sh) when `upload.wikimedia.org` is reachable, or by [`fetch-from-github.sh`](fetch-from-github.sh) (lipis/flag-icons on GitHub). Outline silhouettes: [`fetch-outlines.sh`](fetch-outlines.sh) or [`fetch-outlines-github.sh`](fetch-outlines-github.sh) (mapsicon). **`aboriginal.svg`**, **`tino-rangatiratanga.svg`**, **`torres-strait.svg`**, and **`outlines/tasmania.svg`** are committed in-repo (geometry aligned to Commons / official specs; see licence rows below).
 
 | File | Commons file page | Licence / usage notes |
 |------|-------------------|------------------------|

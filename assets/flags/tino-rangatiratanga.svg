@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Simplified from Wikimedia Commons File:Flag_of_Tino_Rangatiratanga.svg (CC BY-SA) -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" role="img" aria-label="Tino Rangatiratanga flag">
+  <rect width="1200" height="600" fill="#000000"/>
+  <path fill="#CC0000" d="M0,0 H650 V600 H0 Z"/>
+  <path fill="#FFFFFF" d="M200,0 C80,150 80,450 200,600 H650 V0 Z"/>
+</svg>
