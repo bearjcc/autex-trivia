@@ -130,24 +130,66 @@ body {
   width: min(92vw, 56rem);
 }
 
-.question-body--answer {
-  flex: 1;
-  width: 100%;
-  min-height: 0;
-  justify-content: center;
-  align-items: center;
+.question-body--answer-build {
+  position: relative;
+}
+
+.question-body--with-answer-slot {
+  padding-bottom: min(18vh, 9rem);
+}
+
+.answer-build-slot {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
   text-align: center;
+  pointer-events: none;
+  min-height: min(16vh, 8.5rem);
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  padding: 0 1rem 0.35rem;
 }
 
-.question-body--answer .question-text--small {
-  max-width: 85vw;
-  margin: 0 auto 0.75rem;
-}
-
-.question-body--answer .answer-reveal {
+.answer-build-reveal {
+  width: 100%;
   max-width: 92vw;
-  margin-left: auto;
-  margin-right: auto;
+  opacity: 0;
+  transition: opacity 400ms ease;
+}
+
+.answer-build-reveal--visible {
+  opacity: 1;
+}
+
+.answer-build-reveal--instant {
+  transition: none;
+}
+
+.answer-reveal--build {
+  margin: 0;
+}
+
+.answer-also--build {
+  margin-top: 0.5rem;
+}
+
+.pick-build-dim {
+  opacity: 0.12;
+  transition: opacity 400ms ease;
+}
+
+.pick-build-dim--instant {
+  transition: none;
+}
+
+.pick-build-correct {
+  color: var(--answer);
+}
+
+.pick-build-correct .pick-label {
+  color: var(--answer);
 }
 
 .question-text {

@@ -8,19 +8,16 @@
         "kind": "pick-one",
         "options": [
           {
-            "letter": "A",
             "text": "Mooresville"
           },
           {
-            "letter": "B",
             "text": "Morrisville"
           },
           {
-            "letter": "C",
             "text": "Mayberry"
           }
         ],
-        "answer": "C",
+        "answer": "Mayberry",
         "lead": "Which one is not a real place in the Carolinas?",
         "hostNotes": "Alliterative -ville / -berry NOT Carolinas: Mayberry — fictional NC town, The Andy Griffith Show; tone based on real Mount Airy, NC. Real: Mooresville — Iredell County, NC (Lake Norman area). Morrisville — Wake County, NC (Triangle)."
       },
@@ -28,19 +25,16 @@
         "kind": "pick-one",
         "options": [
           {
-            "letter": "A",
             "text": "Rock Hill"
           },
           {
-            "letter": "B",
             "text": "Chapel Hill"
           },
           {
-            "letter": "C",
             "text": "Blue Hill"
           }
         ],
-        "answer": "C",
+        "answer": "Blue Hill",
         "lead": "Which one is not a real place in the Carolinas?",
         "hostNotes": "Same suffix Hill NOT Carolinas: Blue Hill — well-known as Blue Hill, Maine (and other US Blues); not an attested NC/SC town name in GNIS/postal lists (Dec 2026). Host: not Blue Ridge (real mountains); players may joke about “Blue Hill apartments” — still score Blue Hill. Real: Rock Hill — city, York County, SC. Chapel Hill — Orange County, NC (UNC)."
       },
@@ -48,19 +42,16 @@
         "kind": "pick-one",
         "options": [
           {
-            "letter": "A",
             "text": "Occoneechee"
           },
           {
-            "letter": "B",
             "text": "Ocracoke"
           },
           {
-            "letter": "C",
             "text": "Okeechobee"
           }
         ],
-        "answer": "C",
+        "answer": "Okeechobee",
         "lead": "Which one is not a real place in the Carolinas?",
         "hostNotes": "Native American–derived names NOT Carolinas: Okeechobee — lake / city in Florida (Seminole country). Real: Occoneechee — Occoneechee Mountain State Natural Area, Orange County, NC (Hillsborough area; place name on state park). Ocracoke — island / village, Hyde County, NC, Outer Banks."
       },
@@ -68,19 +59,16 @@
         "kind": "pick-one",
         "options": [
           {
-            "letter": "A",
             "text": "Bat Cave"
           },
           {
-            "letter": "B",
             "text": "Lizard Lick"
           },
           {
-            "letter": "C",
             "text": "Possum Kingdom"
           }
         ],
-        "answer": "C",
+        "answer": "Possum Kingdom",
         "lead": "Which one is not a real place in the Carolinas?",
         "hostNotes": "Weird names (sound made-up) NOT Carolinas: Possum Kingdom — reservoir / community name in Texas (not NC/SC). Real: Bat Cave — unincorporated community, Henderson County, NC (ZIP 28710; named for a cave). Lizard Lick — unincorporated community, Wake County, NC (east of Raleigh; pop-culture fame from Lizard Lick Towing)."
       },
@@ -88,19 +76,16 @@
         "kind": "pick-one",
         "options": [
           {
-            "letter": "A",
             "text": "Middlesex"
           },
           {
-            "letter": "B",
             "text": "Climax"
           },
           {
-            "letter": "C",
             "text": "Intercourse"
           }
         ],
-        "answer": "C",
+        "answer": "Intercourse",
         "lead": "Which one is not a real place in the Carolinas?",
         "hostNotes": "Rude names (workplace PG-13; cheeky) NOT Carolinas: Intercourse — village in Lancaster County, Pennsylvania (Amish country; postal 17534); not NC/SC. Real: Middlesex — town/community, Nash County, NC (Bear lived there; ZIP 27557 in USPS city list). Climax — unincorporated community, Guilford County, NC (near Greensboro; Randolph County line area); historic railroad junction name. Host: keep tone PG-13 smirk, not crude commentary."
       },
@@ -108,27 +93,23 @@
         "kind": "spot-the-fake",
         "options": [
           {
-            "letter": "A",
             "text": "Burlington Sock Puppets",
             "image": "assets/teams/real/burlington-sock-puppets.png"
           },
           {
-            "letter": "B",
             "text": "Hickory Crawdads",
             "image": "assets/teams/real/hickory-crawdads.svg"
           },
           {
-            "letter": "C",
             "text": "Asheville Tourists",
             "image": "assets/teams/real/asheville-tourists.svg"
           },
           {
-            "letter": "D",
             "text": "Piedmont Pelicans",
             "image": "assets/teams/fake/piedmont-pelicans-marked.jpg"
           }
         ],
-        "answer": "D",
+        "answer": "Piedmont Pelicans",
         "lead": "Carolinas teams — which is made up?",
         "hostNotes": "Carolinas teams — which is made up? (format twist) Fake: Piedmont Pelicans — no MiLB/affiliated team by this name (Dec 2026 corpus check). Real: Burlington Sock Puppets — summer collegiate, Appalachian League, Burlington, NC; name nods to Burlington textile / hosiery — Autex textiles nod if the room wants it. Host: Bear’s brother lives in Burlington and watches the Sock Puppets. Hickory Crawdads — Single-A, Hickory, NC. Host: Bear’s parents live in Hickory. Asheville Tourists — High-A, Asheville, NC; mascot bear with carpetbag. Host: Bear lived in Asheville; sometimes wears a Tourists cap to work — bear + carpetbag, no team name on the hat — optional hint: “look at my hat.”"
       }

@@ -25,14 +25,26 @@
     return [];
   }
 
-  function normalizeAnswerLetter(q) {
-    if (q.answer && /^[A-J]$/i.test(String(q.answer).trim())) {
-      return String(q.answer).trim().toUpperCase();
+  function normText(t) {
+    return String(t || '')
+      .trim()
+      .toLowerCase()
+      .replace(/\s+/g, ' ');
+  }
+
+  function resolveAnswerText(q, options) {
+    const texts = options.map((o) => (typeof o === 'string' ? o : o.text));
+    let raw = String(q.answer ?? '').trim();
+    if (/^[A-J]$/i.test(raw)) {
+      const byLetter = options.find(
+        (o) => typeof o === 'object' && o.letter && o.letter.toUpperCase() === raw.toUpperCase(),
+      );
+      if (byLetter) return typeof byLetter === 'string' ? byLetter : byLetter.text;
+      const i = raw.toUpperCase().charCodeAt(0) - 65;
+      return texts[i] || raw;
     }
-    if (q.answer && /^[A-J],/i.test(String(q.answer))) {
-      return String(q.answer).trim().charAt(0).toUpperCase();
-    }
-    return null;
+    if (/^([A-J]),\s*/i.test(raw)) return raw.replace(/^[A-J],\s*/i, '').trim();
+    return raw;
   }
 
   function compileQuestion(q) {
@@ -41,9 +53,11 @@
       prompt: q.prompt || '',
       spotLead: null,
       answer: q.answer,
+      answerText: null,
       answerLetter: null,
       accept: q.accept ? [...q.accept] : [],
       kind: 'standard',
+      pickOptions: null,
       spotOptions: null,
       spotImages: null,
       images: [],
@@ -52,40 +66,26 @@
 
     if (kind === 'pick-one' || kind === 'spot-the-fake') {
       const options = q.options || [];
-      const texts = options.map((o) => (typeof o === 'string' ? o : o.text));
-      const images = options.map((o) => (typeof o === 'object' ? o.image : null)).filter(Boolean);
-      const letters = options.map((o, i) =>
-        typeof o === 'object' && o.letter ? o.letter.toUpperCase() : OPTION_LETTERS[i],
-      );
-      const letterAns =
-        normalizeAnswerLetter(q) ||
-        (typeof q.answer === 'string' && q.answer.length === 1 ? q.answer.toUpperCase() : null);
-      let answerDisplay = q.answer;
-      const idx = letterAns ? letters.indexOf(letterAns) : -1;
-      if (letterAns && idx >= 0) {
-        answerDisplay = `${letterAns}, ${texts[idx]}`;
-      } else if (letterAns && texts.length) {
-        const match = texts.findIndex(
-          (t) => String(t).toLowerCase() === String(q.answer).toLowerCase(),
-        );
-        if (match >= 0) answerDisplay = `${letters[match]}, ${texts[match]}`;
-      }
+      const pickOptions = options.map((o) => {
+        if (typeof o === 'string') return { text: o };
+        const row = { text: o.text };
+        if (o.image) row.image = o.image;
+        return row;
+      });
+      const texts = pickOptions.map((o) => o.text);
+      const answerText = resolveAnswerText(q, options);
+      const hasImages = pickOptions.some((o) => o.image);
 
-      out.kind = 'spot-fake';
+      out.kind = kind === 'spot-the-fake' ? 'spot-the-fake' : 'pick-one';
       out.spotLead = q.lead || null;
+      out.pickOptions = pickOptions;
+      out.answerText = answerText;
+      out.answer = answerText;
       out.spotOptions = texts;
-      const imgList =
-        kind === 'spot-the-fake' && images.length >= 2
-          ? options.map((o) => (typeof o === 'object' ? o.image || '' : ''))
-          : [];
-      out.spotImages = imgList.length ? imgList : [];
-      if (imgList.length >= 2 && imgList.every(Boolean)) {
-        out.images = [...imgList];
+      if (hasImages) {
+        out.spotImages = pickOptions.map((o) => o.image || '');
       }
       out.prompt = texts.join(' · ');
-      out.answer = answerDisplay;
-      out.answerLetter = letterAns || (idx >= 0 ? letters[idx] : null);
-      if (letterAns && !out.answerLetter) out.answerLetter = letterAns;
       return out;
     }
 

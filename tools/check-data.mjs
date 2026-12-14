@@ -53,13 +53,22 @@ function checkQuestion(q, ctx) {
   if (kind === 'pick-one' || kind === 'spot-the-fake') {
     const options = q.options || [];
     if (options.length < 2) err(`${loc}: pick-one needs at least 2 options`);
-    const letters = options.map((o, i) =>
-      (typeof o === 'object' && o.letter ? o.letter : OPTION_LETTERS[i]).toUpperCase(),
-    );
-    let ans = String(q.answer || '').trim().toUpperCase();
-    if (ans.length > 1 && /^[A-J],/.test(ans)) ans = ans.charAt(0);
-    if (ans && letters.length && !letters.includes(ans)) {
-      err(`${loc}: answer letter ${ans} not in options (${letters.join(', ')})`);
+    if (options.some((o) => o && typeof o === 'object' && o.letter)) {
+      err(`${loc}: option "letter" is assigned at display time — use text-only options`);
+    }
+    const texts = options.map((o) => (typeof o === 'string' ? o : o?.text ?? ''));
+    const ans = String(q.answer || '').trim();
+    if (/^[A-J]$/i.test(ans)) {
+      err(`${loc}: answer must be option text, not letter ${ans}`);
+    }
+    const norm = (t) =>
+      String(t || '')
+        .trim()
+        .toLowerCase()
+        .replace(/\s+/g, ' ');
+    const matches = texts.filter((t) => norm(t) === norm(ans));
+    if (matches.length !== 1) {
+      err(`${loc}: answer must match exactly one option text (got ${matches.length} matches)`);
     }
     if (kind === 'spot-the-fake') {
       options.forEach((o, i) => {

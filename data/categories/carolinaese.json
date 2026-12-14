@@ -101,19 +101,16 @@
         "kind": "pick-one",
         "options": [
           {
-            "letter": "A",
             "text": "Tar Heel"
           },
           {
-            "letter": "B",
             "text": "chiggerfoot"
           },
           {
-            "letter": "C",
             "text": "no-see-um"
           }
         ],
-        "answer": "B",
+        "answer": "chiggerfoot",
         "lead": "Which one is made up?",
         "hostNotes": "Fake: chiggerfoot — no attested Southern/Carolina term (Dec 2026: no DARE-style hit, no credible dialect corpus); resembles chigger (real parasite) + “foot”. Real: Tar Heel = North Carolinian; UNC Tar Heels; Tar Heel State. no-see-um = tiny biting midge / sand gnat (you “no see ’um” but feel the bite)."
       },
@@ -121,19 +118,16 @@
         "kind": "pick-one",
         "options": [
           {
-            "letter": "A",
             "text": "gully washer"
           },
           {
-            "letter": "B",
             "text": "frog strangler"
           },
           {
-            "letter": "C",
             "text": "ditch-slapper"
           }
         ],
-        "answer": "C",
+        "answer": "ditch-slapper",
         "lead": "Which one is made up?",
         "hostNotes": "Fake: ditch-slapper — no attested rain idiom (Dec 2026 web/DARE-style search empty). Real: gully washer = torrential downpour that gullies the road. frog strangler = very heavy rain (Southern/colonial American idiom; DARE frog strangler / gullywasher kin). Spelling gully washer (two words)."
       },
@@ -141,27 +135,22 @@
         "kind": "pick-one",
         "options": [
           {
-            "letter": "A",
             "text": "It’s Bo Time"
           },
           {
-            "letter": "B",
             "text": "Bo-Berry Biscuit"
           },
           {
-            "letter": "C",
             "text": "Cheerwine"
           },
           {
-            "letter": "D",
             "text": "Cook Out tray"
           },
           {
-            "letter": "E",
             "text": "Bo-Grit pie"
           }
         ],
-        "answer": "E",
+        "answer": "Bo-Grit pie",
         "lead": "Which one is made up?",
         "hostNotes": "Fake: Bo-Grit pie — not a Bojangles/Carolina chain menu product (Dec 2026: no Bojangles or regional chain item by this name). Real: It’s Bo Time = Bojangles’ slogan (Charlotte, NC, 1977). Bo-Berry Biscuit = Bojangles’ blueberry biscuit. Cheerwine = NC-born cherry soft drink (since 1917). Cook Out tray = order style at Cook Out (NC burger/BBQ chain): tray combo with milkshake, etc."
       },
@@ -169,23 +158,19 @@
         "kind": "pick-one",
         "options": [
           {
-            "letter": "A",
             "text": "might could"
           },
           {
-            "letter": "B",
             "text": "liked to"
           },
           {
-            "letter": "C",
             "text": "tump over"
           },
           {
-            "letter": "D",
             "text": "tump sidewise"
           }
         ],
-        "answer": "D",
+        "answer": "tump sidewise",
         "lead": "Which one is made up?",
         "hostNotes": "Fake: tump sidewise — no attested dialect phrase (Dec 2026 search empty; joke extension of tump). Real: might could = might be able to (Southern double modal; Bear heard in NC/SC). liked to = nearly / almost (“I liked to have fainted”). tump over = tip over / knock over (DARE tump; upland South)."
       },
@@ -193,23 +178,19 @@
         "kind": "pick-one",
         "options": [
           {
-            "letter": "A",
             "text": "mudcat"
           },
           {
-            "letter": "B",
             "text": "crawdad"
           },
           {
-            "letter": "C",
             "text": "chow-chow"
           },
           {
-            "letter": "D",
             "text": "slough kitten"
           }
         ],
-        "answer": "D",
+        "answer": "slough kitten",
         "lead": "Which one is made up?",
         "hostNotes": "Fake: slough kitten — no attested Carolinas food/critter term (Dec 2026 search empty). Real: mudcat = catfish, especially flathead / bullhead, in NC speech; mudcat stew in eastern NC fish-house culture (DARE mud cat). crawdad = crayfish (Southern). chow-chow = tangy relish (cabbage/onion/pepper mix) common in Carolinas pantries."
       },
@@ -217,23 +198,19 @@
         "kind": "pick-one",
         "options": [
           {
-            "letter": "A",
             "text": "livermush"
           },
           {
-            "letter": "B",
             "text": "pimento cheese"
           },
           {
-            "letter": "C",
             "text": "boiled peanuts"
           },
           {
-            "letter": "D",
             "text": "boiled peanut butter"
           }
         ],
-        "answer": "D",
+        "answer": "boiled peanut butter",
         "lead": "Which one is made up?",
         "hostNotes": "Promoted from hard spares Dec 2026. Fake: boiled peanut butter — not a Carolina staple name. Real: livermush (NC breakfast mush); pimento cheese; boiled peanuts."
       }

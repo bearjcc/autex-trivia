@@ -13,8 +13,16 @@ window.TriviaHostBoot = function () {
   const POINTS_PER_STAGE = DATA.pointsPerStage || 6;
   const R = window.TriviaReveal;
   const SD = window.ShuffleDeal;
+  const OS = window.TriviaOptionShuffle;
+  const optionSessionSeed = OS.createSessionSeed();
   const OPT_LETTERS = 'ABCDEFGHIJ';
   const SHUFFLE_LAND_MS = 1500;
+
+  function presentedQuestion(stageKey, qIndex) {
+    const q = DATA.stages[stageKey]?.questions[qIndex];
+    if (!q || !OS.isPickQuestion(q)) return q;
+    return OS.applyPresentation(q, stageKey, qIndex, optionSessionSeed);
+  }
 
   function optionLetter(index) {
     return OPT_LETTERS[index] || String(index + 1);
@@ -91,6 +99,10 @@ window.TriviaHostBoot = function () {
     else if (p.shuffleRoulette && !p.shuffleRoulette.schedule) p.shuffleRoulette = null;
     if (p.pool && DATA.familyNextStage) {
       p.pool = SD.sanitizePool(p.pool, p.playedStages || {}, DATA.stages, DATA.familyNextStage);
+    }
+    delete p.optionShuffleSeed;
+    if (p.session && p.session.answerReveal == null) {
+      p.session.answerReveal = 0;
     }
     p.version = 3;
   }
@@ -464,7 +476,7 @@ window.TriviaHostBoot = function () {
     if (!sess || sess.phase !== 'question') return null;
     const st = stage();
     if (!st) return null;
-    const q = st.questions[sess.qIndex];
+    const q = presentedQuestion(sess.stageKey, sess.qIndex);
     if (!isMultiImageQuestion(q)) return null;
     const seq = getQuestionSeq(sess.stageKey, sess.qIndex, q.spotOptions.length);
     return seq.splash;
@@ -474,7 +486,7 @@ window.TriviaHostBoot = function () {
     const sess = progress.session;
     if (!sess || sess.phase !== 'question') return;
     const st = stage();
-    const q = st.questions[sess.qIndex];
+    const q = presentedQuestion(sess.stageKey, sess.qIndex);
     const seq = getQuestionSeq(sess.stageKey, sess.qIndex, q.spotOptions.length);
     const result = R.settleSplash(seq);
     if (!result) return;
@@ -487,7 +499,7 @@ window.TriviaHostBoot = function () {
     const sess = progress.session;
     if (!sess || sess.phase !== 'question') return false;
     const st = stage();
-    const q = st.questions[sess.qIndex];
+    const q = presentedQuestion(sess.stageKey, sess.qIndex);
     if (!isMultiImageQuestion(q)) return false;
     const seq = getQuestionSeq(sess.stageKey, sess.qIndex, q.spotOptions.length);
     if (R.splashActive(seq)) {
@@ -511,7 +523,7 @@ window.TriviaHostBoot = function () {
     const sess = progress.session;
     if (!sess || sess.phase !== 'question') return false;
     const st = stage();
-    const q = st.questions[sess.qIndex];
+    const q = presentedQuestion(sess.stageKey, sess.qIndex);
     if (!isMultiImageQuestion(q)) return false;
     const seq = getQuestionSeq(sess.stageKey, sess.qIndex, q.spotOptions.length);
     return R.needsRevealStep(seq);
@@ -851,7 +863,53 @@ window.TriviaHostBoot = function () {
     }
   }
 
-  function renderQuestion(root, st, q, sess) {
+  function correctOptionIndex(q) {
+    if (!q.spotOptions?.length) return -1;
+    if (q.answerLetter) {
+      const want = String(q.answerLetter).toUpperCase();
+      const idx = want.charCodeAt(0) - 65;
+      if (idx >= 0 && idx < q.spotOptions.length) return idx;
+    }
+    const raw = String(q.answer || '').replace(/^[A-Z],\s*/, '');
+    const want = OS.normText(raw);
+    return q.spotOptions.findIndex((t) => OS.normText(t) === want);
+  }
+
+  function standardAnswerText(q) {
+    if (q.spotOptions?.length) return null;
+    return String(q.answer || '').replace(/^[A-Z],\s*/, '').trim() || q.answer;
+  }
+
+  function appendStandardAnswerSlot(body, q, showAnswer) {
+    const reduced = R.prefersReducedMotion();
+    const slot = el('div', 'answer-build-slot');
+    const inner = el('div', 'answer-build-reveal');
+    if (showAnswer) inner.classList.add('answer-build-reveal--on');
+    if (reduced) inner.classList.add('answer-build-reveal--instant');
+    const ans = el('p', 'answer-reveal answer-reveal--build');
+    ans.textContent = standardAnswerText(q);
+    inner.appendChild(ans);
+    const alsoList = (q.accept || []).filter((a) => a.length > 0 && a.length <= 48);
+    if (alsoList.length) {
+      const also = el('p', 'answer-also answer-also--build');
+      also.textContent = 'Also: ' + alsoList.join(', ');
+      inner.appendChild(also);
+    }
+    slot.appendChild(inner);
+    body.appendChild(slot);
+    if (showAnswer && !reduced) {
+      requestAnimationFrame(() => inner.classList.add('answer-build-reveal--visible'));
+    } else if (showAnswer) {
+      inner.classList.add('answer-build-reveal--visible');
+    }
+  }
+
+  function renderQuestionScreen(root, st, q, sess, answerBuildStep) {
+    const inAnswers = sess.phase === 'answers';
+    const showPickReveal = inAnswers && answerBuildStep === 1;
+    const showStandardReveal = inAnswers && answerBuildStep === 1;
+    const seqQIndex = inAnswers ? sess.answerIndex : sess.qIndex;
+
     root.appendChild(el('h1', 'screen-title screen-title--stage', st.tileLabel));
     const hasTeamGrid = isMultiImageQuestion(q);
     const hasImage = q.images?.length && !hasTeamGrid;
@@ -862,19 +920,34 @@ window.TriviaHostBoot = function () {
       bodyClass += ' question-body--visual question-body--pickone';
     } else if (hasImage) bodyClass += ' question-body--visual';
     else bodyClass += ' question-body--centered';
+    if (inAnswers) bodyClass += ' question-body--answer-build';
+    if (!isPickOne) bodyClass += ' question-body--with-answer-slot';
     const body = el('div', bodyClass);
 
     if (isPickOne) appendPickOneLead(body, q);
 
+    const correctIdx = correctOptionIndex(q);
+    const reduced = R.prefersReducedMotion();
+
     if (hasTeamGrid) {
-      const seq = getQuestionSeq(sess.stageKey, sess.qIndex, q.spotOptions.length);
+      const seq = inAnswers
+        ? null
+        : getQuestionSeq(sess.stageKey, seqQIndex, q.spotOptions.length);
       const grid = el('div', 'team-grid');
       q.spotOptions.forEach((opt, idx) => {
-        const landing = revealTimer.landing === idx;
+        const landing = !inAnswers && revealTimer.landing === idx;
         const cell = el('div', 'team-grid-item');
         if (landing) cell.classList.add('tile--landing');
+        if (showPickReveal && idx !== correctIdx) {
+          cell.classList.add('pick-build-dim');
+          if (reduced) cell.classList.add('pick-build-dim--instant');
+        }
+        if (showPickReveal && idx === correctIdx) {
+          cell.classList.add('pick-build-correct');
+        }
         const slot = el('div', 'team-logo-slot');
-        if (!seq.revealed[idx]) {
+        const revealed = inAnswers || seq.revealed[idx];
+        if (!revealed) {
           slot.classList.add('team-logo-slot--blank');
         } else {
           const img = document.createElement('img');
@@ -883,7 +956,8 @@ window.TriviaHostBoot = function () {
           slot.appendChild(img);
         }
         cell.appendChild(slot);
-        cell.appendChild(el('span', 'pick-label', labeledOption(idx, opt)));
+        const label = el('span', 'pick-label', labeledOption(idx, opt));
+        cell.appendChild(label);
         grid.appendChild(cell);
       });
       body.appendChild(grid);
@@ -892,6 +966,13 @@ window.TriviaHostBoot = function () {
       if (q.spotOptions.length === 3) grid.classList.add('pick-grid--3');
       q.spotOptions.forEach((opt, idx) => {
         const cell = el('div', 'pick-option', labeledOption(idx, opt));
+        if (showPickReveal && idx !== correctIdx) {
+          cell.classList.add('pick-build-dim');
+          if (reduced) cell.classList.add('pick-build-dim--instant');
+        }
+        if (showPickReveal && idx === correctIdx) {
+          cell.classList.add('pick-build-correct');
+        }
         grid.appendChild(cell);
       });
       body.appendChild(grid);
@@ -907,6 +988,7 @@ window.TriviaHostBoot = function () {
         stageEl.appendChild(img);
         body.appendChild(stageEl);
       }
+      appendStandardAnswerSlot(body, q, showStandardReveal);
     }
 
     root.appendChild(body);
@@ -915,38 +997,8 @@ window.TriviaHostBoot = function () {
     }
   }
 
-  function renderAnswer(root, st, q) {
-    root.appendChild(el('h1', 'screen-title screen-title--stage', st.tileLabel));
-    const body = el('div', 'question-body question-body--answer');
-    const line = el('p', 'question-text question-text--small', null);
-    if (q.spotOptions?.length) {
-      line.textContent = q.spotOptions.map((opt, idx) => labeledOption(idx, opt)).join(' · ');
-    } else {
-      line.textContent = q.prompt.length > 120 ? q.prompt.slice(0, 80) + '…' : q.prompt;
-    }
-    body.appendChild(line);
-    const ans = el('p', 'answer-reveal');
-    if (q.answerLetter) {
-      const letter = el('span', 'answer-letter', q.answerLetter);
-      ans.appendChild(letter);
-      const rest = q.answer.replace(/^[A-Z],\s*/, '');
-      if (rest) {
-        ans.appendChild(document.createTextNode(', ' + rest));
-      }
-    } else {
-      ans.textContent = q.answer;
-    }
-    body.appendChild(ans);
-    const alsoList = (q.accept || []).filter((a) => a.length > 0 && a.length <= 48);
-    if (alsoList.length) {
-      const also = el('p', 'answer-also');
-      also.textContent = 'Also: ' + alsoList.join(', ');
-      body.appendChild(also);
-    }
-    root.appendChild(body);
-    if (showHostNotes && q.hostNotes) {
-      root.appendChild(el('div', 'host-notes', q.hostNotes));
-    }
+  function renderQuestion(root, st, q, sess) {
+    renderQuestionScreen(root, st, q, sess, 0);
   }
 
   function render() {
@@ -999,13 +1051,14 @@ window.TriviaHostBoot = function () {
       return;
     }
 
-    const q = st.questions[sess.qIndex];
+    const q = presentedQuestion(sess.stageKey, sess.qIndex);
     if (sess.phase === 'question') {
       renderQuestion(app, st, q, sess);
       return;
     }
     if (sess.phase === 'answers') {
-      renderAnswer(app, st, st.questions[sess.answerIndex]);
+      const aq = presentedQuestion(sess.stageKey, sess.answerIndex);
+      renderQuestionScreen(app, st, aq, sess, sess.answerReveal ? 1 : 0);
     }
   }
 
@@ -1036,6 +1089,7 @@ window.TriviaHostBoot = function () {
       } else {
         sess.phase = 'answers';
         sess.answerIndex = 0;
+        sess.answerReveal = 0;
         save();
         render();
       }
@@ -1043,6 +1097,13 @@ window.TriviaHostBoot = function () {
     }
 
     if (sess.phase === 'answers') {
+      if (!sess.answerReveal) {
+        sess.answerReveal = 1;
+        save();
+        render();
+        return;
+      }
+      sess.answerReveal = 0;
       if (sess.answerIndex < st.questions.length - 1) {
         sess.answerIndex++;
         save();
@@ -1081,13 +1142,21 @@ window.TriviaHostBoot = function () {
     if (!st) return;
 
     if (sess.phase === 'answers') {
+      if (sess.answerReveal) {
+        sess.answerReveal = 0;
+        save();
+        render();
+        return;
+      }
       if (sess.answerIndex > 0) {
         sess.answerIndex--;
+        sess.answerReveal = 1;
         save();
         render();
       } else {
         sess.phase = 'question';
         sess.qIndex = st.questions.length - 1;
+        sess.answerReveal = 0;
         save();
         render();
       }
@@ -1095,7 +1164,7 @@ window.TriviaHostBoot = function () {
     }
 
     if (sess.phase === 'question') {
-      const q = st.questions[sess.qIndex];
+      const q = presentedQuestion(sess.stageKey, sess.qIndex);
       if (isMultiImageQuestion(q)) {
         const seq = getQuestionSeq(sess.stageKey, sess.qIndex, q.spotOptions.length);
         if (R.splashActive(seq)) {

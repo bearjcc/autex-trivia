@@ -45,31 +45,35 @@ In the same category file, add a new stage key with six questions. Sequel tiles 
 
 ## Pick-one (text options)
 
+The projector **shuffles option order on each page load**. Letters A, B, C are assigned after shuffling. Write `options` in any order; set `answer` to the **exact text** of the correct option.
+
 ```json
 {
   "kind": "pick-one",
   "lead": "Which one is made up?",
   "options": [
-    { "letter": "A", "text": "Real phrase" },
-    { "letter": "B", "text": "Fake phrase" },
-    { "letter": "C", "text": "Another real one" }
+    { "text": "Fake phrase" },
+    { "text": "Real phrase" },
+    { "text": "Another real one" }
   ],
-  "answer": "B",
-  "hostNotes": "Why B is fake"
+  "answer": "Fake phrase",
+  "hostNotes": "Why the fake is fake"
 }
 ```
 
 ## Spot-the-fake (logo or image grid)
+
+Same shuffle rule: option text and image stay together; answer is the correct **name text**.
 
 ```json
 {
   "kind": "spot-the-fake",
   "lead": "Which team name is made up?",
   "options": [
-    { "letter": "A", "text": "Team A", "image": "assets/teams/real/example.png" },
-    { "letter": "B", "text": "Team B", "image": "assets/teams/fake/example.png" }
+    { "text": "Team A", "image": "assets/teams/real/example.png" },
+    { "text": "Team B", "image": "assets/teams/fake/example.png" }
   ],
-  "answer": "B"
+  "answer": "Team B"
 }
 ```
 
