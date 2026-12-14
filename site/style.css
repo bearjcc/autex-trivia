@@ -458,7 +458,8 @@ body {
 }
 
 .shuffle-bar:disabled {
-  opacity: 0.38;
+  opacity: 1;
+  color: #ffffff;
   cursor: default;
 }
 
