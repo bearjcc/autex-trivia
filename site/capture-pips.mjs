@@ -72,19 +72,5 @@ await seedAndShot(
   }),
   '.tile--roulette',
 );
-await seedAndShot(
-  page,
-  'question',
-  baseProgress({
-    session: {
-      slotIndex: 7,
-      stageKey: 'carolinaese:s3',
-      phase: 'question',
-      qIndex: 0,
-      answerIndex: 0,
-    },
-  }),
-  '.stage-header .difficulty-pip',
-);
 await browser.close();
 console.log('wrote pips_* to', STORE);

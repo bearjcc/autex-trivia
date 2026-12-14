@@ -459,6 +459,10 @@ body {
 }
 
 .tile {
+  --tile-pip-size: 4vh;
+  --tile-pip-gap: 1.1rem;
+  --tile-pip-band: calc(var(--tile-pip-size) + var(--tile-pip-gap));
+  --tile-pip-col: calc(3 * var(--tile-pip-size) + 2 * 0.5rem);
   appearance: none;
   border: none;
   font: inherit;
@@ -468,7 +472,7 @@ body {
   letter-spacing: var(--letter-space);
   min-height: 0;
   height: 100%;
-  padding: 0.65rem 0.5rem;
+  padding: 0.55rem 0.5rem;
   text-align: center;
   display: flex;
   align-items: center;
@@ -478,15 +482,49 @@ body {
   position: relative;
 }
 
+.tile--filled {
+  flex-direction: column;
+  align-items: stretch;
+  justify-content: flex-start;
+}
+
+.tile-top-band {
+  flex: 0 0 var(--tile-pip-band);
+  width: 100%;
+  position: relative;
+  flex-shrink: 0;
+}
+
+.tile-bottom-band {
+  flex: 0 0 var(--tile-pip-band);
+  flex-shrink: 0;
+  pointer-events: none;
+}
+
 .tile .difficulty-pips {
   position: absolute;
-  top: 0.7rem;
-  left: 0.7rem;
+  top: 0;
+  left: 0;
+}
+
+.tile-label-slot {
+  flex: 1 1 0;
+  min-height: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  width: 100%;
+  padding-inline: max(0.35rem, var(--tile-pip-col));
+  box-sizing: border-box;
 }
 
 .tile-label {
   display: block;
+  text-align: center;
   max-width: 100%;
+  max-height: 100%;
+  overflow: hidden;
 }
 
 .tile--blank {

@@ -685,8 +685,33 @@ window.TriviaHostBoot = function () {
   }
 
   function appendTileLabel(tileEl, stageKey, rouletteHighlight) {
-    tileEl.appendChild(buildDifficultyPips(stageDifficulty(stageKey), rouletteHighlight));
-    tileEl.appendChild(el('span', 'tile-label', DATA.stages[stageKey]?.tileLabel || 'Category'));
+    const topBand = el('div', 'tile-top-band');
+    topBand.appendChild(buildDifficultyPips(stageDifficulty(stageKey), rouletteHighlight));
+    tileEl.appendChild(topBand);
+    const labelSlot = el('div', 'tile-label-slot');
+    labelSlot.appendChild(el('span', 'tile-label', DATA.stages[stageKey]?.tileLabel || 'Category'));
+    tileEl.appendChild(labelSlot);
+    tileEl.appendChild(el('div', 'tile-bottom-band'));
+  }
+
+  function fitTileLabels(gridEl) {
+    const buttons = gridEl.querySelectorAll('.tile--filled');
+    buttons.forEach((btn) => {
+      const slot = btn.querySelector('.tile-label-slot');
+      const label = btn.querySelector('.tile-label');
+      if (!slot || !label) return;
+      label.style.fontSize = '';
+      const base = parseFloat(getComputedStyle(btn).fontSize);
+      const min = Math.max(base * 0.38, 11);
+      let size = base;
+      let guard = 0;
+      while (guard < 120 && size >= min) {
+        label.style.fontSize = `${size}px`;
+        if (label.scrollHeight <= slot.clientHeight + 1) break;
+        size -= 1;
+        guard += 1;
+      }
+    });
   }
 
   function pruneTeams() {
@@ -875,6 +900,7 @@ window.TriviaHostBoot = function () {
       grid.appendChild(btn);
     });
     wrap.appendChild(grid);
+    requestAnimationFrame(() => fitTileLabels(grid));
     if (progress.teamsReady && !progress.session) {
       const shuffleBtn = el('button', 'shuffle-bar', 'Shuffle');
       shuffleBtn.type = 'button';
