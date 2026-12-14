@@ -338,13 +338,14 @@ body {
   flex-shrink: 0;
   width: 100%;
   margin-top: 0.55rem;
-  padding: 0.7rem 1rem;
+  padding: 0.85rem 1rem 0.95rem;
   background: #102848;
   color: var(--text);
   font: inherit;
-  font-size: max(5.5vh, clamp(1.15rem, 2.5vw, 1.85rem));
+  font-size: max(7vh, clamp(1.25rem, 3vw, 2.25rem));
   font-weight: var(--hero-weight);
   letter-spacing: var(--letter-space);
+  line-height: 1.18;
   cursor: pointer;
   transition: background 0.15s ease;
 }
@@ -412,10 +413,60 @@ body {
   animation: tile-land 0.45s ease-out;
 }
 
+.grid-screen--roulette .tile--dim {
+  opacity: 0.42;
+}
+
 .tile--roulette {
-  background: var(--tile-hover);
-  outline: 3px solid var(--title);
-  outline-offset: 2px;
+  background: var(--title);
+  color: var(--bg);
+  outline: none;
+}
+
+.tile--roulette:hover:not(:disabled),
+.tile--roulette:focus-visible:not(:disabled) {
+  background: var(--title);
+  color: var(--bg);
+}
+
+.tile--roulette:disabled {
+  opacity: 1;
+}
+
+.tile--blank.tile--roulette {
+  background: var(--title);
+  pointer-events: none;
+}
+
+.intro-body {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  width: 100%;
+  min-height: 0;
+  padding: 0 0.5rem;
+}
+
+.intro-title {
+  margin: 0;
+  max-width: 92vw;
+  color: var(--text);
+  font-size: max(10vh, clamp(2rem, 8vw, 5.5rem));
+  font-weight: var(--hero-weight);
+  line-height: 1.1;
+  letter-spacing: var(--letter-space);
+}
+
+.intro-host-note {
+  margin: 1.25rem 0 0;
+  max-width: 70vw;
+  color: var(--text);
+  font-size: max(3.5vh, clamp(1rem, 2.2vw, 1.5rem));
+  font-weight: 700;
+  line-height: 1.35;
 }
 
 .reveal-overlay {

@@ -4,7 +4,9 @@
   const GRID_SIZE = DATA.gridSize || 9;
   const POINTS_PER_STAGE = DATA.pointsPerStage || 6;
   const R = window.TriviaReveal;
+  const SD = window.ShuffleDeal;
   const OPT_LETTERS = 'ABCDEFGHIJ';
+  const SHUFFLE_LAND_MS = 1500;
 
   function optionLetter(index) {
     return OPT_LETTERS[index] || String(index + 1);
@@ -145,33 +147,16 @@
     return progress.slots.map((key) => boardKeyForPool(key)).filter(Boolean);
   }
 
-  function shufflePoolIfReturned() {
-    return dedupePool([...progress.pool, ...unplayedBoardKeys()]);
+  function shuffleEligibleKeys() {
+    return SD.shuffleEligibleKeys(progress, DATA.stages, GRID_SIZE);
   }
 
   function shuffleEnabled() {
-    return shufflePoolIfReturned().length > 0;
+    return shuffleEligibleKeys().length > 0;
   }
 
   function dealSlotsFromPool(pool) {
-    const bag = shuffle([...pool]);
-    const slots = Array(GRID_SIZE).fill(null);
-    const familiesUsed = new Set();
-    const dealt = [];
-    let bi = 0;
-    for (let i = 0; i < GRID_SIZE; i++) {
-      while (bi < bag.length) {
-        const key = bag[bi++];
-        const fam = stageFamily(key);
-        if (familiesUsed.has(fam)) continue;
-        familiesUsed.add(fam);
-        slots[i] = key;
-        dealt.push(key);
-        break;
-      }
-    }
-    const rest = bag.filter((k) => !dealt.includes(k));
-    return { slots, pool: dedupePool(rest) };
+    return SD.dealSlotsFromPool(pool, GRID_SIZE, DATA.stages, progress.playedStages);
   }
 
   function filledSlotIndices() {
@@ -210,22 +195,36 @@
     return !!(r && r.phase === 'roulette' && r.step < r.schedule.length);
   }
 
+  function shuffleLandedHold() {
+    return progress.shuffleRoulette?.phase === 'landed';
+  }
+
+  function finishShuffleLand() {
+    const r = progress.shuffleRoulette;
+    if (!r || r.phase !== 'landed') return;
+    clearRouletteTimer();
+    const slot = r.targetSlot;
+    const key = r.landKey || progress.slots[slot];
+    progress.shuffleRoulette = null;
+    save();
+    if (key) startStage(slot, key);
+    render();
+  }
+
   function landShufflePick() {
     const r = progress.shuffleRoulette;
     if (!r) return;
     clearRouletteTimer();
     const slot = r.targetSlot;
     const key = progress.slots[slot];
+    r.phase = 'landed';
     r.highlight = slot;
+    r.landKey = key;
     r.step = r.schedule.length;
-    r.phase = 'done';
-    progress.shuffleRoulette = null;
     save();
-    revealTimer.markLanding(slot, () => {
-      if (key) startStage(slot, key);
-      render();
-    });
     render();
+    const delay = R.prefersReducedMotion() ? 250 : SHUFFLE_LAND_MS;
+    rouletteTimer = setTimeout(finishShuffleLand, delay);
   }
 
   function rouletteTick() {
@@ -279,8 +278,15 @@
 
   function resumeShuffleRouletteIfNeeded() {
     const r = progress.shuffleRoulette;
-    if (!r || r.phase !== 'roulette') return;
+    if (!r) return;
     if (!progress.openingRevealDone || needsGridReveal()) return;
+    if (r.phase === 'landed') {
+      clearRouletteTimer();
+      const delay = R.prefersReducedMotion() ? 250 : SHUFFLE_LAND_MS;
+      rouletteTimer = setTimeout(finishShuffleLand, delay);
+      return;
+    }
+    if (r.phase !== 'roulette') return;
     if (r.step >= r.schedule.length) {
       landShufflePick();
       return;
@@ -292,7 +298,7 @@
   function performShuffle() {
     if (!progress.teamsReady || progress.session || showTeamSetup()) return;
     if (!shuffleEnabled() || needsGridReveal() || rouletteActive()) return;
-    const merged = shufflePoolIfReturned();
+    const merged = shuffleEligibleKeys();
     const { slots, pool } = dealSlotsFromPool(merged);
     const filled = slots.map((k, i) => (k ? i : -1)).filter((i) => i >= 0);
     if (!filled.length) return;
@@ -321,8 +327,8 @@
   }
 
   function skipShuffleRoulette() {
-    if (!rouletteActive()) return;
-    landShufflePick();
+    if (rouletteActive()) landShufflePick();
+    else if (shuffleLandedHold()) finishShuffleLand();
   }
 
   function refillSlot(index) {
@@ -395,7 +401,7 @@
   }
 
   function needsGridReveal() {
-    if (rouletteActive()) return false;
+    if (rouletteActive() || shuffleLandedHold()) return false;
     const seq = gridSeq();
     if (R.splashActive(seq)) return true;
     if (!progress.openingRevealDone && R.nextUnrevealed(seq, progress.openingNext) >= 0) {
@@ -758,14 +764,17 @@
   function renderGrid(root) {
     const r = progress.shuffleRoulette;
     const rouletteOn = r?.phase === 'roulette';
+    const landedOn = r?.phase === 'landed';
+    const highlightPick = rouletteOn || landedOn;
     const highlight = r?.highlight;
     const playable =
       progress.teamsReady &&
       progress.openingRevealDone &&
       !needsGridReveal() &&
-      !rouletteOn &&
+      !highlightPick &&
       !rouletteActive();
     const wrap = el('div', 'grid-screen');
+    if (highlightPick) wrap.classList.add('grid-screen--roulette');
     const grid = el('div', 'grid grid--9');
     progress.slots.forEach((key, i) => {
       if (!key) {
@@ -774,11 +783,13 @@
       }
       const shown = progress.revealed[i];
       const landing = revealTimer.landing === i;
-      const rouletteHere = highlight === i && rouletteOn;
+      const rouletteHere = highlight === i && highlightPick;
+      const dimOthers = highlightPick && highlight != null && highlight !== i;
       if (!shown) {
         const blank = el('div', 'tile tile--blank');
         if (landing) blank.classList.add('tile--landing');
         if (rouletteHere) blank.classList.add('tile--roulette');
+        else if (dimOthers) blank.classList.add('tile--dim');
         grid.appendChild(blank);
         return;
       }
@@ -786,6 +797,7 @@
       const btn = el('button', 'tile tile--filled', st?.tileLabel || 'Category');
       if (landing) btn.classList.add('tile--landing');
       if (rouletteHere) btn.classList.add('tile--roulette');
+      else if (dimOthers) btn.classList.add('tile--dim');
       btn.type = 'button';
       btn.disabled = !playable;
       btn.addEventListener('click', (ev) => {
@@ -814,10 +826,12 @@
   }
 
   function renderIntro(root, st) {
-    root.appendChild(el('h1', 'screen-title screen-title--stage', st.tileLabel));
+    const body = el('div', 'intro-body');
+    body.appendChild(el('h1', 'intro-title', st.tileLabel));
     if (st.hostIntro) {
-      root.appendChild(el('p', 'screen-intro', st.hostIntro));
+      body.appendChild(el('p', 'intro-host-note', st.hostIntro));
     }
+    root.appendChild(body);
   }
 
   function appendPickOneLead(body, q) {
@@ -1031,7 +1045,7 @@
 
   function advance() {
     if (showTeamSetup()) return;
-    if (rouletteActive()) {
+    if (rouletteActive() || shuffleLandedHold()) {
       skipShuffleRoulette();
       return;
     }
