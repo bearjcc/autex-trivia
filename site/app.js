@@ -1000,10 +1000,18 @@ window.TriviaHostBoot = function () {
     root.appendChild(body);
   }
 
-  function appendPickOneLead(body, q) {
-    if (q.spotLead) {
-      body.appendChild(el('p', 'question-text pick-question-lead', q.spotLead));
-    }
+  function isPickOneTextQuestion(q, hasTeamGrid) {
+    if (hasTeamGrid || !q.spotOptions?.length) return false;
+    return q.kind === 'pick-one' || q.kind === 'spot-fake' || q.kind === 'spot-the-fake';
+  }
+
+  function appendQuestionPromptBlock(body, text) {
+    const line = String(text ?? '').trim();
+    if (!line) return;
+    const block = el('div', 'question-prompt-block');
+    block.appendChild(el('p', 'question-text', line));
+    block.appendChild(el('div', 'question-divider'));
+    body.appendChild(block);
   }
 
   function correctOptionIndex(q) {
@@ -1056,23 +1064,22 @@ window.TriviaHostBoot = function () {
     appendStageScreenTitle(root, sess.stageKey);
     const hasTeamGrid = isMultiImageQuestion(q);
     const hasImage = q.images?.length && !hasTeamGrid;
-    const isPickOne = (q.kind === 'spot-fake' && q.spotOptions?.length) || hasTeamGrid;
+    const isPickOneText = isPickOneTextQuestion(q, hasTeamGrid);
+    const isPickOne = isPickOneText || hasTeamGrid;
     let bodyClass = 'question-body';
     if (hasTeamGrid) bodyClass += ' question-body--visual question-body--logos';
-    else if (q.kind === 'spot-fake' && q.spotOptions?.length) {
-      bodyClass += ' question-body--visual question-body--pickone';
-    } else if (hasImage) bodyClass += ' question-body--visual';
-    else bodyClass += ' question-body--centered';
+    else if (isPickOneText) bodyClass += ' question-body--visual question-body--pickone';
+    else if (hasImage) bodyClass += ' question-body--visual question-body--image';
+    else bodyClass += ' question-body--text';
     if (inAnswers) bodyClass += ' question-body--answer-build';
     if (!isPickOne) bodyClass += ' question-body--with-answer-slot';
     const body = el('div', bodyClass);
-
-    if (isPickOne) appendPickOneLead(body, q);
 
     const correctIdx = correctOptionIndex(q);
     const reduced = R.prefersReducedMotion();
 
     if (hasTeamGrid) {
+      appendQuestionPromptBlock(body, q.spotLead);
       const seq = inAnswers
         ? null
         : getQuestionSeq(sess.stageKey, seqQIndex, q.spotOptions.length);
@@ -1104,7 +1111,8 @@ window.TriviaHostBoot = function () {
         grid.appendChild(cell);
       });
       body.appendChild(grid);
-    } else if (q.kind === 'spot-fake' && q.spotOptions?.length) {
+    } else if (isPickOneText) {
+      appendQuestionPromptBlock(body, q.spotLead);
       const grid = el('div', 'pick-grid');
       if (q.spotOptions.length === 3) grid.classList.add('pick-grid--3');
       q.spotOptions.forEach((opt, idx) => {
@@ -1120,8 +1128,7 @@ window.TriviaHostBoot = function () {
       });
       body.appendChild(grid);
     } else {
-      const prompt = el('p', 'question-text', q.prompt);
-      body.appendChild(prompt);
+      appendQuestionPromptBlock(body, q.prompt);
       if (hasImage) {
         const stageEl = el('div', 'visual-stage');
         const img = document.createElement('img');
