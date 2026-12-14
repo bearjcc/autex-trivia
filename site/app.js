@@ -100,6 +100,19 @@ window.TriviaHostBoot = function () {
     if (p.pool && DATA.familyNextStage) {
       p.pool = SD.sanitizePool(p.pool, p.playedStages || {}, DATA.stages, DATA.familyNextStage);
     }
+    if (p.slots && DATA.familyNextStage) {
+      if (!p.pool) p.pool = [];
+      const played = p.playedStages || {};
+      if (!SD.boardIsValid(p.slots, played, DATA.stages, DATA.familyNextStage)) {
+        p.slots = SD.repairBoardSlots(
+          p.slots,
+          p.pool,
+          played,
+          DATA.stages,
+          DATA.familyNextStage,
+        );
+      }
+    }
     delete p.optionShuffleSeed;
     if (p.session && p.session.answerReveal == null) {
       p.session.answerReveal = 0;
@@ -553,8 +566,14 @@ window.TriviaHostBoot = function () {
     const stageKey = sess.stageKey;
     progress.playedStages[stageKey] = true;
     const sequel = nextStageKey(stageKey);
-    if (sequel) progress.slots[slotIndex] = sequel;
-    else refillSlot(slotIndex);
+    if (
+      sequel &&
+      SD.isEligibleStageKey(sequel, progress.playedStages, DATA.familyNextStage, DATA.stages)
+    ) {
+      progress.slots[slotIndex] = sequel;
+    } else {
+      refillSlot(slotIndex);
+    }
     progress.session = null;
     if (progress.slots[slotIndex]) {
       progress.revealed[slotIndex] = false;

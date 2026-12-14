@@ -95,6 +95,56 @@
     return eligible;
   }
 
+  function boardIsValid(slots, playedStages, stages, familyNextStage) {
+    const famSeen = new Set();
+    for (const key of slots || []) {
+      if (!key) continue;
+      if (!isEligibleStageKey(key, playedStages, familyNextStage, stages)) return false;
+      const fam = stageFamily(key);
+      if (famSeen.has(fam)) return false;
+      famSeen.add(fam);
+    }
+    return true;
+  }
+
+  /** Mirror host refillSlot: consumes from the front of pool. */
+  function refillSlotAt(slots, pool, playedStages, index, stages, familyNextStage) {
+    const cleaned = sanitizePool(pool, playedStages, stages, familyNextStage);
+    pool.length = 0;
+    pool.push(...cleaned);
+    const onBoard = new Set(
+      slots.map((key, i) => (i !== index && key ? stageFamily(key) : null)).filter(Boolean),
+    );
+    while (pool.length) {
+      const key = pool.shift();
+      if (!isEligibleStageKey(key, playedStages, familyNextStage, stages)) continue;
+      if (onBoard.has(stageFamily(key))) continue;
+      slots[index] = key;
+      return;
+    }
+    slots[index] = null;
+  }
+
+  function repairBoardSlots(slots, pool, playedStages, stages, familyNextStage) {
+    const nextSlots = [...slots];
+    const famKept = new Set();
+    for (let i = 0; i < nextSlots.length; i++) {
+      const key = nextSlots[i];
+      if (!key) continue;
+      const fam = stageFamily(key);
+      const ok =
+        isEligibleStageKey(key, playedStages, familyNextStage, stages) && !famKept.has(fam);
+      if (!ok) nextSlots[i] = null;
+      else famKept.add(fam);
+    }
+    for (let i = 0; i < nextSlots.length; i++) {
+      if (nextSlots[i] == null) {
+        refillSlotAt(nextSlots, pool, playedStages, i, stages, familyNextStage);
+      }
+    }
+    return nextSlots;
+  }
+
   function dealSlotsFromPool(pool, gridSize, stages, playedStages, familyNextStage) {
     const bag = shuffle(
       dedupePool(pool, stages, playedStages, familyNextStage || {}),
@@ -130,6 +180,9 @@
     familyStageChain,
     nextStageKeyForFamily,
     isEligibleStageKey,
+    boardIsValid,
+    refillSlotAt,
+    repairBoardSlots,
     shuffleEligibleKeys,
     dealSlotsFromPool,
     dedupePool,

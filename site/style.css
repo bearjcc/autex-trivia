@@ -75,14 +75,14 @@ body {
 .difficulty-pips {
   display: flex;
   align-items: center;
-  gap: 0.35rem;
+  gap: 0.5rem;
   flex-shrink: 0;
   pointer-events: none;
 }
 
 .difficulty-pip {
-  width: 2.75vh;
-  height: 2.75vh;
+  width: 4vh;
+  height: 4vh;
   border-radius: 50%;
   background: #ffdd57;
   flex-shrink: 0;
@@ -425,6 +425,7 @@ body {
 .grid--9 {
   flex: 1;
   min-height: 0;
+  grid-template-rows: repeat(3, minmax(0, 1fr));
 }
 
 .shuffle-bar {
@@ -479,8 +480,8 @@ body {
 
 .tile .difficulty-pips {
   position: absolute;
-  top: 0.45rem;
-  left: 0.45rem;
+  top: 0.7rem;
+  left: 0.7rem;
 }
 
 .tile-label {

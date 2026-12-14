@@ -69,6 +69,53 @@ test('roulette target stage key matches the landed slot', () => {
   assert.equal(targetStageKey, slots[targetSlot]);
 });
 
+function simulateStageComplete(slots, pool, playedStages, slotIndex) {
+  const stageKey = slots[slotIndex];
+  assert.ok(stageKey);
+  playedStages[stageKey] = true;
+  const fam = SD.stageFamily(stageKey);
+  const st = stageKey.split(':')[1];
+  const sequel = familyNextStage[fam]?.[st];
+  if (sequel && stages[sequel] && SD.isEligibleStageKey(sequel, playedStages, familyNextStage, stages)) {
+    slots[slotIndex] = sequel;
+  } else {
+    SD.refillSlotAt(slots, pool, playedStages, slotIndex, stages, familyNextStage);
+  }
+}
+
+test('board stays valid through random completes and refills', () => {
+  const playedStages = {};
+  const eligible = SD.freshNightEligibleKeys(playedStages, stages, familyNextStage);
+  const dealt = SD.dealSlotsFromPool(eligible, 9, stages, playedStages, familyNextStage);
+  const slots = [...dealt.slots];
+  const pool = [...dealt.pool];
+  assert.ok(SD.boardIsValid(slots, playedStages, stages, familyNextStage));
+  for (let turn = 0; turn < 120; turn++) {
+    const filled = slots.map((k, i) => (k ? i : -1)).filter((i) => i >= 0);
+    if (!filled.length) break;
+    const i = filled[Math.floor(Math.random() * filled.length)];
+    simulateStageComplete(slots, pool, playedStages, i);
+    assert.ok(
+      SD.boardIsValid(slots, playedStages, stages, familyNextStage),
+      `invalid board after completing slot ${i} turn ${turn}`,
+    );
+  }
+});
+
+test('repair removes impossible duplicate families on the board', () => {
+  const playedStages = { 'countries:s1': true };
+  const slots = Array(9).fill(null);
+  slots[0] = 'countries:s2';
+  slots[1] = 'geometry:s1';
+  slots[2] = 'countries:s2';
+  const pool = ['music:s1', 'iso:s1'];
+  const repaired = SD.repairBoardSlots(slots, pool, playedStages, stages, familyNextStage);
+  const fams = repaired.filter(Boolean).map((k) => k.split(':')[0]);
+  assert.equal(new Set(fams).size, fams.length);
+  assert.ok(SD.boardIsValid(repaired, playedStages, stages, familyNextStage));
+  assert.equal(repaired[0], 'countries:s2');
+});
+
 test('deal draws a different nine when many families are available', () => {
   const keys = Object.keys(stages).filter((k) => /:s1$/.test(k));
   if (keys.length < 12) return;
