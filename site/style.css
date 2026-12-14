@@ -184,14 +184,6 @@ body {
   transition: none;
 }
 
-.pick-build-correct {
-  color: var(--answer);
-}
-
-.pick-build-correct .pick-label {
-  color: var(--answer);
-}
-
 .question-text {
   margin: 0;
 }
@@ -346,6 +338,14 @@ body {
   white-space: normal;
   padding: 0.35rem 0.25rem;
   color: #ffffff;
+}
+
+.pick-option.pick-build-correct {
+  color: var(--answer);
+}
+
+.team-grid-item.pick-build-correct .pick-label {
+  color: var(--answer);
 }
 
 .visual-stage {
