@@ -6,17 +6,27 @@
       {
         "prompt": "In four-colour print, what does the letter K stand for in CMYK?",
         "answer": "Key",
-        "hostNotes": "Not “black plate” alone on the night — K = key (density). ISO 12647 / standard print usage."
+        "hostNotes": [
+          "Not “black plate” alone on the night, K = key (density)",
+          "ISO 12647 / standard print usage"
+        ]
       },
       {
         "prompt": "What typographic term means adjusting space between one pair of letters, not the whole line?",
         "answer": "Kerning",
-        "hostNotes": "Not tracking (word/line spacing). Bringhurst, The Elements of Typographic Style."
+        "hostNotes": [
+          "Not tracking (word/line spacing)",
+          "Bringhurst, The Elements of Typographic Style"
+        ]
       },
       {
         "prompt": "What design term describes how an object’s shape seems to invite a particular use or grip?",
         "answer": "Affordance",
-        "hostNotes": "Don Norman popularised it in The Design of Everyday Things (1988); J. J. Gibson coined affordance in ecological psychology (1979)."
+        "hostNotes": [
+          "Don Norman popularised it in The Design of Everyday Things (1988)",
+          "J",
+          "J Gibson coined affordance in ecological psychology (1979)"
+        ]
       },
       {
         "prompt": "Which numbered colour system (e.g. 186 C, Pantone 448 C) is the usual print and brand swatch reference?",
@@ -24,12 +34,18 @@
         "accept": [
           "PMS (Pantone Matching System)"
         ],
-        "hostNotes": "Also: PMS (Pantone Matching System). Company name scores."
+        "hostNotes": [
+          "Also: PMS (Pantone Matching System)",
+          "Company name scores"
+        ]
       },
       {
         "prompt": "What three-word English phrase is Dieter Rams’s famous Braun design motto?",
         "answer": "Less but better",
-        "hostNotes": "Also: Weniger, aber besser (German). Rams, Vitsoe “10 principles” context."
+        "hostNotes": [
+          "Also: Weniger, aber besser (German)",
+          "Rams, Vitsoe “10 principles” context"
+        ]
       },
       {
         "prompt": "Who founded the Bauhaus in Weimar in 1919?",
@@ -37,17 +53,24 @@
         "accept": [
           "Gropius"
         ],
-        "hostNotes": "Also: Gropius. Promoted from hard spares Dec 2026."
+        "hostNotes": [
+          "Also: Gropius",
+          "Promoted from hard spares Dec 2026"
+        ]
       }
     ],
     "s2": [
       {
-        "prompt": "On acoustic panel datasheets, what does NRC stand for — a single number from 0 to 1 averaged across test bands?",
+        "prompt": "On acoustic panel datasheets, what does NRC stand for, a single number from 0 to 1 averaged across test bands?",
         "answer": "Noise reduction coefficient",
         "accept": [
           "noise reduction coefficient (lower case)"
         ],
-        "hostNotes": "Also: noise reduction coefficient (lower case). ASTM C423 / ISO 11654 context; Autex-relevant. Not the sabin or Sabine (see named-in-honour S3)."
+        "hostNotes": [
+          "Also: noise reduction coefficient (lower case)",
+          "ASTM C423 / ISO 11654 context",
+          "Autex-relevant Not the sabin or Sabine (see named-in-honour S3)"
+        ]
       },
       {
         "prompt": "ISO A-series paper keeps the same shape when halved; what ratio links long and short sides?",
@@ -57,7 +80,11 @@
           "root 2",
           "1.414…"
         ],
-        "hostNotes": "Also: √2, root 2, 1.414…. ISO 216; each step is half area at same aspect."
+        "hostNotes": [
+          "Also: √2, root 2, 1.414…",
+          "ISO 216",
+          "each step is half area at same aspect"
+        ]
       },
       {
         "prompt": "Which French Renault engineer’s name is on the parametric curves now standard in CAD?",
@@ -65,12 +92,19 @@
         "accept": [
           "Bézier (surname only)"
         ],
-        "hostNotes": "Also: Bézier (surname only). Renault body design, 1960s; curves formalised with Bernstein polynomials."
+        "hostNotes": [
+          "Also: Bézier (surname only)",
+          "Renault body design, 1960s",
+          "curves formalised with Bernstein polynomials"
+        ]
       },
       {
         "prompt": "What dummy Latin placeholder text comes from a scrambled passage in Cicero’s De finibus bonorum et malorum?",
         "answer": "Lorem ipsum",
-        "hostNotes": "McCorduck (1996) and standard design-history accounts; not classical authors at random."
+        "hostNotes": [
+          "McCorduck (1996) and standard design-history accounts",
+          "not classical authors at random"
+        ]
       },
       {
         "prompt": "Which British designer co-created the Transport typeface and national road-sign pictograms with Jock Kinneir?",
@@ -78,7 +112,10 @@
         "accept": [
           "Calvert"
         ],
-        "hostNotes": "Also: Calvert. UK Department for Transport system (1960s–)."
+        "hostNotes": [
+          "Also: Calvert",
+          "UK Department for Transport system (1960s, )"
+        ]
       },
       {
         "prompt": "In Gestalt perception, what principle says nearby shapes read as one group?",
@@ -86,14 +123,21 @@
         "accept": [
           "law of proximity"
         ],
-        "hostNotes": "Promoted from hard spares Dec 2026. Differs from similarity or closure."
+        "hostNotes": [
+          "Promoted from hard spares Dec 2026",
+          "Differs from similarity or closure"
+        ]
       }
     ],
     "s3": [
       {
         "prompt": "In surfacing, what continuity level comes after curvature (G2), favoured for hulls, wings, and Class-A panels?",
         "answer": "G3",
-        "hostNotes": "Also: G3 continuity, torsion (continuous), acceleration, curvature rate (CAD UI labels). G0 position · G1 tangent · G2 curvature · G3 = continuous derivative of curvature along the seam (smoother CNC motion in 2D, fairer highlights in 3D). Host: In differential geometry torsion means out-of-plane twist of a space curve; in some surfacing tools the G3 slot is labelled torsion or acceleration for curvature-rate continuity — not the same definition. AutoCAD surface continuity checks are commonly discussed through G0–G2 (e.g. zebra analysis); G3 is typical in Alias, Rhinoceros-class Class-A toolchains."
+        "hostNotes": [
+          "Also: G3 continuity, torsion (continuous), acceleration, curvature rate (CAD UI labels)",
+          "G0 position · G1 tangent · G2 curvature · G3 = continuous",
+          "Host: In differential geometry torsion means out-of-plane twist of a space curve"
+        ]
       },
       {
         "prompt": "Which Citroën mathematician developed the stable de Casteljau algorithm for those curves before Bézier’s public Renault work?",
@@ -101,7 +145,11 @@
         "accept": [
           "de Casteljau"
         ],
-        "hostNotes": "Also: de Casteljau. Citroën internal reports from 1959; publication later than Bézier’s. Pair with s2-03."
+        "hostNotes": [
+          "Also: de Casteljau",
+          "Citroën internal reports from 1959",
+          "publication later than Bézier’s Pair with s2-03"
+        ]
       },
       {
         "prompt": "Which Irish modernist designed the E-1027 house and its adjustable side table of the same name?",
@@ -109,7 +157,11 @@
         "accept": [
           "Gray"
         ],
-        "hostNotes": "Also: Gray. Transat / E-1027 furniture; not Ray Eames (different lineage)."
+        "hostNotes": [
+          "Also: Gray",
+          "Transat / E-1027 furniture",
+          "not Ray Eames (different lineage)"
+        ]
       },
       {
         "prompt": "What was the typeface Helvetica called on its 1957 release from Haas’s Foundry?",
@@ -117,7 +169,11 @@
         "accept": [
           "Neue Haas Grotesk (no umlaut on paper OK)"
         ],
-        "hostNotes": "Also: Neue Haas Grotesk (no umlaut on paper OK). Linotype / Haas history; not “Helvetica” yet."
+        "hostNotes": [
+          "Also: Neue Haas Grotesk (no umlaut on paper OK)",
+          "Linotype / Haas history",
+          "not “Helvetica” yet"
+        ]
       },
       {
         "prompt": "Which physicist’s stepped lens pattern squeezes light in lighthouses, headlights, and slim LED luminaires?",
@@ -125,7 +181,11 @@
         "accept": [
           "Augustin-Jean Fresnel"
         ],
-        "hostNotes": "Also: Augustin-Jean Fresnel. Annular prismatic “Fresnel” lens; lighting and interiors crossover."
+        "hostNotes": [
+          "Also: Augustin-Jean Fresnel",
+          "Annular prismatic “Fresnel” lens",
+          "lighting and interiors crossover"
+        ]
       },
       {
         "prompt": "Which designer pair’s LCW plywood chair came from their “leg splint” plywood experiments?",
@@ -135,7 +195,10 @@
           "Charles Eames",
           "Ray Eames"
         ],
-        "hostNotes": "Promoted from hard spares Dec 2026. Accept pair or either name with host judgment."
+        "hostNotes": [
+          "Promoted from hard spares Dec 2026",
+          "Accept pair or either name with host judgment"
+        ]
       }
     ]
   },
@@ -144,12 +207,17 @@
       {
         "prompt": "Who founded the Bauhaus in Weimar in 1919?",
         "answer": "Walter Gropius",
-        "hostNotes": "Standard design-history."
+        "hostNotes": [
+          "Standard design-history."
+        ]
       },
       {
         "prompt": "Whose Baghdad museum was the first major work of Zaha Hadid built in the Middle East (2000–2010s)?",
         "answer": "Zaha Hadid",
-        "hostNotes": "Also: Hadid. Spare person row (f).",
+        "hostNotes": [
+          "Also: Hadid",
+          "Spare person row (f)"
+        ],
         "accept": [
           "Hadid"
         ]
@@ -157,7 +225,10 @@
       {
         "prompt": "Which designer pair’s LCW plywood chair came from their “leg splint” plywood experiments?",
         "answer": "Charles and Ray Eames",
-        "hostNotes": "Also: Eames, Charles Eames, Ray Eames. Accept pair or either name with host judgment.",
+        "hostNotes": [
+          "Also: Eames, Charles Eames, Ray Eames",
+          "Accept pair or either name with host judgment"
+        ],
         "accept": [
           "Eames",
           "Charles Eames",
@@ -167,7 +238,10 @@
       {
         "prompt": "In Gestalt perception, what principle says nearby shapes read as one group?",
         "answer": "Proximity",
-        "hostNotes": "Also: law of proximity. Differs from similarity or closure.",
+        "hostNotes": [
+          "Also: law of proximity",
+          "Differs from similarity or closure"
+        ],
         "accept": [
           "law of proximity"
         ]
@@ -175,7 +249,11 @@
       {
         "prompt": "About 1.618…, what ratio name do designers cite for proportional grids?",
         "answer": "Golden ratio",
-        "hostNotes": "Also: phi, φ. Overlaps geometry family TBD; fine as spare.",
+        "hostNotes": [
+          "Also: phi, φ",
+          "Overlaps geometry family TBD",
+          "fine as spare"
+        ],
         "accept": [
           "phi",
           "φ"

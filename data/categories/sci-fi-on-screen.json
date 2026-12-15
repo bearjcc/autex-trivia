@@ -13,7 +13,9 @@
         "accept": [
           "Winter Soldier"
         ],
-        "hostNotes": "Accept Winter Soldier"
+        "hostNotes": [
+          "Accept Winter Soldier"
+        ]
       },
       {
         "prompt": "Catwoman's real name",
@@ -25,7 +27,9 @@
         "accept": [
           "Dune"
         ],
-        "hostNotes": "Accept Dune"
+        "hostNotes": [
+          "Accept Dune"
+        ]
       },
       {
         "prompt": "Would fail a Voight-Kampff test",
@@ -33,7 +37,10 @@
         "accept": [
           "android"
         ],
-        "hostNotes": "Blade Runner; accept android (the novel's term)"
+        "hostNotes": [
+          "Blade Runner",
+          "accept android (the novel's term)"
+        ]
       },
       {
         "prompt": "Spacing Guild navigators' drug in Dune",
@@ -41,7 +48,10 @@
         "accept": [
           "melange"
         ],
-        "hostNotes": "Also: melange. Promoted from hard spares Dec 2026."
+        "hostNotes": [
+          "Also: melange",
+          "Promoted from hard spares Dec 2026"
+        ]
       }
     ],
     "s2": [
@@ -51,32 +61,45 @@
         "accept": [
           "Sméagol"
         ],
-        "hostNotes": "Accept Sméagol"
+        "hostNotes": [
+          "Accept Sméagol"
+        ]
       },
       {
         "prompt": "Elf queen played by Cate Blanchett",
         "answer": "Galadriel",
-        "hostNotes": "Lord of the Rings"
+        "hostNotes": [
+          "Lord of the Rings"
+        ]
       },
       {
         "prompt": "Kiwi vampire flatmate mockumentary",
         "answer": "What We Do in the Shadows",
-        "hostNotes": "2014 film"
+        "hostNotes": [
+          "2014 film"
+        ]
       },
       {
         "prompt": "Volcano that played Mount Doom",
         "answer": "Mount Ngauruhoe",
-        "hostNotes": "Tongariro National Park"
+        "hostNotes": [
+          "Tongariro National Park"
+        ]
       },
       {
         "prompt": "Wairarapa pinnacles in Return of the King (Paths of the Dead)",
         "answer": "Putangirua Pinnacles",
-        "hostNotes": "Curve ball"
+        "hostNotes": [
+          "Curve ball"
+        ]
       },
       {
         "prompt": "Hobbit trilogy world première city (2012)",
         "answer": "Wellington",
-        "hostNotes": "Promoted from hard spares Dec 2026. Red carpet on Courtenay Place."
+        "hostNotes": [
+          "Promoted from hard spares Dec 2026",
+          "Red carpet on Courtenay Place"
+        ]
       }
     ]
   },
@@ -85,7 +108,9 @@
       {
         "prompt": "Spacing Guild navigators' drug in Dune",
         "answer": "Spice",
-        "hostNotes": "Accept melange",
+        "hostNotes": [
+          "Accept melange"
+        ],
         "accept": [
           "melange"
         ]
@@ -93,12 +118,17 @@
       {
         "prompt": "Number of rings of power forged by Celebrimbor (canonical count)",
         "answer": "Three",
-        "hostNotes": "For Elves; trap: Twenty forged in total"
+        "hostNotes": [
+          "For Elves",
+          "trap: Twenty forged in total"
+        ]
       },
       {
         "prompt": "Name of the AI in 2001",
         "answer": "HAL 9000",
-        "hostNotes": "Accept HAL",
+        "hostNotes": [
+          "Accept HAL"
+        ],
         "accept": [
           "HAL"
         ]
@@ -106,7 +136,10 @@
       {
         "prompt": "Tongariro sidelit scrub where Isengard was built",
         "answer": "Ohakune / Rangipo Desert",
-        "hostNotes": "Accept Rangipo; specialist LOTR location",
+        "hostNotes": [
+          "Accept Rangipo",
+          "specialist LOTR location"
+        ],
         "accept": [
           "Rangipo"
         ]
@@ -114,24 +147,34 @@
       {
         "prompt": "Hobbit trilogy world première city (2012)",
         "answer": "Wellington",
-        "hostNotes": "Red carpet on Courtenay Place"
+        "hostNotes": [
+          "Red carpet on Courtenay Place"
+        ]
       }
     ],
     "easy": [
       {
         "prompt": "Two-Face's real name",
         "answer": "Harvey Dent",
-        "hostNotes": "Do not say \"alter ego\" — Two-Face is the alter ego. Swap-in for `sci-fi-fantasy-03` only if you rebalance the board"
+        "hostNotes": [
+          "Do not say \"alter ego\", Two-Face is the alter ego",
+          "Swap-in for `sci-fi-fantasy-03` only if you rebalance the board"
+        ]
       },
       {
         "prompt": "Town that's home to the Hobbiton set",
         "answer": "Matamata",
-        "hostNotes": "Was made-in-nz-02; soft for high rungs"
+        "hostNotes": [
+          "Was made-in-nz-02",
+          "soft for high rungs"
+        ]
       },
       {
         "prompt": "Coromandel sea arch in Narnia: Prince Caspian",
         "answer": "Cathedral Cove",
-        "hostNotes": "Accept Te Whanganui-A-Hei",
+        "hostNotes": [
+          "Accept Te Whanganui-A-Hei"
+        ],
         "accept": [
           "Te Whanganui-A-Hei"
         ]
@@ -139,17 +182,23 @@
       {
         "prompt": "Wellington company behind Avatar's effects",
         "answer": "Wētā FX",
-        "hostNotes": "Was made-in-nz-04"
+        "hostNotes": [
+          "Was made-in-nz-04"
+        ]
       },
       {
         "prompt": "Wellington suburb housing Stone Street Studios",
         "answer": "Miramar",
-        "hostNotes": "Was made-in-nz-05"
+        "hostNotes": [
+          "Was made-in-nz-05"
+        ]
       },
       {
         "prompt": "Upper Hutt regional park that stood in for Rivendell",
         "answer": "Kaitoke Regional Park",
-        "hostNotes": "Was made-in-nz-06"
+        "hostNotes": [
+          "Was made-in-nz-06"
+        ]
       }
     ]
   }

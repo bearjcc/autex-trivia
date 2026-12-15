@@ -1218,8 +1218,10 @@ window.TriviaHostBoot = function () {
     if (isPickOneText) {
       whenFontsReady(() => fitUniformPickOptions(body));
     }
-    if (showHostNotes && q.hostNotes) {
-      root.appendChild(el('div', 'host-notes', q.hostNotes));
+    if (showHostNotes && q.hostNotes?.length) {
+      const notesEl = el('div', 'host-notes');
+      notesEl.textContent = q.hostNotes.join('\n');
+      root.appendChild(notesEl);
     }
   }
 
@@ -1376,7 +1378,11 @@ window.TriviaHostBoot = function () {
     snap.prompt =
       q.spotLead || q.prompt || (raw && (raw.spotLead || raw.prompt)) || '';
     snap.options = snapshotOptionsFor(q);
-    snap.hostNotes = raw?.hostNotes || '';
+    snap.hostNotes = Array.isArray(raw?.hostNotes)
+      ? raw.hostNotes
+      : raw?.hostNotes
+        ? [String(raw.hostNotes)]
+        : [];
     snap.answer = snapshotAnswerFor(raw, q);
     if (sess.phase === 'answers' && !sess.answerReveal) {
       snap.answer = `${snap.answer} (not on screen yet)`;

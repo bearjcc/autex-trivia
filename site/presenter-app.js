@@ -32,17 +32,18 @@ window.TriviaPresenterBoot = function () {
     app.appendChild(el('div', 'presenter-waiting', message));
   }
 
-  function renderControls(shell, snap) {
-    const row = el('div', 'presenter-controls');
-    const backBtn = el('button', null, 'Back');
-    backBtn.type = 'button';
-    backBtn.addEventListener('click', () => send('back'));
-    row.appendChild(backBtn);
-    const nextBtn = el('button', null, 'Next');
-    nextBtn.type = 'button';
-    nextBtn.addEventListener('click', () => send('advance'));
-    row.appendChild(nextBtn);
-    if (snap.grid?.shuffleEnabled) {
+  function appendBulletNotes(parent, lines, listClass) {
+    if (!lines?.length) return;
+    const ul = el('ul', listClass);
+    lines.forEach((line) => {
+      ul.appendChild(el('li', 'presenter-notes-item', line));
+    });
+    parent.appendChild(ul);
+  }
+
+  function renderSecondaryControls(shell, snap) {
+    const row = el('div', 'presenter-controls-secondary');
+  if (snap.grid?.shuffleEnabled) {
       const sh = el('button', null, 'Shuffle');
       sh.type = 'button';
       sh.addEventListener('click', () => send('shuffle'));
@@ -60,7 +61,20 @@ window.TriviaPresenterBoot = function () {
       cont.addEventListener('click', () => send('continueTeams'));
       row.appendChild(cont);
     }
-    shell.appendChild(row);
+    if (row.childNodes.length) shell.appendChild(row);
+  }
+
+  function renderFixedNav(app) {
+    const row = el('div', 'presenter-controls-fixed');
+    const backBtn = el('button', null, 'Back');
+    backBtn.type = 'button';
+    backBtn.addEventListener('click', () => send('back'));
+    row.appendChild(backBtn);
+    const nextBtn = el('button', null, 'Next');
+    nextBtn.type = 'button';
+    nextBtn.addEventListener('click', () => send('advance'));
+    row.appendChild(nextBtn);
+    app.appendChild(row);
   }
 
   function renderTiles(shell, snap) {
@@ -82,7 +96,7 @@ window.TriviaPresenterBoot = function () {
     lastAt = snap.at || Date.now();
     const app = document.getElementById('app');
     app.replaceChildren();
-  const shell = el('div', 'presenter-shell');
+    const shell = el('div', 'presenter-shell');
 
     const meta = el('div', 'presenter-meta');
     meta.appendChild(el('div', 'presenter-category', snap.categoryLabel || 'Autex trivia'));
@@ -113,11 +127,9 @@ window.TriviaPresenterBoot = function () {
     }
 
     if (snap.hostIntro) {
-      shell.appendChild(el('div', 'presenter-notes', snap.hostIntro));
+      shell.appendChild(el('div', 'presenter-intro', snap.hostIntro));
     }
-    if (snap.hostNotes) {
-      shell.appendChild(el('div', 'presenter-notes', snap.hostNotes));
-    }
+    appendBulletNotes(shell, snap.hostNotes, 'presenter-notes-list');
 
     if (snap.nextHint) {
       shell.appendChild(el('p', 'presenter-next', `Next: ${snap.nextHint}`));
@@ -135,8 +147,9 @@ window.TriviaPresenterBoot = function () {
     }
 
     renderTiles(shell, snap);
-    renderControls(shell, snap);
+    renderSecondaryControls(shell, snap);
     app.appendChild(shell);
+    renderFixedNav(app);
   }
 
   function staleCheck() {

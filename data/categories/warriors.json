@@ -9,7 +9,9 @@
         "accept": [
           "Warriors"
         ],
-        "hostNotes": "Accept Warriors"
+        "hostNotes": [
+          "Accept Warriors"
+        ]
       },
       {
         "prompt": "Sponsored name of the Warriors' home ground",
@@ -17,7 +19,9 @@
         "accept": [
           "Mt Smart Stadium"
         ],
-        "hostNotes": "Accept Mt Smart Stadium"
+        "hostNotes": [
+          "Accept Mt Smart Stadium"
+        ]
       },
       {
         "prompt": "Acoustics company that owns the Warriors",
@@ -25,7 +29,9 @@
         "accept": [
           "Autex Industries"
         ],
-        "hostNotes": "Accept Autex Industries"
+        "hostNotes": [
+          "Accept Autex Industries"
+        ]
       },
       {
         "prompt": "Men's head coach from 2023",
@@ -34,24 +40,33 @@
       {
         "prompt": "2025 NRL co-captain alongside Fisher-Harris",
         "answer": "Mitchell Barnett",
-        "hostNotes": "Promoted from easy spares Dec 2026 audit (no 2026 Dally M source found)."
+        "hostNotes": [
+          "Promoted from easy spares Dec 2026 audit (no 2026 Dally M source"
+        ]
       },
       {
         "prompt": "Year of first ARL/NRL top-grade season",
         "answer": "1995",
-        "hostNotes": "Promoted from easy spares Dec 2026. Was r1-02."
+        "hostNotes": [
+          "Promoted from easy spares Dec 2026",
+          "Was r1-02"
+        ]
       }
     ],
     "s2": [
       {
         "prompt": "Warriors' first NRLW captain",
         "answer": "Laura Mariu",
-        "hostNotes": "2018 inaugural season"
+        "hostNotes": [
+          "2018 inaugural season"
+        ]
       },
       {
         "prompt": "Warriors' first NRLW coach",
         "answer": "Luisa Avaiki",
-        "hostNotes": "2018–19"
+        "hostNotes": [
+          "2018–19"
+        ]
       },
       {
         "prompt": "Warriors NRLW captain (2025–26)",
@@ -59,7 +74,9 @@
         "accept": [
           "Apii Nicholls"
         ],
-        "hostNotes": "Accept Apii Nicholls"
+        "hostNotes": [
+          "Accept Apii Nicholls"
+        ]
       },
       {
         "prompt": "First calendar year Warriors fielded an NRLW team",
@@ -68,12 +85,17 @@
       {
         "prompt": "Warriors NRLW head coach from July 2024",
         "answer": "Ron Griffiths",
-        "hostNotes": "Promoted from easy spares Dec 2026 audit (no 2026 NRLW ladder source found)."
+        "hostNotes": [
+          "Promoted from easy spares Dec 2026 audit (no 2026 NRLW ladder source"
+        ]
       },
       {
         "prompt": "NRLW seasons missed before the 2025 return",
         "answer": "4",
-        "hostNotes": "2021–2024 after 2020. Promoted from hard spares Dec 2026."
+        "hostNotes": [
+          "2021–2024 after 2020",
+          "Promoted from hard spares Dec 2026"
+        ]
       }
     ]
   },
@@ -82,7 +104,11 @@
       {
         "prompt": "NRLW seasons missed before the 2025 return",
         "answer": "4",
-        "hostNotes": "2021–2024 after 2020; was warriors-r2-06. Accept four / 4 seasons",
+        "hostNotes": [
+          "2021–2024 after 2020",
+          "was warriors-r2-06",
+          "Accept four / 4 seasons"
+        ],
         "accept": [
           "four"
         ]
@@ -90,19 +116,28 @@
       {
         "prompt": "Warriors NRLW top point-scorer in 2026",
         "answer": "Patricia Maliepo",
-        "hostNotes": "38 points; was warriors-r2-07 (f; counts for gender audit if used)"
+        "hostNotes": [
+          "38 points",
+          "was warriors-r2-07 (f",
+          "counts for gender audit if used)"
+        ]
       }
     ],
     "easy": [
       {
         "prompt": "Owner who sold much of the club in 2018",
         "answer": "Eric Watson",
-        "hostNotes": "Part of sale to Carlaw Heritage Trust + Autex"
+        "hostNotes": [
+          "Part of sale to Carlaw Heritage Trust + Autex"
+        ]
       },
       {
         "prompt": "2011 grand final opponent",
         "answer": "Manly Warringah Sea Eagles",
-        "hostNotes": "Accept Manly. Lost 10–12",
+        "hostNotes": [
+          "Accept Manly",
+          "Lost 10–12"
+        ],
         "accept": [
           "Manly"
         ]
@@ -110,7 +145,10 @@
       {
         "prompt": "2026 NRL regular-season finish",
         "answer": "2nd",
-        "hostNotes": "Lost qualifying final to Dolphins 16–26 at Mt Smart. Wikipedia — NZ Warriors"
+        "hostNotes": [
+          "Lost qualifying final to Dolphins 16–26 at Mt Smart",
+          "Wikipedia, NZ Warriors"
+        ]
       },
       {
         "prompt": "2025 NRL co-captain alongside Fisher-Harris",
@@ -119,7 +157,9 @@
       {
         "prompt": "Telco in the club's commercial branding",
         "answer": "One New Zealand Warriors",
-        "hostNotes": "Accept One NZ Warriors",
+        "hostNotes": [
+          "Accept One NZ Warriors"
+        ],
         "accept": [
           "One NZ Warriors"
         ]
@@ -127,42 +167,59 @@
       {
         "prompt": "Songwriter of the Warriors victory song",
         "answer": "Peter Urlich",
-        "hostNotes": "warriors.kiwi tribute"
+        "hostNotes": [
+          "warriors.kiwi tribute"
+        ]
       },
       {
         "prompt": "Kiwi rapper behind 2025 anthem Warrior Nation",
         "answer": "Savage",
-        "hostNotes": "The Post"
+        "hostNotes": [
+          "The Post"
+        ]
       },
       {
         "prompt": "Year of first ARL/NRL top-grade season",
         "answer": "1995",
-        "hostNotes": "Was r1-02"
+        "hostNotes": [
+          "Was r1-02"
+        ]
       },
       {
         "prompt": "First NZ business to sponsor a national sports team (1979)",
         "answer": "Autex",
-        "hostNotes": "Was r1-05"
+        "hostNotes": [
+          "Was r1-05"
+        ]
       },
       {
         "prompt": "2002 grand final opponent",
         "answer": "Sydney Roosters",
-        "hostNotes": "Was r1-06"
+        "hostNotes": [
+          "Was r1-06"
+        ]
       },
       {
         "prompt": "Warriors NRLW head coach from July 2024",
         "answer": "Ron Griffiths",
-        "hostNotes": "Was r2-04"
+        "hostNotes": [
+          "Was r2-04"
+        ]
       },
       {
         "prompt": "Sponsored home ground shared with men's NRL team",
         "answer": "Go Media Stadium",
-        "hostNotes": "Was r2-06 — duplicate answer with S1; spare only"
+        "hostNotes": [
+          "Was r2-06, duplicate answer with S1",
+          "spare only"
+        ]
       },
       {
         "prompt": "Competition acronym for the Warriors women's team",
         "answer": "NRLW",
-        "hostNotes": "Was r2-07"
+        "hostNotes": [
+          "Was r2-07"
+        ]
       }
     ]
   }

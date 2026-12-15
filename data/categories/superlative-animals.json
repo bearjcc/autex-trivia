@@ -14,22 +14,33 @@
       {
         "prompt": "Largest bird",
         "answer": "Ostrich",
-        "hostNotes": "Extinct moa excluded by not-extinct rule"
+        "hostNotes": [
+          "Extinct moa excluded by not-extinct rule"
+        ]
       },
       {
         "prompt": "Longest mammal pregnancy",
         "answer": "African elephant (~22 months)",
-        "hostNotes": "Must say mammal; frilled shark and alpine salamander can gestate 3+ years"
+        "hostNotes": [
+          "Must say mammal",
+          "frilled shark and alpine salamander can gestate 3+ years"
+        ]
       },
       {
         "prompt": "Lightest mammal",
         "answer": "Etruscan shrew (~2 g)",
-        "hostNotes": "Must say lightest; by length, bumblebee bat / Kitti's hog-nosed bat wins; decide whether shrew alone scores"
+        "hostNotes": [
+          "Must say lightest",
+          "by length, bumblebee bat / Kitti's hog-nosed bat wins",
+          "decide whether shrew alone scores"
+        ]
       },
       {
         "prompt": "Fastest marine animal (burst speed)",
         "answer": "Sailfish",
-        "hostNotes": "Promoted from hard spares Dec 2026."
+        "hostNotes": [
+          "Promoted from hard spares Dec 2026."
+        ]
       }
     ],
     "s2": [
@@ -40,27 +51,38 @@
       {
         "prompt": "Heaviest parrot",
         "answer": "Kākāpō",
-        "hostNotes": "Only flightless parrot"
+        "hostNotes": [
+          "Only flightless parrot"
+        ]
       },
       {
         "prompt": "Has a third eye",
         "answer": "Tuatara",
-        "hostNotes": "Not a lizard"
+        "hostNotes": [
+          "Not a lizard"
+        ]
       },
       {
         "prompt": "Rarest dolphin",
         "answer": "Māui dolphin",
-        "hostNotes": "Hector's subspecies"
+        "hostNotes": [
+          "Hector's subspecies"
+        ]
       },
       {
         "prompt": "'God of ugly things'",
         "answer": "Wētāpunga",
-        "hostNotes": "Curve ball"
+        "hostNotes": [
+          "Curve ball"
+        ]
       },
       {
         "prompt": "Only mammals that can fly",
         "answer": "Bats",
-        "hostNotes": "Promoted from hard spares Dec 2026. Two native NZ species."
+        "hostNotes": [
+          "Promoted from hard spares Dec 2026",
+          "Two native NZ species"
+        ]
       }
     ]
   },
@@ -69,7 +91,10 @@
       {
         "prompt": "Fastest marine animal (reaches ~130 km/h in bursts)",
         "answer": "Sailfish",
-        "hostNotes": "Accept black marlin in older texts; define marine",
+        "hostNotes": [
+          "Accept black marlin in older texts",
+          "define marine"
+        ],
         "accept": [
           "black marlin"
         ]
@@ -77,7 +102,10 @@
       {
         "prompt": "Most venomous snake (by LD₅₀ on mice)",
         "answer": "Inland taipan",
-        "hostNotes": "Australian; room may guess funnel-web (spider)"
+        "hostNotes": [
+          "Australian",
+          "room may guess funnel-web (spider)"
+        ]
       },
       {
         "prompt": "Largest living lizard",
@@ -86,12 +114,17 @@
       {
         "prompt": "Only mammals that can fly",
         "answer": "Bats",
-        "hostNotes": "Global superlative echo; NZ has two native species"
+        "hostNotes": [
+          "Global superlative echo",
+          "NZ has two native species"
+        ]
       },
       {
         "prompt": "Glow-worm caves icon (North Island tourist caves)",
         "answer": "Arachnocampa luminosa",
-        "hostNotes": "Accept glow-worm",
+        "hostNotes": [
+          "Accept glow-worm"
+        ],
         "accept": [
           "glow-worm"
         ]
@@ -99,7 +132,9 @@
       {
         "prompt": "World's heaviest insect (giant wētā)",
         "answer": "Wetapunga",
-        "hostNotes": "Accept wētāpunga if not on board",
+        "hostNotes": [
+          "Accept wētāpunga if not on board"
+        ],
         "accept": [
           "wētāpunga"
         ]
@@ -107,12 +142,16 @@
       {
         "prompt": "Native land mammal",
         "answer": "Bats (long-tailed and short-tailed)",
-        "hostNotes": "Was board-03"
+        "hostNotes": [
+          "Was board-03"
+        ]
       },
       {
         "prompt": "Biggest egg for its body size",
         "answer": "Kiwi",
-        "hostNotes": "Was board-05"
+        "hostNotes": [
+          "Was board-05"
+        ]
       }
     ]
   }
