@@ -1,0 +1,98 @@
+{
+  "id": "world-leaders",
+  "title": "World leaders",
+  "stages": {
+    "s1": [
+      {
+        "prompt": "Vladimir Putin",
+        "answer": "Russia (President)"
+      },
+      {
+        "prompt": "Volodymyr Zelensky",
+        "answer": "Ukraine (President)"
+      },
+      {
+        "prompt": "Giorgia Meloni",
+        "answer": "Italy (Prime Minister)",
+        "hostNotes": "First woman in the role"
+      },
+      {
+        "prompt": "Pope Leo XIV",
+        "answer": "Vatican City (Pope)",
+        "hostNotes": "C→L: accept Leo XIV"
+      },
+      {
+        "prompt": "Claudia Sheinbaum",
+        "answer": "Mexico (President)",
+        "hostNotes": "Curve ball — Mexico's first female president"
+      },
+      {
+        "prompt": "Anthony Albanese",
+        "answer": "Australia (Prime Minister)",
+        "hostNotes": "m; promoted from hard spares Dec 2026. Recheck incumbent before play."
+      }
+    ],
+    "s2": [
+      {
+        "prompt": "Russia president",
+        "answer": "Vladimir Putin"
+      },
+      {
+        "prompt": "Ukraine president",
+        "answer": "Volodymyr Zelensky"
+      },
+      {
+        "prompt": "Italy prime minister",
+        "answer": "Giorgia Meloni",
+        "hostNotes": "First woman in the role"
+      },
+      {
+        "prompt": "Vatican City pope",
+        "answer": "Pope Leo XIV",
+        "hostNotes": "C→L: accept Leo XIV"
+      },
+      {
+        "prompt": "Mexico president",
+        "answer": "Claudia Sheinbaum",
+        "hostNotes": "Curve ball — Mexico's first female president"
+      },
+      {
+        "prompt": "Australia prime minister",
+        "answer": "Anthony Albanese",
+        "hostNotes": "m; promoted from hard spares Dec 2026. Recheck incumbent before play."
+      }
+    ],
+    "s3": [
+      {
+        "prompt": "Nayib Bukele",
+        "answer": "El Salvador (President)",
+        "hostNotes": "Wikipedia – Nayib Bukele"
+      },
+      {
+        "prompt": "Mette Frederiksen",
+        "answer": "Denmark (Prime Minister)",
+        "hostNotes": "f"
+      },
+      {
+        "prompt": "Mark Carney",
+        "answer": "Canada (Prime Minister)",
+        "hostNotes": "PM from 2026. GitHub SamuelmdLow/Mark-Carney-Tracker (May 2026); was Trudeau."
+      },
+      {
+        "prompt": "Andy Burnham",
+        "answer": "United Kingdom (Prime Minister)",
+        "hostNotes": "PM from 20 Jul 2026 (succeeded Keir Starmer). gov.uk ministers list; BBC Jul 2026."
+      },
+      {
+        "prompt": "Sanae Takaichi",
+        "answer": "Japan (Prime Minister)",
+        "hostNotes": "f. Reuters 21 Nov 2025; Asahi 22 Nov 2025 (PM)."
+      },
+      {
+        "prompt": "Ulf Kristersson",
+        "answer": "Sweden (Prime Minister)",
+        "hostNotes": "m. Riksdagsmonitor 10 May 2026 (PM, Tidö coalition; election 13 Sep 2026)."
+      }
+    ]
+  }
+}

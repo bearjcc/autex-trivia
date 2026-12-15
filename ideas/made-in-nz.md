@@ -1,0 +1,41 @@
+# Made in NZ
+
+**Family:** [Sci-fi & fantasy](sci-fi-fantasy.md) — **Stage 2** (NZ locations & genre on screen).
+
+**Proposed use:** Stage 2 of sci-fi family.
+
+**Gender balance (default board):** person answers — Gollum (male), Galadriel (female); meets ≥30% among person clues.
+
+**Paper answers:** Mostly plain names; **`made-in-nz-03`** — accept title **without** italics: `What We Do in the Shadows` written as **What We Do in the Shadows** (or **WWDITS** only if host pre-announces shorthand).
+
+**Event assignment:** none yet.
+
+## Stage 2 set
+
+| ID | Prompt | Answer | Diff | Used | Notes |
+|----|--------|--------|------|------|-------|
+| made-in-nz-01 | Guided Frodo and Sam into Mordor | Gollum | 1 | | Accept **Sméagol** |
+| made-in-nz-02 | Elf queen played by Cate Blanchett | Galadriel | 2 | | *Lord of the Rings* |
+| made-in-nz-03 | Kiwi vampire flatmate mockumentary | *What We Do in the Shadows* | 3 | | 2014 film |
+| made-in-nz-04 | Volcano that played Mount Doom | Mount Ngauruhoe | 4 | | Tongariro National Park |
+| made-in-nz-05 | Wairarapa pinnacles in *Return of the King* (Paths of the Dead) | Putangirua Pinnacles | 5 | | **Curve ball** |
+| made-in-nz-06 | *Hobbit* trilogy world première city (2012) | Wellington | 6 | | Promoted from hard spares Dec 2026. Red carpet on **Courtenay Place**. |
+
+**Rebalance (Dec 2026):** Raised upper rungs vs Stage 1 sci-fi; **Matamata** / **Cathedral Cove** → medium spares.
+
+## Hard spares (tie-breakers / head-to-head)
+
+| Prompt | Answer | Notes / source |
+|--------|--------|----------------|
+| Tongariro sidelit scrub where *Isengard* was built | Ohakune / Rangipo Desert | Accept **Rangipo**; specialist LOTR location | [Wikipedia – The Lord of the Rings filming locations](https://en.wikipedia.org/wiki/The_Lord_of_the_Rings_(film_series)#New_Zealand) |
+| *Hobbit* trilogy world première city (2012) | Wellington | Red carpet on **Courtenay Place** | [Wikipedia – The Hobbit premiere](https://en.wikipedia.org/wiki/The_Hobbit:_An_Unexpected_Journey#Premiere) |
+
+## Easy or medium spares (off board)
+
+| Prompt | Answer | Notes |
+|--------|--------|-------|
+| Town that's home to the Hobbiton set | Matamata | Was **made-in-nz-02**; soft for high rungs |
+| Coromandel sea arch in *Narnia: Prince Caspian* | Cathedral Cove | Accept **Te Whanganui-A-Hei** |
+| Wellington company behind *Avatar*'s effects | Wētā FX | Was **made-in-nz-04** |
+| Wellington suburb housing Stone Street Studios | Miramar | Was **made-in-nz-05** |
+| Upper Hutt regional park that stood in for Rivendell | Kaitoke Regional Park | Was **made-in-nz-06** |

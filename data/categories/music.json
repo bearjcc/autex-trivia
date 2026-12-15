@@ -1,0 +1,113 @@
+{
+  "id": "music",
+  "title": "Music",
+  "stages": {
+    "s1": [
+      {
+        "prompt": "Royals (2013)",
+        "answer": "Lorde"
+      },
+      {
+        "prompt": "How Bizarre (1995)",
+        "answer": "OMC"
+      },
+      {
+        "prompt": "Crazy in Love (2003)",
+        "answer": "Beyoncé"
+      },
+      {
+        "prompt": "Don't Dream It's Over (1986)",
+        "answer": "Crowded House"
+      },
+      {
+        "prompt": "Sway (1997)",
+        "answer": "Bic Runga"
+      },
+      {
+        "prompt": "Team (2013)",
+        "answer": "Lorde"
+      }
+    ],
+    "s2": [
+      {
+        "prompt": "If you liked it then you should have put a ___ on it",
+        "answer": "ring"
+      },
+      {
+        "prompt": "But you didn't have to ___ me off",
+        "answer": "cut"
+      },
+      {
+        "prompt": "I got you, and that's all I ___",
+        "answer": "want",
+        "hostNotes": "NZ"
+      },
+      {
+        "prompt": "Thunder only happens when it's ___",
+        "answer": "raining"
+      },
+      {
+        "prompt": "When I was a broken ___",
+        "answer": "soul",
+        "hostNotes": "Curve ball — verse, not title"
+      },
+      {
+        "prompt": "You can dance, you can jive, having the time of your ___",
+        "answer": "life",
+        "hostNotes": "Promoted from hard spares Dec 2026."
+      }
+    ]
+  },
+  "spares": {
+    "easy": [
+      {
+        "prompt": "Somebody That I Used to Know (2011)",
+        "answer": "Gotye",
+        "hostNotes": "Accept Gotye feat. Kimbra; Kimbra is NZ",
+        "accept": [
+          "Gotye feat. Kimbra"
+        ]
+      },
+      {
+        "prompt": "Moonshine (2005)",
+        "answer": "Savage",
+        "hostNotes": "NZ; distinct from Warriors victory chant"
+      },
+      {
+        "prompt": "Pony (1996)",
+        "answer": "Ginuwine",
+        "hostNotes": "90s R&B — older/global"
+      },
+      {
+        "prompt": "Running Up That Hill (1985)",
+        "answer": "Kate Bush",
+        "hostNotes": "Stranger Things revival"
+      },
+      {
+        "prompt": "Slice of Heaven (1986)",
+        "answer": "Dave Dobbyn (with Herbs)",
+        "hostNotes": "Revisit lyric line before boarding"
+      },
+      {
+        "prompt": "Glitter (2019)",
+        "answer": "Benee",
+        "hostNotes": "Confirm chorus on Genius before use"
+      },
+      {
+        "prompt": "Blinding Lights (2019)",
+        "answer": "The Weeknd",
+        "hostNotes": "Was r1-02"
+      },
+      {
+        "prompt": "Supalonely (2019)",
+        "answer": "Benee",
+        "hostNotes": "Was r1-04"
+      },
+      {
+        "prompt": "Don't Forget Your Roots (2011)",
+        "answer": "Six60",
+        "hostNotes": "Was r1-06"
+      }
+    ]
+  }
+}

@@ -1,0 +1,193 @@
+#!/usr/bin/env node
+/**
+ * Optional validator for category JSON (not used at runtime).
+ * Run from repo root: node tools/check-data.mjs
+ */
+import fs from 'fs';
+import path from 'path';
+import { fileURLToPath } from 'url';
+import vm from 'vm';
+
+const REPO = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+const CATEGORIES_DIR = path.join(REPO, 'data/categories');
+const MANIFEST_PATH = path.join(REPO, 'data/categories.json');
+const OPTION_LETTERS = 'ABCDEFGHIJ';
+
+const sandbox = { globalThis: {} };
+sandbox.globalThis.window = sandbox.globalThis;
+vm.runInNewContext(fs.readFileSync(path.join(REPO, 'site/compile-data.js'), 'utf8'), sandbox);
+const { compileCategories } = sandbox.globalThis.TriviaCompile;
+
+const errors = [];
+const warnings = [];
+
+function err(msg) {
+  errors.push(msg);
+}
+
+function warn(msg) {
+  warnings.push(msg);
+}
+
+function readJson(filePath, label) {
+  let text;
+  try {
+    text = fs.readFileSync(filePath, 'utf8');
+  } catch (e) {
+    err(`${label}: cannot read (${e.message})`);
+    return null;
+  }
+  try {
+    return JSON.parse(text);
+  } catch (e) {
+    err(`${label}: invalid JSON (${e.message})`);
+    return null;
+  }
+}
+
+function stageQuestions(block) {
+  if (Array.isArray(block)) return block;
+  if (block?.questions) return block.questions;
+  return [];
+}
+
+function checkQuestion(q, ctx) {
+  const { file, stageId, qi } = ctx;
+  const loc = `${file} ${stageId} q${qi + 1}`;
+  const kind = q.kind || 'standard';
+  if (kind === 'pick-one' || kind === 'spot-the-fake') {
+    const options = q.options || [];
+    if (options.length < 2) err(`${loc}: pick-one needs at least 2 options`);
+    if (options.some((o) => o && typeof o === 'object' && o.letter)) {
+      err(`${loc}: option "letter" is assigned at display time — use text-only options`);
+    }
+    const texts = options.map((o) => (typeof o === 'string' ? o : o?.text ?? ''));
+    const ans = String(q.answer || '').trim();
+    if (/^[A-J]$/i.test(ans)) {
+      err(`${loc}: answer must be option text, not letter ${ans}`);
+    }
+    const norm = (t) =>
+      String(t || '')
+        .trim()
+        .toLowerCase()
+        .replace(/\s+/g, ' ');
+    const matches = texts.filter((t) => norm(t) === norm(ans));
+    if (matches.length !== 1) {
+      err(`${loc}: answer must match exactly one option text (got ${matches.length} matches)`);
+    }
+    if (kind === 'spot-the-fake') {
+      options.forEach((o, i) => {
+        if (typeof o === 'object' && o.image) {
+          const imgPath = path.join(REPO, o.image);
+          if (!fs.existsSync(imgPath)) err(`${loc}: missing image ${o.image}`);
+        }
+      });
+    }
+    return;
+  }
+  if (q.answer === undefined || q.answer === null || q.answer === '') {
+    err(`${loc}: missing answer`);
+  }
+  if (!String(q.prompt || '').trim() && !(q.images?.length)) {
+    err(`${loc}: missing prompt (and no images)`);
+  }
+  (q.images || []).forEach((img) => {
+    if (!fs.existsSync(path.join(REPO, img))) err(`${loc}: missing image ${img}`);
+  });
+}
+
+function main() {
+  const manifest = readJson(MANIFEST_PATH, 'data/categories.json');
+  if (!manifest?.files) return finish();
+
+  const listed = new Set(manifest.files.map(String));
+  const onDisk = new Set(
+    fs
+      .readdirSync(CATEGORIES_DIR)
+      .filter((f) => f.endsWith('.json') && !f.startsWith('_')),
+  );
+
+  for (const f of listed) {
+    if (!onDisk.has(f)) err(`data/categories.json lists ${f} but file is missing`);
+  }
+  for (const f of onDisk) {
+    if (!listed.has(f)) err(`data/categories/${f} is not listed in data/categories.json`);
+  }
+
+  const categories = [];
+  const ids = new Set();
+
+  for (const file of [...listed].sort()) {
+    const cat = readJson(path.join(CATEGORIES_DIR, file), `data/categories/${file}`);
+    if (!cat) continue;
+    if (!cat.id) err(`${file}: missing id`);
+    else if (ids.has(cat.id)) err(`duplicate category id ${cat.id}`);
+    else ids.add(cat.id);
+    if (!cat.title) err(`${file}: missing title`);
+
+    Object.entries(cat.stages || {}).forEach(([stageId, block]) => {
+      const qs = stageQuestions(block);
+      if (qs.length !== 6) {
+        err(`${file} stage ${stageId}: expected 6 questions, got ${qs.length}`);
+      }
+      qs.forEach((q, qi) => checkQuestion(q, { file, stageId, qi }));
+    });
+
+    ['hard', 'easy'].forEach((bucket) => {
+      const spareQs = cat.spares?.[bucket] || [];
+      if (bucket === 'hard' && spareQs.length > 0 && (spareQs.length < 2 || spareQs.length > 4)) {
+        warn(`${file} spares.hard: host bank guideline is 2–4, got ${spareQs.length}`);
+      }
+      spareQs.forEach((q, qi) => {
+        checkQuestion(q, { file, stageId: `spares.${bucket}`, qi });
+      });
+    });
+
+    categories.push(cat);
+  }
+
+  const answerIndex = new Map();
+  function indexAnswer(q, label, catId) {
+    const kind = q.kind || 'standard';
+    if (kind === 'pick-one' || kind === 'spot-the-fake') return;
+    const ans = String(q.answer || '')
+      .trim()
+      .toLowerCase();
+    if (!ans) return;
+    const prev = answerIndex.get(ans);
+    if (prev && prev.catId !== catId) {
+      warn(
+        `duplicate answer across category families: "${ans.slice(0, 48)}" in ${prev.label} and ${label}`,
+      );
+    } else answerIndex.set(ans, { catId, label });
+  }
+  for (const file of [...listed].sort()) {
+    const cat = readJson(path.join(CATEGORIES_DIR, file), `data/categories/${file}`);
+    if (!cat) continue;
+    const catId = cat.id || file;
+    Object.entries(cat.stages || {}).forEach(([stageId, block]) => {
+      stageQuestions(block).forEach((q, qi) =>
+        indexAnswer(q, `${file} ${stageId} q${qi + 1}`, catId),
+      );
+    });
+  }
+
+  try {
+    compileCategories(categories);
+  } catch (e) {
+    err(`compile: ${e.message}`);
+  }
+
+  finish();
+}
+
+function finish() {
+  if (warnings.length) console.warn(warnings.join('\n'));
+  if (errors.length) {
+    console.error(errors.join('\n'));
+    process.exit(1);
+  }
+  console.log('check-data: OK');
+}
+
+main();

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Simplified from Wikimedia Commons File:Flag_of_the_Torres_Strait_Islanders.svg -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" role="img" aria-label="Torres Strait Islander flag">
+  <rect width="1200" height="120" fill="#009966"/>
+  <rect y="120" width="1200" height="360" fill="#1C4F9C"/>
+  <rect y="480" width="1200" height="120" fill="#009966"/>
+  <g transform="translate(600,300)">
+    <path fill="#FFFFFF" d="M-70,-90 L0,-20 L70,-90 L70,40 C70,110 0,140 0,140 C0,140 -70,110 -70,40 Z"/>
+    <path fill="#FFFFFF" d="M-28,-55 L28,-55 L28,-30 L-28,-30 Z"/>
+    <polygon fill="#FFFFFF" points="0,-115 12,-80 -12,-80"/>
+  </g>
+</svg>

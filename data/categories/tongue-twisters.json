@@ -1,0 +1,73 @@
+{
+  "id": "tongue-twisters",
+  "title": "Tongue twisters",
+  "stages": {
+    "s1": [
+      {
+        "prompt": "Sally sells six seashells for sixty cents by the seashore, so surely seawater sprays the stand. How many cents does each seashell sell for?",
+        "answer": "10",
+        "accept": [
+          "10 cents"
+        ],
+        "hostNotes": "Accept 10 cents / ten."
+      },
+      {
+        "prompt": "Fred fed Ted three vitamin-thick bread slices; Ted fed Fred four flat bread slices. How many more slices did Fred receive than he gave?",
+        "answer": "1",
+        "hostNotes": "Fred only"
+      },
+      {
+        "prompt": "A red lorry and a yellow lorry each load forty-four flour sacks on a tight schedule around a round roundabout. Half the red lorry's load rolls off. How many flour sacks stay on the red lorry?",
+        "answer": "22",
+        "hostNotes": "Half the load"
+      },
+      {
+        "prompt": "Six sick fish-and-chip shops on Greys Avenue sold sixty zebra-striped tomatoes before Tuesday tea; each shop sold the same tally. How many tomatoes did each shop sell?",
+        "answer": "10",
+        "hostNotes": "Kiwi-original"
+      },
+      {
+        "prompt": "Peter Piper picked a peck of pickled peppers from the herb patch — fresh herbs, not dried. A bushel holds four pecks. How many pecks fill half a bushel?",
+        "answer": "2",
+        "hostNotes": "Curve ball"
+      },
+      {
+        "prompt": "Six sleek swans swam swiftly south past six fish-and-chip shops; each shop shelled six small snails for sauce. How many snails shelled?",
+        "answer": "36",
+        "hostNotes": "Promoted from hard spares Dec 2026."
+      }
+    ],
+    "s2": [
+      {
+        "prompt": "She sells seashells on the seashore where the water washes worn shells: seven seashells for seventy-seven cents. Cents per seashell?",
+        "answer": "11",
+        "hostNotes": "Different numbers from Sally"
+      },
+      {
+        "prompt": "Fred fed Ted bread and Ted fed Fred bread, but Tuesday Ted fed Fred five bits while Fred fed Ted two. How many more bits did Fred receive than he gave?",
+        "answer": "3",
+        "hostNotes": "Asymmetry only"
+      },
+      {
+        "prompt": "Four kererū kept kiwi fruit in a deck-side garage; two trampers on the Kāpiti route took two kiwi fruit each. How many kiwi fruit left?",
+        "answer": "8",
+        "hostNotes": "Started twelve fruit"
+      },
+      {
+        "prompt": "Peter Piper's peck is one quarter of a bushel. Peck-picker Piper picks two full bushels of peppers. How many pecks?",
+        "answer": "8",
+        "hostNotes": "4 pecks per bushel"
+      },
+      {
+        "prompt": "Twenty-six zoo floats file past; zebras graze only at the zed float, with zucchini and zero tomatoes. How many floats feed the zebras?",
+        "answer": "1",
+        "hostNotes": "Curve ball — answer 1, not 26"
+      },
+      {
+        "prompt": "Irish wristwatch shop: three wristwatches for thirty-six euros. Euros each?",
+        "answer": "12",
+        "hostNotes": "Promoted from hard spares Dec 2026."
+      }
+    ]
+  }
+}

@@ -1,0 +1,138 @@
+{
+  "id": "counting-roots",
+  "title": "Counting roots",
+  "stages": {
+    "s1": [
+      {
+        "prompt": "One colour only (design / print)",
+        "answer": "Monochrome",
+        "hostNotes": "Mono- + chrōma"
+      },
+      {
+        "prompt": "Solo speech on stage",
+        "answer": "Monologue",
+        "hostNotes": "Mono- + logos"
+      },
+      {
+        "prompt": "Dull, single-tone delivery",
+        "answer": "Monotonous",
+        "hostNotes": "Mono- + tonos"
+      },
+      {
+        "prompt": "Speaks only one language",
+        "answer": "Monoglot",
+        "hostNotes": "Mono- + glōtta"
+      },
+      {
+        "prompt": "Cloistered figure; from Greek alone",
+        "answer": "Monk",
+        "hostNotes": "Monachos ← monos"
+      },
+      {
+        "prompt": "Known by one name only (e.g. Lorde)",
+        "answer": "Mononymous",
+        "hostNotes": "Promoted from Stage 1 hard spares Dec 2026."
+      }
+    ],
+    "s2": [
+      {
+        "prompt": "Dual-prescription field glasses",
+        "answer": "Bifocal binoculars"
+      },
+      {
+        "prompt": "Vowel slide shared by two languages",
+        "answer": "Bilingual diphthong"
+      },
+      {
+        "prompt": "Altarpiece showing two body forms",
+        "answer": "Dimorphic diptych"
+      },
+      {
+        "prompt": "Satirical figure with two party rosettes and two rings",
+        "answer": "Bipartisan bigamist"
+      },
+      {
+        "prompt": "Cartoon snack walking on two legs (hidden bis-)",
+        "answer": "Bipedal biscuit",
+        "hostNotes": "Curve ball: bis coctus"
+      },
+      {
+        "prompt": "Plane towing two-language banner",
+        "answer": "Bilingual biplane",
+        "hostNotes": "Promoted from Stage 2 hard spares Dec 2026."
+      }
+    ],
+    "s3": [
+      {
+        "prompt": "Pacific person fluent in many tongues with an open relationship",
+        "answer": "Polynesian polyamorous polyglot",
+        "hostNotes": "Not a caricature of a real colleague"
+      },
+      {
+        "prompt": "Colonial cnidarian with life-stage shape change",
+        "answer": "Polymorphic polygonal polyp"
+      },
+      {
+        "prompt": "Shapes pulsing different colours and beats",
+        "answer": "Polychromic polyrhythmic polygons",
+        "images": [
+          "assets/poly/polyrhythmic-polygons.gif"
+        ]
+      },
+      {
+        "prompt": "Scholar bust tagged with long words and pantheon",
+        "answer": "Polysyllabic polytheist polymath"
+      },
+      {
+        "prompt": "Singing Cyclops with many wives (myth cartoon)",
+        "answer": "Polyphonic polygamous Polyphemus",
+        "hostNotes": "Closer; Odysseus foe; all roots genuine"
+      },
+      {
+        "prompt": "Crystal grain under a microscope",
+        "answer": "Polycrystalline polymer polyhedron",
+        "hostNotes": "Promoted from Stage 3 hard spares Dec 2026."
+      }
+    ]
+  },
+  "spares": {
+    "hard": [
+      {
+        "prompt": "Known by one name only (e.g. Lorde)",
+        "answer": "Mononymous"
+      },
+      {
+        "prompt": "Egg-laying mammal order (platypus)",
+        "answer": "Monotreme"
+      },
+      {
+        "prompt": "\"Kissing disease\"",
+        "answer": "Mononucleosis"
+      },
+      {
+        "prompt": "Single large stone monument",
+        "answer": "Monolith"
+      },
+      {
+        "prompt": "Silent killer gas (single technical word)",
+        "answer": "Monoxide",
+        "hostNotes": "Host may require carbon monoxide as chat gloss only — scored word Monoxide if you use this spare"
+      },
+      {
+        "prompt": "One marriage partner (relationship style)",
+        "answer": "Monogamy",
+        "hostNotes": "Was s1-02"
+      },
+      {
+        "prompt": "Train on a single rail",
+        "answer": "Monorail",
+        "hostNotes": "Was s1-04"
+      },
+      {
+        "prompt": "Board game; one seller (Greek roots)",
+        "answer": "Monopoly",
+        "hostNotes": "Was s1-06"
+      }
+    ]
+  }
+}
