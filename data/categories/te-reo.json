@@ -6,7 +6,9 @@
       {
         "prompt": "kai",
         "answer": "food",
-        "hostNotes": "Te Aka — kai"
+        "hostNotes": [
+          "Te Aka: kai"
+        ]
       },
       {
         "prompt": "aroha",
@@ -14,12 +16,17 @@
         "accept": [
           "love"
         ],
-        "hostNotes": "Accept love. Te Aka — aroha"
+        "hostNotes": [
+          "Accept love",
+          "Te Aka: aroha"
+        ]
       },
       {
         "prompt": "mahi",
         "answer": "work",
-        "hostNotes": "Te Aka — mahi"
+        "hostNotes": [
+          "Te Aka: mahi"
+        ]
       },
       {
         "prompt": "waka",
@@ -27,12 +34,17 @@
         "accept": [
           "canoe"
         ],
-        "hostNotes": "Accept canoe or vehicle. Te Aka — waka"
+        "hostNotes": [
+          "Accept canoe or vehicle",
+          "Te Aka: waka"
+        ]
       },
       {
         "prompt": "puku",
         "answer": "stomach / belly",
-        "hostNotes": "Te Aka — puku"
+        "hostNotes": [
+          "Te Aka: puku"
+        ]
       },
       {
         "prompt": "hui",
@@ -40,24 +52,37 @@
         "accept": [
           "gathering"
         ],
-        "hostNotes": "Also: gathering. Promoted from Stage 1 hard spares Dec 2026. Te Aka — hui"
+        "hostNotes": [
+          "Also: gathering",
+          "Te Aka: hui"
+        ],
+        "editorNotes": [
+          "Promoted from Stage 1 hard spares Dec 2026"
+        ]
       }
     ],
     "s2": [
       {
         "prompt": "Aotearoa",
         "answer": "New Zealand",
-        "hostNotes": "Te Aka — Aotearoa"
+        "hostNotes": [
+          "Te Aka: Aotearoa"
+        ]
       },
       {
         "prompt": "Te Whanganui-a-Tara",
         "answer": "Wellington",
-        "hostNotes": "Capital. NZ Gazetteer"
+        "hostNotes": [
+          "Capital",
+          "NZ Gazetteer"
+        ]
       },
       {
         "prompt": "Te Ika-a-Māui",
         "answer": "North Island",
-        "hostNotes": "Te Aka — Te Ika-a-Māui"
+        "hostNotes": [
+          "Te Aka: Te Ika-a-Māui"
+        ]
       },
       {
         "prompt": "Rakiura",
@@ -65,7 +90,9 @@
         "accept": [
           "Stewart Island"
         ],
-        "hostNotes": "Accept Stewart Island or Rakiura."
+        "hostNotes": [
+          "Accept Stewart Island or Rakiura."
+        ]
       },
       {
         "prompt": "Aoraki",
@@ -73,12 +100,19 @@
         "accept": [
           "Mount Cook"
         ],
-        "hostNotes": "Accept Mount Cook."
+        "hostNotes": [
+          "Accept Mount Cook."
+        ]
       },
       {
         "prompt": "Ōtepoti",
         "answer": "Dunedin",
-        "hostNotes": "Promoted from Stage 2 easy spares Dec 2026. Te Aka — Ōtepoti"
+        "hostNotes": [
+          "Te Aka: Ōtepoti"
+        ],
+        "editorNotes": [
+          "Promoted from Stage 2 easy spares Dec 2026"
+        ]
       }
     ],
     "s3": [
@@ -88,7 +122,11 @@
         "accept": [
           "two lakes"
         ],
-        "hostNotes": "Roto (lake) + rua (two). Accept two lakes. Full lake name: Te Rotorua-nui-a-Kahumatamomoe. Te Aka — Rotorua"
+        "hostNotes": [
+          "Roto (lake) + rua (two)",
+          "Accept two lakes",
+          "Full lake name: Te Rotorua-nui-a-Kahumatamomoe"
+        ]
       },
       {
         "prompt": "Taupō-nui-a-Tia",
@@ -96,7 +134,10 @@
         "accept": [
           "great cloak of Tia"
         ],
-        "hostNotes": "Lake Taupō / town Taupō; not shoulder (that was a bad gloss). Accept great cloak of Tia. Explorer Tia named the lake. Te Aka — Taupō · Wikipedia – Taupō (literary gloss of Taupō-nui-a-Tia)"
+        "hostNotes": [
+          "Lake Taupō / town Taupō",
+          "not shoulder (that was a bad gloss). Accept great cloak of Tia. Explorer Tia"
+        ]
       },
       {
         "prompt": "Whakatāne",
@@ -104,7 +145,11 @@
         "accept": [
           "like a man"
         ],
-        "hostNotes": "From Wairaka: Kia whakatāne au i ahau (“I will act like a man”). Accept like a man / I will act like a man. Te Aka — Whakatāne · Wikipedia – Whakatāne"
+        "hostNotes": [
+          "From Wairaka: Kia whakatāne au i ahau (“I will act like a man”)",
+          "Accept like a man / I will act like a man",
+          "Te Aka: Whakatāne · Wikipedia – Whakatāne"
+        ]
       },
       {
         "prompt": "Waitematā",
@@ -112,17 +157,29 @@
         "accept": [
           "the obsidian waters"
         ],
-        "hostNotes": "Wai (water) + matā (obsidian). Accept the obsidian waters. “Sparkling water” is a common folk gloss; host: score obsidian only unless you warn the room. Te Aka — Waitematā · Wikipedia – Waitematā Harbour"
+        "hostNotes": [
+          "Wai (water) + matā (obsidian). Accept the obsidian waters. “Sparkling water” is a common",
+          "score obsidian only unless you warn the room. Te Aka: Waitematā · Wikipedia"
+        ]
       },
       {
         "prompt": "What does the name Aotearoa mean in English?",
         "answer": "land of the long white cloud",
-        "hostNotes": "Contested etymology; host: accept this phrase only. Te Aka — Aotearoa · NZHistory — Origins of Aotearoa"
+        "hostNotes": [
+          "Contested etymology",
+          "accept this phrase only. Te Aka: Aotearoa · NZHistory: Origins of Aotearoa"
+        ]
       },
       {
         "prompt": "Ōtautahi",
         "answer": "place of Tautahi",
-        "hostNotes": "Also Stage 2 → Christchurch. Promoted from Stage 3 hard spares Dec 2026. Te Aka — Ōtautahi"
+        "hostNotes": [
+          "Also Stage 2 → Christchurch",
+          "Te Aka: Ōtautahi"
+        ],
+        "editorNotes": [
+          "Promoted from Stage 3 hard spares Dec 2026"
+        ]
       }
     ]
   }

@@ -7,7 +7,9 @@
       {
         "prompt": "First question prompt",
         "answer": "Answer",
-        "hostNotes": "Optional host-only notes"
+        "hostNotes": [
+          "Optional host-only notes"
+        ]
       },
       {
         "prompt": "Second question",

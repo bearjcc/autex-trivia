@@ -1,0 +1,342 @@
+/* Presenter view on the host laptop. Loads after style.css and reuses its tokens and fonts. */
+
+html:has(body.presenter-mode) {
+  font-size: clamp(16px, 1.25vw, 26px);
+}
+
+html:has(body.presenter-mode),
+body.presenter-mode {
+  overflow: auto;
+}
+
+.presenter-mode #app {
+  height: auto;
+  min-height: 100vh;
+  padding: 0;
+  overflow: visible;
+  display: block;
+}
+
+.presenter-mode .toolbar {
+  display: none;
+}
+
+.presenter-shell {
+  min-height: 100vh;
+  padding: 1.1rem 2rem 7rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.75rem;
+}
+
+/* Top bar: category, position, timer. Kept quiet. */
+
+.presenter-bar {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1rem 2rem;
+}
+
+.presenter-bar-title {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.4rem 0.9rem;
+  min-width: 0;
+}
+
+.presenter-pips {
+  display: inline-flex;
+  gap: 0.3rem;
+}
+
+.presenter-pip {
+  width: 0.6rem;
+  height: 0.6rem;
+  border-radius: 50%;
+  background: var(--accent);
+}
+
+.presenter-category {
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  font-weight: 700;
+  line-height: 1.1;
+}
+
+.presenter-position,
+.presenter-timer {
+  font-size: 1.05rem;
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Main: cue (hero) on the left, mirror of the projector slide on the right. */
+
+.presenter-main {
+  flex: 1;
+  display: grid;
+  grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+  gap: 2rem 3rem;
+  align-items: start;
+}
+
+.presenter-cue {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 1.75rem;
+  min-width: 0;
+}
+
+.presenter-cue:only-child {
+  grid-column: 1 / -1;
+}
+
+.presenter-answer-row {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.25rem;
+}
+
+.presenter-answer {
+  margin: 0;
+  color: var(--accent);
+  font-family: var(--font-display);
+  font-size: 3.4rem;
+  font-weight: 700;
+  line-height: 1.02;
+}
+
+.presenter-onscreen {
+  font-size: 1rem;
+  color: var(--muted);
+  white-space: nowrap;
+}
+
+.presenter-onscreen--live {
+  padding: 0.15rem 0.65rem;
+  border-radius: 999px;
+  background: var(--accent);
+  color: var(--bg);
+  font-weight: 600;
+}
+
+.presenter-notes-list {
+  margin: 0;
+  padding-left: 1.4rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.1rem;
+  font-size: 1.6rem;
+  line-height: 1.3;
+}
+
+.presenter-notes-item::marker {
+  color: var(--muted);
+}
+
+.presenter-intro {
+  margin: 0;
+  max-width: 48rem;
+  font-size: 1.8rem;
+  line-height: 1.35;
+}
+
+.presenter-slide {
+  min-width: 0;
+  padding-left: 2rem;
+  border-left: 2px solid var(--rule);
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+}
+
+.presenter-overlay {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 1.6rem;
+  font-weight: 700;
+}
+
+.presenter-question {
+  margin: 0;
+  font-size: 1.3rem;
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+.presenter-options {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+  font-size: 1.2rem;
+}
+
+.presenter-letter {
+  display: inline-block;
+  min-width: 1.4em;
+  font-weight: 600;
+}
+
+/* Board picker mirrors the 3x3 projector grid. */
+
+.presenter-tiles {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-auto-rows: minmax(4.5rem, auto);
+  gap: 0.4rem;
+}
+
+.presenter-tile {
+  font-family: var(--font-display);
+  font-size: 1.35rem;
+  font-weight: 700;
+  line-height: 1.1;
+  padding: 0.5rem 0.75rem;
+  border: none;
+  background: var(--tile);
+  color: var(--text);
+  cursor: pointer;
+}
+
+.presenter-tile:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+
+.presenter-tile:not(:disabled):hover,
+.presenter-tile:focus-visible {
+  background: var(--tile-hover);
+  outline: 3px solid var(--accent);
+  outline-offset: -3px;
+}
+
+/* Scores */
+
+.presenter-scores {
+  width: 100%;
+  max-width: 40rem;
+  font-family: var(--font-display);
+  font-weight: 700;
+}
+
+.presenter-scores-line {
+  display: grid;
+  grid-template-columns: 1fr 5rem 5rem;
+  gap: 1rem;
+  align-items: baseline;
+  padding: 0.45rem 0;
+  border-bottom: 1px solid var(--rule);
+  font-size: 1.6rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.presenter-scores-line > span:not(:first-child) {
+  text-align: right;
+}
+
+.presenter-scores-head {
+  font-family: var(--font-text);
+  font-weight: 400;
+  font-size: 1rem;
+  color: var(--muted);
+}
+
+.presenter-scores-name {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.presenter-scores-line--leader .presenter-scores-total {
+  color: var(--accent);
+}
+
+/* Buttons */
+
+.presenter-action,
+.presenter-controls-fixed button {
+  font-family: var(--font-display);
+  font-weight: 700;
+  border: none;
+  color: var(--text);
+  cursor: pointer;
+}
+
+.presenter-action {
+  font-size: 1.35rem;
+  padding: 0.55rem 1.6rem;
+  background: var(--tile);
+}
+
+.presenter-action:hover,
+.presenter-action:focus-visible,
+.presenter-controls-fixed button:hover,
+.presenter-controls-fixed button:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.presenter-controls-fixed {
+  position: fixed;
+  right: 1.5rem;
+  bottom: 1.25rem;
+  z-index: 20;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.presenter-next {
+  margin: 0 0.75rem 0 0;
+  max-width: 22rem;
+  text-align: right;
+  font-size: 1rem;
+  line-height: 1.3;
+  color: var(--muted);
+}
+
+.presenter-back {
+  font-size: 1.4rem;
+  padding: 0.75rem 1.6rem;
+  background: var(--tile-back);
+}
+
+.presenter-advance {
+  font-size: 1.8rem;
+  padding: 0.75rem 3rem;
+  background: var(--tile);
+}
+
+.presenter-waiting {
+  max-width: 36rem;
+  margin: 0 auto;
+  padding: 30vh 1.5rem 0;
+  font-size: 1.3rem;
+  line-height: 1.5;
+  text-align: center;
+}
+
+@media (max-width: 900px) {
+  .presenter-shell {
+    padding: 1rem 1.25rem 7rem;
+  }
+
+  .presenter-main {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .presenter-slide {
+    padding: 1.25rem 0 0;
+    border-left: none;
+    border-top: 2px solid var(--rule);
+  }
+
+  .presenter-next {
+    display: none;
+  }
+}

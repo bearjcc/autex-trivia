@@ -9,7 +9,9 @@
         "images": [
           "assets/flags/fiji.svg"
         ],
-        "hostNotes": "Pacific warm-up"
+        "hostNotes": [
+          "Pacific warm-up"
+        ]
       },
       {
         "prompt": "Name the country",
@@ -17,7 +19,9 @@
         "images": [
           "assets/flags/malaysia.svg"
         ],
-        "hostNotes": "Cultural nod"
+        "hostNotes": [
+          "Cultural nod"
+        ]
       },
       {
         "prompt": "Name the country",
@@ -39,7 +43,9 @@
         "images": [
           "assets/flags/tino-rangatiratanga.svg"
         ],
-        "hostNotes": "Curve ball — not a UN state"
+        "hostNotes": [
+          "Curve ball: not a UN state"
+        ]
       },
       {
         "prompt": "Name the country",
@@ -47,7 +53,12 @@
         "images": [
           "assets/flags/nepal.svg"
         ],
-        "hostNotes": "Non-rectangular flag; promoted from Stage 1 hard spares Dec 2026."
+        "hostNotes": [
+          "Non-rectangular flag"
+        ],
+        "editorNotes": [
+          "promoted from Stage 1 hard spares Dec 2026"
+        ]
       }
     ],
     "s2": [
@@ -57,7 +68,9 @@
         "images": [
           "assets/flags/outlines/italy.svg"
         ],
-        "hostNotes": "Boot shape"
+        "hostNotes": [
+          "Boot shape"
+        ]
       },
       {
         "prompt": "Name the country (outline)",
@@ -65,7 +78,9 @@
         "images": [
           "assets/flags/outlines/madagascar.svg"
         ],
-        "hostNotes": "Not Japan — 日本 reserved for Stage 3"
+        "hostNotes": [
+          "Not Japan: 日本 reserved for Stage 3"
+        ]
       },
       {
         "prompt": "Name the state / island (outline)",
@@ -87,7 +102,9 @@
         "images": [
           "assets/flags/outlines/sri-lanka.svg"
         ],
-        "hostNotes": "Curve ball"
+        "hostNotes": [
+          "Curve ball"
+        ]
       },
       {
         "prompt": "Name the country (outline)",
@@ -95,39 +112,57 @@
         "images": [
           "assets/flags/outlines/malta.svg"
         ],
-        "hostNotes": "Promoted from Stage 2 hard spares Dec 2026."
+        "editorNotes": [
+          "Promoted from Stage 2 hard spares Dec 2026.",
+          "Promoted from Stage 2 hard spares Dec 2026"
+        ]
       }
     ],
     "s3": [
       {
         "prompt": "中国",
         "answer": "China",
-        "hostNotes": "Cultural nod — Zhōngguó"
+        "hostNotes": [
+          "Cultural nod: Zhōngguó"
+        ]
       },
       {
         "prompt": "日本",
         "answer": "Japan",
-        "hostNotes": "Nippon / Nihon"
+        "hostNotes": [
+          "Nippon / Nihon"
+        ]
       },
       {
         "prompt": "Ελλάδα",
         "answer": "Greece",
-        "hostNotes": "Elláda"
+        "hostNotes": [
+          "Elláda"
+        ]
       },
       {
         "prompt": "한국",
         "answer": "Korea",
-        "hostNotes": "Usually South Korea in NZ context"
+        "hostNotes": [
+          "Usually South Korea in NZ context"
+        ]
       },
       {
         "prompt": "España",
         "answer": "Spain",
-        "hostNotes": "Curve ball"
+        "hostNotes": [
+          "Curve ball"
+        ]
       },
       {
         "prompt": "ישראל",
         "answer": "Israel",
-        "hostNotes": "Yisrael; promoted from Stage 3 hard spares Dec 2026."
+        "hostNotes": [
+          "Yisrael"
+        ],
+        "editorNotes": [
+          "promoted from Stage 3 hard spares Dec 2026"
+        ]
       }
     ]
   },
@@ -139,7 +174,9 @@
         "images": [
           "assets/flags/nepal.svg"
         ],
-        "hostNotes": "Non-rectangular flag"
+        "hostNotes": [
+          "Non-rectangular flag"
+        ]
       },
       {
         "prompt": "Name the country",
@@ -161,7 +198,9 @@
         "images": [
           "assets/flags/tokelau.svg"
         ],
-        "hostNotes": "NZ territory"
+        "hostNotes": [
+          "NZ territory"
+        ]
       },
       {
         "prompt": "Name the country",
@@ -176,7 +215,9 @@
         "images": [
           "assets/flags/bhutan.svg"
         ],
-        "hostNotes": "Flag spare only — not on Stage 2 board (outline spare is Malta/Bahrain)"
+        "editorNotes": [
+          "Flag spare only, not on Stage 2 board (outline spare is Malta/Bahrain)"
+        ]
       },
       {
         "prompt": "Name the people",
@@ -184,7 +225,9 @@
         "images": [
           "assets/flags/torres-strait.svg"
         ],
-        "hostNotes": "SOURCES.md"
+        "hostNotes": [
+          "SOURCES.md"
+        ]
       },
       {
         "prompt": "Name the country (trap)",
@@ -192,7 +235,9 @@
         "images": [
           "assets/flags/congo-republic.svg"
         ],
-        "hostNotes": "Not DRC"
+        "hostNotes": [
+          "Not DRC"
+        ]
       },
       {
         "prompt": "Name the people",
@@ -227,7 +272,9 @@
         "images": [
           "assets/flags/brazil.svg"
         ],
-        "hostNotes": "Was s1-02"
+        "hostNotes": [
+          "Was s1-02"
+        ]
       },
       {
         "prompt": "Name the country",
@@ -235,7 +282,9 @@
         "images": [
           "assets/flags/niue.svg"
         ],
-        "hostNotes": "Was s1-04"
+        "hostNotes": [
+          "Was s1-04"
+        ]
       },
       {
         "prompt": "Name the country",
@@ -243,7 +292,9 @@
         "images": [
           "assets/flags/vanuatu.svg"
         ],
-        "hostNotes": "Was s1-06"
+        "hostNotes": [
+          "Was s1-06"
+        ]
       },
       {
         "prompt": "Name the country (outline)",
@@ -265,7 +316,10 @@
         "images": [
           "assets/flags/outlines/tonga.svg"
         ],
-        "hostNotes": "Add fetch when needed; not Fiji"
+        "hostNotes": [
+          "Add fetch when needed",
+          "not Fiji"
+        ]
       },
       {
         "prompt": "Name the country (outline)",
@@ -273,7 +327,9 @@
         "images": [
           "assets/flags/outlines/samoa.svg"
         ],
-        "hostNotes": "Was s2-04"
+        "hostNotes": [
+          "Was s2-04"
+        ]
       },
       {
         "prompt": "Name the country (outline)",
@@ -281,7 +337,9 @@
         "images": [
           "assets/flags/outlines/chile.svg"
         ],
-        "hostNotes": "Was s2-06"
+        "hostNotes": [
+          "Was s2-06"
+        ]
       },
       {
         "prompt": "Name the country (outline)",
@@ -289,7 +347,9 @@
         "images": [
           "assets/flags/outlines/iceland.svg"
         ],
-        "hostNotes": "Was s2-07"
+        "hostNotes": [
+          "Was s2-07"
+        ]
       }
     ]
   }

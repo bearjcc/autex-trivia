@@ -63,6 +63,7 @@ await curlCheck(`${base}index.html`, 200, 'text/html');
 await curlCheck(`${base}data/categories.json`, 200, 'application/json');
 await curlCheck(`${base}site/app.js`, 200, 'javascript');
 await curlCheck(`${base}assets/flags/fiji.svg`, 200, 'svg');
+await curlCheck(`${base}site/fonts/Barlow-Regular.woff2`, 200, 'font/woff2');
 
 if (!process.env.SKIP_E2E) {
   const e2e = spawn(

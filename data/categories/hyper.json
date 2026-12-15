@@ -10,7 +10,9 @@
       {
         "prompt": "Clickable text on a web page",
         "answer": "Hyperlink",
-        "hostNotes": "Design-adjacent"
+        "hostNotes": [
+          "Design-adjacent"
+        ]
       },
       {
         "prompt": "Opposite of hypothermic",
@@ -19,7 +21,9 @@
           "hyperthermia",
           "hyperthermic"
         ],
-        "hostNotes": "Accept hyperthermia or hyperthermic"
+        "hostNotes": [
+          "Accept hyperthermia or hyperthermic"
+        ]
       },
       {
         "prompt": "High blood pressure",
@@ -28,12 +32,20 @@
       {
         "prompt": "World's tallest known living tree, a California coast redwood",
         "answer": "Hyperion",
-        "hostNotes": "Curve ball: hy-PEER-ee-ən, not \"HY-per-ion\". Wikipedia – Hyperion (tree))"
+        "hostNotes": [
+          "Curve ball: hy-PEER-ee-ən, not HY-per-ion",
+          "Coast redwood, tallest known living tree"
+        ]
       },
       {
         "prompt": "Rocket fuels that ignite on contact",
         "answer": "Hypergolic",
-        "hostNotes": "Promoted from hard spares Dec 2026. Wikipedia – Hypergolic propellant"
+        "hostNotes": [
+          "Wikipedia – Hypergolic propellant"
+        ],
+        "editorNotes": [
+          "Promoted from hard spares Dec 2026"
+        ]
       }
     ]
   },
@@ -42,19 +54,27 @@
       {
         "prompt": "Rocket fuels that ignite on contact",
         "answer": "Hypergolic",
-        "hostNotes": "Coined with hyper- + fuel sense; Wikipedia – Hypergolic propellant"
+        "hostNotes": [
+          "Coined with hyper- + fuel sense",
+          "Wikipedia: Hypergolic propellant"
+        ]
       }
     ],
     "easy": [
       {
         "prompt": "Exaggeration as a figure of speech",
         "answer": "Hyperbole",
-        "hostNotes": "Was hyper-02"
+        "hostNotes": [
+          "Was hyper-02"
+        ]
       },
       {
         "prompt": "A Pringle is a ___ paraboloid",
         "answer": "Hyperbolic",
-        "hostNotes": "Geometry sense; was hyper-04"
+        "hostNotes": [
+          "Geometry sense",
+          "was hyper-04"
+        ]
       }
     ]
   }

@@ -9,39 +9,59 @@
         "accept": [
           "isopropanol"
         ],
-        "hostNotes": "Accept isopropanol. Wikipedia – Isopropyl alcohol"
+        "hostNotes": [
+          "Accept isopropanol",
+          "Wikipedia – Isopropyl alcohol"
+        ]
       },
       {
         "prompt": "Triangle with two equal sides",
         "answer": "Isosceles",
-        "hostNotes": "Iso- + skelos (leg)."
+        "hostNotes": [
+          "Iso- + skelos (leg)."
+        ]
       },
       {
         "prompt": "Lines on a weather map joining equal pressure",
         "answer": "Isobar",
-        "hostNotes": "Iso- + baros (pressure)."
+        "hostNotes": [
+          "Iso- + baros (pressure)."
+        ]
       },
       {
         "prompt": "Camera sensitivity setting (acronym)",
         "answer": "ISO",
-        "hostNotes": "Pronounced eye-ess-oh. ISO – About us"
+        "hostNotes": [
+          "Pronounced eye-ess-oh",
+          "ISO – About us"
+        ]
       },
       {
         "prompt": "Different properties in different directions, like wood grain",
         "answer": "Anisotropic",
-        "hostNotes": "Curve ball: an- + iso- + tropos."
+        "hostNotes": [
+          "Curve ball: an- + iso- + tropos."
+        ]
       },
       {
         "prompt": "Pupils of unequal size",
         "answer": "Anisocoria",
-        "hostNotes": "Promoted from hard spares Dec 2026. An- + iso- + korē (pupil)."
+        "hostNotes": [
+          "An- + iso- + korē (pupil)."
+        ],
+        "editorNotes": [
+          "Promoted from hard spares Dec 2026"
+        ]
       }
     ],
     "s3": [
       {
         "prompt": "Map line joining equal temperature",
         "answer": "Isotherm",
-        "hostNotes": "Promoted from easy spares Dec 2026."
+        "editorNotes": [
+          "Promoted from easy spares Dec 2026.",
+          "Promoted from easy spares Dec 2026"
+        ]
       },
       {
         "prompt": "Crustacean group including woodlice",
@@ -58,7 +78,9 @@
       {
         "prompt": "Foam plastic precursor (e.g. MDI)",
         "answer": "Diisocyanate",
-        "hostNotes": "Curve ball"
+        "hostNotes": [
+          "Curve ball"
+        ]
       },
       {
         "prompt": "Atom variant with same element, different neutrons",
@@ -71,12 +93,20 @@
       {
         "prompt": "Pupils of unequal size",
         "answer": "Anisocoria",
-        "hostNotes": "An- + iso- + korē (pupil). Wikipedia – Anisocoria"
+        "hostNotes": [
+          "An- + iso- + korē (pupil)",
+          "Wikipedia: Anisocoria"
+        ]
       },
       {
         "prompt": "Chemical used to make polyurethane foam (e.g. MDI, TDI)",
         "answer": "Diisocyanate",
-        "hostNotes": "Di- + iso-cyanate; iso- marks the isomeric cyanate group in organic chemistry. Accept methylene diphenyl diisocyanate as example. Wikipedia – Isocyanate · Wikipedia – MDI",
+        "hostNotes": [
+          "Di- + iso-cyanate",
+          "iso- marks the isomeric cyanate group in organic chemistry",
+          "Accept methylene diphenyl diisocyanate as example",
+          "Wikipedia: Isocyanate; Wikipedia: MDI"
+        ],
         "accept": [
           "methylene diphenyl diisocyanate"
         ]
@@ -86,27 +116,38 @@
       {
         "prompt": "Map line joining equal temperature",
         "answer": "Isotherm",
-        "hostNotes": "Iso- + thermē; parallels iso-05 — swap only if you drop isobar/isotherm pair on one board"
+        "hostNotes": [
+          "Iso- + thermē",
+          "parallels iso-05, swap only if you drop isobar/isotherm pair on one board"
+        ]
       },
       {
         "prompt": "Crustacean group incl. woodlice",
         "answer": "Isopod",
-        "hostNotes": "Iso- + pous (foot)"
+        "hostNotes": [
+          "Iso- + pous (foot)"
+        ]
       },
       {
         "prompt": "Sports-drink category (e.g. Powerade)",
         "answer": "Isotonic",
-        "hostNotes": "Was iso-02"
+        "hostNotes": [
+          "Was iso-02"
+        ]
       },
       {
         "prompt": "Drawing style with 120° axes",
         "answer": "Isometric",
-        "hostNotes": "Was iso-04"
+        "hostNotes": [
+          "Was iso-04"
+        ]
       },
       {
         "prompt": "Atom variant with same element, different neutrons",
         "answer": "Isotope",
-        "hostNotes": "Was iso-06"
+        "hostNotes": [
+          "Was iso-06"
+        ]
       }
     ]
   }

@@ -22,12 +22,17 @@
       {
         "prompt": "Element 109, named after a physicist who helped discover nuclear fission",
         "answer": "Meitnerium",
-        "hostNotes": "Curve ball"
+        "hostNotes": [
+          "Curve ball"
+        ]
       },
       {
         "prompt": "Meringue dessert named after a Russian ballerina",
         "answer": "Pavlova",
-        "hostNotes": "Promoted from Stage 1 cut spares Dec 2026."
+        "editorNotes": [
+          "Promoted from Stage 1 cut spares Dec 2026.",
+          "Promoted from Stage 1 cut spares Dec 2026"
+        ]
       }
     ],
     "s2": [
@@ -41,43 +46,64 @@
         "accept": [
           "Lake Victoria"
         ],
-        "hostNotes": "Accept Lake Victoria as the place"
+        "hostNotes": [
+          "Accept Lake Victoria as the place"
+        ]
       },
       {
         "prompt": "Sound the Interislander sails through to Picton",
         "answer": "Queen Charlotte",
-        "hostNotes": "Queen Charlotte Sound"
+        "hostNotes": [
+          "Queen Charlotte Sound"
+        ]
       },
       {
         "prompt": "1850s women's trousers worn under a skirt",
         "answer": "Amelia Bloomer",
-        "hostNotes": "Bloomers"
+        "hostNotes": [
+          "Bloomers"
+        ]
       },
       {
         "prompt": "Raised-dot writing system for touch reading",
         "answer": "Louis Braille",
-        "hostNotes": "Curve ball · Wikipedia – Louis Braille"
+        "hostNotes": [
+          "Curve ball · Wikipedia – Louis Braille"
+        ]
       },
       {
         "prompt": "NASA's newest flagship space telescope",
         "answer": "Nancy Grace Roman",
-        "hostNotes": "Promoted from hard spares Dec 2026. Roman Space Telescope."
+        "hostNotes": [
+          "Roman Space Telescope."
+        ],
+        "editorNotes": [
+          "Promoted from hard spares Dec 2026"
+        ]
       }
     ],
     "s3": [
       {
-        "prompt": "The acoustics unit sabin measures absorption: one metric sabin equals one square metre of perfectly absorbing surface; the imperial sabin uses one square foot — named for whom?",
+        "prompt": "The acoustics unit sabin measures absorption: one metric sabin equals one square metre of perfectly absorbing surface; the imperial sabin uses one square foot, named for whom?",
         "answer": "Wallace Sabine",
         "accept": [
           "Sabine",
           "Wallace Clement Sabine"
         ],
-        "hostNotes": "Also: Sabine, Wallace Clement Sabine. Father of architectural acoustics (Harvard, 1890s–); sabin = absorption of one unit area of open window. Not NRC (design deep cuts). ASTM / ASA usage; metric vs imperial definitions differ by area basis (m² vs ft²)."
+        "hostNotes": [
+          "Also: Sabine, Wallace Clement Sabine",
+          "Father of architectural acoustics (Harvard, 1890s, )",
+          "sabin = absorption of one unit area of open window Not NRC"
+        ]
       },
       {
-        "prompt": "The non-SI radioactivity unit curie (3.7×10¹⁰ disintegrations per second) was named at the 1910 International Congress of Radiology — for whom?",
+        "prompt": "The non-SI radioactivity unit curie (3.7×10¹⁰ disintegrations per second) was named at the 1910 International Congress of Radiology, for whom?",
         "answer": "Curie",
-        "hostNotes": "Accept: Curie, Marie Curie, Pierre Curie, the Curies (any listed form scores). Host: The 1910 Congress voted the name in honour of Pierre Curie (d. 1906); Marie was present; many later accounts treat the unit as memorialising both, and attribution to Marie vs Pierre alone is historically disputed — do not debate at the table; accept any row answer above. Meitnerium is S1-05 (Lise Meitner, element not unit). Quinn (1995) Marie Curie; standard histories of radiology units."
+        "hostNotes": [
+          "Accept: Curie, Marie Curie, Pierre Curie, the Curies (any listed form scores)",
+          "The 1910 Congress voted the name in honour of Pierre Curie",
+          "Marie was present many later accounts treat the unit as memorialising both,"
+        ]
       },
       {
         "prompt": "The bel and decibel used in acoustics and audio are named for which telephone inventor?",
@@ -85,7 +111,10 @@
         "accept": [
           "Bell"
         ],
-        "hostNotes": "Also: Bell. Bel = log₁₀ power ratio; decibel = one tenth of a bel."
+        "hostNotes": [
+          "Also: Bell. Bel = log₁₀ power ratio",
+          "decibel = one tenth of a bel."
+        ]
       },
       {
         "prompt": "The Apgar score (0–10) given to newborns minutes after birth honours which American anaesthesiologist?",
@@ -93,7 +122,10 @@
         "accept": [
           "Apgar"
         ],
-        "hostNotes": "Also: Apgar. Obstetric quick assessment, 1952."
+        "hostNotes": [
+          "Also: Apgar",
+          "Obstetric quick assessment, 1952."
+        ]
       },
       {
         "prompt": "ESA’s ExoMars rover, built for Mars drilling, is named for which crystallographer whose Photo 51 helped reveal DNA’s structure?",
@@ -101,7 +133,10 @@
         "accept": [
           "Franklin"
         ],
-        "hostNotes": "Also: Franklin. ESA ExoMars Rosalind Franklin rover; overlaps theme with hard spare but distinct prompt. ESA – ExoMars"
+        "hostNotes": [
+          "Also: Franklin. ESA ExoMars Rosalind Franklin rover",
+          "overlaps theme with hard spare but distinct prompt. ESA – ExoMars"
+        ]
       },
       {
         "prompt": "Which British surveyor-general of India is the world's highest peak named after?",
@@ -109,7 +144,13 @@
         "accept": [
           "Everest"
         ],
-        "hostNotes": "Peak English name is Mount Everest; this clue asks for the person. Promoted from hard spares Dec 2026."
+        "hostNotes": [
+          "Peak English name is Mount Everest",
+          "This clue asks for the surveyor, not the mountain"
+        ],
+        "editorNotes": [
+          "Promoted from hard spares Dec 2026"
+        ]
       }
     ]
   }

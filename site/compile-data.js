@@ -30,6 +30,13 @@
       .replace(/\s+/g, ' ');
   }
 
+  function normalizeHostNotes(raw) {
+    if (!raw) return [];
+    if (Array.isArray(raw)) return raw.map((s) => String(s).trim()).filter(Boolean);
+    if (typeof raw === 'string' && raw.trim()) return [raw.trim()];
+    return [];
+  }
+
   function resolveAnswerText(q, options) {
     const texts = options.map((o) => (typeof o === 'string' ? o : o.text));
     let raw = String(q.answer ?? '').trim();
@@ -59,7 +66,7 @@
       spotOptions: null,
       spotImages: null,
       images: [],
-      hostNotes: q.hostNotes || '',
+      hostNotes: normalizeHostNotes(q.hostNotes),
     };
 
     if (kind === 'pick-one' || kind === 'spot-the-fake') {

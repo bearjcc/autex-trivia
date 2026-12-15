@@ -19,9 +19,17 @@ Open the category JSON. Each stage (`s1`, `s2`, `s3`) must have **exactly six** 
   "prompt": "Name the country",
   "answer": "Fiji",
   "images": ["assets/flags/fiji.svg"],
-  "hostNotes": "Optional host-only line"
+  "hostNotes": [
+    "Fiji: Pacific republic, Suva is the capital"
+  ]
 }
 ```
+
+`hostNotes` is an **array of short strings** (presenter shows them as bullets). Keep each line scannable at a glance (about twelve words; cue words first). Put accepted spellings, the memory cue, and why each pick-one option is real or fake here. A plain string still loads in older exports, but new edits should use an array.
+
+Optional `editorNotes` (same array shape) is for repo editors only: promotion history, spare IDs, audit paper trails. It is never shown in the game or presenter UI.
+
+Do not use em dashes in question copy; use a comma, colon, full stop, or parentheses.
 
 Omit keys you do not need (`accept`, `images`, `hostNotes`, etc.).
 
@@ -57,9 +65,15 @@ The projector **shuffles option order on each page load**. Letters A, B, C are a
     { "text": "Another real one" }
   ],
   "answer": "Fake phrase",
-  "hostNotes": "Why the fake is fake"
+  "hostNotes": [
+    "Fake phrase: FAKE, why it is made up",
+    "Real phrase: real, short cue",
+    "Another real one: real, short cue"
+  ]
 }
 ```
+
+List the fake or correct option first and mark it clearly (`FAKE` or `real`). One bullet per option, using each option’s label text.
 
 ## Spot-the-fake (logo or image grid)
 
@@ -123,6 +137,12 @@ GitHub Pages serves over HTTP. Optional: `python3 -m http.server 8080` from the 
 4. **Shuffle** — button or **S** / **0** on the board when available.
 5. **Settings (H)** — host notes, edit teams, fix scores, export/import progress, **Reset game**, **Start a new night**.
 6. **Refresh** — progress is in browser `localStorage`; reload should resume. Export JSON from Settings before risky experiments.
+
+### Two screens (projector + laptop)
+
+1. On the PC, **Win+P** → **Extend** so the projector and laptop are separate displays.
+2. Open the game on the **projector** window and press **F11** there. Press **P** on that window (same keypress; do not use Settings first) to open **presenter.html** on the laptop.
+3. Use the presenter window for answers, host notes, and **Next** / **Back**; the audience screen never shows answers early. Close the presenter tab any time; the game works as before.
 
 ### Checks before the room (optional, for editors)
 

@@ -6,12 +6,18 @@
       {
         "prompt": "Lines in a flat plane that never meet",
         "answer": "Parallel",
-        "hostNotes": "If two infinite lines that share a plane never intersect in Euclidean geometry, they must be parallel. (Euclidean rules out spherical/hyperbolic objections; sharing a plane rules out skew lines.)"
+        "hostNotes": [
+          "Same plane, never meet: parallel in Euclidean geometry",
+          "Skew lines need different planes (3D only)"
+        ]
       },
       {
         "prompt": "Most influential geometry textbook ever",
         "answer": "Euclid's Elements",
-        "hostNotes": "Not strictly the first; earlier Elements (e.g. Hippocrates of Chios) are lost"
+        "hostNotes": [
+          "Not strictly the first",
+          "earlier Elements (e.g. Hippocrates of Chios) are lost"
+        ]
       },
       {
         "prompt": "Number of Platonic solids",
@@ -20,12 +26,17 @@
       {
         "prompt": "Degrees of freedom of an object free to move and rotate in 3D",
         "answer": "6",
-        "hostNotes": "Must say 3D; in 2D it is 3"
+        "hostNotes": [
+          "Must say 3D",
+          "in 2D it is 3"
+        ]
       },
       {
         "prompt": "Non-parallel lines that never meet",
         "answer": "Skew lines",
-        "hostNotes": "Only possible in 3D"
+        "hostNotes": [
+          "Only possible in 3D"
+        ]
       },
       {
         "prompt": "Angle sum of a Euclidean triangle",
@@ -33,7 +44,12 @@
         "accept": [
           "180 degrees"
         ],
-        "hostNotes": "Also: 180 degrees. Promoted from hard spares Dec 2026."
+        "hostNotes": [
+          "Also: 180 degrees"
+        ],
+        "editorNotes": [
+          "Promoted from hard spares Dec 2026"
+        ]
       }
     ]
   },
@@ -42,7 +58,9 @@
       {
         "prompt": "Angle sum of a Euclidean triangle",
         "answer": "180°",
-        "hostNotes": "Accept 180 degrees",
+        "hostNotes": [
+          "Accept 180 degrees"
+        ],
         "accept": [
           "180 degrees"
         ]
@@ -50,12 +68,16 @@
       {
         "prompt": "Platonic solid with triangular faces only",
         "answer": "Tetrahedron",
-        "hostNotes": "Four faces"
+        "hostNotes": [
+          "Four faces"
+        ]
       },
       {
         "prompt": "Curve traced by a circle rolling on a line",
         "answer": "Cycloid",
-        "hostNotes": "Design / mechanics link"
+        "hostNotes": [
+          "Design / mechanics link"
+        ]
       }
     ]
   }
