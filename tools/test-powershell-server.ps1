@@ -12,12 +12,16 @@ $job = Start-Job -ScriptBlock {
 Start-Sleep -Seconds 2
 try {
   $r = Invoke-WebRequest -Uri 'http://localhost:8777/data/categories.json' -UseBasicParsing
-  if ($r.Headers['Content-Type'] -notmatch 'application/json') {
-    throw "bad json mime: $($r.Headers['Content-Type'])"
+  $jsonCt = $r.Headers['Content-Type']
+  if (-not $jsonCt) { $jsonCt = $r.BaseResponse.ContentType }
+  if ($jsonCt -notmatch 'application/json') {
+    throw "bad json mime: $jsonCt"
   }
   $r2 = Invoke-WebRequest -Uri 'http://localhost:8777/site/style.css' -UseBasicParsing
-  if ($r2.Headers['Content-Type'] -notmatch 'text/css') {
-    throw "bad css mime: $($r2.Headers['Content-Type'])"
+  $cssCt = $r2.Headers['Content-Type']
+  if (-not $cssCt) { $cssCt = $r2.BaseResponse.ContentType }
+  if ($cssCt -notmatch 'text/css') {
+    throw "bad css mime: $cssCt"
   }
   Write-Output 'test-powershell-server: OK'
 } finally {
