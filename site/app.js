@@ -1045,9 +1045,6 @@ window.TriviaHostBoot = function () {
     if (sk) introHead.appendChild(buildDifficultyPips(stageDifficulty(sk), false));
     introHead.appendChild(el('span', 'stage-title-text', st.tileLabel));
     body.appendChild(introHead);
-    if (st.hostIntro) {
-      body.appendChild(el('p', 'intro-host-note', st.hostIntro));
-    }
     root.appendChild(body);
   }
 
@@ -1082,12 +1079,10 @@ window.TriviaHostBoot = function () {
     return String(q.answer || '').replace(/^[A-Z],\s*/, '').trim() || q.answer;
   }
 
-  function appendStandardAnswerSlot(body, q, showAnswer) {
+  function appendStandardAnswerSlot(body, q) {
     const reduced = R.prefersReducedMotion();
     const slot = el('div', 'answer-build-slot');
     const inner = el('div', 'answer-build-reveal');
-    if (showAnswer) inner.classList.add('answer-build-reveal--on');
-    if (reduced) inner.classList.add('answer-build-reveal--instant');
     const ans = el('p', 'answer-reveal answer-reveal--build');
     ans.textContent = standardAnswerText(q);
     inner.appendChild(ans);
@@ -1099,10 +1094,12 @@ window.TriviaHostBoot = function () {
     }
     slot.appendChild(inner);
     body.appendChild(slot);
-    if (showAnswer && !reduced) {
-      requestAnimationFrame(() => inner.classList.add('answer-build-reveal--visible'));
-    } else if (showAnswer) {
+    if (reduced) {
       inner.classList.add('answer-build-reveal--visible');
+    } else {
+      requestAnimationFrame(() =>
+        requestAnimationFrame(() => inner.classList.add('answer-build-reveal--visible')),
+      );
     }
   }
 
@@ -1191,7 +1188,7 @@ window.TriviaHostBoot = function () {
         stageEl.appendChild(img);
         body.appendChild(stageEl);
       }
-      appendStandardAnswerSlot(body, q, showStandardReveal);
+      if (showStandardReveal) appendStandardAnswerSlot(body, q);
     }
 
     root.appendChild(body);
