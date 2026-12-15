@@ -362,6 +362,7 @@ body {
 .host-notes {
   margin-top: auto;
   padding-top: 1rem;
+  white-space: pre-line;
   font-size: max(2.4vh, 1rem);
   line-height: 1.4;
   color: var(--muted);
@@ -412,7 +413,7 @@ body {
   min-width: 0;
   max-width: 100%;
   height: 100%;
-  padding: 0 1.2vw;
+  padding: 0 1.2vw 1.2vh;
   text-align: center;
   display: flex;
   align-items: center;
@@ -435,7 +436,7 @@ body {
   flex: 0 0 var(--tile-pip-band);
   width: 100%;
   display: flex;
-  align-items: flex-start;
+  align-items: flex-end;
   justify-content: center;
   pointer-events: none;
 }
@@ -758,7 +759,6 @@ body {
   width: 100%;
   min-height: 0;
   max-height: calc(var(--score-rows, 5) * 17vh);
-  border-top: 2px solid var(--rule);
 }
 
 .scores-row {
@@ -786,10 +786,15 @@ body {
   background: transparent;
   color: var(--text);
   border: none;
-  border-bottom: 3px solid var(--rule);
+  border-bottom: 3px solid transparent;
   padding: 0.05em 0;
   font-variant-numeric: tabular-nums;
+  cursor: text;
   -moz-appearance: textfield;
+}
+
+.scores-round-input:hover {
+  border-bottom-color: var(--rule);
 }
 
 .scores-round-input::-webkit-outer-spin-button,
