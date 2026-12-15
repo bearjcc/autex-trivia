@@ -7,7 +7,7 @@
         "prompt": "kai",
         "answer": "food",
         "hostNotes": [
-          "Te Aka, kai"
+          "Te Aka: kai"
         ]
       },
       {
@@ -18,14 +18,14 @@
         ],
         "hostNotes": [
           "Accept love",
-          "Te Aka, aroha"
+          "Te Aka: aroha"
         ]
       },
       {
         "prompt": "mahi",
         "answer": "work",
         "hostNotes": [
-          "Te Aka, mahi"
+          "Te Aka: mahi"
         ]
       },
       {
@@ -36,14 +36,14 @@
         ],
         "hostNotes": [
           "Accept canoe or vehicle",
-          "Te Aka, waka"
+          "Te Aka: waka"
         ]
       },
       {
         "prompt": "puku",
         "answer": "stomach / belly",
         "hostNotes": [
-          "Te Aka, puku"
+          "Te Aka: puku"
         ]
       },
       {
@@ -54,8 +54,10 @@
         ],
         "hostNotes": [
           "Also: gathering",
-          "Promoted from Stage 1 hard spares Dec 2026",
-          "Te Aka, hui"
+          "Te Aka: hui"
+        ],
+        "editorNotes": [
+          "Promoted from Stage 1 hard spares Dec 2026"
         ]
       }
     ],
@@ -64,7 +66,7 @@
         "prompt": "Aotearoa",
         "answer": "New Zealand",
         "hostNotes": [
-          "Te Aka, Aotearoa"
+          "Te Aka: Aotearoa"
         ]
       },
       {
@@ -79,7 +81,7 @@
         "prompt": "Te Ika-a-Māui",
         "answer": "North Island",
         "hostNotes": [
-          "Te Aka, Te Ika-a-Māui"
+          "Te Aka: Te Ika-a-Māui"
         ]
       },
       {
@@ -106,8 +108,10 @@
         "prompt": "Ōtepoti",
         "answer": "Dunedin",
         "hostNotes": [
-          "Promoted from Stage 2 easy spares Dec 2026",
-          "Te Aka, Ōtepoti"
+          "Te Aka: Ōtepoti"
+        ],
+        "editorNotes": [
+          "Promoted from Stage 2 easy spares Dec 2026"
         ]
       }
     ],
@@ -121,7 +125,7 @@
         "hostNotes": [
           "Roto (lake) + rua (two)",
           "Accept two lakes",
-          "Full lake name: Te Rotorua-nui-a-Kahumatamomoe Te Aka, Rotorua"
+          "Full lake name: Te Rotorua-nui-a-Kahumatamomoe"
         ]
       },
       {
@@ -132,8 +136,7 @@
         ],
         "hostNotes": [
           "Lake Taupō / town Taupō",
-          "not shoulder (that was a bad gloss)",
-          "Accept great cloak of Tia Explorer Tia named the lake Te Aka,"
+          "not shoulder (that was a bad gloss). Accept great cloak of Tia. Explorer Tia"
         ]
       },
       {
@@ -143,9 +146,9 @@
           "like a man"
         ],
         "hostNotes": [
-          "From Wairaka: Kia whakatāne au i ahau (“I will act like a",
+          "From Wairaka: Kia whakatāne au i ahau (“I will act like a man”)",
           "Accept like a man / I will act like a man",
-          "Te Aka, Whakatāne · Wikipedia , Whakatāne"
+          "Te Aka: Whakatāne · Wikipedia – Whakatāne"
         ]
       },
       {
@@ -155,9 +158,8 @@
           "the obsidian waters"
         ],
         "hostNotes": [
-          "Wai (water) + matā (obsidian)",
-          "Accept the obsidian waters. “Sparkling water” is a common folk gloss",
-          "host: score obsidian only unless you warn the room Te Aka, Waitematā"
+          "Wai (water) + matā (obsidian). Accept the obsidian waters. “Sparkling water” is a common",
+          "score obsidian only unless you warn the room. Te Aka: Waitematā · Wikipedia"
         ]
       },
       {
@@ -165,8 +167,7 @@
         "answer": "land of the long white cloud",
         "hostNotes": [
           "Contested etymology",
-          "host: accept this phrase only",
-          "Te Aka, Aotearoa · NZHistory, Origins of Aotearoa"
+          "accept this phrase only. Te Aka: Aotearoa · NZHistory: Origins of Aotearoa"
         ]
       },
       {
@@ -174,8 +175,10 @@
         "answer": "place of Tautahi",
         "hostNotes": [
           "Also Stage 2 → Christchurch",
-          "Promoted from Stage 3 hard spares Dec 2026",
-          "Te Aka, Ōtautahi"
+          "Te Aka: Ōtautahi"
+        ],
+        "editorNotes": [
+          "Promoted from Stage 3 hard spares Dec 2026"
         ]
       }
     ]

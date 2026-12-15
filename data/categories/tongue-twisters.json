@@ -44,8 +44,9 @@
       {
         "prompt": "Six sleek swans swam swiftly south past six fish-and-chip shops; each shop shelled six small snails for sauce. How many snails shelled?",
         "answer": "36",
-        "hostNotes": [
-          "Promoted from hard spares Dec 2026."
+        "editorNotes": [
+          "Promoted from hard spares Dec 2026.",
+          "Promoted from hard spares Dec 2026"
         ]
       }
     ],
@@ -82,14 +83,15 @@
         "prompt": "Twenty-six zoo floats file past; zebras graze only at the zed float, with zucchini and zero tomatoes. How many floats feed the zebras?",
         "answer": "1",
         "hostNotes": [
-          "Curve ball, answer 1, not 26"
+          "Curve ball: answer 1, not 26"
         ]
       },
       {
         "prompt": "Irish wristwatch shop: three wristwatches for thirty-six euros. Euros each?",
         "answer": "12",
-        "hostNotes": [
-          "Promoted from hard spares Dec 2026."
+        "editorNotes": [
+          "Promoted from hard spares Dec 2026.",
+          "Promoted from hard spares Dec 2026"
         ]
       }
     ]

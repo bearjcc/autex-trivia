@@ -52,14 +52,15 @@
         "prompt": "When I was a broken ___",
         "answer": "soul",
         "hostNotes": [
-          "Curve ball, verse, not title"
+          "Curve ball: verse, not title"
         ]
       },
       {
         "prompt": "You can dance, you can jive, having the time of your ___",
         "answer": "life",
-        "hostNotes": [
-          "Promoted from hard spares Dec 2026."
+        "editorNotes": [
+          "Promoted from hard spares Dec 2026.",
+          "Promoted from hard spares Dec 2026"
         ]
       }
     ]
@@ -117,21 +118,21 @@
       {
         "prompt": "Blinding Lights (2019)",
         "answer": "The Weeknd",
-        "hostNotes": [
+        "editorNotes": [
           "Was r1-02"
         ]
       },
       {
         "prompt": "Supalonely (2019)",
         "answer": "Benee",
-        "hostNotes": [
+        "editorNotes": [
           "Was r1-04"
         ]
       },
       {
         "prompt": "Don't Forget Your Roots (2011)",
         "answer": "Six60",
-        "hostNotes": [
+        "editorNotes": [
           "Was r1-06"
         ]
       }

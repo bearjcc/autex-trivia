@@ -7,16 +7,16 @@
         "prompt": "Lines in a flat plane that never meet",
         "answer": "Parallel",
         "hostNotes": [
-          "Same plane, never meet: parallel lines",
-          "Skew lines need 3D (different planes)"
+          "Same plane, never meet: parallel in Euclidean geometry",
+          "Skew lines need different planes (3D only)"
         ]
       },
       {
         "prompt": "Most influential geometry textbook ever",
         "answer": "Euclid's Elements",
         "hostNotes": [
-          "Not the first Elements book",
-          "Earlier Greek ones are lost"
+          "Not strictly the first",
+          "earlier Elements (e.g. Hippocrates of Chios) are lost"
         ]
       },
       {
@@ -45,7 +45,9 @@
           "180 degrees"
         ],
         "hostNotes": [
-          "Also: 180 degrees",
+          "Also: 180 degrees"
+        ],
+        "editorNotes": [
           "Promoted from hard spares Dec 2026"
         ]
       }

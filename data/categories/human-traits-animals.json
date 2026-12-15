@@ -7,9 +7,8 @@
         "prompt": "What marine mammal floats on its back and bashes shellfish open with a rock held on its chest?",
         "answer": "Sea otter",
         "hostNotes": [
-          "Also southern sea otter",
-          "Stone anvil use, not manufacture",
-          "Shumaker et al classic ethology"
+          "Also southern sea otter. Stone anvil use, not manufacture. Shumaker et al.",
+          "classic ethology."
         ]
       },
       {
@@ -20,7 +19,7 @@
         ],
         "hostNotes": [
           "Also: Indian elephant",
-          "Plotnik, de Waal & Reiss (2006) PNAS"
+          "Plotnik, de Waal & Reiss (2006) PNAS."
         ]
       },
       {
@@ -32,7 +31,8 @@
         ],
         "hostNotes": [
           "Also: chimpanzee, chimp",
-          "Anderson et al. (2011) Current Biology"
+          "Anderson et al",
+          "(2011) Current Biology."
         ]
       },
       {
@@ -47,9 +47,8 @@
         "prompt": "What small reef fish runs cleaning stations where bigger fish queue to have parasites picked from their skin, mouths, and gills?",
         "answer": "Cleaner wrasse",
         "hostNotes": [
-          "Also: cleaner fish, Labroides",
-          "Grutter (1999) Coral Reefs",
-          "Bshary & Grutter (2006) Biology Letters"
+          "Also: cleaner fish, Labroides. Grutter (1999) Coral Reefs",
+          "Bshary & Grutter (2006) Biology Letters."
         ]
       },
       {
@@ -59,7 +58,9 @@
           "red-billed or yellow-billed oxpecker"
         ],
         "hostNotes": [
-          "Also: red-billed or yellow-billed oxpecker",
+          "Also: red-billed or yellow-billed oxpecker"
+        ],
+        "editorNotes": [
           "Promoted from hard spares Dec 2026"
         ]
       }
@@ -70,16 +71,18 @@
         "answer": "Leafcutter ant",
         "hostNotes": [
           "Also: Atta, Acromyrmex",
-          "Schultz & Brady (2004) PNAS"
+          "Schultz & Brady (2004) PNAS."
         ]
       },
       {
         "prompt": "What reef fish keeps a turf-algae garden on the reef, defending its patch, weeding unwanted algae, and biting live coral to clear ground so the lawn can spread?",
         "answer": "Damselfish",
         "hostNotes": [
-          "Also: farmerfish, Stegastes (e.g. dusky farmerfish S. nigricans)",
-          "Defence and selective weeding: Hata & Kato (2002, 2006) Marine Ecology Progress",
-          "Expanding the garden by cropping live coral and limiting coral within territories:"
+          "Also: farmerfish, Stegastes nigricans",
+          "Reef turf-algae garden, weeds and bites coral"
+        ],
+        "editorNotes": [
+          "Hata & Kato 2002/2006 MEPS; Jones et al. 2006; Ceccarelli et al. 2001 review"
         ]
       },
       {
@@ -91,24 +94,25 @@
         "hostNotes": [
           "Also: NC crow",
           "Manufactures tools, per Shumaker et al",
-          "Hunt & Gray (2004) Science"
+          "Hunt & Gray (2004) Science."
         ]
       },
       {
         "prompt": "What whale’s long song repeats rhyme-like themes at the ends of phrases?",
         "answer": "Humpback whale",
         "hostNotes": [
-          "“Rhyme” = rhyme-like structure in ethology, not human poetry",
-          "Guinee & Payne (1988) Ethology",
-          "Arnon et al. (2025) Science doi:10.1126/science.adq7055"
+          "“Rhyme” = rhyme-like structure in ethology, not human poetry. Guinee & Payne (1988) Ethology",
+          "Arnon et al. (2025) Science doi:10.1126/science.adq7055."
         ]
       },
       {
         "prompt": "What European rock ant leads a nest-mate to food by tandem running, pausing until the follower catches up?",
         "answer": "Rock ant",
         "hostNotes": [
-          "Also: Temnothorax (e.g",
-          "T. albipennis)",
+          "Also: Temnothorax albipennis",
+          "Tandem running to food, pauses for follower"
+        ],
+        "editorNotes": [
           "Franks & Richardson (2006) Nature"
         ]
       },
@@ -116,9 +120,12 @@
         "prompt": "What fish keeps captive mysid shrimps in its algae farm and eats their swarms as fertilizer?",
         "answer": "Longfin damselfish",
         "hostNotes": [
-          "Promoted from hard spares Dec 2026",
-          "Brooker et al. (2020) Nat",
-          "Ecol Evol"
+          "Brooker et al",
+          "(2020) Nat",
+          "Ecol"
+        ],
+        "editorNotes": [
+          "Promoted from hard spares Dec 2026"
         ]
       }
     ],
@@ -131,7 +138,7 @@
         ],
         "hostNotes": [
           "Also: honeyguide",
-          "Spottiswoode, Begg & Begg (2016) Science (Hadza mutualism)"
+          "Spottiswoode, Begg & Begg (2016) Science (Hadza mutualism)."
         ]
       },
       {
@@ -143,7 +150,7 @@
         "hostNotes": [
           "Also: bottlenose",
           "Laguna / Santa Catarina",
-          "Daura-Jorge et al. (2012) Biology Letters"
+          "Daura-Jorge et al"
         ]
       },
       {
@@ -160,25 +167,25 @@
           "orca"
         ],
         "hostNotes": [
-          "Also: orca",
-          "Oral history plus documentation",
-          "host: historiography, not present-day behaviour"
+          "Also: orca. Oral history plus documentation",
+          "historiography, not present-day behaviour."
         ]
       },
       {
         "prompt": "What coral-trout species does a headstand and shimmy to signal a moray eel toward prey hiding in the reef?",
         "answer": "Coral trout",
         "hostNotes": [
-          "Also: leopard coral trout, Plectropomus leopardus",
-          "Coordinated hunting with morays: Bshary, Hohner & Ait-el-Mjdoub (2006) PLoS Biology (grouper,",
-          "referential signal: Vail, Manica & Bshary (2013) Nature Communications doi:10.1038/ncomms2781"
+          "Also: leopard coral trout, Plectropomus leopardus. Coordinated hunting with morays: Bshary, Hohner & Ait-el-Mjdoub",
+          "referential signal: Vail, Manica & Bshary (2013) Nature Communications doi:10.1038/ncomms2781."
         ]
       },
       {
         "prompt": "What day octopus leads mixed hunting groups with goatfish and groupers in the Red Sea?",
         "answer": "Day octopus",
         "hostNotes": [
-          "Also: Octopus cyanea",
+          "Also: Octopus cyanea"
+        ],
+        "editorNotes": [
           "Promoted from hard spares Dec 2026"
         ]
       }
@@ -202,9 +209,9 @@
         "prompt": "What fish keeps captive mysid shrimps in its algae farm and eats their swarms as fertilizer?",
         "answer": "Longfin damselfish",
         "hostNotes": [
-          "Brooker et al. (2020) Nat",
-          "Ecol",
-          "Evol. (Stegastes diencaeus)"
+          "Brooker et al",
+          "(2020) Nat",
+          "Ecol"
         ]
       },
       {
@@ -274,9 +281,9 @@
         "prompt": "What leafcutter ant grows antibiotic Pseudonocardia bacteria on its body to protect its fungus garden?",
         "answer": "Leafcutter ant",
         "hostNotes": [
-          "Currie et al. (1999) Science",
-          "Currie et al. (2006) PNAS",
-          "Distinct from fungus food on s2-01"
+          "Currie et al",
+          "(1999) Science",
+          "Currie et al"
         ]
       },
       {
@@ -284,8 +291,8 @@
         "answer": "Day octopus",
         "hostNotes": [
           "Also: Octopus cyanea",
-          "Sampaio et al. (2024) Nat",
-          "Ecol Evol. doi:10.1038/s41559-024-02525-1 punching partners Sampaio et al. (2020) Ecology"
+          "Sampaio et al",
+          "(2024) Nat"
         ]
       },
       {

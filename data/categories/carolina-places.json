@@ -41,9 +41,12 @@
         "answer": "Blue Hill",
         "lead": "Which one is not a real place in the Carolinas?",
         "hostNotes": [
-          "Blue Hill: FAKE, well-known as Blue Hill, Maine (and other US Blues)",
-          "Rock Hill: real, city, York County, SC.",
-          "Chapel Hill: real, Orange County, NC (UNC)."
+          "Blue Hill: FAKE, famous as Blue Hill Maine, not NC/SC town",
+          "Rock Hill: real, York County, SC",
+          "Chapel Hill: real, Orange County, NC, UNC"
+        ],
+        "editorNotes": [
+          "Dec 2026 GNIS/postal list check for NC/SC town name."
         ]
       },
       {
@@ -62,9 +65,9 @@
         "answer": "Okeechobee",
         "lead": "Which one is not a real place in the Carolinas?",
         "hostNotes": [
-          "Okeechobee: FAKE, lake / city in Florida (Seminole country).",
-          "Occoneechee: real, Occoneechee Mountain State Natural Area, Orange County, NC (Hillsborough area",
-          "Ocracoke: real, island / village, Hyde County, NC, Outer Banks."
+          "Okeechobee: FAKE, Florida lake and city, Seminole country",
+          "Occoneechee: real, Orange County NC state natural area",
+          "Ocracoke: real, Outer Banks island, Hyde County NC"
         ]
       },
       {
@@ -83,9 +86,9 @@
         "answer": "Possum Kingdom",
         "lead": "Which one is not a real place in the Carolinas?",
         "hostNotes": [
-          "Possum Kingdom: FAKE, reservoir / community name in Texas (",
-          "Bat Cave: real, unincorporated community, Henderson County, NC (ZIP 28710",
-          "Lizard Lick: real, unincorporated community, Wake County, NC (east of Raleigh"
+          "Possum Kingdom: FAKE, Texas reservoir name, not NC/SC",
+          "Bat Cave: real, Henderson County NC, named for a cave",
+          "Lizard Lick: real, Wake County NC, east of Raleigh"
         ]
       },
       {
@@ -104,9 +107,9 @@
         "answer": "Intercourse",
         "lead": "Which one is not a real place in the Carolinas?",
         "hostNotes": [
-          "Intercourse: FAKE, village in Lancaster County, Pennsylvania (Amish country",
-          "Middlesex: real, town/community, Nash County, NC (Bear lived there",
-          "Climax: real, unincorporated community, Guilford County, NC (near Greensboro"
+          "Intercourse: FAKE, Lancaster County PA, Amish country",
+          "Middlesex: real, Nash County NC",
+          "Climax: real, Guilford County NC, near Greensboro"
         ]
       },
       {
@@ -132,10 +135,17 @@
         "answer": "Piedmont Pelicans",
         "lead": "Carolinas teams, which is made up?",
         "hostNotes": [
-          "Piedmont Pelicans: FAKE, no MiLB/affiliated team by this name (Dec 2026 corpus check).",
-          "Burlington Sock Puppets: real, summer collegiate, Appalachian League, Burlington, NC",
-          "Hickory Crawdads: real, Single-A, Hickory, NC.",
-          "Asheville Tourists: real, High-A, Asheville, NC"
+          "Piedmont Pelicans: FAKE, no MiLB or affiliated team by this name",
+          "Burlington Sock Puppets: real, Appalachian League, Burlington NC",
+          "Hickory Crawdads: real, Single-A Hickory NC",
+          "Asheville Tourists: real, High-A Asheville NC, mascot bear carpetbag",
+          "Sock Puppets name nods to Burlington textiles; optional Autex nod",
+          "Bear's brother in Burlington watches the Sock Puppets",
+          "Bear's parents in Hickory",
+          "Bear lived in Asheville; Tourists cap at work (bear, carpetbag, no team name)"
+        ],
+        "editorNotes": [
+          "Dec 2026 corpus check for MiLB team name."
         ]
       }
     ]

@@ -7,8 +7,8 @@
         "prompt": "In four-colour print, what does the letter K stand for in CMYK?",
         "answer": "Key",
         "hostNotes": [
-          "Not “black plate” alone on the night, K = key (density)",
-          "ISO 12647 / standard print usage"
+          "Not “black plate” alone on the night; K = key (density)",
+          "ISO 12647 / standard print usage."
         ]
       },
       {
@@ -16,7 +16,7 @@
         "answer": "Kerning",
         "hostNotes": [
           "Not tracking (word/line spacing)",
-          "Bringhurst, The Elements of Typographic Style"
+          "Bringhurst, The Elements of Typographic Style."
         ]
       },
       {
@@ -24,8 +24,7 @@
         "answer": "Affordance",
         "hostNotes": [
           "Don Norman popularised it in The Design of Everyday Things (1988)",
-          "J",
-          "J Gibson coined affordance in ecological psychology (1979)"
+          "J. J. Gibson coined affordance in ecological psychology (1979)."
         ]
       },
       {
@@ -36,7 +35,7 @@
         ],
         "hostNotes": [
           "Also: PMS (Pantone Matching System)",
-          "Company name scores"
+          "Company name scores."
         ]
       },
       {
@@ -44,7 +43,7 @@
         "answer": "Less but better",
         "hostNotes": [
           "Also: Weniger, aber besser (German)",
-          "Rams, Vitsoe “10 principles” context"
+          "Rams, Vitsoe “10 principles” context."
         ]
       },
       {
@@ -54,7 +53,9 @@
           "Gropius"
         ],
         "hostNotes": [
-          "Also: Gropius",
+          "Also: Gropius"
+        ],
+        "editorNotes": [
           "Promoted from hard spares Dec 2026"
         ]
       }
@@ -81,9 +82,8 @@
           "1.414…"
         ],
         "hostNotes": [
-          "Also: √2, root 2, 1.414…",
-          "ISO 216",
-          "each step is half area at same aspect"
+          "Also: √2, root 2, 1.414…. ISO 216",
+          "each step is half area at same aspect."
         ]
       },
       {
@@ -93,9 +93,8 @@
           "Bézier (surname only)"
         ],
         "hostNotes": [
-          "Also: Bézier (surname only)",
-          "Renault body design, 1960s",
-          "curves formalised with Bernstein polynomials"
+          "Also: Bézier (surname only). Renault body design, 1960s",
+          "curves formalised with Bernstein polynomials."
         ]
       },
       {
@@ -103,7 +102,7 @@
         "answer": "Lorem ipsum",
         "hostNotes": [
           "McCorduck (1996) and standard design-history accounts",
-          "not classical authors at random"
+          "not classical authors at random."
         ]
       },
       {
@@ -114,7 +113,7 @@
         ],
         "hostNotes": [
           "Also: Calvert",
-          "UK Department for Transport system (1960s, )"
+          "UK Department for Transport system (1960s–)."
         ]
       },
       {
@@ -124,8 +123,10 @@
           "law of proximity"
         ],
         "hostNotes": [
-          "Promoted from hard spares Dec 2026",
-          "Differs from similarity or closure"
+          "Differs from similarity or closure."
+        ],
+        "editorNotes": [
+          "Promoted from hard spares Dec 2026"
         ]
       }
     ],
@@ -134,9 +135,9 @@
         "prompt": "In surfacing, what continuity level comes after curvature (G2), favoured for hulls, wings, and Class-A panels?",
         "answer": "G3",
         "hostNotes": [
-          "Also: G3 continuity, torsion (continuous), acceleration, curvature rate (CAD UI labels)",
-          "G0 position · G1 tangent · G2 curvature · G3 = continuous",
-          "Host: In differential geometry torsion means out-of-plane twist of a space curve"
+          "Also: G3 continuity, torsion (continuous), acceleration, curvature rate (CAD UI labels). G0 position ·",
+          "in some surfacing tools the G3 slot is labelled torsion or acceleration for curvature-rate",
+          "G3 is typical in Alias, Rhinoceros-class Class-A toolchains."
         ]
       },
       {
@@ -146,9 +147,8 @@
           "de Casteljau"
         ],
         "hostNotes": [
-          "Also: de Casteljau",
-          "Citroën internal reports from 1959",
-          "publication later than Bézier’s Pair with s2-03"
+          "Also: de Casteljau. Citroën internal reports from 1959",
+          "publication later than Bézier’s. Pair with s2-03."
         ]
       },
       {
@@ -158,9 +158,8 @@
           "Gray"
         ],
         "hostNotes": [
-          "Also: Gray",
-          "Transat / E-1027 furniture",
-          "not Ray Eames (different lineage)"
+          "Also: Gray. Transat / E-1027 furniture",
+          "not Ray Eames (different lineage)."
         ]
       },
       {
@@ -170,9 +169,8 @@
           "Neue Haas Grotesk (no umlaut on paper OK)"
         ],
         "hostNotes": [
-          "Also: Neue Haas Grotesk (no umlaut on paper OK)",
-          "Linotype / Haas history",
-          "not “Helvetica” yet"
+          "Also: Neue Haas Grotesk (no umlaut on paper OK). Linotype / Haas history",
+          "not “Helvetica” yet."
         ]
       },
       {
@@ -182,9 +180,8 @@
           "Augustin-Jean Fresnel"
         ],
         "hostNotes": [
-          "Also: Augustin-Jean Fresnel",
-          "Annular prismatic “Fresnel” lens",
-          "lighting and interiors crossover"
+          "Also: Augustin-Jean Fresnel. Annular prismatic “Fresnel” lens",
+          "lighting and interiors crossover."
         ]
       },
       {
@@ -196,8 +193,10 @@
           "Ray Eames"
         ],
         "hostNotes": [
-          "Promoted from hard spares Dec 2026",
-          "Accept pair or either name with host judgment"
+          "Accept pair or either name with host judgment."
+        ],
+        "editorNotes": [
+          "Promoted from hard spares Dec 2026"
         ]
       }
     ]

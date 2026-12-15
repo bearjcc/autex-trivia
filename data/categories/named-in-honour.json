@@ -29,8 +29,9 @@
       {
         "prompt": "Meringue dessert named after a Russian ballerina",
         "answer": "Pavlova",
-        "hostNotes": [
-          "Promoted from Stage 1 cut spares Dec 2026."
+        "editorNotes": [
+          "Promoted from Stage 1 cut spares Dec 2026.",
+          "Promoted from Stage 1 cut spares Dec 2026"
         ]
       }
     ],
@@ -67,15 +68,17 @@
         "prompt": "Raised-dot writing system for touch reading",
         "answer": "Louis Braille",
         "hostNotes": [
-          "Curve ball · Wikipedia , Louis Braille"
+          "Curve ball · Wikipedia – Louis Braille"
         ]
       },
       {
         "prompt": "NASA's newest flagship space telescope",
         "answer": "Nancy Grace Roman",
         "hostNotes": [
-          "Promoted from hard spares Dec 2026",
-          "Roman Space Telescope"
+          "Roman Space Telescope."
+        ],
+        "editorNotes": [
+          "Promoted from hard spares Dec 2026"
         ]
       }
     ],
@@ -98,7 +101,7 @@
         "answer": "Curie",
         "hostNotes": [
           "Accept: Curie, Marie Curie, Pierre Curie, the Curies (any listed form scores)",
-          "Host: The 1910 Congress voted the name in honour of Pierre Curie",
+          "The 1910 Congress voted the name in honour of Pierre Curie",
           "Marie was present many later accounts treat the unit as memorialising both,"
         ]
       },
@@ -109,9 +112,8 @@
           "Bell"
         ],
         "hostNotes": [
-          "Also: Bell",
-          "Bel = log₁₀ power ratio",
-          "decibel = one tenth of a bel"
+          "Also: Bell. Bel = log₁₀ power ratio",
+          "decibel = one tenth of a bel."
         ]
       },
       {
@@ -122,7 +124,7 @@
         ],
         "hostNotes": [
           "Also: Apgar",
-          "Obstetric quick assessment, 1952"
+          "Obstetric quick assessment, 1952."
         ]
       },
       {
@@ -132,9 +134,8 @@
           "Franklin"
         ],
         "hostNotes": [
-          "Also: Franklin",
-          "ESA ExoMars Rosalind Franklin rover",
-          "overlaps theme with hard spare but distinct prompt ESA , ExoMars"
+          "Also: Franklin. ESA ExoMars Rosalind Franklin rover",
+          "overlaps theme with hard spare but distinct prompt. ESA – ExoMars"
         ]
       },
       {
@@ -145,7 +146,9 @@
         ],
         "hostNotes": [
           "Peak English name is Mount Everest",
-          "this clue asks for the person",
+          "This clue asks for the surveyor, not the mountain"
+        ],
+        "editorNotes": [
           "Promoted from hard spares Dec 2026"
         ]
       }

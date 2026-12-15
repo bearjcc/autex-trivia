@@ -11,7 +11,7 @@
         ],
         "hostNotes": [
           "Accept isopropanol",
-          "Wikipedia , Isopropyl alcohol"
+          "Wikipedia – Isopropyl alcohol"
         ]
       },
       {
@@ -33,7 +33,7 @@
         "answer": "ISO",
         "hostNotes": [
           "Pronounced eye-ess-oh",
-          "ISO , About us"
+          "ISO – About us"
         ]
       },
       {
@@ -47,8 +47,10 @@
         "prompt": "Pupils of unequal size",
         "answer": "Anisocoria",
         "hostNotes": [
-          "Promoted from hard spares Dec 2026",
-          "An- + iso- + korē (pupil)"
+          "An- + iso- + korē (pupil)."
+        ],
+        "editorNotes": [
+          "Promoted from hard spares Dec 2026"
         ]
       }
     ],
@@ -56,8 +58,9 @@
       {
         "prompt": "Map line joining equal temperature",
         "answer": "Isotherm",
-        "hostNotes": [
-          "Promoted from easy spares Dec 2026."
+        "editorNotes": [
+          "Promoted from easy spares Dec 2026.",
+          "Promoted from easy spares Dec 2026"
         ]
       },
       {
@@ -92,7 +95,7 @@
         "answer": "Anisocoria",
         "hostNotes": [
           "An- + iso- + korē (pupil)",
-          "Wikipedia , Anisocoria"
+          "Wikipedia: Anisocoria"
         ]
       },
       {
@@ -101,7 +104,8 @@
         "hostNotes": [
           "Di- + iso-cyanate",
           "iso- marks the isomeric cyanate group in organic chemistry",
-          "Accept methylene diphenyl diisocyanate as example Wikipedia , Isocyanate · Wikipedia ,"
+          "Accept methylene diphenyl diisocyanate as example",
+          "Wikipedia: Isocyanate; Wikipedia: MDI"
         ],
         "accept": [
           "methylene diphenyl diisocyanate"
