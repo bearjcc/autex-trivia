@@ -40,14 +40,14 @@
       {
         "prompt": "2025 NRL co-captain alongside Fisher-Harris",
         "answer": "Mitchell Barnett",
-        "hostNotes": [
-          "Promoted from easy spares Dec 2026 audit (no 2026 Dally M source"
+        "editorNotes": [
+          "Promoted from easy spares Dec 2026 audit (no 2026 Dally M source found)."
         ]
       },
       {
         "prompt": "Year of first ARL/NRL top-grade season",
         "answer": "1995",
-        "hostNotes": [
+        "editorNotes": [
           "Promoted from easy spares Dec 2026",
           "Was r1-02"
         ]
@@ -85,15 +85,17 @@
       {
         "prompt": "Warriors NRLW head coach from July 2024",
         "answer": "Ron Griffiths",
-        "hostNotes": [
-          "Promoted from easy spares Dec 2026 audit (no 2026 NRLW ladder source"
+        "editorNotes": [
+          "Promoted from easy spares Dec 2026 audit (no 2026 NRLW ladder source found)."
         ]
       },
       {
         "prompt": "NRLW seasons missed before the 2025 return",
         "answer": "4",
         "hostNotes": [
-          "2021–2024 after 2020",
+          "2021–2024 after 2020"
+        ],
+        "editorNotes": [
           "Promoted from hard spares Dec 2026"
         ]
       }
@@ -106,20 +108,23 @@
         "answer": "4",
         "hostNotes": [
           "2021–2024 after 2020",
-          "was warriors-r2-06",
           "Accept four / 4 seasons"
         ],
         "accept": [
           "four"
+        ],
+        "editorNotes": [
+          "was warriors-r2-06"
         ]
       },
       {
         "prompt": "Warriors NRLW top point-scorer in 2026",
         "answer": "Patricia Maliepo",
         "hostNotes": [
-          "38 points",
-          "was warriors-r2-07 (f",
-          "counts for gender audit if used)"
+          "38 points"
+        ],
+        "editorNotes": [
+          "was warriors-r2-07 (f; counts for gender audit if used)"
         ]
       }
     ],
@@ -181,35 +186,35 @@
       {
         "prompt": "Year of first ARL/NRL top-grade season",
         "answer": "1995",
-        "hostNotes": [
+        "editorNotes": [
           "Was r1-02"
         ]
       },
       {
         "prompt": "First NZ business to sponsor a national sports team (1979)",
         "answer": "Autex",
-        "hostNotes": [
+        "editorNotes": [
           "Was r1-05"
         ]
       },
       {
         "prompt": "2002 grand final opponent",
         "answer": "Sydney Roosters",
-        "hostNotes": [
+        "editorNotes": [
           "Was r1-06"
         ]
       },
       {
         "prompt": "Warriors NRLW head coach from July 2024",
         "answer": "Ron Griffiths",
-        "hostNotes": [
+        "editorNotes": [
           "Was r2-04"
         ]
       },
       {
         "prompt": "Sponsored home ground shared with men's NRL team",
         "answer": "Go Media Stadium",
-        "hostNotes": [
+        "editorNotes": [
           "Was r2-06, duplicate answer with S1",
           "spare only"
         ]
@@ -217,7 +222,7 @@
       {
         "prompt": "Competition acronym for the Warriors women's team",
         "answer": "NRLW",
-        "hostNotes": [
+        "editorNotes": [
           "Was r2-07"
         ]
       }

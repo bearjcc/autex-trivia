@@ -38,8 +38,9 @@
       {
         "prompt": "Fastest marine animal (burst speed)",
         "answer": "Sailfish",
-        "hostNotes": [
-          "Promoted from hard spares Dec 2026."
+        "editorNotes": [
+          "Promoted from hard spares Dec 2026.",
+          "Promoted from hard spares Dec 2026"
         ]
       }
     ],
@@ -80,8 +81,10 @@
         "prompt": "Only mammals that can fly",
         "answer": "Bats",
         "hostNotes": [
-          "Promoted from hard spares Dec 2026",
-          "Two native NZ species"
+          "Two native NZ species."
+        ],
+        "editorNotes": [
+          "Promoted from hard spares Dec 2026"
         ]
       }
     ]

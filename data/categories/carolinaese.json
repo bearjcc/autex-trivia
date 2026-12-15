@@ -10,7 +10,7 @@
         "hostNotes": [
           "Also: you all, you lot, youse, you guys",
           "NC/SC everyday",
-          "DARE"
+          "DARE."
         ]
       },
       {
@@ -24,7 +24,7 @@
         "hostNotes": [
           "Also: shopping cart, trolley, cart",
           "Grocery buggy in NC/SC",
-          "DARE buggy"
+          "DARE buggy."
         ]
       },
       {
@@ -36,7 +36,7 @@
         ],
         "hostNotes": [
           "Also: purse, bag",
-          "DARE pocketbook"
+          "DARE pocketbook."
         ]
       },
       {
@@ -44,8 +44,7 @@
         "answer": "Fizzy drink",
         "hostNotes": [
           "Also: soft drink, soda, pop",
-          "lemonade if clearly sweet carbonated (NZ)",
-          "Generic Coke for soft drinks in the South"
+          "lemonade if clearly sweet carbonated (NZ). Generic Coke for soft drinks in the South."
         ]
       },
       {
@@ -55,8 +54,9 @@
           "sweet iced tea"
         ],
         "hostNotes": [
-          "Also: sweet iced tea",
-          "Palate cleanser",
+          "Also: sweet iced tea. Palate cleanser"
+        ],
+        "editorNotes": [
           "promoted from translate spares Dec 2026"
         ]
       },
@@ -68,7 +68,9 @@
         ],
         "hostNotes": [
           "Also: savoury scone (Kiwi)",
-          "American biscuit ≈ scone, not sweet biscuit",
+          "American biscuit ≈ scone, not sweet biscuit"
+        ],
+        "editorNotes": [
           "Promoted from translate spares Dec 2026"
         ]
       }
@@ -102,9 +104,8 @@
           "all toppings/condiments"
         ],
         "hostNotes": [
-          "Also: fully loaded, the works, all toppings/condiments",
-          "Sandwiches generally in the Carolinas",
-          "hot dog example: chilli, slaw, mustard, onions"
+          "Also: fully loaded, the works, all toppings/condiments. Sandwiches generally in the Carolinas",
+          "hot dog example: chilli, slaw, mustard, onions."
         ]
       },
       {
@@ -112,17 +113,16 @@
         "answer": "Corn fritter",
         "hostNotes": [
           "Also: deep-fried cornmeal ball",
-          "savoury corn fritter (Kiwi)",
-          "NC/SC fish camp / BBQ side"
+          "savoury corn fritter (Kiwi). NC/SC fish camp / BBQ side."
         ]
       },
       {
         "prompt": "Get ’er done",
         "answer": "Get it done",
         "hostNotes": [
-          "Also: finish it, you got this, kia kaha (host: cheer-on spirit, not",
-          "Larry the Cable Guy popularised nationally",
-          "Bear heard in NC"
+          "Accept: finish it, you got this, kia kaha",
+          "Cheer-on spirit, not literal stay strong",
+          "Larry Cable Guy popularised; Bear heard in NC"
         ]
       },
       {
@@ -133,9 +133,11 @@
           "bout to."
         ],
         "hostNotes": [
-          "Wider Southern",
+          "Wider Southern"
+        ],
+        "editorNotes": [
           "promoted from Deep South spares Dec 2026",
-          "Also: going to, bout to"
+          "promoted from Deep South spares Dec 2026. Also: going to, bout to"
         ]
       }
     ],
@@ -156,9 +158,12 @@
         "answer": "chiggerfoot",
         "lead": "Which one is made up?",
         "hostNotes": [
-          "chiggerfoot: FAKE, no attested Southern/Carolina term (Dec 2026: no DARE-style hit, no",
-          "Tar Heel: real, = North Carolinian",
-          "no-see-um: real, = tiny biting midge / sand gnat (you “no see"
+          "chiggerfoot: FAKE, no attested Southern/Carolina term",
+          "Tar Heel: real, North Carolinian, UNC Tar Heels",
+          "no-see-um: real, tiny biting midge, sand gnat"
+        ],
+        "editorNotes": [
+          "Dec 2026: no DARE-style hit for chiggerfoot."
         ]
       },
       {
@@ -177,9 +182,12 @@
         "answer": "ditch-slapper",
         "lead": "Which one is made up?",
         "hostNotes": [
-          "ditch-slapper: FAKE, no attested rain idiom (Dec 2026 web/DARE-style search empty).",
-          "gully washer: real, = torrential downpour that gullies the road.",
-          "frog strangler: real, = very heavy rain (Southern/colonial American idiom"
+          "ditch-slapper: FAKE, no attested rain idiom",
+          "gully washer: real, torrential downpour (two words)",
+          "frog strangler: real, very heavy rain, Southern idiom"
+        ],
+        "editorNotes": [
+          "Dec 2026 web/DARE-style search empty for ditch-slapper."
         ]
       },
       {
@@ -204,11 +212,14 @@
         "answer": "Bo-Grit pie",
         "lead": "Which one is made up?",
         "hostNotes": [
-          "Bo-Grit pie: FAKE, fictional or made-up option",
-          "It’s Bo Time: real, = Bojangles’ slogan (Charlotte, NC, 1977).",
-          "Bo-Berry Biscuit: real, = Bojangles’ blueberry biscuit.",
-          "Cheerwine: real, = NC-born cherry soft drink (since 1917).",
-          "Cook Out tray: real, = order style at Cook Out (NC burger/BBQ chain): tray"
+          "Bo-Grit pie: FAKE, not a Bojangles or chain menu item",
+          "It’s Bo Time: real, Bojangles slogan, Charlotte NC 1977",
+          "Bo-Berry Biscuit: real, Bojangles blueberry biscuit",
+          "Cheerwine: real, NC cherry soft drink since 1917",
+          "Cook Out tray: real, Cook Out combo tray order style"
+        ],
+        "editorNotes": [
+          "Dec 2026: no Bojangles item by this name."
         ]
       },
       {
@@ -230,10 +241,13 @@
         "answer": "tump sidewise",
         "lead": "Which one is made up?",
         "hostNotes": [
-          "tump sidewise: FAKE, no attested dialect phrase (Dec 2026 search empty",
-          "might could: real, = might be able to (Southern double modal",
-          "liked to: real, = nearly / almost (“I liked to have fainted”).",
-          "tump over: real, = tip over / knock over (DARE tump"
+          "tump sidewise: FAKE, no attested dialect phrase",
+          "might could: real, might be able to, Southern double modal",
+          "liked to: real, nearly or almost (I liked to faint)",
+          "tump over: real, tip over, knock over (DARE tump)"
+        ],
+        "editorNotes": [
+          "Dec 2026 search empty for tump sidewise."
         ]
       },
       {
@@ -255,10 +269,13 @@
         "answer": "slough kitten",
         "lead": "Which one is made up?",
         "hostNotes": [
-          "slough kitten: FAKE, no attested Carolinas food/critter term (Dec 2026 search empty).",
-          "mudcat: real, = catfish, especially flathead / bullhead, in NC speech",
-          "crawdad: real, = crayfish (Southern).",
-          "chow-chow: real, = tangy relish (cabbage/onion/pepper mix) common in Carolinas pantries."
+          "slough kitten: FAKE, no attested Carolinas food or critter term",
+          "mudcat: real, catfish in NC speech, eastern fish-house stew",
+          "crawdad: real, crayfish, Southern",
+          "chow-chow: real, tangy relish common in Carolinas pantries"
+        ],
+        "editorNotes": [
+          "Dec 2026 search empty for slough kitten."
         ]
       },
       {
@@ -280,10 +297,13 @@
         "answer": "boiled peanut butter",
         "lead": "Which one is made up?",
         "hostNotes": [
-          "boiled peanut butter: FAKE, fictional or made-up option",
-          "livermush: real, (NC breakfast mush)",
-          "pimento cheese: real, real option in the set",
-          "boiled peanuts: real, ."
+          "boiled peanut butter: FAKE, not a Carolina staple name",
+          "livermush: real, NC breakfast mush",
+          "pimento cheese: real, Carolina pantry staple",
+          "boiled peanuts: real, Carolina road-side snack"
+        ],
+        "editorNotes": [
+          "Promoted from hard spares Dec 2026."
         ]
       }
     ]

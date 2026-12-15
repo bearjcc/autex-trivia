@@ -29,16 +29,18 @@
         "prompt": "Claudia Sheinbaum",
         "answer": "Mexico (President)",
         "hostNotes": [
-          "Curve ball, Mexico's first female president"
+          "Curve ball: Mexico's first female president"
         ]
       },
       {
         "prompt": "Anthony Albanese",
         "answer": "Australia (Prime Minister)",
         "hostNotes": [
-          "m",
+          "m"
+        ],
+        "editorNotes": [
           "promoted from hard spares Dec 2026",
-          "Recheck incumbent before play"
+          "promoted from hard spares Dec 2026. Recheck incumbent before play"
         ]
       }
     ],
@@ -69,16 +71,18 @@
         "prompt": "Mexico president",
         "answer": "Claudia Sheinbaum",
         "hostNotes": [
-          "Curve ball, Mexico's first female president"
+          "Curve ball: Mexico's first female president"
         ]
       },
       {
         "prompt": "Australia prime minister",
         "answer": "Anthony Albanese",
         "hostNotes": [
-          "m",
+          "m"
+        ],
+        "editorNotes": [
           "promoted from hard spares Dec 2026",
-          "Recheck incumbent before play"
+          "promoted from hard spares Dec 2026. Recheck incumbent before play"
         ]
       }
     ],
@@ -87,7 +91,7 @@
         "prompt": "Nayib Bukele",
         "answer": "El Salvador (President)",
         "hostNotes": [
-          "Wikipedia , Nayib Bukele"
+          "Wikipedia – Nayib Bukele"
         ]
       },
       {
@@ -101,9 +105,8 @@
         "prompt": "Mark Carney",
         "answer": "Canada (Prime Minister)",
         "hostNotes": [
-          "PM from 2026",
-          "GitHub SamuelmdLow/Mark-Carney-Tracker (May 2026)",
-          "was Trudeau"
+          "PM from 2026. GitHub SamuelmdLow/Mark-Carney-Tracker (May 2026)",
+          "was Trudeau."
         ]
       },
       {
@@ -111,25 +114,23 @@
         "answer": "United Kingdom (Prime Minister)",
         "hostNotes": [
           "PM from 20 Jul 2026 (succeeded Keir Starmer). gov.uk ministers list",
-          "BBC Jul 2026"
+          "BBC Jul 2026."
         ]
       },
       {
         "prompt": "Sanae Takaichi",
         "answer": "Japan (Prime Minister)",
         "hostNotes": [
-          "f",
-          "Reuters 21 Nov 2025",
-          "Asahi 22 Nov 2025 (PM)"
+          "f. Reuters 21 Nov 2025",
+          "Asahi 22 Nov 2025 (PM)."
         ]
       },
       {
         "prompt": "Ulf Kristersson",
         "answer": "Sweden (Prime Minister)",
         "hostNotes": [
-          "m",
-          "Riksdagsmonitor 10 May 2026 (PM, Tidö coalition",
-          "election 13 Sep 2026)"
+          "m. PM since Tidö coalition (election Sep 2026)",
+          "Riksdagsmonitor ref May 2026"
         ]
       }
     ]

@@ -67,6 +67,19 @@ function findEmDash(value, trail, hits) {
   }
 }
 
+function bracketsBalanced(text) {
+  let paren = 0;
+  let square = 0;
+  for (const c of String(text)) {
+    if (c === '(') paren += 1;
+    if (c === ')') paren -= 1;
+    if (c === '[') square += 1;
+    if (c === ']') square -= 1;
+    if (paren < 0 || square < 0) return false;
+  }
+  return paren === 0 && square === 0;
+}
+
 function checkHostNotes(q, loc) {
   if (q.hostNotes === undefined || q.hostNotes === null) return;
   if (typeof q.hostNotes === 'string') {
@@ -80,6 +93,21 @@ function checkHostNotes(q, loc) {
   q.hostNotes.forEach((line, i) => {
     if (typeof line !== 'string' || !line.trim()) {
       err(`${loc}: hostNotes[${i}] must be a non-empty string`);
+    } else if (!bracketsBalanced(line)) {
+      err(`${loc}: hostNotes[${i}] has unbalanced brackets: ${line.slice(0, 64)}`);
+    }
+  });
+}
+
+function checkEditorNotes(q, loc) {
+  if (q.editorNotes === undefined || q.editorNotes === null) return;
+  if (!Array.isArray(q.editorNotes)) {
+    err(`${loc}: editorNotes must be an array of strings`);
+    return;
+  }
+  q.editorNotes.forEach((line, i) => {
+    if (typeof line !== 'string' || !line.trim()) {
+      err(`${loc}: editorNotes[${i}] must be a non-empty string`);
     }
   });
 }
@@ -89,6 +117,7 @@ function checkQuestion(q, ctx) {
   const loc = `${file} ${stageId} q${qi + 1}`;
   const kind = q.kind || 'standard';
   checkHostNotes(q, loc);
+  checkEditorNotes(q, loc);
   if (kind === 'pick-one' || kind === 'spot-the-fake') {
     const options = q.options || [];
     if (options.length < 2) err(`${loc}: pick-one needs at least 2 options`);

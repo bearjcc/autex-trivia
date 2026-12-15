@@ -41,8 +41,9 @@
       {
         "prompt": "Known by one name only (e.g. Lorde)",
         "answer": "Mononymous",
-        "hostNotes": [
-          "Promoted from Stage 1 hard spares Dec 2026."
+        "editorNotes": [
+          "Promoted from Stage 1 hard spares Dec 2026.",
+          "Promoted from Stage 1 hard spares Dec 2026"
         ]
       }
     ],
@@ -73,8 +74,9 @@
       {
         "prompt": "Plane towing two-language banner",
         "answer": "Bilingual biplane",
-        "hostNotes": [
-          "Promoted from Stage 2 hard spares Dec 2026."
+        "editorNotes": [
+          "Promoted from Stage 2 hard spares Dec 2026.",
+          "Promoted from Stage 2 hard spares Dec 2026"
         ]
       }
     ],
@@ -113,8 +115,9 @@
       {
         "prompt": "Crystal grain under a microscope",
         "answer": "Polycrystalline polymer polyhedron",
-        "hostNotes": [
-          "Promoted from Stage 3 hard spares Dec 2026."
+        "editorNotes": [
+          "Promoted from Stage 3 hard spares Dec 2026.",
+          "Promoted from Stage 3 hard spares Dec 2026"
         ]
       }
     ]
