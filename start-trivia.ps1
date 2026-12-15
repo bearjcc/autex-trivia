@@ -50,6 +50,25 @@ function Send-File([System.Net.HttpListenerResponse]$Response, [string]$FilePath
   $Response.OutputStream.Close()
 }
 
+function Get-HttpListenerException([object]$Err) {
+  if ($Err -is [System.Net.HttpListenerException]) { return $Err }
+  $ex = $null
+  if ($Err -is [System.Management.Automation.ErrorRecord]) {
+    $ex = $Err.Exception
+  } else {
+    $ex = $Err
+  }
+  while ($null -ne $ex) {
+    if ($ex -is [System.Net.HttpListenerException]) { return $ex }
+    if ($null -ne $ex.InnerException) {
+      $ex = $ex.InnerException
+    } else {
+      break
+    }
+  }
+  return $null
+}
+
 function Test-IsAccessDenied([System.Net.HttpListenerException]$Ex) {
   if ($Ex.ErrorCode -eq 5) { return $true }
   $msg = $Ex.Message
@@ -83,25 +102,22 @@ while ($port -le 8799) {
     $tryListener.Start()
     $listener = $tryListener
     break
-  } catch [System.Net.HttpListenerException] {
-    if ($tryListener) {
-      $tryListener.Close()
-      $tryListener = $null
-    }
-    if (Test-IsAccessDenied $_) {
-      $lastAccessDenied = "Port ${port}: access denied (ErrorCode $($_.ErrorCode)). On Windows use only http://localhost:PORT/ without admin urlacl."
-      Write-Error $lastAccessDenied
-    }
-    if (Test-IsPortInUse $_) {
-      $lastPortInUse = "Port ${port}: already in use (ErrorCode $($_.ErrorCode))."
-      $port = $port + 1
-      continue
-    }
-    throw
   } catch {
-    if ($tryListener) {
-      $tryListener.Close()
-      $tryListener = $null
+    $listenerEx = Get-HttpListenerException $_
+    if ($null -ne $listenerEx) {
+      if ($tryListener) {
+        $tryListener.Close()
+        $tryListener = $null
+      }
+      if (Test-IsAccessDenied $listenerEx) {
+        $lastAccessDenied = "Port ${port}: access denied (ErrorCode $($listenerEx.ErrorCode)). On Windows use only http://localhost:PORT/ without admin urlacl."
+        Write-Error $lastAccessDenied
+      }
+      if (Test-IsPortInUse $listenerEx) {
+        $lastPortInUse = "Port ${port}: already in use (ErrorCode $($listenerEx.ErrorCode))."
+        $port = $port + 1
+        continue
+      }
     }
     throw
   }
