@@ -19,9 +19,13 @@ Open the category JSON. Each stage (`s1`, `s2`, `s3`) must have **exactly six** 
   "prompt": "Name the country",
   "answer": "Fiji",
   "images": ["assets/flags/fiji.svg"],
-  "hostNotes": "Optional host-only line"
+  "hostNotes": [
+    "Fiji: Pacific republic, Suva is the capital"
+  ]
 }
 ```
+
+`hostNotes` is an **array of short strings** (presenter shows them as bullets). Keep each line scannable at a glance (about twelve words; cue words first). A plain string still loads in older exports, but new edits should use an array. Do not use em dashes in question copy; use a comma, colon, full stop, or parentheses.
 
 Omit keys you do not need (`accept`, `images`, `hostNotes`, etc.).
 
@@ -57,9 +61,15 @@ The projector **shuffles option order on each page load**. Letters A, B, C are a
     { "text": "Another real one" }
   ],
   "answer": "Fake phrase",
-  "hostNotes": "Why the fake is fake"
+  "hostNotes": [
+    "Fake phrase: FAKE, why it is made up",
+    "Real phrase: real, short cue",
+    "Another real one: real, short cue"
+  ]
 }
 ```
+
+List the fake or correct option first and mark it clearly (`FAKE` or `real`). One bullet per option, using each option’s label text.
 
 ## Spot-the-fake (logo or image grid)
 

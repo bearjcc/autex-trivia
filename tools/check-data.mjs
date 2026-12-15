@@ -12,6 +12,7 @@ const REPO = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const CATEGORIES_DIR = path.join(REPO, 'data/categories');
 const MANIFEST_PATH = path.join(REPO, 'data/categories.json');
 const OPTION_LETTERS = 'ABCDEFGHIJ';
+const EM_DASH = '\u2014';
 
 const sandbox = { globalThis: {} };
 sandbox.globalThis.window = sandbox.globalThis;
@@ -51,10 +52,43 @@ function stageQuestions(block) {
   return [];
 }
 
+function findEmDash(value, trail, hits) {
+  if (value == null) return;
+  if (typeof value === 'string') {
+    if (value.includes(EM_DASH)) hits.push(`${trail}: em dash`);
+    return;
+  }
+  if (Array.isArray(value)) {
+    value.forEach((v, i) => findEmDash(v, `${trail}[${i}]`, hits));
+    return;
+  }
+  if (typeof value === 'object') {
+    for (const [k, v] of Object.entries(value)) findEmDash(v, `${trail}.${k}`, hits);
+  }
+}
+
+function checkHostNotes(q, loc) {
+  if (q.hostNotes === undefined || q.hostNotes === null) return;
+  if (typeof q.hostNotes === 'string') {
+    if (q.hostNotes.trim()) err(`${loc}: hostNotes must be an array of strings`);
+    return;
+  }
+  if (!Array.isArray(q.hostNotes)) {
+    err(`${loc}: hostNotes must be an array of strings`);
+    return;
+  }
+  q.hostNotes.forEach((line, i) => {
+    if (typeof line !== 'string' || !line.trim()) {
+      err(`${loc}: hostNotes[${i}] must be a non-empty string`);
+    }
+  });
+}
+
 function checkQuestion(q, ctx) {
   const { file, stageId, qi } = ctx;
   const loc = `${file} ${stageId} q${qi + 1}`;
   const kind = q.kind || 'standard';
+  checkHostNotes(q, loc);
   if (kind === 'pick-one' || kind === 'spot-the-fake') {
     const options = q.options || [];
     if (options.length < 2) err(`${loc}: pick-one needs at least 2 options`);
@@ -124,6 +158,10 @@ function main() {
     else if (ids.has(cat.id)) err(`duplicate category id ${cat.id}`);
     else ids.add(cat.id);
     if (!cat.title) err(`${file}: missing title`);
+
+    const emHits = [];
+    findEmDash(cat, file, emHits);
+    emHits.forEach((msg) => err(msg));
 
     Object.entries(cat.stages || {}).forEach(([stageId, block]) => {
       const qs = stageQuestions(block);

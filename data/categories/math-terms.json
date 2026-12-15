@@ -10,7 +10,10 @@
           "Mobius strip",
           "Moebius strip"
         ],
-        "hostNotes": "Also: Mobius / Moebius spellings. Classic one-sided band."
+        "hostNotes": [
+          "Also: Mobius / Moebius spellings",
+          "Classic one-sided band"
+        ]
       },
       {
         "prompt": "Which Greek letter names the golden ratio?",

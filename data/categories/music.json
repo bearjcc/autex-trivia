@@ -40,7 +40,9 @@
       {
         "prompt": "I got you, and that's all I ___",
         "answer": "want",
-        "hostNotes": "NZ"
+        "hostNotes": [
+          "NZ"
+        ]
       },
       {
         "prompt": "Thunder only happens when it's ___",
@@ -49,12 +51,16 @@
       {
         "prompt": "When I was a broken ___",
         "answer": "soul",
-        "hostNotes": "Curve ball — verse, not title"
+        "hostNotes": [
+          "Curve ball, verse, not title"
+        ]
       },
       {
         "prompt": "You can dance, you can jive, having the time of your ___",
         "answer": "life",
-        "hostNotes": "Promoted from hard spares Dec 2026."
+        "hostNotes": [
+          "Promoted from hard spares Dec 2026."
+        ]
       }
     ]
   },
@@ -63,7 +69,11 @@
       {
         "prompt": "Somebody That I Used to Know (2011)",
         "answer": "Gotye",
-        "hostNotes": "Accept Gotye feat. Kimbra; Kimbra is NZ",
+        "hostNotes": [
+          "Accept Gotye feat",
+          "Kimbra",
+          "Kimbra is NZ"
+        ],
         "accept": [
           "Gotye feat. Kimbra"
         ]
@@ -71,42 +81,59 @@
       {
         "prompt": "Moonshine (2005)",
         "answer": "Savage",
-        "hostNotes": "NZ; distinct from Warriors victory chant"
+        "hostNotes": [
+          "NZ",
+          "distinct from Warriors victory chant"
+        ]
       },
       {
         "prompt": "Pony (1996)",
         "answer": "Ginuwine",
-        "hostNotes": "90s R&B — older/global"
+        "hostNotes": [
+          "90s R&B, older/global"
+        ]
       },
       {
         "prompt": "Running Up That Hill (1985)",
         "answer": "Kate Bush",
-        "hostNotes": "Stranger Things revival"
+        "hostNotes": [
+          "Stranger Things revival"
+        ]
       },
       {
         "prompt": "Slice of Heaven (1986)",
         "answer": "Dave Dobbyn (with Herbs)",
-        "hostNotes": "Revisit lyric line before boarding"
+        "hostNotes": [
+          "Revisit lyric line before boarding"
+        ]
       },
       {
         "prompt": "Glitter (2019)",
         "answer": "Benee",
-        "hostNotes": "Confirm chorus on Genius before use"
+        "hostNotes": [
+          "Confirm chorus on Genius before use"
+        ]
       },
       {
         "prompt": "Blinding Lights (2019)",
         "answer": "The Weeknd",
-        "hostNotes": "Was r1-02"
+        "hostNotes": [
+          "Was r1-02"
+        ]
       },
       {
         "prompt": "Supalonely (2019)",
         "answer": "Benee",
-        "hostNotes": "Was r1-04"
+        "hostNotes": [
+          "Was r1-04"
+        ]
       },
       {
         "prompt": "Don't Forget Your Roots (2011)",
         "answer": "Six60",
-        "hostNotes": "Was r1-06"
+        "hostNotes": [
+          "Was r1-06"
+        ]
       }
     ]
   }

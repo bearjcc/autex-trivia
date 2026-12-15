@@ -22,12 +22,8 @@ const DATA = compileCategories(
   ),
 );
 
-const stageKey = Object.keys(DATA.stages).find((k) =>
-  DATA.stages[k].questions.some((q) => q.kind === 'pick-one' || q.pickOptions?.length),
-);
-const qIndex = DATA.stages[stageKey].questions.findIndex(
-  (q) => q.kind === 'pick-one' || q.pickOptions?.length,
-);
+const stageKey = 'carolina-places:s1';
+const qIndex = 0;
 
 const progress = {
   version: 3,
@@ -73,7 +69,7 @@ async function main() {
   await presenter.goto(presenterUrl, { waitUntil: 'networkidle' });
   await presenter.waitForSelector('.presenter-option', { timeout: 10000 });
   await audience.screenshot({ path: path.join(OUT, 'presenter-audience-mid-question.png') });
-  await presenter.screenshot({ path: path.join(OUT, 'presenter-laptop-mid-question.png') });
+  await presenter.screenshot({ path: path.join(OUT, 'presenter-mayberry-notes.png') });
   await browser.close();
   console.log('screenshots saved to', OUT);
 }
