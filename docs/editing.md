@@ -100,3 +100,32 @@ python3 -m http.server 8080
 ```
 
 Open `http://localhost:8080/` (same layout as `https://<user>.github.io/autex-trivia/`).
+
+## Host runbook (projector)
+
+1. Open the site full screen in Chrome or Edge (F11). Use `http://localhost:8080/` locally, or your GitHub Pages URL after deploy.
+2. **Teams** — enter team names, Continue. Scores are self-entered per category round on the scores screen.
+3. **Board** — Space, Right arrow, or click empty navy area to flip tiles. Click a category to start (after its tile is revealed).
+4. **Inside a category** — Space / Right: next step. Category intro, then each question. **Pick-one / image grids**: extra steps reveal each image first. **Answers pass**: Space once to show the answer (wrong options fade; correct turns yellow), again for the next question.
+5. **Back** — Left arrow steps back within the category (including un-revealing an answer).
+6. **Shuffle** — white Shuffle button (or **S** / **0** on the board) when at least one unused category remains. Skips landed tile animation with another Space.
+7. **Settings (H)** — host notes toggle, edit teams, fix past round scores, export/import progress JSON, **Reset game** (new grid; archives teams/scores), **Start a new night** (keeps teams, clears rounds and board).
+8. **Refresh** — progress is saved in `localStorage` (`autex-trivia-host-v1`). A reload mid-game should resume; use Settings export if you want a backup before experimenting.
+9. **Mistakes** — use Left arrow during questions/answers; edit round scores under Settings; Reset only if you need a clean grid.
+
+### Publish for Thursday (Bear)
+
+1. Merge [PR #1](https://github.com/bearjcc/autex-trivia/pull/1) into `main` (do not use the agent branch on the night unless you prefer it).
+2. **GitHub Pages** — repo **Settings → Pages → Build and deployment**: Source **Deploy from a branch**, branch **`main`**, folder **`/` (root)**. Save.
+3. URL — `https://bearjcc.github.io/autex-trivia/` (project site for repo `bearjcc/autex-trivia`).
+4. **Private repo** — GitHub Pages for a **private** repository needs **GitHub Pro** (personal) or **GitHub Team/Enterprise** (org). Without that plan, Pages will not serve the site to guests. **Fallback**: on the hosting laptop, `git pull` then `python3 -m http.server 8080` from the repo root and open `http://localhost:8080/` on the projector (stay on Wi‑Fi; no internet required except loading the tab once).
+
+### Checks before the room
+
+```bash
+node tools/check-data.mjs
+node tools/validate-assets.mjs
+node --test site/*.test.mjs
+```
+
+Optional (needs `npm install` and Chrome): `PLAYWRIGHT_EXECUTABLE_PATH=/path/to/chrome node site/check-pickone-layout.mjs` and `node site/e2e-full-game.mjs` with `python3 -m http.server 8777` running.

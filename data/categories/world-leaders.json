@@ -74,14 +74,17 @@
         "hostNotes": "f"
       },
       {
-        "prompt": "Justin Trudeau",
+        "prompt": "Mark Carney",
         "answer": "Canada (Prime Minister)",
-        "hostNotes": "Recheck incumbent before play"
+        "hostNotes": "Liberal leader PM from 2026; was Trudeau until resignation. Wikipedia — Mark Carney"
       },
       {
         "prompt": "Andy Burnham",
-        "answer": "United Kingdom (Prime Minister)",
-        "hostNotes": "m; promoted from hard spares Dec 2026. Trap: Starmer is incumbent PM."
+        "answer": "Greater Manchester (Mayor)",
+        "accept": [
+          "England (Mayor of Greater Manchester)"
+        ],
+        "hostNotes": "Not UK PM (incumbent: Keir Starmer). Mayor of Greater Manchester since 2017."
       },
       {
         "prompt": "Sanae Takaichi",

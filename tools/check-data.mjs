@@ -19,9 +19,14 @@ vm.runInNewContext(fs.readFileSync(path.join(REPO, 'site/compile-data.js'), 'utf
 const { compileCategories } = sandbox.globalThis.TriviaCompile;
 
 const errors = [];
+const warnings = [];
 
 function err(msg) {
   errors.push(msg);
+}
+
+function warn(msg) {
+  warnings.push(msg);
 }
 
 function readJson(filePath, label) {
@@ -129,12 +134,42 @@ function main() {
     });
 
     ['hard', 'easy'].forEach((bucket) => {
-      (cat.spares?.[bucket] || []).forEach((q, qi) => {
+      const spareQs = cat.spares?.[bucket] || [];
+      if (bucket === 'hard' && spareQs.length > 0 && (spareQs.length < 2 || spareQs.length > 4)) {
+        warn(`${file} spares.hard: host bank guideline is 2–4, got ${spareQs.length}`);
+      }
+      spareQs.forEach((q, qi) => {
         checkQuestion(q, { file, stageId: `spares.${bucket}`, qi });
       });
     });
 
     categories.push(cat);
+  }
+
+  const answerIndex = new Map();
+  function indexAnswer(q, label, catId) {
+    const kind = q.kind || 'standard';
+    if (kind === 'pick-one' || kind === 'spot-the-fake') return;
+    const ans = String(q.answer || '')
+      .trim()
+      .toLowerCase();
+    if (!ans) return;
+    const prev = answerIndex.get(ans);
+    if (prev && prev.catId !== catId) {
+      warn(
+        `duplicate answer across category families: "${ans.slice(0, 48)}" in ${prev.label} and ${label}`,
+      );
+    } else answerIndex.set(ans, { catId, label });
+  }
+  for (const file of [...listed].sort()) {
+    const cat = readJson(path.join(CATEGORIES_DIR, file), `data/categories/${file}`);
+    if (!cat) continue;
+    const catId = cat.id || file;
+    Object.entries(cat.stages || {}).forEach(([stageId, block]) => {
+      stageQuestions(block).forEach((q, qi) =>
+        indexAnswer(q, `${file} ${stageId} q${qi + 1}`, catId),
+      );
+    });
   }
 
   try {
@@ -147,6 +182,7 @@ function main() {
 }
 
 function finish() {
+  if (warnings.length) console.warn(warnings.join('\n'));
   if (errors.length) {
     console.error(errors.join('\n'));
     process.exit(1);

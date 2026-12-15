@@ -11,7 +11,9 @@ Plain Markdown workspace for **Autex** design team trivia nights. Edit question 
 | Nights and lineups | [events/](events/) |
 | First night (draft) | [events/event1.md](events/event1.md) |
 | Projector host (static) | [index.html](index.html) — JSON in [data/categories/](data/categories/); see [docs/editing.md](docs/editing.md) |
-| Optional data check | `node tools/check-data.mjs` |
+| Host runbook + Pages deploy | [docs/editing.md](docs/editing.md#host-runbook-projector) |
+| Data / asset checks | `node tools/check-data.mjs`, `node tools/validate-assets.mjs` |
+| Unit tests | `node --test site/*.test.mjs` |
 
 ## Workflow
 

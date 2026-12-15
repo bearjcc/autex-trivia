@@ -89,7 +89,11 @@ const viewports = [
   { name: '1920x1080', width: 1920, height: 1080 },
 ];
 
-const browser = await chromium.launch();
+const browser = await chromium.launch({
+  channel: process.env.PLAYWRIGHT_CHANNEL,
+  executablePath: process.env.PLAYWRIGHT_EXECUTABLE_PATH || '/usr/local/bin/google-chrome',
+  args: ['--no-sandbox'],
+});
 const errors = [];
 
 for (const vp of viewports) {

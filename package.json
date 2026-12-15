@@ -1,0 +1,30 @@
+{
+  "name": "autex-trivia",
+  "version": "1.0.0",
+  "description": "Plain Markdown workspace for **Autex** design team trivia nights. Edit question data in **`data/categories/`**; host from the repo root on GitHub Pages or a local static server.",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "test": "node --test site/*.test.mjs",
+    "check:data": "node tools/check-data.mjs",
+    "check:assets": "node tools/validate-assets.mjs",
+    "check:layout": "node site/check-pickone-layout.mjs",
+    "test:e2e": "node site/e2e-full-game.mjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/bearjcc/autex-trivia.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/bearjcc/autex-trivia/issues"
+  },
+  "homepage": "https://github.com/bearjcc/autex-trivia#readme",
+  "devDependencies": {
+    "playwright": "^1.49.1"
+  }
+}

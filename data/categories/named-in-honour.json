@@ -104,9 +104,12 @@
         "hostNotes": "Also: Franklin. ESA ExoMars Rosalind Franklin rover; overlaps theme with hard spare but distinct prompt. ESA – ExoMars"
       },
       {
-        "prompt": "World's highest mountain, English name",
+        "prompt": "Which British surveyor-general of India is the world's highest peak named after?",
         "answer": "George Everest",
-        "hostNotes": "Promoted from hard spares Dec 2026. Surveyor-general of India; peak renamed in his honour."
+        "accept": [
+          "Everest"
+        ],
+        "hostNotes": "Peak English name is Mount Everest; this clue asks for the person. Promoted from hard spares Dec 2026."
       }
     ]
   }

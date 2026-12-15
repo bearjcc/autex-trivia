@@ -81,12 +81,12 @@
         "hostNotes": "Also: Calvert. UK Department for Transport system (1960s–)."
       },
       {
-        "prompt": "Who founded the Bauhaus in Weimar in 1919?",
-        "answer": "Walter Gropius",
+        "prompt": "In Gestalt perception, what principle says nearby shapes read as one group?",
+        "answer": "Proximity",
         "accept": [
-          "Gropius"
+          "law of proximity"
         ],
-        "hostNotes": "Also: Gropius. Promoted from hard spares Dec 2026."
+        "hostNotes": "Promoted from hard spares Dec 2026. Differs from similarity or closure."
       }
     ],
     "s3": [
@@ -128,12 +128,14 @@
         "hostNotes": "Also: Augustin-Jean Fresnel. Annular prismatic “Fresnel” lens; lighting and interiors crossover."
       },
       {
-        "prompt": "Who founded the Bauhaus in Weimar in 1919?",
-        "answer": "Walter Gropius",
+        "prompt": "Which designer pair’s LCW plywood chair came from their “leg splint” plywood experiments?",
+        "answer": "Charles and Ray Eames",
         "accept": [
-          "Gropius"
+          "Eames",
+          "Charles Eames",
+          "Ray Eames"
         ],
-        "hostNotes": "Also: Gropius. Promoted from hard spares Dec 2026."
+        "hostNotes": "Promoted from hard spares Dec 2026. Accept pair or either name with host judgment."
       }
     ]
   },
