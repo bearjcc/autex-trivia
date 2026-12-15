@@ -14,14 +14,24 @@ window.TriviaHostBoot = function () {
   const R = window.TriviaReveal;
   const SD = window.ShuffleDeal;
   const OS = window.TriviaOptionShuffle;
-  const optionSessionSeed = OS.createSessionSeed();
+  function ensureOptionSessionSeed() {
+    if (
+      typeof progress.optionSessionSeed !== 'number' ||
+      !Number.isFinite(progress.optionSessionSeed)
+    ) {
+      progress.optionSessionSeed = OS.createSessionSeed();
+      save();
+    }
+    return progress.optionSessionSeed >>> 0;
+  }
   const OPT_LETTERS = 'ABCDEFGHIJ';
   const SHUFFLE_LAND_MS = 1500;
 
-  function presentedQuestion(stageKey, qIndex) {
+  function presentedQuestion(stageKey, qIndex, seed) {
+    const useSeed = seed != null ? seed : optionSessionSeed;
     const q = DATA.stages[stageKey]?.questions[qIndex];
     if (!q || !OS.isPickQuestion(q)) return q;
-    return OS.applyPresentation(q, stageKey, qIndex, optionSessionSeed);
+    return OS.applyPresentation(q, stageKey, qIndex, useSeed);
   }
 
   function optionLetter(index) {
@@ -76,6 +86,8 @@ window.TriviaHostBoot = function () {
       questionReveals: {},
       teamSetupMode: false,
       ...emptyRevealState(),
+      optionSessionSeed: OS.createSessionSeed(),
+      nightStartedAt: null,
     };
   }
 
@@ -113,7 +125,10 @@ window.TriviaHostBoot = function () {
         );
       }
     }
-    delete p.optionShuffleSeed;
+    if (typeof p.optionSessionSeed !== 'number' || !Number.isFinite(p.optionSessionSeed)) {
+      p.optionSessionSeed = OS.createSessionSeed();
+    }
+    if (p.nightStartedAt == null) p.nightStartedAt = null;
     if (p.session && p.session.answerReveal == null) {
       p.session.answerReveal = 0;
     }
@@ -134,6 +149,9 @@ window.TriviaHostBoot = function () {
   }
 
   let progress = loadProgress();
+  let optionSessionSeed = ensureOptionSessionSeed();
+
+  let presenterPopupBlockedEl = null;
 
   function save() {
     localStorage.setItem(STORAGE_KEY, JSON.stringify(progress));
@@ -823,6 +841,7 @@ window.TriviaHostBoot = function () {
     progress.teamsReady = true;
     progress.teamSetupMode = false;
     teamSetupFromSettings = false;
+    if (!progress.nightStartedAt) progress.nightStartedAt = Date.now();
     save();
     render();
   }
@@ -1190,6 +1209,246 @@ window.TriviaHostBoot = function () {
     renderQuestionScreen(root, st, q, sess, 0);
   }
 
+  function snapshotOptionsFor(q) {
+    if (!q?.spotOptions?.length) return [];
+    return q.spotOptions.map((text, i) => ({
+      letter: optionLetter(i),
+      text,
+    }));
+  }
+
+  function snapshotAnswerFor(raw, presented) {
+    if (!presented) return '';
+    if (presented.spotOptions?.length) return presented.answer || '';
+    const text = String(presented.answer || raw?.answer || '').trim();
+    return text.replace(/^[A-Z],\s*/, '');
+  }
+
+  function computeNextHint() {
+    if (showTeamSetup()) return 'Continue when team names are ready';
+    const qSplash = activeQuestionSplash();
+    const seq = gridSeq();
+    if (qSplash) return 'Reveal next image';
+    if (R.splashActive(seq) && progress.splashTitle) return 'Reveal category tile';
+    if (rouletteActive() || shuffleLandedHold()) return 'Shuffle landing';
+    if (!progress.session) {
+      if (needsGridReveal() || !progress.openingRevealDone) return 'Reveal next tile';
+      return 'Pick a category or shuffle the board';
+    }
+    const sess = progress.session;
+    if (sess.phase === 'scores') return 'Enter round scores, then finish the round';
+    if (sess.phase === 'intro') return 'Start the questions';
+    if (sess.phase === 'question') {
+      if (questionNeedsRevealStep()) return 'Reveal next logo image';
+      const st = stage();
+      if (st && sess.qIndex < st.questions.length - 1) return 'Next question';
+      return 'Move to answer walk-through';
+    }
+    if (sess.phase === 'answers') {
+      if (!sess.answerReveal) return 'Reveal answer on screen';
+      const st = stage();
+      if (st && sess.answerIndex < st.questions.length - 1) return 'Next answer';
+      return 'Finish category and score the round';
+    }
+    return '';
+  }
+
+  function buildPresenterSnapshot() {
+    const at = Date.now();
+    const seed = optionSessionSeed;
+    const snap = {
+      at,
+      audienceAlive: true,
+      nightStartedAt: progress.nightStartedAt,
+      categoryLabel: '',
+      prompt: '',
+      answer: '',
+      hostNotes: '',
+      hostIntro: '',
+      nextHint: computeNextHint(),
+      options: [],
+      overlay: null,
+      ui: { mode: 'grid', status: '' },
+      grid: { shuffleEnabled: false, tiles: [] },
+      scores: { lines: [] },
+    };
+
+    if (showTeamSetup()) {
+      snap.ui.mode = 'team-setup';
+      snap.ui.status = 'Team setup';
+      snap.categoryLabel = 'Teams';
+      return snap;
+    }
+
+    const qSplash = activeQuestionSplash();
+    const gSeq = gridSeq();
+    if (qSplash) {
+      snap.overlay = { title: qSplash.caption || 'Image reveal' };
+    } else if (R.splashActive(gSeq) && progress.splashTitle) {
+      snap.overlay = { title: progress.splashTitle };
+    }
+
+    const sess = progress.session;
+    if (!sess) {
+      snap.ui.mode = 'grid';
+      const rouletteOn = progress.shuffleRoulette?.phase === 'roulette';
+      const landedOn = progress.shuffleRoulette?.phase === 'landed';
+      const highlightPick = rouletteOn || landedOn;
+      const playable =
+        progress.teamsReady &&
+        progress.openingRevealDone &&
+        !needsGridReveal() &&
+        !highlightPick &&
+        !rouletteActive();
+      snap.grid.shuffleEnabled =
+        shuffleEnabled() &&
+        !needsGridReveal() &&
+        !rouletteActive() &&
+        !rouletteOn &&
+        !landedOn;
+      progress.slots.forEach((key, i) => {
+        if (!key || !progress.revealed[i]) return;
+        snap.grid.tiles.push({
+          slotIndex: i,
+          label: DATA.stages[key]?.tileLabel || 'Category',
+          playable,
+        });
+      });
+      snap.categoryLabel = 'Board';
+      return snap;
+    }
+
+    const st = stage();
+    if (!st) return snap;
+
+    snap.categoryLabel = st.tileLabel || 'Category';
+    const stageKey = sess.stageKey;
+    const stageNum = DATA.stages[stageKey]?.stageNum || 1;
+    snap.ui.status = `Stage ${stageNum}`;
+
+    if (sess.phase === 'scores') {
+      snap.ui.mode = 'scores';
+      const totals = nightTotalsBeforeDraft(false);
+      const rows = progress.teams
+        .map((t) => ({
+          name: t.name,
+          roundPts: Number(sess.draftScores[t.id]) || 0,
+          total: totals[t.id] || 0,
+        }))
+        .sort((a, b) => b.total - a.total || a.name.localeCompare(b.name));
+      snap.scores.lines = rows.map(
+        (r) => ({
+          name: r.name,
+          detail: `Round ${r.roundPts} | Total ${r.total}`,
+        }),
+      );
+      return snap;
+    }
+
+    if (sess.phase === 'intro') {
+      snap.ui.mode = 'intro';
+      snap.hostIntro = st.hostIntro || '';
+      return snap;
+    }
+
+    const qIndex = sess.phase === 'answers' ? sess.answerIndex : sess.qIndex;
+    const raw = st.questions[qIndex];
+    const q = presentedQuestion(stageKey, qIndex, seed);
+    snap.ui.mode = sess.phase === 'answers' ? 'answers' : 'question';
+    snap.prompt =
+      q.spotLead || q.prompt || (raw && (raw.spotLead || raw.prompt)) || '';
+    snap.options = snapshotOptionsFor(q);
+    snap.hostNotes = raw?.hostNotes || '';
+    snap.answer = snapshotAnswerFor(raw, q);
+    if (sess.phase === 'answers' && !sess.answerReveal) {
+      snap.answer = `${snap.answer} (not on screen yet)`;
+    } else if (sess.phase === 'question') {
+      snap.answer = `${snap.answer} (hold until answer round)`;
+    }
+    return snap;
+  }
+
+  let hostSyncReady = false;
+
+  function runPresenterCommand(type, detail) {
+    if (!type) return;
+    switch (type) {
+      case 'advance':
+        advance();
+        break;
+      case 'back':
+        back();
+        break;
+      case 'shuffle':
+        performShuffle();
+        break;
+      case 'tile': {
+        const i = detail?.slotIndex;
+        if (typeof i !== 'number' || i < 0 || i >= GRID_SIZE) break;
+        const key = progress.slots[i];
+        const rouletteOn = progress.shuffleRoulette?.phase === 'roulette';
+        const landedOn = progress.shuffleRoulette?.phase === 'landed';
+        const playable =
+          progress.teamsReady &&
+          progress.openingRevealDone &&
+          !needsGridReveal() &&
+          !rouletteOn &&
+          !landedOn &&
+          !rouletteActive();
+        if (key && progress.revealed[i] && playable && !progress.session) {
+          startStage(i, key);
+          render();
+        }
+        break;
+      }
+      case 'finishScores':
+        finishScoresRound();
+        break;
+      case 'continueTeams':
+        if (showTeamSetup()) finishTeamSetup();
+        break;
+      default:
+        break;
+    }
+    publishPresenterSnapshot();
+  }
+
+  function showPresenterPopupBlocked() {
+    if (!presenterPopupBlockedEl) {
+      presenterPopupBlockedEl = el('div', 'presenter-popup-blocked');
+      presenterPopupBlockedEl.textContent =
+        'Pop-up blocked: allow pop-ups for this site, then press P again.';
+      document.body.appendChild(presenterPopupBlockedEl);
+    }
+    presenterPopupBlockedEl.classList.add('visible');
+    clearTimeout(showPresenterPopupBlocked._t);
+    showPresenterPopupBlocked._t = setTimeout(() => {
+      presenterPopupBlockedEl?.classList.remove('visible');
+    }, 6000);
+  }
+
+  function publishPresenterSnapshot() {
+    if (hostSyncReady) {
+      window.TriviaHostSync.publishSnapshot(buildPresenterSnapshot());
+    }
+  }
+
+  function openPresenterWindow() {
+    const base = window.TRIVIA_REPO_BASE || '';
+    let url;
+    try {
+      url = new URL('presenter.html', new URL(base || './', location.href)).href;
+    } catch {
+      url = `${base}presenter.html`;
+    }
+    const win = window.open(url, 'autex-trivia-presenter', 'noopener,width=980,height=760');
+    if (!win) {
+      showPresenterPopupBlocked();
+      return;
+    }
+    publishPresenterSnapshot();
+  }
+
   function render() {
     const app = document.getElementById('app') || document.createElement('div');
     app.id = 'app';
@@ -1201,10 +1460,12 @@ window.TriviaHostBoot = function () {
     const seq = gridSeq();
     if (qSplash) {
       R.mountSplashOverlay(app, el, qSplash);
+      publishPresenterSnapshot();
       return;
     }
     if (R.splashActive(seq) && progress.splashTitle) {
       R.mountSplashOverlay(app, el, seq.splash);
+      publishPresenterSnapshot();
       return;
     }
 
@@ -1213,12 +1474,14 @@ window.TriviaHostBoot = function () {
         progress.teams.push({ id: newTeamId(), name: '' });
       }
       renderTeamSetup(app);
+      publishPresenterSnapshot();
       return;
     }
 
     const sess = progress.session;
     if (!sess) {
       renderGrid(app);
+      publishPresenterSnapshot();
       return;
     }
 
@@ -1227,28 +1490,33 @@ window.TriviaHostBoot = function () {
       progress.session = null;
       save();
       renderGrid(app);
+      publishPresenterSnapshot();
       return;
     }
 
     if (sess.phase === 'scores') {
       renderScores(app, sess, st);
+      publishPresenterSnapshot();
       return;
     }
 
     if (sess.phase === 'intro') {
       renderIntro(app, st);
+      publishPresenterSnapshot();
       return;
     }
 
     const q = presentedQuestion(sess.stageKey, sess.qIndex);
     if (sess.phase === 'question') {
       renderQuestion(app, st, q, sess);
+      publishPresenterSnapshot();
       return;
     }
     if (sess.phase === 'answers') {
       const aq = presentedQuestion(sess.stageKey, sess.answerIndex);
       renderQuestionScreen(app, st, aq, sess, sess.answerReveal ? 1 : 0);
     }
+    publishPresenterSnapshot();
   }
 
   function advanceCategory() {
@@ -1440,6 +1708,7 @@ window.TriviaHostBoot = function () {
       'Scores: Space when done editing round points',
       'Team setup: Continue when names are ready',
       'S or 0: Shuffle (grid, when available)',
+      'P: open presenter window (laptop screen; keep projector on this window)',
     ].forEach((line) => {
       const li = document.createElement('li');
       li.textContent = line;
@@ -1498,6 +1767,8 @@ window.TriviaHostBoot = function () {
         try {
           progress = JSON.parse(reader.result);
           ensureProgress(progress);
+          optionSessionSeed = progress.optionSessionSeed >>> 0;
+          if (OS._clearCache) OS._clearCache();
           save();
           renderSettingsPanel();
           render();
@@ -1568,6 +1839,11 @@ window.TriviaHostBoot = function () {
       syncChromeVisibility();
       return;
     }
+    if ((e.key === 'p' || e.key === 'P') && !panelOpen) {
+      e.preventDefault();
+      openPresenterWindow();
+      return;
+    }
     if (panelOpen && e.key === 'Escape') {
       panelOpen = false;
       document.getElementById('settings-panel')?.classList.remove('open');
@@ -1619,6 +1895,16 @@ window.TriviaHostBoot = function () {
   });
 
   buildChrome();
+  if (window.TriviaHostSync) {
+    window.TriviaHostSync.init('audience', {
+      onCommand(cmd) {
+        if (cmd.source === 'audience') return;
+        runPresenterCommand(cmd.type, cmd);
+      },
+      onPresenterHello: publishPresenterSnapshot,
+    });
+    hostSyncReady = true;
+  }
   render();
   resumeShuffleRouletteIfNeeded();
 };

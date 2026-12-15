@@ -124,6 +124,12 @@ GitHub Pages serves over HTTP. Optional: `python3 -m http.server 8080` from the 
 5. **Settings (H)** — host notes, edit teams, fix scores, export/import progress, **Reset game**, **Start a new night**.
 6. **Refresh** — progress is in browser `localStorage`; reload should resume. Export JSON from Settings before risky experiments.
 
+### Two screens (projector + laptop)
+
+1. On the PC, **Win+P** → **Extend** so the projector and laptop are separate displays.
+2. Open the game on the **projector** window and press **F11** there. Press **P** on that window (same keypress; do not use Settings first) to open **presenter.html** on the laptop.
+3. Use the presenter window for answers, host notes, and **Next** / **Back**; the audience screen never shows answers early. Close the presenter tab any time; the game works as before.
+
 ### Checks before the room (optional, for editors)
 
 ```bash

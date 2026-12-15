@@ -1120,3 +1120,22 @@ body.chrome-visible .toolbar,
     grid-template-columns: repeat(2, 1fr);
   }
 }
+
+.presenter-popup-blocked {
+  display: none;
+  position: fixed;
+  left: 50%;
+  bottom: 1.5rem;
+  transform: translateX(-50%);
+  max-width: 28rem;
+  padding: 0.65rem 1rem;
+  background: #122a4d;
+  color: var(--text);
+  font-size: 0.95rem;
+  z-index: 50;
+  text-align: center;
+}
+
+.presenter-popup-blocked.visible {
+  display: block;
+}

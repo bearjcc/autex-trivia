@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Autex trivia (presenter)</title>
+    <link rel="stylesheet" href="site/style.css" />
+    <link rel="stylesheet" href="site/presenter.css" />
+  </head>
+  <body class="presenter-mode">
+    <div id="app"></div>
+    <script>
+      window.TRIVIA_APP_MODE = 'presenter';
+    </script>
+    <script src="site/compile-data.js"></script>
+    <script src="site/load-data.js"></script>
+    <script src="site/reveal.js"></script>
+    <script src="site/option-shuffle.js"></script>
+    <script src="site/shuffle-deal.js"></script>
+    <script src="site/host-sync.js"></script>
+    <script src="site/presenter-app.js" defer></script>
+  </body>
+</html>

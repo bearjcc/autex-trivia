@@ -77,9 +77,23 @@
   loadTriviaData()
     .then((data) => {
       window.TRIVIA_DATA = data;
-      if (typeof window.TriviaHostBoot === 'function') {
-        window.TriviaHostBoot();
-      }
+      const kickBoot = (attempts) => {
+        if (window.TRIVIA_APP_MODE === 'presenter') {
+          if (typeof window.TriviaPresenterBoot === 'function') {
+            window.TriviaPresenterBoot();
+            return;
+          }
+        } else if (typeof window.TriviaHostBoot === 'function') {
+          window.TriviaHostBoot();
+          return;
+        }
+        if (attempts > 200) {
+          showLoadError('Game scripts did not load.');
+          return;
+        }
+        setTimeout(() => kickBoot(attempts + 1), 10);
+      };
+      kickBoot(0);
     })
     .catch((err) => {
       showLoadError(err.message || String(err));
