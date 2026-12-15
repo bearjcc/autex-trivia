@@ -42,6 +42,13 @@ window.TriviaHostBoot = function () {
     return `${optionLetter(index)}. ${text}`;
   }
 
+  function labeledOptionEl(tag, cls, index, text) {
+    const e = el(tag, cls);
+    e.appendChild(el('span', 'pick-letter', `${optionLetter(index)}.`));
+    e.appendChild(document.createTextNode(` ${text}`));
+    return e;
+  }
+
   let showHostNotes = false;
   let panelOpen = false;
   const revealTimer = R.createTimerHost();
@@ -696,27 +703,42 @@ window.TriviaHostBoot = function () {
 
   function appendStageScreenTitle(root, stageKey) {
     const st = DATA.stages[stageKey];
-    const h = el('h1', 'screen-title screen-title--stage stage-header');
+    const h = el('h1', 'screen-title stage-header');
     h.appendChild(buildDifficultyPips(stageDifficulty(stageKey), false));
     h.appendChild(el('span', 'stage-title-text', st?.tileLabel || 'Category'));
     root.appendChild(h);
   }
 
   function appendTileLabel(tileEl, stageKey, rouletteHighlight) {
-    const topBand = el('div', 'tile-top-band');
-    topBand.appendChild(buildDifficultyPips(stageDifficulty(stageKey), rouletteHighlight));
-    tileEl.appendChild(topBand);
+    tileEl.appendChild(el('div', 'tile-top-band'));
     const labelSlot = el('div', 'tile-label-slot');
     labelSlot.appendChild(el('span', 'tile-label', DATA.stages[stageKey]?.tileLabel || 'Category'));
     tileEl.appendChild(labelSlot);
-    tileEl.appendChild(el('div', 'tile-bottom-band'));
+    const bottomBand = el('div', 'tile-bottom-band');
+    bottomBand.appendChild(buildDifficultyPips(stageDifficulty(stageKey), rouletteHighlight));
+    tileEl.appendChild(bottomBand);
   }
 
   const TILE_BAND_PRESETS = [
-    { pip: '4vh', gap: '1.1rem' },
-    { pip: '3.5vh', gap: '0.65rem' },
-    { pip: '3vh', gap: '0.45rem' },
+    { pip: '2.4vh', gap: '1.6vh' },
+    { pip: '2.1vh', gap: '1.1vh' },
+    { pip: '1.8vh', gap: '0.7vh' },
   ];
+
+  const FONT_FACES = ['700 1em "Barlow Condensed"', '400 1em "Barlow"', '600 1em "Barlow"'];
+  let fontsLoaded = null;
+
+  /** Fit measurements are only valid once the self-hosted faces are in use. */
+  function whenFontsReady(fn) {
+    if (!fontsLoaded) {
+      fontsLoaded = document.fonts
+        ? Promise.all(FONT_FACES.map((f) => document.fonts.load(f))).catch(() => {})
+        : Promise.resolve();
+    }
+    fontsLoaded.then(() => {
+      requestAnimationFrame(() => requestAnimationFrame(fn));
+    });
+  }
 
   function measureLabelWrapped(label, slot, fontPx) {
     label.style.fontSize = `${fontPx}px`;
@@ -769,7 +791,7 @@ window.TriviaHostBoot = function () {
         label.style.whiteSpace = 'normal';
       }
     });
-    const maxPx = Math.min(50, parseFloat(getComputedStyle(buttons[0]).fontSize));
+    const maxPx = parseFloat(getComputedStyle(buttons[0]).fontSize);
     const minPx = (window.innerHeight * 5.5) / 100;
     let chosenPreset = TILE_BAND_PRESETS[0];
     let chosenFont = 10;
@@ -847,7 +869,7 @@ window.TriviaHostBoot = function () {
   }
 
   function renderTeamSetup(root) {
-    root.appendChild(el('h1', 'screen-title screen-title--stage', 'Teams'));
+    root.appendChild(el('h1', 'screen-title', 'Teams'));
     const list = el('div', 'team-setup-list');
     progress.teams.forEach((team, index) => {
       const row = el('div', 'team-setup-row');
@@ -959,7 +981,12 @@ window.TriviaHostBoot = function () {
         const tid = line.querySelector('.scores-total')?.dataset.teamId;
         const val = t2[tid] || 0;
         const totalSpan = line.querySelector('.scores-total');
-        if (totalSpan) totalSpan.textContent = String(val);
+        if (totalSpan && totalSpan.textContent !== String(val)) {
+          totalSpan.textContent = String(val);
+          totalSpan.classList.remove('scores-total--tick');
+          void totalSpan.offsetWidth;
+          totalSpan.classList.add('scores-total--tick');
+        }
         line.classList.toggle('scores-row--leader', val === lead && lead > 0);
       });
     };
@@ -1016,9 +1043,7 @@ window.TriviaHostBoot = function () {
       grid.appendChild(btn);
     });
     wrap.appendChild(grid);
-    requestAnimationFrame(() => {
-      requestAnimationFrame(() => fitUniformTileLabels(grid));
-    });
+    whenFontsReady(() => fitUniformTileLabels(grid));
     if (progress.teamsReady && !progress.session) {
       const shuffleBtn = el('button', 'shuffle-bar', 'Shuffle');
       shuffleBtn.type = 'button';
@@ -1040,11 +1065,9 @@ window.TriviaHostBoot = function () {
 
   function renderIntro(root, st) {
     const body = el('div', 'intro-body');
-    const introHead = el('h1', 'intro-title stage-header');
     const sk = progress.session?.stageKey;
-    if (sk) introHead.appendChild(buildDifficultyPips(stageDifficulty(sk), false));
-    introHead.appendChild(el('span', 'stage-title-text', st.tileLabel));
-    body.appendChild(introHead);
+    if (sk) body.appendChild(buildDifficultyPips(stageDifficulty(sk), false));
+    body.appendChild(el('h1', 'intro-title', st.tileLabel));
     root.appendChild(body);
   }
 
@@ -1083,12 +1106,12 @@ window.TriviaHostBoot = function () {
     const reduced = R.prefersReducedMotion();
     const slot = el('div', 'answer-build-slot');
     const inner = el('div', 'answer-build-reveal');
-    const ans = el('p', 'answer-reveal answer-reveal--build');
+    const ans = el('p', 'answer-reveal');
     ans.textContent = standardAnswerText(q);
     inner.appendChild(ans);
     const alsoList = (q.accept || []).filter((a) => a.length > 0 && a.length <= 48);
     if (alsoList.length) {
-      const also = el('p', 'answer-also answer-also--build');
+      const also = el('p', 'answer-also');
       also.textContent = 'Also: ' + alsoList.join(', ');
       inner.appendChild(also);
     }
@@ -1154,7 +1177,7 @@ window.TriviaHostBoot = function () {
           slot.appendChild(img);
         }
         cell.appendChild(slot);
-        const label = el('span', 'pick-label', labeledOption(idx, opt));
+        const label = labeledOptionEl('span', 'pick-label', idx, opt);
         cell.appendChild(label);
         grid.appendChild(cell);
       });
@@ -1165,7 +1188,7 @@ window.TriviaHostBoot = function () {
       const grid = el('div', 'pick-grid');
       if (q.spotOptions.length === 3) grid.classList.add('pick-grid--3');
       q.spotOptions.forEach((opt, idx) => {
-        const cell = el('div', 'pick-option', labeledOption(idx, opt));
+        const cell = labeledOptionEl('div', 'pick-option', idx, opt);
         if (showPickReveal && idx !== correctIdx) {
           cell.classList.add('pick-build-dim');
           if (reduced) cell.classList.add('pick-build-dim--instant');
@@ -1193,9 +1216,7 @@ window.TriviaHostBoot = function () {
 
     root.appendChild(body);
     if (isPickOneText) {
-      requestAnimationFrame(() => {
-        requestAnimationFrame(() => fitUniformPickOptions(body));
-      });
+      whenFontsReady(() => fitUniformPickOptions(body));
     }
     if (showHostNotes && q.hostNotes) {
       root.appendChild(el('div', 'host-notes', q.hostNotes));
