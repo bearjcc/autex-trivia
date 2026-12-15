@@ -91,41 +91,44 @@ Optional (not a build step):
 node tools/check-data.mjs
 ```
 
-## Run locally
+## Run locally (developers)
 
-GitHub Pages serves over HTTP. From the repo root:
-
-```bash
-python3 -m http.server 8080
-```
-
-Open `http://localhost:8080/` (same layout as `https://<user>.github.io/autex-trivia/`).
+GitHub Pages serves over HTTP. Optional: `python3 -m http.server 8080` from the repo root, or `npm run test:subpath` to mimic the `/autex-trivia/` project-site path.
 
 ## Host runbook (projector)
 
-1. Open the site full screen in Chrome or Edge (F11). Use `http://localhost:8080/` locally, or your GitHub Pages URL after deploy.
-2. **Teams** — enter team names, Continue. Scores are self-entered per category round on the scores screen.
-3. **Board** — Space, Right arrow, or click empty navy area to flip tiles. Click a category to start (after its tile is revealed).
-4. **Inside a category** — Space / Right: next step. Category intro, then each question. **Pick-one / image grids**: extra steps reveal each image first. **Answers pass**: Space once to show the answer (wrong options fade; correct turns yellow), again for the next question.
-5. **Back** — Left arrow steps back within the category (including un-revealing an answer).
-6. **Shuffle** — white Shuffle button (or **S** / **0** on the board) when at least one unused category remains. Skips landed tile animation with another Space.
-7. **Settings (H)** — host notes toggle, edit teams, fix past round scores, export/import progress JSON, **Reset game** (new grid; archives teams/scores), **Start a new night** (keeps teams, clears rounds and board).
-8. **Refresh** — progress is saved in `localStorage` (`autex-trivia-host-v1`). A reload mid-game should resume; use Settings export if you want a backup before experimenting.
-9. **Mistakes** — use Left arrow during questions/answers; edit round scores under Settings; Reset only if you need a clean grid.
+### Path A — GitHub Pages (online)
 
-### Publish for Thursday (Bear)
+1. Merge PR #1 into **`main`** (if not already).
+2. GitHub repo **Settings → Pages → Build and deployment**: Source **Deploy from a branch**, branch **`main`**, folder **`/` (root)**. Save; wait for the green Pages deploy (usually 1–3 minutes).
+3. Open **`https://bearjcc.github.io/autex-trivia/`** (note the **`/autex-trivia/`** subpath; bookmark this URL, not the repo root on github.com).
+4. Full screen Chrome or Edge (F11). The site loads JSON from `data/` under that subpath; no build step.
 
-1. Merge [PR #1](https://github.com/bearjcc/autex-trivia/pull/1) into `main` (do not use the agent branch on the night unless you prefer it).
-2. **GitHub Pages** — repo **Settings → Pages → Build and deployment**: Source **Deploy from a branch**, branch **`main`**, folder **`/` (root)**. Save.
-3. URL — `https://bearjcc.github.io/autex-trivia/` (project site for repo `bearjcc/autex-trivia`).
-4. **Private repo** — GitHub Pages for a **private** repository needs **GitHub Pro** (personal) or **GitHub Team/Enterprise** (org). Without that plan, Pages will not serve the site to guests. **Fallback**: on the hosting laptop, `git pull` then `python3 -m http.server 8080` from the repo root and open `http://localhost:8080/` on the projector (stay on Wi‑Fi; no internet required except loading the tab once).
+**Private repo:** Pages on a private repo needs **GitHub Pro** (personal) or **Team/Enterprise** (org). Without that, use Path B.
 
-### Checks before the room
+### Path B — Windows laptop, nothing to install
+
+1. Get the files: **Code → Download ZIP** on GitHub (or `git pull` if you use git). Extract the ZIP so `index.html` and `start-trivia.bat` sit in the same folder.
+2. Double-click **`start-trivia.bat`** (uses built-in PowerShell; no Python or Node).
+3. Your browser opens **`http://localhost:8777/index.html`** (or the next free port). Leave the black PowerShell window open; close it to stop the server.
+4. Full screen the browser tab. Works offline once the tab has loaded.
+
+**Do not** double-click `index.html` directly. If you do, you will see a one-line message to use `start-trivia.bat` instead.
+
+### Playing the game
+
+1. **Teams** — names, then Continue. Self-score each category on the scores screen.
+2. **Board** — Space, Right, or click empty navy to flip tiles; click a category when its tile is showing.
+3. **Questions** — Space / Right advances; Left goes back. Pick-one / logo grids need extra steps per image. Answers: Space to reveal, Space for next.
+4. **Shuffle** — button or **S** / **0** on the board when available.
+5. **Settings (H)** — host notes, edit teams, fix scores, export/import progress, **Reset game**, **Start a new night**.
+6. **Refresh** — progress is in browser `localStorage`; reload should resume. Export JSON from Settings before risky experiments.
+
+### Checks before the room (optional, for editors)
 
 ```bash
 node tools/check-data.mjs
 node tools/validate-assets.mjs
 node --test site/*.test.mjs
+node site/test-subpath.mjs
 ```
-
-Optional (needs `npm install` and Chrome): `PLAYWRIGHT_EXECUTABLE_PATH=/path/to/chrome node site/check-pickone-layout.mjs` and `node site/e2e-full-game.mjs` with `python3 -m http.server 8777` running.

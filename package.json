@@ -11,7 +11,8 @@
     "check:data": "node tools/check-data.mjs",
     "check:assets": "node tools/validate-assets.mjs",
     "check:layout": "node site/check-pickone-layout.mjs",
-    "test:e2e": "node site/e2e-full-game.mjs"
+    "test:e2e": "node site/e2e-full-game.mjs",
+    "test:subpath": "node site/test-subpath.mjs"
   },
   "repository": {
     "type": "git",

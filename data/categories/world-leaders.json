@@ -76,25 +76,22 @@
       {
         "prompt": "Mark Carney",
         "answer": "Canada (Prime Minister)",
-        "hostNotes": "Liberal leader PM from 2026; was Trudeau until resignation. Wikipedia — Mark Carney"
+        "hostNotes": "PM from 2026. GitHub SamuelmdLow/Mark-Carney-Tracker (May 2026); was Trudeau."
       },
       {
         "prompt": "Andy Burnham",
-        "answer": "Greater Manchester (Mayor)",
-        "accept": [
-          "England (Mayor of Greater Manchester)"
-        ],
-        "hostNotes": "Not UK PM (incumbent: Keir Starmer). Mayor of Greater Manchester since 2017."
+        "answer": "United Kingdom (Prime Minister)",
+        "hostNotes": "PM from 20 Jul 2026 (succeeded Keir Starmer). gov.uk ministers list; BBC Jul 2026."
       },
       {
         "prompt": "Sanae Takaichi",
         "answer": "Japan (Prime Minister)",
-        "hostNotes": "f; promoted from hard spares Dec 2026. Recheck incumbent before play."
+        "hostNotes": "f. Reuters 21 Nov 2025; Asahi 22 Nov 2025 (PM)."
       },
       {
         "prompt": "Ulf Kristersson",
         "answer": "Sweden (Prime Minister)",
-        "hostNotes": "m; promoted from hard spares Dec 2026."
+        "hostNotes": "m. Riksdagsmonitor 10 May 2026 (PM, Tidö coalition; election 13 Sep 2026)."
       }
     ]
   }

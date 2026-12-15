@@ -46,8 +46,8 @@ Optional **up to five** if the room did well. Use **both** L→C and C→L as fo
 |----|------------|------------|------------|------------|------|------|-------|
 | world-leaders-s3-01 | Nayib Bukele | El Salvador (President) | El Salvador president | Nayib Bukele | 1 | | [Wikipedia – Nayib Bukele](https://en.wikipedia.org/wiki/Nayib_Bukele) |
 | world-leaders-s3-02 | Mette Frederiksen | Denmark (Prime Minister) | Denmark prime minister | Mette Frederiksen | 2 | | f |
-| world-leaders-s3-03 | Justin Trudeau | Canada (Prime Minister) | Canada prime minister | Justin Trudeau | 3 | | Recheck incumbent before play |
-| world-leaders-s3-04 | Andy Burnham | United Kingdom (Prime Minister) | UK prime minister | Andy Burnham | 4 | | m; promoted from hard spares Dec 2026. **Trap:** Starmer is incumbent PM. |
+| world-leaders-s3-03 | Mark Carney | Canada (Prime Minister) | Canada prime minister | Mark Carney | 3 | | PM from 2026 |
+| world-leaders-s3-04 | Andy Burnham | United Kingdom (Prime Minister) | UK prime minister | Andy Burnham | 4 | | m; PM from 20 Jul 2026. |
 | world-leaders-s3-05 | Sanae Takaichi | Japan (Prime Minister) | Japan prime minister | Sanae Takaichi | 5 | | f; promoted from hard spares Dec 2026. Recheck incumbent before play. |
 | world-leaders-s3-06 | Ulf Kristersson | Sweden (Prime Minister) | Sweden prime minister | Ulf Kristersson | 6 | | m; promoted from hard spares Dec 2026. |
 
@@ -59,6 +59,6 @@ Optional **up to five** if the room did well. Use **both** L→C and C→L as fo
 | Mette Frederiksen | Denmark (Prime Minister) | Denmark prime minister | Mette Frederiksen | f | Also **s3-02** |
 | Justin Trudeau | Canada (Prime Minister) | Canada prime minister | Justin Trudeau | m | Also **s3-03** |
 | Anthony Albanese | Australia (Prime Minister) | Australia prime minister | Anthony Albanese | m | Was **board-03** |
-| Andy Burnham | United Kingdom (Prime Minister) | UK prime minister | Andy Burnham | m | Was **board-06**; **trap:** Starmer |
+| Andy Burnham | United Kingdom (Prime Minister) | UK prime minister | Andy Burnham | m | PM from 20 Jul 2026 |
 | Sanae Takaichi | Japan (Prime Minister) | Japan prime minister | Sanae Takaichi | f | Was **board-07** |
 | Ulf Kristersson | Sweden (Prime Minister) | Sweden prime minister | Ulf Kristersson | m | Was **board-08** |

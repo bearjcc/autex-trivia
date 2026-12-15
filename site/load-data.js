@@ -1,4 +1,17 @@
 (function () {
+  if (location.protocol === 'file:') {
+    const app = document.getElementById('app') || document.createElement('div');
+    app.id = 'app';
+    app.replaceChildren();
+    const box = document.createElement('div');
+    box.className = 'load-error';
+    box.textContent =
+      'Double-click start-trivia.bat in this folder (browsers block question data when opened as a file).';
+    app.appendChild(box);
+    if (!app.parentElement) document.body.prepend(app);
+    return;
+  }
+
   function repoBase() {
     const link = document.querySelector('link[href*="site/style.css"]');
     if (link) {
