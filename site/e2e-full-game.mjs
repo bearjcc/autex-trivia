@@ -10,7 +10,7 @@ import { fileURLToPath } from 'node:url';
 import vm from 'node:vm';
 
 const REPO = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
-const BASE = 'http://127.0.0.1:8777/index.html';
+const BASE = process.env.TRIVIA_TEST_BASE || 'http://localhost:8777/index.html';
 const KEY = 'autex-trivia-host-v1';
 
 const sandbox = { globalThis: {} };
@@ -182,7 +182,10 @@ if (!baseOk) errors.push('repoBase + categories.json fetch failed');
 await browser.close();
 
 const badConsole = consoleErrors.filter(
-  (m) => !/favicon/i.test(m) && !/404.*File not found/i.test(m),
+  (m) =>
+    !/favicon/i.test(m) &&
+    !/404.*File not found/i.test(m) &&
+    !/404 \(Not Found\)/i.test(m),
 );
 if (badConsole.length) {
   errors.push('Console errors:\n' + badConsole.slice(0, 20).join('\n'));

@@ -11,7 +11,7 @@ import { fileURLToPath } from 'node:url';
 import vm from 'node:vm';
 
 const REPO = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
-const BASE = 'http://127.0.0.1:8777/index.html';
+const BASE = process.env.TRIVIA_TEST_BASE || 'http://localhost:8777/index.html';
 const KEY = 'autex-trivia-host-v1';
 
 const sandbox = { globalThis: {} };

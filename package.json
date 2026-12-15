@@ -12,7 +12,9 @@
     "check:assets": "node tools/validate-assets.mjs",
     "check:layout": "node site/check-pickone-layout.mjs",
     "test:e2e": "node site/e2e-full-game.mjs",
-    "test:subpath": "node site/test-subpath.mjs"
+    "test:subpath": "node site/test-subpath.mjs",
+    "check:launcher-ascii": "node tools/check-launcher-ascii.mjs",
+    "test:launcher": "node tools/test-start-trivia-server.mjs"
   },
   "repository": {
     "type": "git",

@@ -1,7 +1,10 @@
 # Serve Autex trivia from this folder (no Node/Python). Close this window to stop.
+# Windows PowerShell 5.1 compatible; ASCII only.
 $ErrorActionPreference = 'Stop'
 $Root = $PSScriptRoot
-if ($Root -ne $Root.TrimEnd('\', '/')) { $Root = Split-Path -Parent $MyInvocation.MyCommand.Path }
+if ([string]::IsNullOrEmpty($Root)) {
+  $Root = Split-Path -Parent $MyInvocation.MyCommand.Path
+}
 
 $Mime = @{
   '.html' = 'text/html; charset=utf-8'
@@ -16,7 +19,7 @@ $Mime = @{
   '.jpeg' = 'image/jpeg'
   '.gif'  = 'image/gif'
   '.webp' = 'image/webp'
-  '.woff2'= 'font/woff2'
+  '.woff2' = 'font/woff2'
   '.ico'  = 'image/x-icon'
   '.txt'  = 'text/plain; charset=utf-8'
   '.md'   = 'text/plain; charset=utf-8'
@@ -24,8 +27,9 @@ $Mime = @{
 
 function Get-LocalFilePath([string]$UriPath) {
   $raw = [System.Uri]::UnescapeDataString($UriPath)
-  if ($raw.Contains('..')) { return $null }
-  $rel = $raw.TrimStart('/').Replace('/', [IO.Path]::DirectorySeparatorChar)
+  if ($raw.IndexOf('..', [StringComparison]::Ordinal) -ge 0) { return $null }
+  $rel = $raw.TrimStart('/')
+  $rel = $rel.Replace('/', [IO.Path]::DirectorySeparatorChar)
   if ([string]::IsNullOrWhiteSpace($rel)) { $rel = 'index.html' }
   $full = [IO.Path]::GetFullPath((Join-Path $Root $rel))
   $rootFull = [IO.Path]::GetFullPath($Root)
@@ -46,29 +50,77 @@ function Send-File([System.Net.HttpListenerResponse]$Response, [string]$FilePath
   $Response.OutputStream.Close()
 }
 
+function Test-IsAccessDenied([System.Net.HttpListenerException]$Ex) {
+  if ($Ex.ErrorCode -eq 5) { return $true }
+  $msg = $Ex.Message
+  if ($null -eq $msg) { return $false }
+  if ($msg -match 'access is denied') { return $true }
+  if ($msg -match 'Access is denied') { return $true }
+  return $false
+}
+
+function Test-IsPortInUse([System.Net.HttpListenerException]$Ex) {
+  if ($Ex.ErrorCode -eq 32) { return $true }
+  if ($Ex.ErrorCode -eq 183) { return $true }
+  if ($Ex.ErrorCode -eq 10048) { return $true }
+  $msg = $Ex.Message
+  if ($null -eq $msg) { return $false }
+  if ($msg -match 'already in use') { return $true }
+  if ($msg -match 'conflicts with an existing registration') { return $true }
+  return $false
+}
+
 $port = 8777
 $listener = $null
+$lastAccessDenied = $null
+$lastPortInUse = $null
 while ($port -le 8799) {
+  $tryListener = $null
   try {
-    $listener = [System.Net.HttpListener]::new()
-    $listener.Prefixes.Add("http://localhost:${port}/")
-    $listener.Prefixes.Add("http://127.0.0.1:${port}/")
-    $listener.Start()
+    $tryListener = New-Object System.Net.HttpListener
+    $prefix = "http://localhost:${port}/"
+    $null = $tryListener.Prefixes.Add($prefix)
+    $tryListener.Start()
+    $listener = $tryListener
     break
+  } catch [System.Net.HttpListenerException] {
+    if ($tryListener) {
+      $tryListener.Close()
+      $tryListener = $null
+    }
+    if (Test-IsAccessDenied $_) {
+      $lastAccessDenied = "Port ${port}: access denied (ErrorCode $($_.ErrorCode)). On Windows use only http://localhost:PORT/ without admin urlacl."
+      Write-Error $lastAccessDenied
+    }
+    if (Test-IsPortInUse $_) {
+      $lastPortInUse = "Port ${port}: already in use (ErrorCode $($_.ErrorCode))."
+      $port = $port + 1
+      continue
+    }
+    throw
   } catch {
-    if ($listener) { $listener.Close(); $listener = $null }
-    $port++
+    if ($tryListener) {
+      $tryListener.Close()
+      $tryListener = $null
+    }
+    throw
   }
 }
 if (-not $listener) {
-  Write-Error 'No free port between 8777 and 8799.'
+  if ($lastPortInUse) {
+    Write-Error "No free port between 8777 and 8799. Last port-in-use: $lastPortInUse"
+  } else {
+    Write-Error 'No free port between 8777 and 8799.'
+  }
 }
 
 $url = "http://localhost:${port}/index.html"
-Write-Host "Autex trivia — serving $Root"
+Write-Host "Autex trivia - serving $Root"
 Write-Host "Open: $url"
 Write-Host 'Close this window to stop.'
-try { Start-Process $url } catch { }
+if (-not $env:AUTEX_TRIVIA_NO_BROWSER) {
+  try { Start-Process $url } catch { }
+}
 
 try {
   while ($listener.IsListening) {
@@ -77,7 +129,7 @@ try {
     $res = $ctx.Response
     try {
       $path = $req.Url.AbsolutePath
-      if ($path.EndsWith('/')) { $path += 'index.html' }
+      if ($path.EndsWith('/')) { $path = $path + 'index.html' }
       $file = Get-LocalFilePath $path
       if ($file) {
         Send-File $res $file
@@ -93,7 +145,9 @@ try {
       try {
         $res.StatusCode = 500
         $res.OutputStream.Close()
-      } catch { }
+      } catch {
+        # ignore close errors
+      }
     }
   }
 } finally {
