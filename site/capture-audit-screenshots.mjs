@@ -148,17 +148,27 @@ for (const vp of viewports) {
     await ctx.close();
   }
 
-  const ctx = await browser.newContext({ viewport: { width: vp.w, height: vp.h } });
-  const audience = await ctx.newPage();
-  await seed(audience, baseProgress({ session: session('carolinaese:s3', 'question', 3) }));
-  const presenter = await ctx.newPage();
-  await presenter.goto(PRESENTER, { waitUntil: 'networkidle' });
-  await presenter.waitForSelector('.presenter-option', { timeout: 10000 });
-  await presenter.waitForTimeout(300);
-  const file = path.join(OUT, `presenter-mid-question-${size}.png`);
-  await presenter.screenshot({ path: file });
-  console.log('wrote', file);
-  await ctx.close();
+  const presenterShots = [
+    {
+      name: 'presenter-mid-question',
+      wait: '.presenter-option',
+      payload: baseProgress({ session: session('carolinaese:s3', 'question', 3) }),
+    },
+    { name: 'presenter-board', wait: '.presenter-tile', payload: baseProgress() },
+  ];
+  for (const s of presenterShots) {
+    const ctx = await browser.newContext({ viewport: { width: vp.w, height: vp.h } });
+    const audience = await ctx.newPage();
+    await seed(audience, s.payload);
+    const presenter = await ctx.newPage();
+    await presenter.goto(PRESENTER, { waitUntil: 'networkidle' });
+    await presenter.waitForSelector(s.wait, { timeout: 10000 });
+    await presenter.waitForTimeout(300);
+    const file = path.join(OUT, `${s.name}-${size}.png`);
+    await presenter.screenshot({ path: file });
+    console.log('wrote', file);
+    await ctx.close();
+  }
 }
 
 await browser.close();

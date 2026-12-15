@@ -32,63 +32,121 @@ window.TriviaPresenterBoot = function () {
     app.appendChild(el('div', 'presenter-waiting', message));
   }
 
-  function appendBulletNotes(parent, lines, listClass) {
+  function appendBulletNotes(parent, lines) {
     if (!lines?.length) return;
-    const ul = el('ul', listClass);
+    const ul = el('ul', 'presenter-notes-list');
     lines.forEach((line) => {
       ul.appendChild(el('li', 'presenter-notes-item', line));
     });
     parent.appendChild(ul);
   }
 
-  function renderSecondaryControls(shell, snap) {
-    const row = el('div', 'presenter-controls-secondary');
-  if (snap.grid?.shuffleEnabled) {
-      const sh = el('button', null, 'Shuffle');
-      sh.type = 'button';
-      sh.addEventListener('click', () => send('shuffle'));
-      row.appendChild(sh);
-    }
-    if (snap.ui?.mode === 'scores') {
-      const fin = el('button', null, 'Finish round');
-      fin.type = 'button';
-      fin.addEventListener('click', () => send('finishScores'));
-      row.appendChild(fin);
-    }
-    if (snap.ui?.mode === 'team-setup') {
-      const cont = el('button', null, 'Continue teams');
-      cont.type = 'button';
-      cont.addEventListener('click', () => send('continueTeams'));
-      row.appendChild(cont);
-    }
-    if (row.childNodes.length) shell.appendChild(row);
+  function actionButton(label, type) {
+    const b = el('button', 'presenter-action', label);
+    b.type = 'button';
+    b.addEventListener('click', () => send(type));
+    return b;
   }
 
-  function renderFixedNav(app) {
+  function renderFixedNav(app, snap) {
     const row = el('div', 'presenter-controls-fixed');
-    const backBtn = el('button', null, 'Back');
+    if (snap.nextHint) row.appendChild(el('p', 'presenter-next', snap.nextHint));
+    const backBtn = el('button', 'presenter-back', 'Back');
     backBtn.type = 'button';
     backBtn.addEventListener('click', () => send('back'));
     row.appendChild(backBtn);
-    const nextBtn = el('button', null, 'Next');
+    const nextBtn = el('button', 'presenter-advance', 'Next');
     nextBtn.type = 'button';
     nextBtn.addEventListener('click', () => send('advance'));
     row.appendChild(nextBtn);
     app.appendChild(row);
   }
 
-  function renderTiles(shell, snap) {
-    if (!snap.grid?.tiles?.length) return;
-    const wrap = el('div', 'presenter-tiles');
-    snap.grid.tiles.forEach((t) => {
-      const b = el('button', 'presenter-tile', t.label);
-      b.type = 'button';
-      if (t.playable) b.classList.add('presenter-tile--playable');
-      b.disabled = !t.playable;
-      b.addEventListener('click', () => send('tile', { slotIndex: t.slotIndex }));
-      wrap.appendChild(b);
+  function renderBar(shell, snap) {
+    const bar = el('header', 'presenter-bar');
+    const title = el('div', 'presenter-bar-title');
+    if (snap.stageNum) {
+      const pips = el('span', 'presenter-pips');
+      for (let i = 0; i < snap.stageNum; i++) pips.appendChild(el('span', 'presenter-pip'));
+      title.appendChild(pips);
+    }
+    title.appendChild(el('span', 'presenter-category', snap.categoryLabel || 'Autex trivia'));
+    if (snap.position) title.appendChild(el('span', 'presenter-position', snap.position));
+    bar.appendChild(title);
+    const elapsed = snap.nightStartedAt ? formatElapsed(Date.now() - snap.nightStartedAt) : '0:00';
+    bar.appendChild(el('span', 'presenter-timer', elapsed));
+    shell.appendChild(bar);
+  }
+
+  function renderSlideMirror(main, snap) {
+    const slide = el('section', 'presenter-slide');
+    if (snap.overlay?.title) slide.appendChild(el('p', 'presenter-overlay', snap.overlay.title));
+    if (snap.prompt) slide.appendChild(el('p', 'presenter-question', snap.prompt));
+    if (snap.options?.length) {
+      const list = el('div', 'presenter-options');
+      snap.options.forEach((o) => {
+        const row = el('div', 'presenter-option');
+        row.appendChild(el('span', 'presenter-letter', `${o.letter}.`));
+        row.appendChild(document.createTextNode(` ${o.text}`));
+        list.appendChild(row);
+      });
+      slide.appendChild(list);
+    }
+    if (slide.childNodes.length) main.appendChild(slide);
+  }
+
+  function renderQuestionCue(main, snap) {
+    const cue = el('section', 'presenter-cue');
+    const answerRow = el('div', 'presenter-answer-row');
+    answerRow.appendChild(el('p', 'presenter-answer', snap.answer));
+    answerRow.appendChild(
+      snap.answerOnScreen
+        ? el('span', 'presenter-onscreen presenter-onscreen--live', 'On screen')
+        : el('span', 'presenter-onscreen', 'Not on screen'),
+    );
+    cue.appendChild(answerRow);
+    appendBulletNotes(cue, snap.hostNotes);
+    main.appendChild(cue);
+  }
+
+  function renderTiles(main, snap) {
+    const cue = el('section', 'presenter-cue');
+    if (snap.grid?.tiles?.length) {
+      const wrap = el('div', 'presenter-tiles');
+      snap.grid.tiles.forEach((t) => {
+        const b = el('button', 'presenter-tile', t.label);
+        b.type = 'button';
+        b.disabled = !t.playable;
+        b.style.gridColumn = String((t.slotIndex % 3) + 1);
+        b.style.gridRow = String(Math.floor(t.slotIndex / 3) + 1);
+        b.addEventListener('click', () => send('tile', { slotIndex: t.slotIndex }));
+        wrap.appendChild(b);
+      });
+      cue.appendChild(wrap);
+    }
+    if (snap.grid?.shuffleEnabled) cue.appendChild(actionButton('Shuffle', 'shuffle'));
+    main.appendChild(cue);
+  }
+
+  function renderScores(main, snap) {
+    const cue = el('section', 'presenter-cue');
+    const table = el('div', 'presenter-scores');
+    const head = el('div', 'presenter-scores-line presenter-scores-head');
+    head.appendChild(el('span', null, ''));
+    head.appendChild(el('span', null, 'Round'));
+    head.appendChild(el('span', null, 'Total'));
+    table.appendChild(head);
+    snap.scores.lines.forEach((line) => {
+      const row = el('div', 'presenter-scores-line');
+      if (line.leader) row.classList.add('presenter-scores-line--leader');
+      row.appendChild(el('span', 'presenter-scores-name', line.name));
+      row.appendChild(el('span', null, String(line.round)));
+      row.appendChild(el('span', 'presenter-scores-total', String(line.total)));
+      table.appendChild(row);
     });
-    shell.appendChild(wrap);
+    cue.appendChild(table);
+    cue.appendChild(actionButton('Finish round', 'finishScores'));
+    main.appendChild(cue);
   }
 
   function renderFromSnapshot(snap) {
@@ -97,59 +155,30 @@ window.TriviaPresenterBoot = function () {
     const app = document.getElementById('app');
     app.replaceChildren();
     const shell = el('div', 'presenter-shell');
+    renderBar(shell, snap);
 
-    const meta = el('div', 'presenter-meta');
-    meta.appendChild(el('div', 'presenter-category', snap.categoryLabel || 'Autex trivia'));
-    const elapsed = snap.nightStartedAt ? formatElapsed(Date.now() - snap.nightStartedAt) : '0:00';
-    meta.appendChild(el('div', 'presenter-timer', elapsed));
-    shell.appendChild(meta);
-
-    if (snap.overlay?.title) {
-      shell.appendChild(el('p', 'presenter-status', snap.overlay.title));
-    } else if (snap.ui?.status) {
-      shell.appendChild(el('p', 'presenter-status', snap.ui.status));
+    const main = el('main', 'presenter-main');
+    const mode = snap.ui?.mode;
+    if (mode === 'question' || mode === 'answers') {
+      renderQuestionCue(main, snap);
+      renderSlideMirror(main, snap);
+    } else if (mode === 'grid') {
+      renderTiles(main, snap);
+      renderSlideMirror(main, snap);
+    } else if (mode === 'scores') {
+      renderScores(main, snap);
+    } else if (mode === 'intro') {
+      const cue = el('section', 'presenter-cue');
+      cue.appendChild(el('p', 'presenter-intro', snap.hostIntro || snap.categoryLabel));
+      main.appendChild(cue);
+    } else if (mode === 'team-setup') {
+      const cue = el('section', 'presenter-cue');
+      cue.appendChild(actionButton('Continue teams', 'continueTeams'));
+      main.appendChild(cue);
     }
-
-    if (snap.prompt) {
-      shell.appendChild(el('div', 'presenter-question', snap.prompt));
-    }
-
-    if (snap.options?.length) {
-      const list = el('div', 'presenter-options');
-      snap.options.forEach((o) => {
-        list.appendChild(el('div', 'presenter-option', `${o.letter}. ${o.text}`));
-      });
-      shell.appendChild(list);
-    }
-
-    if (snap.answer) {
-      shell.appendChild(el('div', 'presenter-answer', `Answer: ${snap.answer}`));
-    }
-
-    if (snap.hostIntro) {
-      shell.appendChild(el('div', 'presenter-intro', snap.hostIntro));
-    }
-    appendBulletNotes(shell, snap.hostNotes, 'presenter-notes-list');
-
-    if (snap.nextHint) {
-      shell.appendChild(el('p', 'presenter-next', `Next: ${snap.nextHint}`));
-    }
-
-    if (snap.scores?.lines?.length) {
-      const sc = el('div', 'presenter-scores');
-      snap.scores.lines.forEach((line) => {
-        const row = el('div', 'presenter-scores-line');
-        row.appendChild(el('span', null, line.name));
-        row.appendChild(el('span', null, line.detail));
-        sc.appendChild(row);
-      });
-      shell.appendChild(sc);
-    }
-
-    renderTiles(shell, snap);
-    renderSecondaryControls(shell, snap);
+    shell.appendChild(main);
     app.appendChild(shell);
-    renderFixedNav(app);
+    renderFixedNav(app, snap);
   }
 
   function staleCheck() {

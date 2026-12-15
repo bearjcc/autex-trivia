@@ -1281,21 +1281,23 @@ window.TriviaHostBoot = function () {
       audienceAlive: true,
       nightStartedAt: progress.nightStartedAt,
       categoryLabel: '',
+      stageNum: 0,
+      position: '',
       prompt: '',
       answer: '',
-      hostNotes: '',
+      answerOnScreen: false,
+      hostNotes: [],
       hostIntro: '',
       nextHint: computeNextHint(),
       options: [],
       overlay: null,
-      ui: { mode: 'grid', status: '' },
+      ui: { mode: 'grid' },
       grid: { shuffleEnabled: false, tiles: [] },
       scores: { lines: [] },
     };
 
     if (showTeamSetup()) {
       snap.ui.mode = 'team-setup';
-      snap.ui.status = 'Team setup';
       snap.categoryLabel = 'Teams';
       return snap;
     }
@@ -1343,8 +1345,7 @@ window.TriviaHostBoot = function () {
 
     snap.categoryLabel = st.tileLabel || 'Category';
     const stageKey = sess.stageKey;
-    const stageNum = DATA.stages[stageKey]?.stageNum || 1;
-    snap.ui.status = `Stage ${stageNum}`;
+    snap.stageNum = stageDifficulty(stageKey);
 
     if (sess.phase === 'scores') {
       snap.ui.mode = 'scores';
@@ -1356,12 +1357,13 @@ window.TriviaHostBoot = function () {
           total: totals[t.id] || 0,
         }))
         .sort((a, b) => b.total - a.total || a.name.localeCompare(b.name));
-      snap.scores.lines = rows.map(
-        (r) => ({
-          name: r.name,
-          detail: `Round ${r.roundPts} | Total ${r.total}`,
-        }),
-      );
+      const lead = rows.length ? rows[0].total : 0;
+      snap.scores.lines = rows.map((r) => ({
+        name: r.name,
+        round: r.roundPts,
+        total: r.total,
+        leader: lead > 0 && r.total === lead,
+      }));
       return snap;
     }
 
@@ -1378,17 +1380,11 @@ window.TriviaHostBoot = function () {
     snap.prompt =
       q.spotLead || q.prompt || (raw && (raw.spotLead || raw.prompt)) || '';
     snap.options = snapshotOptionsFor(q);
-    snap.hostNotes = Array.isArray(raw?.hostNotes)
-      ? raw.hostNotes
-      : raw?.hostNotes
-        ? [String(raw.hostNotes)]
-        : [];
+    snap.hostNotes = raw?.hostNotes || [];
     snap.answer = snapshotAnswerFor(raw, q);
-    if (sess.phase === 'answers' && !sess.answerReveal) {
-      snap.answer = `${snap.answer} (not on screen yet)`;
-    } else if (sess.phase === 'question') {
-      snap.answer = `${snap.answer} (hold until answer round)`;
-    }
+    snap.answerOnScreen = sess.phase === 'answers' && !!sess.answerReveal;
+    const noun = sess.phase === 'answers' ? 'Answer' : 'Question';
+    snap.position = `${noun} ${qIndex + 1} of ${st.questions.length}`;
     return snap;
   }
 
