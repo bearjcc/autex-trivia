@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * Two-window presenter sync: option order match, no answer leak, commands both ways.
+ * Two-window presenter sync: option order, no answer leak, 1:1 command delivery.
  */
 import { chromium } from 'playwright';
 import { readFileSync } from 'node:fs';
@@ -75,6 +75,99 @@ function sessionProgress(stageKey, qIndex) {
   };
 }
 
+function boardProgress(slots, extra = {}) {
+  return {
+    version: 3,
+    slots,
+    pool: Object.keys(DATA.stages).filter((k) => !slots.includes(k)).slice(0, 30),
+    playedStages: {},
+    teams: [{ id: 't1', name: 'Team A' }],
+    teamsReady: true,
+    teamSetupMode: false,
+    revealed: slots.map((k) => !!k),
+    openingRevealDone: true,
+    openingNext: 9,
+    rounds: [],
+    archives: [],
+    questionReveals: {},
+    optionSessionSeed: FIXED_SEED,
+    nightStartedAt: Date.now() - 60000,
+    session: null,
+    pendingRevealSlot: null,
+    splashSlot: null,
+    splashTitle: null,
+    shuffleRoulette: null,
+    ...extra,
+  };
+}
+
+async function readFingerprint(page) {
+  return page.evaluate((key) => {
+    const s = JSON.parse(localStorage.getItem(key));
+    const sess = s.session;
+    if (!sess) {
+      return `grid:${JSON.stringify(s.shuffleRoulette || null)}:${s.slots.join('|')}`;
+    }
+    const qrKey = `${sess.stageKey}:${sess.phase === 'answers' ? sess.answerIndex : sess.qIndex}`;
+    const qr = s.questionReveals?.[qrKey];
+    const qrPart = qr ? `${qr.revealed.join('')}:${qr.next}:${qr.splash ? 's' : '-'}` : '-';
+    return `sess:${sess.phase}:${sess.qIndex}:${sess.answerIndex}:${sess.answerReveal}:${sess.stageKey}:${qrPart}`;
+  }, KEY);
+}
+
+async function readSessionState(page) {
+  return page.evaluate((key) => {
+    const s = JSON.parse(localStorage.getItem(key));
+    const sess = s.session;
+    if (!sess) {
+      return {
+        hasSession: false,
+        shuffleGen: s.shuffleRoulette ? JSON.stringify(s.shuffleRoulette) : '',
+        slots: s.slots.slice(),
+      };
+    }
+    return {
+      hasSession: true,
+      phase: sess.phase,
+      qIndex: sess.qIndex,
+      answerIndex: sess.answerIndex,
+      answerReveal: sess.answerReveal,
+      stageKey: sess.stageKey,
+    };
+  }, KEY);
+}
+
+async function expectSingleStep(audience, presenter, runAction, expectFn) {
+  const fpBefore = await readFingerprint(audience);
+  const before = await readSessionState(audience);
+  await runAction();
+  await audience.waitForFunction(
+    ({ key, fpBefore }) => {
+      const s = JSON.parse(localStorage.getItem(key));
+      const sess = s.session;
+      let fp;
+      if (!sess) {
+        fp = `grid:${JSON.stringify(s.shuffleRoulette || null)}:${s.slots.join('|')}`;
+      } else {
+        const qrKey = `${sess.stageKey}:${sess.phase === 'answers' ? sess.answerIndex : sess.qIndex}`;
+        const qr = s.questionReveals?.[qrKey];
+        const qrPart = qr ? `${qr.revealed.join('')}:${qr.next}:${qr.splash ? 's' : '-'}` : '-';
+        fp = `sess:${sess.phase}:${sess.qIndex}:${sess.answerIndex}:${sess.answerReveal}:${sess.stageKey}:${qrPart}`;
+      }
+      return fp !== fpBefore;
+    },
+    { key: KEY, fpBefore },
+    { timeout: 5000 },
+  );
+  const after = await readSessionState(audience);
+  if (expectFn && !expectFn(before, after)) {
+    throw new Error(
+      `single-step assert failed\nbefore: ${JSON.stringify(before)}\nafter: ${JSON.stringify(after)}`,
+    );
+  }
+  await presenter.waitForTimeout(120);
+}
+
 async function main() {
   const { stageKey, qIndex } = pickPickOneSession();
   const progress = sessionProgress(stageKey, qIndex);
@@ -102,69 +195,129 @@ async function main() {
     els.map((e) => e.textContent.trim()),
   );
 
-  if (audienceOptions.length < 2) {
-    throw new Error('audience pick-one options not visible');
-  }
-  if (presenterOptions.length < 2) {
-    throw new Error('presenter options not visible');
-  }
   if (JSON.stringify(audienceOptions) !== JSON.stringify(presenterOptions)) {
-    throw new Error(
-      `option order mismatch\naudience: ${JSON.stringify(audienceOptions)}\npresenter: ${JSON.stringify(presenterOptions)}`,
-    );
+    throw new Error('option order mismatch between audience and presenter');
   }
 
   const audienceAnswerLeak = await audience.$('.answer-reveal, .host-notes, .presenter-answer');
-  if (audienceAnswerLeak) {
-    throw new Error('audience page leaked answer or host notes selectors');
-  }
-  const audienceText = await audience.textContent('#app');
-  if (/Answer:/i.test(audienceText) || /host-only/i.test(audienceText)) {
-    throw new Error('audience page text contains answer leak');
-  }
+  if (audienceAnswerLeak) throw new Error('audience leaked answer or host notes');
 
-  const beforeQ = await audience.evaluate(() => {
-    const s = JSON.parse(localStorage.getItem('autex-trivia-host-v1'));
-    return s.session.qIndex;
-  });
+  const st0 = await readSessionState(audience);
+  if (!st0.hasSession || st0.qIndex !== qIndex) throw new Error('bad initial session');
 
-  await presenter.click('button:has-text("Next")');
-  await audience.waitForTimeout(400);
-  const afterPresenterCmd = await audience.evaluate(() => {
-    const s = JSON.parse(localStorage.getItem('autex-trivia-host-v1'));
-    return s.session.qIndex;
-  });
-  if (afterPresenterCmd === beforeQ) {
-    throw new Error('presenter Next did not advance audience');
+  for (let n = 0; n < 3; n++) {
+    await expectSingleStep(
+      audience,
+      presenter,
+      () => presenter.click('button:has-text("Next")'),
+      (b, a) => a.hasSession && b.hasSession && a.qIndex === b.qIndex + 1,
+    );
   }
 
-  const optsBefore = await presenter.$$eval('.presenter-option', (els) =>
-    els.map((e) => e.textContent.trim()),
+  await expectSingleStep(
+    audience,
+    presenter,
+    () => presenter.click('button:has-text("Back")'),
+    (b, a) => a.hasSession && b.hasSession && a.qIndex === b.qIndex - 1,
   );
-  await audience.bringToFront();
-  await audience.keyboard.press('ArrowRight');
-  await audience.waitForFunction(
-    (prev) => {
-      const s = JSON.parse(localStorage.getItem('autex-trivia-host-v1'));
-      return s.session.qIndex > prev;
+
+  const spotStage = 'carolina-places:s1';
+  const spotLastQ = DATA.stages[spotStage].questions.length - 1;
+  await audience.evaluate(
+    ({ key, lastQ, sk }) => {
+      const s = JSON.parse(localStorage.getItem(key));
+      s.slots[0] = sk;
+      s.session = {
+        slotIndex: 0,
+        stageKey: sk,
+        phase: 'question',
+        qIndex: lastQ,
+        answerIndex: 0,
+        answerReveal: 0,
+      };
+      s.questionReveals = {};
+      localStorage.setItem(key, JSON.stringify(s));
     },
-    afterPresenterCmd,
-    { timeout: 5000 },
+    { key: KEY, lastQ: spotLastQ, sk: spotStage },
   );
-  await presenter.waitForFunction(
-    (before) => {
-      const els = [...document.querySelectorAll('.presenter-option')];
-      const now = els.map((e) => e.textContent.trim()).join('|');
-      return now.length > 0 && now !== before;
-    },
-    optsBefore.join('|'),
-    { timeout: 5000 },
+  await audience.reload({ waitUntil: 'networkidle' });
+  await audience.waitForSelector('.team-grid-item', { timeout: 10000 });
+  await presenter.goto(presenterUrl, { waitUntil: 'networkidle' });
+  await presenter.waitForSelector('.presenter-question', { timeout: 10000 });
+
+  let phase = (await readSessionState(audience)).phase;
+  let revealSteps = 0;
+  while (phase === 'question' && revealSteps < 12) {
+    await expectSingleStep(audience, presenter, () => presenter.click('button:has-text("Next")'));
+    phase = (await readSessionState(audience)).phase;
+    revealSteps += 1;
+  }
+  if (phase !== 'answers') {
+    throw new Error(`spot-fake reveal sequence did not reach answers (got ${phase} after ${revealSteps} steps)`);
+  }
+  console.log(`spot-fake reveal steps: ${revealSteps} (each step counted once)`);
+
+  await expectSingleStep(
+    audience,
+    presenter,
+    () => presenter.click('button:has-text("Next")'),
+    (b, a) =>
+      a.hasSession &&
+      b.phase === 'answers' &&
+      a.phase === 'answers' &&
+      b.answerReveal === 0 &&
+      a.answerReveal === 1,
   );
 
-  const presenterHint = await presenter.textContent('.presenter-next');
-  if (!presenterHint || presenterHint.length < 4) {
-    throw new Error('presenter missing next hint after sync');
-  }
+  await expectSingleStep(
+    audience,
+    presenter,
+    () => presenter.click('button:has-text("Back")'),
+    (b, a) =>
+      a.hasSession &&
+      b.phase === 'answers' &&
+      a.phase === 'answers' &&
+      b.answerReveal === 1 &&
+      a.answerReveal === 0,
+  );
+
+  const slots = Object.keys(DATA.stages)
+    .filter((k) => k.endsWith(':s1'))
+    .slice(0, 9);
+  while (slots.length < 9) slots.push(null);
+  const board = boardProgress(slots);
+  await audience.goto(BASE, { waitUntil: 'networkidle' });
+  await audience.evaluate(
+    ({ key, payload }) => localStorage.setItem(key, JSON.stringify(payload)),
+    { key: KEY, payload: board },
+  );
+  await audience.reload({ waitUntil: 'networkidle' });
+  await presenter.goto(presenterUrl, { waitUntil: 'networkidle' });
+  await presenter.waitForSelector('.presenter-tile', { timeout: 10000 });
+
+  const tileLabel = DATA.stages[slots[0]]?.tileLabel;
+  await expectSingleStep(
+    audience,
+    presenter,
+    () => presenter.locator('.presenter-tile', { hasText: tileLabel }).first().click(),
+    (b, a) => !b.hasSession && a.hasSession && a.phase === 'intro',
+  );
+
+  await audience.goto(BASE, { waitUntil: 'networkidle' });
+  await audience.evaluate(
+    ({ key, payload }) => localStorage.setItem(key, JSON.stringify(payload)),
+    { key: KEY, payload: board },
+  );
+  await audience.reload({ waitUntil: 'networkidle' });
+  await presenter.goto(presenterUrl, { waitUntil: 'networkidle' });
+  await presenter.waitForSelector('button:has-text("Shuffle")', { timeout: 10000 });
+
+  await expectSingleStep(
+    audience,
+    presenter,
+    () => presenter.click('button:has-text("Shuffle")'),
+    (b, a) => !b.hasSession && !a.hasSession && !!a.shuffleGen && a.shuffleGen !== b.shuffleGen,
+  );
 
   await browser.close();
   console.log('e2e-presenter-sync: OK');

@@ -1,24 +1,50 @@
 /**
  * Two-window sync: audience (authoritative) <-> presenter via BroadcastChannel
- * with localStorage ping fallback for commands and progress refresh.
+ * with localStorage fallback only when BroadcastChannel is unavailable.
  */
 (function (global) {
   const CHANNEL_ID = 'autex-trivia-sync';
   const LS_CMD_KEY = 'autex-trivia-sync-cmd';
   const LS_SNAP_KEY = 'autex-trivia-sync-snapshot';
+  const SEEN_MAX = 128;
 
   let role = null;
   let channel = null;
+  let broadcastOk = false;
   let onSnapshot = null;
   let onCommand = null;
   let onPresenterHello = null;
+  const seenIds = new Set();
+  const seenOrder = [];
+
+  function newMessageId() {
+    if (global.crypto && typeof global.crypto.randomUUID === 'function') {
+      return global.crypto.randomUUID();
+    }
+    return `m${Date.now().toString(36)}${Math.random().toString(36).slice(2, 10)}`;
+  }
+
+  function isDuplicate(id) {
+    if (!id) return false;
+    if (seenIds.has(id)) return true;
+    seenIds.add(id);
+    seenOrder.push(id);
+    while (seenOrder.length > SEEN_MAX) {
+      const old = seenOrder.shift();
+      seenIds.delete(old);
+    }
+    return false;
+  }
 
   function post(data) {
-    const payload = { v: 1, t: Date.now(), ...data };
-    try {
-      channel?.postMessage(payload);
-    } catch {
-      /* ignore */
+    const payload = { v: 1, id: newMessageId(), t: Date.now(), ...data };
+    if (broadcastOk && channel) {
+      try {
+        channel.postMessage(payload);
+      } catch {
+        /* ignore */
+      }
+      return payload;
     }
     if (data.kind === 'command') {
       try {
@@ -34,6 +60,7 @@
         /* ignore */
       }
     }
+    return payload;
   }
 
   function parseStorage(raw) {
@@ -47,6 +74,7 @@
 
   function dispatch(msg) {
     if (!msg || msg.v !== 1) return;
+    if (isDuplicate(msg.id)) return;
     if (msg.kind === 'snapshot' && role === 'presenter' && onSnapshot) {
       onSnapshot(msg.snapshot);
     }
@@ -63,23 +91,34 @@
     onSnapshot = handlers.onSnapshot || null;
     onCommand = handlers.onCommand || null;
     onPresenterHello = handlers.onPresenterHello || null;
+    broadcastOk = false;
     if (typeof BroadcastChannel !== 'undefined') {
-      channel = new BroadcastChannel(CHANNEL_ID);
-      channel.onmessage = (ev) => dispatch(ev.data);
+      try {
+        channel = new BroadcastChannel(CHANNEL_ID);
+        channel.onmessage = (ev) => dispatch(ev.data);
+        broadcastOk = true;
+      } catch {
+        channel = null;
+        broadcastOk = false;
+      }
     }
-    global.addEventListener('storage', (e) => {
-      if (e.key === LS_CMD_KEY && role === 'audience') {
-        dispatch(parseStorage(e.newValue));
-      }
-      if (e.key === LS_SNAP_KEY && role === 'presenter') {
-        const msg = parseStorage(e.newValue);
-        if (msg?.kind === 'snapshot' && msg.snapshot) onSnapshot?.(msg.snapshot);
-      }
-    });
+    if (!broadcastOk) {
+      global.addEventListener('storage', (e) => {
+        if (e.key === LS_CMD_KEY && role === 'audience') {
+          dispatch(parseStorage(e.newValue));
+        }
+        if (e.key === LS_SNAP_KEY && role === 'presenter') {
+          const msg = parseStorage(e.newValue);
+          if (msg?.kind === 'snapshot' && msg.snapshot) onSnapshot?.(msg.snapshot);
+        }
+      });
+    }
     if (role === 'presenter') {
       post({ kind: 'presenter-hello' });
-      const cached = parseStorage(localStorage.getItem(LS_SNAP_KEY));
-      if (cached?.snapshot) onSnapshot?.(cached.snapshot);
+      if (!broadcastOk) {
+        const cached = parseStorage(localStorage.getItem(LS_SNAP_KEY));
+        if (cached?.snapshot) onSnapshot?.(cached.snapshot);
+      }
     }
   }
 
