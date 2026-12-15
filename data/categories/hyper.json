@@ -16,7 +16,8 @@
         "prompt": "Opposite of hypothermic",
         "answer": "Hyperthermia",
         "accept": [
-          "hyperthermia"
+          "hyperthermia",
+          "hyperthermic"
         ],
         "hostNotes": "Accept hyperthermia or hyperthermic"
       },
