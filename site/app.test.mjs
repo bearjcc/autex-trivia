@@ -130,7 +130,9 @@ function createFakeDom() {
       querySelectorAll(sel) {
         return findAll(el, sel);
       },
-      focus() {},
+      focus() {
+        el._focused = (el._focused || 0) + 1;
+      },
       closest() {
         return null;
       },
@@ -327,4 +329,159 @@ test('host import validates before replacing live game and reset refreshes optio
   const afterReset = JSON.parse(store.get('autex-trivia-host-v1'));
   assert.equal(afterReset.teams.length, 0);
   assert.equal(afterReset.optionSessionSeed, 333333);
+});
+
+test('rankScores handles zero scores, tied leaders, and alphabetical tie-break', () => {
+  const { HP } = makeSandbox();
+  const teams = [
+    { id: 't2', name: 'Zeta' },
+    { id: 't1', name: 'Alpha' },
+    { id: 't3', name: 'Beta' },
+  ];
+
+  const allZero = HP.rankScores(teams, [], { t1: 0, t2: 0, t3: 0 });
+  assert.deepEqual(
+    allZero.rows.map((r) => [r.name, r.total, r.leader]),
+    [
+      ['Alpha', 0, false],
+      ['Beta', 0, false],
+      ['Zeta', 0, false],
+    ],
+  );
+
+  const rounds = [{ id: 'r1', stageKey: 'music:s1', tileLabel: 'Music', scores: { t1: 3, t2: 4, t3: 1 } }];
+  const tied = HP.rankScores(teams, rounds, { t1: 2, t2: 1, t3: 2 });
+  assert.deepEqual(
+    tied.rows.map((r) => [r.name, r.round, r.total, r.leader]),
+    [
+      ['Alpha', 2, 5, true],
+      ['Zeta', 1, 5, true],
+      ['Beta', 2, 3, false],
+    ],
+  );
+  assert.equal(tied.byTeamId.t1.leader, true);
+  assert.equal(tied.byTeamId.t2.leader, true);
+  assert.equal(tied.byTeamId.t3.leader, false);
+});
+
+test('scores screen updates totals in place and preserves Enter keyboard order', () => {
+  const { sandbox, DATA, SD, OS, HP } = makeSandbox();
+  const dom = createFakeDom();
+  const store = new Map();
+
+  const p = HP.createFreshProgress(DATA, SD, OS);
+  const stageKey = p.slots[0];
+  p.teams = [
+    { id: 't1', name: 'Alpha' },
+    { id: 't2', name: 'Beta' },
+  ];
+  p.teamsReady = true;
+  p.revealed = Array(9).fill(true);
+  p.openingRevealDone = true;
+  p.openingNext = 9;
+  p.session = {
+    slotIndex: 0,
+    stageKey,
+    phase: 'scores',
+    draftScores: { t1: 0, t2: 0 },
+  };
+  store.set('autex-trivia-host-v1', JSON.stringify(p));
+
+  sandbox.document = dom.document;
+  sandbox.localStorage = {
+    getItem: (k) => (store.has(k) ? store.get(k) : null),
+    setItem: (k, v) => store.set(k, String(v)),
+  };
+  sandbox.TRIVIA_DATA = DATA;
+  sandbox.TriviaHostBoot();
+
+  const inputsBefore = dom.app.querySelectorAll('.scores-round-input');
+  assert.equal(inputsBefore.length, 2);
+  // Zero scores -> no leader class
+  assert.equal(dom.app.querySelectorAll('.scores-row--leader').length, 0);
+
+  // Type score for Beta (second row) -> total updates in place, same input nodes remain
+  inputsBefore[1].value = '5';
+  inputsBefore[1].dispatch('input');
+  const inputsAfter = dom.app.querySelectorAll('.scores-round-input');
+  assert.strictEqual(inputsAfter[0], inputsBefore[0]);
+  assert.strictEqual(inputsAfter[1], inputsBefore[1]);
+  const totals = dom.app.querySelectorAll('.scores-total');
+  assert.equal(totals[0].textContent, '0');
+  assert.equal(totals[1].textContent, '5');
+  assert.equal(dom.app.querySelectorAll('.scores-row--leader').length, 1);
+
+  // Tie Alpha at 5 -> both rows become leaders in place
+  inputsBefore[0].value = '5';
+  inputsBefore[0].dispatch('input');
+  assert.equal(dom.app.querySelectorAll('.scores-row--leader').length, 2);
+
+  // Enter on input 0 focuses input 1; Enter on input 1 finishes the round
+  inputsBefore[0].dispatch('keydown', { key: 'Enter', preventDefault() {} });
+  assert.equal(inputsBefore[1]._focused, 1);
+  inputsBefore[1].dispatch('keydown', { key: 'Enter', preventDefault() {} });
+  const saved = JSON.parse(store.get('autex-trivia-host-v1'));
+  assert.equal(saved.session, null);
+  assert.equal(saved.rounds.length, 1);
+  assert.deepEqual(saved.rounds[0].scores, { t1: 5, t2: 5 });
+});
+
+test('board disables tiles and rejects presenter tile commands during roulette and landed hold', () => {
+  for (const roulette of [
+    { phase: 'roulette', targetSlot: 0, targetStageKey: 'music:s1', schedule: [0, 1, 0], step: 1, highlight: 0 },
+    { phase: 'roulette', targetSlot: 0, targetStageKey: 'music:s1', schedule: [0, 1, 0], step: 3, highlight: 0 },
+    { phase: 'landed', targetSlot: 0, targetStageKey: 'music:s1', schedule: [0, 1, 0], step: 3, highlight: 0 },
+  ]) {
+    const { sandbox, DATA, SD, OS, HP } = makeSandbox();
+    const dom = createFakeDom();
+    const store = new Map();
+    const snapshots = [];
+    let onCommand = null;
+
+    const p = HP.createFreshProgress(DATA, SD, OS);
+    p.teams = [{ id: 't1', name: 'Alpha' }];
+    p.teamsReady = true;
+    p.revealed = Array(9).fill(true);
+    p.openingRevealDone = true;
+    p.openingNext = 9;
+    roulette.targetStageKey = p.slots[0];
+    p.shuffleRoulette = roulette;
+    store.set('autex-trivia-host-v1', JSON.stringify(p));
+
+    sandbox.setTimeout = () => 1;
+    sandbox.clearTimeout = () => {};
+    sandbox.document = dom.document;
+    sandbox.localStorage = {
+      getItem: (k) => (store.has(k) ? store.get(k) : null),
+      setItem: (k, v) => store.set(k, String(v)),
+    };
+    sandbox.TriviaHostSync = {
+      init(_role, handlers) {
+        onCommand = handlers.onCommand;
+      },
+      publishSnapshot(snap) {
+        snapshots.push(snap);
+      },
+    };
+    sandbox.TRIVIA_DATA = DATA;
+    sandbox.TriviaHostBoot();
+
+    // Projector tiles and shuffle button are disabled
+    const tileBtns = dom.app.querySelectorAll('.tile--filled');
+    assert.ok(tileBtns.length > 0);
+    tileBtns.forEach((btn) => assert.equal(btn.disabled, true));
+    const shuffleBtn = dom.app.querySelector('.shuffle-bar');
+    assert.equal(shuffleBtn.disabled, true);
+
+    // Presenter snapshot marks tiles unplayable and shuffle disabled
+    const snap = snapshots[snapshots.length - 1];
+    assert.equal(snap.grid.shuffleEnabled, false);
+    assert.ok(snap.grid.tiles.length > 0);
+    snap.grid.tiles.forEach((t) => assert.equal(t.playable, false));
+
+    // Remote tile command is ignored while roulette / landed hold is active
+    onCommand({ type: 'tile', slotIndex: 0, source: 'presenter' });
+    const saved = JSON.parse(store.get('autex-trivia-host-v1'));
+    assert.equal(saved.session, null);
+  }
 });

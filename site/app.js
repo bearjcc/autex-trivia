@@ -161,10 +161,43 @@
     return validateProgress(parsed, data, SD);
   }
 
+  function rankScores(teams, rounds, draftScores) {
+    const totals = Object.fromEntries(teams.map((t) => [t.id, 0]));
+    rounds.forEach((round) => {
+      teams.forEach((t) => {
+        totals[t.id] += Number(round.scores[t.id]) || 0;
+      });
+    });
+    if (draftScores) {
+      teams.forEach((t) => {
+        totals[t.id] += Number(draftScores[t.id]) || 0;
+      });
+    }
+    const rows = teams
+      .map((team) => ({
+        team,
+        id: team.id,
+        name: team.name,
+        round: Number(draftScores?.[team.id]) || 0,
+        total: totals[team.id] || 0,
+      }))
+      .sort((a, b) => b.total - a.total || a.name.localeCompare(b.name));
+    const leaderTotal = rows.length ? rows[0].total : 0;
+    const ranked = rows.map((r) => ({
+      ...r,
+      leader: leaderTotal > 0 && r.total === leaderTotal,
+    }));
+    return {
+      rows: ranked,
+      byTeamId: Object.fromEntries(ranked.map((r) => [r.id, r])),
+    };
+  }
+
   global.TriviaHostProgress = {
     createFreshProgress,
     validateProgress,
     parseProgress,
+    rankScores,
   };
 })(typeof window !== 'undefined' ? window : globalThis);
 
@@ -241,16 +274,6 @@ window.TriviaHostBoot = function () {
     localStorage.setItem(STORAGE_KEY, JSON.stringify(progress));
   }
 
-  /** Unplayed board tile returns to pool (sequel stage kept as-is; played stages never return). */
-  function boardKeyForPool(key) {
-    if (!key || progress.playedStages[key]) return null;
-    return key;
-  }
-
-  function unplayedBoardKeys() {
-    return progress.slots.map((key) => boardKeyForPool(key)).filter(Boolean);
-  }
-
   function shuffleEligibleKeys() {
     return SD.shuffleEligibleKeys(progress, DATA.stages, GRID_SIZE, DATA.familyNextStage);
   }
@@ -267,14 +290,6 @@ window.TriviaHostBoot = function () {
       progress.playedStages,
       DATA.familyNextStage,
     );
-  }
-
-  function filledSlotIndices() {
-    const out = [];
-    progress.slots.forEach((key, i) => {
-      if (key) out.push(i);
-    });
-    return out;
   }
 
   function buildRouletteSchedule(targetSlot, filled) {
@@ -609,19 +624,26 @@ window.TriviaHostBoot = function () {
     return R.needsRevealStep(seq);
   }
 
-  function nightTotalsBeforeDraft(excludeDraft) {
-    const totals = Object.fromEntries(progress.teams.map((t) => [t.id, 0]));
-    progress.rounds.forEach((round) => {
-      progress.teams.forEach((t) => {
-        totals[t.id] += Number(round.scores[t.id]) || 0;
-      });
-    });
-    if (!excludeDraft && progress.session?.phase === 'scores' && progress.session.draftScores) {
-      progress.teams.forEach((t) => {
-        totals[t.id] += Number(progress.session.draftScores[t.id]) || 0;
-      });
-    }
-    return totals;
+  function boardState() {
+    const r = progress.shuffleRoulette;
+    const rouletteOn = r?.phase === 'roulette';
+    const landedOn = r?.phase === 'landed';
+    const highlightPick = rouletteOn || landedOn;
+    const revealBusy = needsGridReveal();
+    const rouletteBusy = highlightPick || rouletteActive();
+    return {
+      highlightPick,
+      highlight: r?.highlight,
+      tilesPlayable:
+        progress.teamsReady &&
+        progress.openingRevealDone &&
+        !revealBusy &&
+        !rouletteBusy,
+      canShuffle:
+        shuffleEnabled() &&
+        !revealBusy &&
+        !rouletteBusy,
+    };
   }
 
   function showTeamSetup() {
@@ -963,15 +985,7 @@ window.TriviaHostBoot = function () {
 
   function renderScores(root, sess, st) {
     appendStageScreenTitle(root, sess.stageKey);
-    const totals = nightTotalsBeforeDraft(false);
-    const rows = progress.teams
-      .map((t) => ({
-        team: t,
-        roundPts: Number(sess.draftScores[t.id]) || 0,
-        total: totals[t.id] || 0,
-      }))
-      .sort((a, b) => b.total - a.total || a.team.name.localeCompare(b.team.name));
-    const leaderTotal = rows.length ? rows[0].total : 0;
+    const { rows } = HP.rankScores(progress.teams, progress.rounds, sess.draftScores);
     const wrap = el('div', 'scores-table');
     const head = el('div', 'scores-header');
     head.appendChild(el('span', 'scores-name', ''));
@@ -982,28 +996,28 @@ window.TriviaHostBoot = function () {
     board.style.setProperty('--score-rows', String(rows.length));
     wrap.appendChild(board);
     const inputs = [];
-    rows.forEach((row, index) => {
+    rows.forEach((row) => {
       const line = el('div', 'scores-row');
-      if (row.total === leaderTotal && leaderTotal > 0) {
+      if (row.leader) {
         line.classList.add('scores-row--leader');
       }
-      line.appendChild(el('span', 'scores-name', row.team.name));
+      line.appendChild(el('span', 'scores-name', row.name));
       const roundInput = document.createElement('input');
       roundInput.type = 'number';
       roundInput.className = 'scores-round-input';
       roundInput.min = '0';
       roundInput.step = '1';
       roundInput.inputMode = 'numeric';
-      roundInput.value = String(sess.draftScores[row.team.id] ?? 0);
+      roundInput.value = String(sess.draftScores[row.id] ?? 0);
       roundInput.addEventListener('input', () => {
-        sess.draftScores[row.team.id] = roundInput.value === '' ? 0 : Number(roundInput.value);
+        sess.draftScores[row.id] = roundInput.value === '' ? 0 : Number(roundInput.value);
         save();
         renderScoresTotalsOnly();
       });
       inputs.push(roundInput);
       line.appendChild(roundInput);
       const totalEl = el('span', 'scores-total', String(row.total));
-      totalEl.dataset.teamId = row.team.id;
+      totalEl.dataset.teamId = row.id;
       line.appendChild(totalEl);
       board.appendChild(line);
     });
@@ -1011,22 +1025,19 @@ window.TriviaHostBoot = function () {
     root.appendChild(wrap);
 
     root.__scoresRefresh = () => {
-      const t2 = nightTotalsBeforeDraft(false);
-      const sorted = progress.teams
-        .map((t) => ({ id: t.id, total: t2[t.id] || 0, name: t.name }))
-        .sort((a, b) => b.total - a.total || a.name.localeCompare(b.name));
-      const lead = sorted.length ? sorted[0].total : 0;
+      const { byTeamId } = HP.rankScores(progress.teams, progress.rounds, sess.draftScores);
       board.querySelectorAll('.scores-row').forEach((line) => {
-        const tid = line.querySelector('.scores-total')?.dataset.teamId;
-        const val = t2[tid] || 0;
         const totalSpan = line.querySelector('.scores-total');
-        if (totalSpan && totalSpan.textContent !== String(val)) {
-          totalSpan.textContent = String(val);
+        const tid = totalSpan?.dataset.teamId;
+        const row = byTeamId[tid];
+        if (!row) return;
+        if (totalSpan && totalSpan.textContent !== String(row.total)) {
+          totalSpan.textContent = String(row.total);
           totalSpan.classList.remove('scores-total--tick');
           void totalSpan.offsetWidth;
           totalSpan.classList.add('scores-total--tick');
         }
-        line.classList.toggle('scores-row--leader', val === lead && lead > 0);
+        line.classList.toggle('scores-row--leader', row.leader);
       });
     };
   }
@@ -1037,17 +1048,7 @@ window.TriviaHostBoot = function () {
   }
 
   function renderGrid(root) {
-    const r = progress.shuffleRoulette;
-    const rouletteOn = r?.phase === 'roulette';
-    const landedOn = r?.phase === 'landed';
-    const highlightPick = rouletteOn || landedOn;
-    const highlight = r?.highlight;
-    const playable =
-      progress.teamsReady &&
-      progress.openingRevealDone &&
-      !needsGridReveal() &&
-      !highlightPick &&
-      !rouletteActive();
+    const { highlightPick, highlight, tilesPlayable, canShuffle } = boardState();
     const wrap = el('div', 'grid-screen');
     if (highlightPick) wrap.classList.add('grid-screen--roulette');
     const grid = el('div', 'grid grid--9');
@@ -1071,10 +1072,10 @@ window.TriviaHostBoot = function () {
       if (landing) btn.classList.add('tile--landing');
       if (rouletteHere) btn.classList.add('tile--roulette');
       btn.type = 'button';
-      btn.disabled = !playable;
+      btn.disabled = !tilesPlayable;
       btn.addEventListener('click', (ev) => {
         ev.stopPropagation();
-        if (playable) {
+        if (tilesPlayable) {
           startStage(i, key);
           render();
         }
@@ -1086,12 +1087,6 @@ window.TriviaHostBoot = function () {
     if (progress.teamsReady && !progress.session) {
       const shuffleBtn = el('button', 'shuffle-bar', 'Shuffle');
       shuffleBtn.type = 'button';
-      const canShuffle =
-        shuffleEnabled() &&
-        !needsGridReveal() &&
-        !rouletteActive() &&
-        !rouletteOn &&
-        !landedOn;
       shuffleBtn.disabled = !canShuffle;
       shuffleBtn.addEventListener('click', (ev) => {
         ev.stopPropagation();
@@ -1348,27 +1343,14 @@ window.TriviaHostBoot = function () {
     const sess = progress.session;
     if (!sess) {
       snap.ui.mode = 'grid';
-      const rouletteOn = progress.shuffleRoulette?.phase === 'roulette';
-      const landedOn = progress.shuffleRoulette?.phase === 'landed';
-      const highlightPick = rouletteOn || landedOn;
-      const playable =
-        progress.teamsReady &&
-        progress.openingRevealDone &&
-        !needsGridReveal() &&
-        !highlightPick &&
-        !rouletteActive();
-      snap.grid.shuffleEnabled =
-        shuffleEnabled() &&
-        !needsGridReveal() &&
-        !rouletteActive() &&
-        !rouletteOn &&
-        !landedOn;
+      const { tilesPlayable, canShuffle } = boardState();
+      snap.grid.shuffleEnabled = canShuffle;
       progress.slots.forEach((key, i) => {
         if (!key || !progress.revealed[i]) return;
         snap.grid.tiles.push({
           slotIndex: i,
           label: DATA.stages[key]?.tileLabel || 'Category',
-          playable,
+          playable: tilesPlayable,
         });
       });
       snap.categoryLabel = 'Board';
@@ -1384,20 +1366,12 @@ window.TriviaHostBoot = function () {
 
     if (sess.phase === 'scores') {
       snap.ui.mode = 'scores';
-      const totals = nightTotalsBeforeDraft(false);
-      const rows = progress.teams
-        .map((t) => ({
-          name: t.name,
-          roundPts: Number(sess.draftScores[t.id]) || 0,
-          total: totals[t.id] || 0,
-        }))
-        .sort((a, b) => b.total - a.total || a.name.localeCompare(b.name));
-      const lead = rows.length ? rows[0].total : 0;
+      const { rows } = HP.rankScores(progress.teams, progress.rounds, sess.draftScores);
       snap.scores.lines = rows.map((r) => ({
         name: r.name,
-        round: r.roundPts,
+        round: r.round,
         total: r.total,
-        leader: lead > 0 && r.total === lead,
+        leader: r.leader,
       }));
       return snap;
     }
@@ -1441,16 +1415,8 @@ window.TriviaHostBoot = function () {
         const i = detail?.slotIndex;
         if (typeof i !== 'number' || i < 0 || i >= GRID_SIZE) break;
         const key = progress.slots[i];
-        const rouletteOn = progress.shuffleRoulette?.phase === 'roulette';
-        const landedOn = progress.shuffleRoulette?.phase === 'landed';
-        const playable =
-          progress.teamsReady &&
-          progress.openingRevealDone &&
-          !needsGridReveal() &&
-          !rouletteOn &&
-          !landedOn &&
-          !rouletteActive();
-        if (key && progress.revealed[i] && playable && !progress.session) {
+        const { tilesPlayable } = boardState();
+        if (key && progress.revealed[i] && tilesPlayable && !progress.session) {
           startStage(i, key);
           render();
         }
