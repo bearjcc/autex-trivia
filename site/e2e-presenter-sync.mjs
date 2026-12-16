@@ -25,8 +25,10 @@ const DATA = compileCategories(
 );
 
 const launchOpts = {
-  executablePath: process.env.PLAYWRIGHT_EXECUTABLE_PATH || '/usr/local/bin/google-chrome',
   args: ['--no-sandbox'],
+  ...(process.env.PLAYWRIGHT_EXECUTABLE_PATH
+    ? { executablePath: process.env.PLAYWRIGHT_EXECUTABLE_PATH }
+    : {}),
 };
 
 function pickPickOneSession() {
@@ -173,6 +175,10 @@ async function main() {
   const context = await browser.newContext();
   const audience = await context.newPage();
   const presenter = await context.newPage();
+  const presenterDataRequests = [];
+  presenter.on('request', (req) => {
+    if (req.url().includes('/data/')) presenterDataRequests.push(req.url());
+  });
 
   await audience.goto(BASE, { waitUntil: 'networkidle' });
   await audience.evaluate(
@@ -183,6 +189,9 @@ async function main() {
 
   await presenter.goto(presenterUrl, { waitUntil: 'networkidle' });
   await presenter.waitForSelector('.presenter-option', { timeout: 10000 });
+  if (presenterDataRequests.length) {
+    throw new Error(`presenter requested category data: ${presenterDataRequests.join(', ')}`);
+  }
 
   const audienceOptions = await audience.$$eval('.pick-option', (els) =>
     els.map((e) => e.textContent.trim()),
@@ -249,9 +258,9 @@ async function main() {
     revealSteps += 1;
   }
   if (phase !== 'answers') {
-    throw new Error(`spot-fake reveal sequence did not reach answers (got ${phase} after ${revealSteps} steps)`);
+    throw new Error(`spot-the-fake reveal sequence did not reach answers (got ${phase} after ${revealSteps} steps)`);
   }
-  console.log(`spot-fake reveal steps: ${revealSteps} (each step counted once)`);
+  console.log(`spot-the-fake reveal steps: ${revealSteps} (each step counted once)`);
 
   await expectSingleStep(
     audience,

@@ -173,6 +173,9 @@ function createFakeDom() {
     addEventListener(type, fn) {
       (docListeners[type] ||= []).push(fn);
     },
+    querySelector(sel) {
+      return findAll(body, sel)[0] || null;
+    },
     querySelectorAll(sel) {
       return findAll(body, sel);
     },
@@ -484,4 +487,93 @@ test('board disables tiles and rejects presenter tile commands during roulette a
     const saved = JSON.parse(store.get('autex-trivia-host-v1'));
     assert.equal(saved.session, null);
   }
+});
+
+test('presenter boots directly from sync without question data, guides file:// opens, and reconnects', () => {
+  function bootPresenter(protocol) {
+    const dom = createFakeDom();
+    const sent = [];
+    let onSnapshot = null;
+    let tickFn = null;
+    let now = 10000;
+    const sandbox = {
+      globalThis: {},
+      console,
+      Date: { now: () => now },
+      Math,
+      String,
+      Number,
+      Boolean,
+      Array,
+      Object,
+      JSON,
+      setInterval: (fn) => {
+        tickFn = fn;
+        return 1;
+      },
+      clearInterval: () => {},
+      document: { ...dom.document, readyState: 'complete' },
+      location: { protocol },
+      localStorage: { getItem: () => null },
+      TriviaHostSync: {
+        init(role, handlers) {
+          assert.equal(role, 'presenter');
+          onSnapshot = handlers.onSnapshot;
+        },
+        sendCommand(type, detail) {
+          sent.push({ type, detail });
+        },
+      },
+    };
+    sandbox.globalThis = sandbox;
+    sandbox.window = sandbox;
+    vm.runInNewContext(readFileSync(path.join(dir, 'presenter-app.js'), 'utf8'), sandbox);
+    return { dom, sent, getOnSnapshot: () => onSnapshot, tick: () => tickFn && tickFn(), setNow: (t) => { now = t; } };
+  }
+
+  // file:// shows direct-open guidance without starting sync
+  const fileRun = bootPresenter('file:');
+  assert.equal(fileRun.getOnSnapshot(), null);
+  assert.match(fileRun.dom.app.querySelector('.presenter-waiting').textContent, /start-trivia\.bat/);
+
+  // http: starts directly from sync (no TRIVIA_DATA), renders snapshot, sends 1 command per click, and reconnects after stale
+  const httpRun = bootPresenter('http:');
+  assert.ok(httpRun.getOnSnapshot());
+  assert.ok(httpRun.dom.app.querySelector('.presenter-waiting'));
+
+  const snap = {
+    at: 10000,
+    nightStartedAt: 9000,
+    categoryLabel: 'Countries',
+    stageNum: 1,
+    position: 'Question 1 of 6',
+    prompt: 'Name the country',
+    answer: 'Fiji',
+    answerOnScreen: false,
+    hostNotes: ['Pacific warm-up'],
+    hostIntro: '',
+    nextHint: 'Next question',
+    options: [],
+    overlay: null,
+    ui: { mode: 'question' },
+    grid: { shuffleEnabled: false, tiles: [] },
+    scores: { lines: [] },
+  };
+  httpRun.getOnSnapshot()(snap);
+  assert.equal(httpRun.dom.app.querySelector('.presenter-answer').textContent, 'Fiji');
+  assert.equal(httpRun.dom.app.querySelector('.presenter-question').textContent, 'Name the country');
+
+  httpRun.dom.app.querySelector('.presenter-advance').dispatch('click');
+  httpRun.dom.app.querySelector('.presenter-back').dispatch('click');
+  assert.deepEqual(
+    httpRun.sent.map((c) => c.type),
+    ['advance', 'back'],
+  );
+
+  // Stale (>4s) shows reconnect message, fresh snapshot restores view
+  httpRun.setNow(15000);
+  httpRun.tick();
+  assert.match(httpRun.dom.app.querySelector('.presenter-waiting').textContent, /not responding/);
+  httpRun.getOnSnapshot()({ ...snap, at: 15000 });
+  assert.equal(httpRun.dom.app.querySelector('.presenter-answer').textContent, 'Fiji');
 });

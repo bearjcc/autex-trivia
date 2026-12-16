@@ -5,7 +5,6 @@ window.TriviaPresenterBoot = function () {
   const STORAGE_KEY = 'autex-trivia-host-v1';
   let snapshot = null;
   let lastAt = 0;
-  let timerTick = null;
   const openedAt = Date.now();
 
   function el(tag, cls, text) {
@@ -187,7 +186,7 @@ window.TriviaPresenterBoot = function () {
       try {
         const raw = localStorage.getItem(STORAGE_KEY);
         if (raw) {
-          renderWaiting('Waiting for the projector window to send a live sync…');
+          renderWaiting('Waiting for the projector window to send a live sync...');
           return;
         }
       } catch {
@@ -222,13 +221,20 @@ window.TriviaPresenterBoot = function () {
     }
   });
 
+  if (location.protocol === 'file:') {
+    renderWaiting(
+      'Double-click start-trivia.bat in this folder, then press P in the projector window.',
+    );
+    return;
+  }
+
   if (!SYNC) {
     renderWaiting('Presenter sync is not available in this browser.');
     return;
   }
 
   SYNC.init('presenter', { onSnapshot });
-  timerTick = setInterval(() => {
+  setInterval(() => {
     if (snapshot?.nightStartedAt) {
       const timerEl = document.querySelector('.presenter-timer');
       if (timerEl) {
@@ -240,3 +246,9 @@ window.TriviaPresenterBoot = function () {
 
   renderWaiting('Connect the projector window, then press P on that screen.');
 };
+
+if (document.readyState === 'loading') {
+  document.addEventListener('DOMContentLoaded', () => window.TriviaPresenterBoot());
+} else {
+  window.TriviaPresenterBoot();
+}

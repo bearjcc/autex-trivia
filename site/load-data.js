@@ -78,12 +78,7 @@
     .then((data) => {
       window.TRIVIA_DATA = data;
       const kickBoot = (attempts) => {
-        if (window.TRIVIA_APP_MODE === 'presenter') {
-          if (typeof window.TriviaPresenterBoot === 'function') {
-            window.TriviaPresenterBoot();
-            return;
-          }
-        } else if (typeof window.TriviaHostBoot === 'function') {
+        if (typeof window.TriviaHostBoot === 'function') {
           window.TriviaHostBoot();
           return;
         }
