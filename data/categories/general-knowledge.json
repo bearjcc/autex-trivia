@@ -1,0 +1,133 @@
+{
+  "id": "general-knowledge",
+  "sets": {
+    "food-and-drink": {
+      "title": "Food and drink",
+      "difficulty": 1,
+      "hostIntro": "Name the ingredient, drink or kitchen term. One word each.",
+      "questions": [
+        {
+          "prompt": "Fruit mashed to make guacamole",
+          "answer": "Avocado / avo"
+        },
+        {
+          "prompt": "Nut ground with sugar to make marzipan",
+          "answer": "Almond / almonds"
+        },
+        {
+          "prompt": "Fizzy drink made by fermenting sweet tea",
+          "answer": "Kombucha"
+        },
+        {
+          "prompt": "Spice sold in threads, picked from crocus flowers",
+          "answer": "Saffron",
+          "hostNotes": [
+            "Each flower yields just three threads."
+          ]
+        },
+        {
+          "prompt": "Savoury fifth taste, strong in soy sauce",
+          "answer": "Umami"
+        },
+        {
+          "prompt": "French cooking verb for cutting carrots into thin matchsticks",
+          "answer": "Julienne"
+        }
+      ]
+    },
+    "everyday-science": {
+      "title": "Everyday science",
+      "difficulty": 2,
+      "hostIntro": "From the human body to outer space, give me the name or scientific term.",
+      "questions": [
+        {
+          "prompt": "Largest organ of the human body",
+          "answer": "Skin",
+          "hostNotes": [
+            "The liver is the largest internal organ."
+          ]
+        },
+        {
+          "prompt": "Ringed planet less dense than water",
+          "answer": "Saturn"
+        },
+        {
+          "prompt": "Metal with the chemical symbol Au",
+          "answer": "Gold",
+          "hostNotes": [
+            "Au comes from the Latin aurum."
+          ]
+        },
+        {
+          "prompt": "Snail-shaped part of the inner ear that helps you hear",
+          "answer": "Cochlea"
+        },
+        {
+          "prompt": "Change of state when dry ice turns straight from a solid into a gas",
+          "answer": "Sublimation"
+        },
+        {
+          "prompt": "Hardness scale that puts talc at 1 and diamond at 10",
+          "answer": "Mohs scale / Mohs"
+        }
+      ]
+    },
+    "culture-and-idioms": {
+      "title": "Culture and idioms",
+      "difficulty": 3,
+      "hostIntro": "Write down the name or expression. For the two idioms, I want the whole phrase.",
+      "questions": [
+        {
+          "prompt": "Japanese art of folding paper into shapes",
+          "answer": "Origami"
+        },
+        {
+          "prompt": "Wooden decoy at Troy, now a phrase for a hidden threat",
+          "answer": "Trojan horse"
+        },
+        {
+          "prompt": "Chapel with The Creation of Adam on its ceiling",
+          "answer": "Sistine Chapel / Sistine"
+        },
+        {
+          "prompt": "Animal idiom for a stadium nobody uses but everyone pays to maintain",
+          "answer": "White elephant"
+        },
+        {
+          "prompt": "1818 novel subtitled The Modern Prometheus",
+          "answer": "Frankenstein"
+        },
+        {
+          "prompt": "Giant ash tree linking the nine worlds of Norse mythology",
+          "answer": "Yggdrasil / Yggdrasill"
+        }
+      ]
+    }
+  },
+  "spares": {
+    "hard": [
+      {
+        "prompt": "Main compound that gives chillies their heat",
+        "answer": "Capsaicin"
+      },
+      {
+        "prompt": "River in the Greek underworld whose waters erase memories",
+        "answer": "Lethe"
+      },
+      {
+        "prompt": "Still-life genre named for vanity, often featuring a skull and a snuffed candle",
+        "answer": "Vanitas"
+      }
+    ],
+    "easy": [
+      {
+        "prompt": "Sport played on the grass courts at Wimbledon",
+        "answer": "Tennis"
+      },
+      {
+        "prompt": "Bean used to make chocolate",
+        "answer": "Cacao / cocoa"
+      }
+    ]
+  }
+}

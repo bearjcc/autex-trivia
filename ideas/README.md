@@ -64,6 +64,7 @@ See [docs/format.md](../docs/format.md#category-families-bank). Tiles are **one 
 | [te-reo.md](te-reo.md) | **Te reo** | S1 everyday · S2 place names · S3 meanings |
 | [countries.md](countries.md) | **Countries** | S1 flag · S2 outline · S3 endonym |
 | [december-holidays.md](december-holidays.md) | December holidays | S1 greetings, S2 carols, S3 history and symbols |
+| [general-knowledge.md](general-knowledge.md)                                      | General knowledge                                        | Food and drink, Everyday science, Culture and idioms          |
 | [Greek roots](greek-roots.md), [ISO](iso.md), [Hyper](hyper.md) | **Greek roots** | Mono, Bi/Di, Poly, ISO, Hyper |
 | [superlative-animals.md](superlative-animals.md) · [nz-animals.md](nz-animals.md) | Superlatives | S1 · S2 |
 | [sci-fi-fantasy.md](sci-fi-fantasy.md) · [made-in-nz.md](made-in-nz.md) | Sci-fi on screen | S1 · S2 |
