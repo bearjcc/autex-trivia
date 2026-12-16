@@ -4,80 +4,44 @@
     "nrl": {
       "title": "Warriors",
       "difficulty": 1,
-      "hostIntro": "We're talking about the men's NRL side from Auckland. Give me the name or year in each clue.",
+      "hostIntro": "Think back to the Warriors' 2026 NRL season. We'll finish with the victory chant.",
       "questions": [
-        {
-          "prompt": "Who beat the Warriors in the 2011 grand final?",
-          "answer": "Manly Warringah Sea Eagles / Manly",
-          "hostNotes": [
-            "Manly won 24 to 10."
-          ]
-        },
         {
           "prompt": "What is the Warriors' home ground called?",
           "answer": "Go Media Stadium / Mt Smart Stadium"
         },
         {
-          "prompt": "Acoustics company that owns the Warriors",
-          "answer": "Autex Group / Autex Industries / Autex"
-        },
-        {
-          "prompt": "Men's head coach from 2023",
+          "prompt": "Who was the Warriors' head coach in 2026?",
           "answer": "Andrew Webster"
         },
         {
-          "prompt": "Who co-captained the Warriors with James Fisher-Harris in 2025?",
-          "answer": "Mitchell Barnett / Mitch Barnett"
+          "prompt": "Which Warriors co-captain also captained the Kiwis in 2026?",
+          "answer": "James Fisher-Harris / JFH"
         },
         {
-          "prompt": "What year did the Warriors first play in the ARL premiership?",
-          "answer": "1995"
-        }
-      ]
-    },
-    "nrlw": {
-      "title": "Warriors women",
-      "difficulty": 2,
-      "hostIntro": "These clues are about the Warriors in the NRLW. We're after the people and dates in the women's game.",
-      "questions": [
-        {
-          "prompt": "Warriors' first NRLW captain",
-          "answer": "Laura Mariu",
+          "prompt": "Where did the Warriors finish on the 2026 NRL ladder before the finals?",
+          "answer": "2nd / Second",
           "hostNotes": [
-            "She led the side in its first season in 2018."
+            "They finished level on points with Penrith but behind on points difference."
           ]
         },
         {
-          "prompt": "Warriors' first NRLW coach",
-          "answer": "Luisa Avaiki",
-          "hostNotes": [
-            "She coached in 2018 and 2019."
-          ]
+          "prompt": "Which Auckland stadium hosted the Warriors' semi-final against Newcastle?",
+          "answer": "Eden Park"
         },
         {
-          "prompt": "Who captained the Warriors in the NRLW in 2025 and 2026?",
-          "answer": "Apii Nicholls-Pualau / Apii Nicholls"
-        },
-        {
-          "prompt": "What year did the Warriors first field an NRLW team?",
-          "answer": "2018"
-        },
-        {
-          "prompt": "Warriors NRLW head coach from July 2024",
-          "answer": "Ron Griffiths"
-        },
-        {
-          "prompt": "How many NRLW seasons did the Warriors miss before returning in 2025?",
-          "answer": "4 seasons / four",
-          "hostNotes": [
-            "They sat out 2021 to 2024."
-          ]
+          "prompt": "Finish the victory chant: \"We are the Warriors, ___!\"",
+          "answer": "100% / One hundred per cent"
         }
       ]
     }
   },
   "spares": {
     "hard": [
+      {
+        "prompt": "Who captained the Warriors in the NRLW in 2025 and 2026?",
+        "answer": "Apii Nicholls-Pualau / Apii Nicholls"
+      },
       {
         "prompt": "Warriors NRLW top point-scorer in 2026",
         "answer": "Patricia Maliepo",
@@ -92,13 +56,6 @@
         "answer": "Eric Watson",
         "hostNotes": [
           "Carlaw Heritage Trust and Autex bought the club."
-        ]
-      },
-      {
-        "prompt": "2026 NRL regular-season finish",
-        "answer": "2nd",
-        "hostNotes": [
-          "The Dolphins won the qualifying final 26 to 16 at Mt Smart."
         ]
       },
       {
@@ -120,10 +77,6 @@
       {
         "prompt": "2002 grand final opponent",
         "answer": "Sydney Roosters"
-      },
-      {
-        "prompt": "Which home ground do the Warriors' NRLW and NRL teams share?",
-        "answer": "Go Media Stadium / Mt Smart Stadium"
       },
       {
         "prompt": "Competition acronym for the Warriors women's team",
