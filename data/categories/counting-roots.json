@@ -42,7 +42,7 @@
           ]
         },
         {
-          "prompt": "Known by one name only (e.g. Lorde)",
+          "prompt": "Known by just one name, like Cher",
           "answer": "Mononymous / mononym",
           "hostNotes": [
             "Mono- + onyma (name)."
@@ -91,11 +91,8 @@
           ]
         },
         {
-          "prompt": "Plane towing two-language banner",
-          "answer": "Bilingual biplane",
-          "hostNotes": [
-            "Two languages, two sets of wings."
-          ]
+          "prompt": "Aircraft with stacked wings painted in two colours",
+          "answer": "Bicolour biplane / bicoloured biplane"
         }
       ]
     },
@@ -170,10 +167,10 @@
           ]
         },
         {
-          "prompt": "Three letters for a camera sensitivity setting",
-          "answer": "ISO",
+          "prompt": "Atom of the same element with a different number of neutrons",
+          "answer": "Isotope",
           "hostNotes": [
-            "Say the letters I, S, O."
+            "Iso- + topos (place)."
           ]
         },
         {
@@ -258,13 +255,6 @@
         "answer": "Isometric",
         "hostNotes": [
           "Iso- + metron (measure)."
-        ]
-      },
-      {
-        "prompt": "Atom variant with same element, different neutrons",
-        "answer": "Isotope",
-        "hostNotes": [
-          "Iso- + topos (place)."
         ]
       }
     ]

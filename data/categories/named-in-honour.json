@@ -28,10 +28,10 @@
           ]
         },
         {
-          "prompt": "Programming language named after the woman often called the first computer programmer",
-          "answer": "Ada",
+          "prompt": "Fashion doll named after Ruth Handler's daughter",
+          "answer": "Barbie",
           "hostNotes": [
-            "Ada Lovelace wrote an algorithm for Babbage's Analytical Engine."
+            "Her daughter's name was Barbara."
           ]
         },
         {
@@ -96,7 +96,7 @@
           ]
         },
         {
-          "prompt": "Who was the curie, a unit of radioactivity, named after?",
+          "prompt": "Which family gave its name to the unit of radioactivity abbreviated Ci?",
           "answer": "Curie / Marie Curie / Pierre Curie / the Curies",
           "hostNotes": [
             "The 1910 congress honoured Pierre. Marie was there.",
@@ -112,10 +112,10 @@
           ]
         },
         {
-          "prompt": "Which American anaesthesiologist devised the Apgar score for newborns?",
+          "prompt": "Which American anaesthesiologist devised the ten-point score for newborns?",
           "answer": "Virginia Apgar / Apgar",
           "hostNotes": [
-            "She introduced the ten-point check in 1952.",
+            "She introduced it in 1952.",
             "Babies are usually checked one and five minutes after birth."
           ]
         },

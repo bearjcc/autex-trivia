@@ -102,10 +102,10 @@
           ]
         },
         {
-          "prompt": "Which Citroën mathematician devised a way to draw Bézier curves by repeatedly joining points?",
+          "prompt": "Which mathematician at Citro\u00ebn devised an algorithm for drawing curves by repeatedly joining control points?",
           "answer": "Paul de Casteljau / de Casteljau",
           "hostNotes": [
-            "His 1959 work stayed inside Citroën while Bézier published first."
+            "His 1959 work stayed inside Citro\u00ebn for years."
           ]
         },
         {

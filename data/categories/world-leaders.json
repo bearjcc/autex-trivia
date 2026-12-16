@@ -50,31 +50,31 @@
     "leaders": {
       "title": "World leaders",
       "difficulty": 2,
-      "hostIntro": "I'll give you a country and a job title. Name the person who holds the job.",
+      "hostIntro": "Name the leader who made history in each country.",
       "questions": [
         {
-          "prompt": "President of Russia",
-          "answer": "Vladimir Putin"
+          "prompt": "First Black president of the United States",
+          "answer": "Barack Obama / Obama"
         },
         {
-          "prompt": "President of Ukraine",
-          "answer": "Volodymyr Zelensky"
+          "prompt": "First president of South Africa after apartheid",
+          "answer": "Nelson Mandela / Mandela"
         },
         {
-          "prompt": "Prime minister of Italy",
-          "answer": "Giorgia Meloni"
+          "prompt": "Germany's first female chancellor",
+          "answer": "Angela Merkel / Merkel"
         },
         {
-          "prompt": "Which pope heads Vatican City?",
-          "answer": "Pope Leo XIV / Leo XIV"
+          "prompt": "India's first female prime minister",
+          "answer": "Indira Gandhi"
         },
         {
-          "prompt": "President of Mexico",
-          "answer": "Claudia Sheinbaum"
+          "prompt": "Ireland's first female president",
+          "answer": "Mary Robinson / Robinson"
         },
         {
-          "prompt": "Prime minister of Australia",
-          "answer": "Anthony Albanese"
+          "prompt": "Singapore's first prime minister, in office for 31 years",
+          "answer": "Lee Kuan Yew"
         }
       ]
     },
@@ -112,10 +112,10 @@
           ]
         },
         {
-          "prompt": "Sanae Takaichi",
-          "answer": "Japan",
+          "prompt": "Kaja Kallas",
+          "answer": "Estonia",
           "hostNotes": [
-            "Prime minister"
+            "She was prime minister from 2021 to 2024."
           ]
         },
         {

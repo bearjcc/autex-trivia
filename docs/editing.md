@@ -85,7 +85,9 @@ Copy exactly one option's text into `answer`, never a letter. The game shuffles 
 
 ## Check your work
 
-Optional (not a build step):
+Keep questions and answers unique across all playable sets, even within one family. Never reverse a clue to make another one. The checker counts each `/` answer variant separately. A different image or set of choices makes a different question.
+
+Review warnings about names or phrases in longer prompts. Remove any that give away an answer. Spares and host notes are outside the duplicate check.
 
 ```bash
 node tools/check-data.mjs

@@ -29,6 +29,10 @@ function isObject(value) {
   return value !== null && typeof value === 'object' && !Array.isArray(value);
 }
 
+function clueText(text) {
+  return normText(text.normalize('NFD').replace(/\p{M}/gu, '').replace(/\p{P}/gu, ' '));
+}
+
 function findEmDash(value, trail, hits) {
   if (value == null) return;
   if (typeof value === 'string') {
@@ -182,18 +186,36 @@ export function validateBank(repoDir = REPO) {
 
   const categories = [];
   const ids = new Set();
+  const questionIndex = new Map();
   const answerIndex = new Map();
+  const prompts = [];
 
-  function indexAnswer(q, label, catId) {
-    if (!isText(q?.answer) || q.options !== undefined) return;
-    const ans = normText(q.answer);
-    const prev = answerIndex.get(ans);
-    if (prev && prev.catId !== catId) {
-      warn(
-        `duplicate answer across category families: "${ans.slice(0, 48)}" in ${prev.label} and ${label}`,
-      );
-    } else if (!prev) {
-      answerIndex.set(ans, { catId, label });
+  function indexQuestion(q, label) {
+    if (!isObject(q)) return;
+    const prompt = isText(q.prompt) ? clueText(q.prompt) : '';
+    if (prompt) prompts.push({ prompt, label });
+    if (prompt || isText(q.image)) {
+      // Images and shuffled choices are part of the question, not just its wording.
+      const choices = Array.isArray(q.options) ? q.options : [];
+      const options = choices.map((opt) => {
+        const text = typeof opt === 'string' ? opt : opt?.text;
+        return [isText(text) ? clueText(text) : '', opt?.image];
+      }).sort();
+      const key = JSON.stringify([prompt, q.image, options]);
+      const prev = questionIndex.get(key);
+      if (prev) err(`duplicate question in ${prev} and ${label}`);
+      else questionIndex.set(key, label);
+    }
+    if (!isText(q.answer)) return;
+    for (const variant of q.answer.split('/')) {
+      const answer = clueText(variant);
+      if (!answer) continue;
+      const prev = answerIndex.get(answer);
+      if (prev && prev.label !== label) {
+        err(`duplicate answer "${answer}" in ${prev.label} and ${label}`);
+      } else if (!prev) {
+        answerIndex.set(answer, { label, checkMention: /\p{Lu}/u.test(variant) || answer.includes(' ') });
+      }
     }
   }
 
@@ -221,7 +243,7 @@ export function validateBank(repoDir = REPO) {
       set.questions.forEach((q, i) => {
         const label = `${loc} q${i + 1}`;
         checkQuestion(q, label);
-        indexAnswer(q, label, cat.id);
+        indexQuestion(q, label);
       });
     }
   }
@@ -261,6 +283,23 @@ export function validateBank(repoDir = REPO) {
     checkSets(cat, file);
     checkSpares(cat.spares, file);
     categories.push(cat);
+  }
+
+  for (const { prompt, label } of prompts) {
+    const match = answerIndex.get(prompt);
+    if (match) {
+      if (match.label !== label) err(`prompt "${prompt}" in ${label} is the answer in ${match.label}`);
+      else warn(`prompt "${prompt}" in ${label} gives its own answer`);
+      continue;
+    }
+    // Mentions in longer clues and surname-only prompts need editorial review.
+    const words = ` ${prompt} `;
+    for (const [answer, source] of answerIndex) {
+      if (!source.checkMention) continue;
+      if (words.includes(` ${answer} `) || answer.endsWith(` ${prompt}`)) {
+        warn(`possible giveaway: "${answer}" in ${label} (answer in ${source.label})`);
+      }
+    }
   }
 
   if (!errors.length) {

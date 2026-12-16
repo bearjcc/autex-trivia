@@ -7,8 +7,11 @@
       "hostIntro": "We're talking about the men's NRL side from Auckland. Give me the name or year in each clue.",
       "questions": [
         {
-          "prompt": "NRL team based in Penrose, Auckland",
-          "answer": "New Zealand Warriors / Warriors"
+          "prompt": "Who beat the Warriors in the 2011 grand final?",
+          "answer": "Manly Warringah Sea Eagles / Manly",
+          "hostNotes": [
+            "Manly won 24 to 10."
+          ]
         },
         {
           "prompt": "What is the Warriors' home ground called?",
@@ -89,13 +92,6 @@
         "answer": "Eric Watson",
         "hostNotes": [
           "Carlaw Heritage Trust and Autex bought the club."
-        ]
-      },
-      {
-        "prompt": "2011 grand final opponent",
-        "answer": "Manly Warringah Sea Eagles / Manly",
-        "hostNotes": [
-          "Manly won 24 to 10."
         ]
       },
       {

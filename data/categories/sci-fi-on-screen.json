@@ -19,8 +19,8 @@
           "answer": "Selina Kyle"
         },
         {
-          "prompt": "Desert planet in Dune",
-          "answer": "Arrakis / Dune"
+          "prompt": "Official name of the desert planet nicknamed Dune",
+          "answer": "Arrakis"
         },
         {
           "prompt": "What is the Voight-Kampff test designed to detect in Blade Runner?",
@@ -30,8 +30,8 @@
           ]
         },
         {
-          "prompt": "Spacing Guild navigators' drug in Dune",
-          "answer": "Spice / melange"
+          "prompt": "Name the AI in 2001: A Space Odyssey",
+          "answer": "HAL 9000 / HAL"
         }
       ]
     },
@@ -70,11 +70,8 @@
           "answer": "Putangirua Pinnacles"
         },
         {
-          "prompt": "Which city hosted the world première of the first Hobbit film in 2012?",
-          "answer": "Wellington",
-          "hostNotes": [
-            "The red carpet ran along Courtenay Place."
-          ]
+          "prompt": "Which Waikato town is near the Hobbiton set?",
+          "answer": "Matamata"
         }
       ]
     }
@@ -89,8 +86,8 @@
         ]
       },
       {
-        "prompt": "Name the AI in 2001: A Space Odyssey",
-        "answer": "HAL 9000 / HAL"
+        "prompt": "Spacing Guild navigators' drug in Dune",
+        "answer": "Spice / melange"
       },
       {
         "prompt": "Name a filming location near Mount Ruapehu used for Mordor",
@@ -101,10 +98,6 @@
       {
         "prompt": "Two-Face's real name",
         "answer": "Harvey Dent"
-      },
-      {
-        "prompt": "Which Waikato town is near the Hobbiton set?",
-        "answer": "Matamata"
       },
       {
         "prompt": "Coromandel sea arch in Narnia: Prince Caspian",

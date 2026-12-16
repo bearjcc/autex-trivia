@@ -51,11 +51,8 @@
       "questions": [
         {
           "prompt": "Name the country from its outline",
-          "answer": "Italy",
-          "image": "assets/flags/outlines/italy.svg",
-          "hostNotes": [
-            "The peninsula looks like a boot."
-          ]
+          "answer": "Chile",
+          "image": "assets/flags/outlines/chile.svg"
         },
         {
           "prompt": "Name the country from its outline",
@@ -222,8 +219,11 @@
       },
       {
         "prompt": "Name the country from its outline",
-        "answer": "Chile",
-        "image": "assets/flags/outlines/chile.svg"
+        "answer": "Italy",
+        "image": "assets/flags/outlines/italy.svg",
+        "hostNotes": [
+          "The peninsula looks like a boot."
+        ]
       },
       {
         "prompt": "Name the country from its outline",

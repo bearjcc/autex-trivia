@@ -30,11 +30,8 @@
           ]
         },
         {
-          "prompt": "Non-parallel lines that never meet",
-          "answer": "Skew lines",
-          "hostNotes": [
-            "No single plane contains both lines."
-          ]
+          "prompt": "What do you call two straight lines that cannot lie in the same plane?",
+          "answer": "Skew lines"
         },
         {
           "prompt": "What do the interior angles of a Euclidean triangle add up to?",

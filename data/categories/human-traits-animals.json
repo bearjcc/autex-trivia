@@ -14,10 +14,10 @@
           ]
         },
         {
-          "prompt": "Which elephant species was first shown to recognise itself in a mirror?",
+          "prompt": "Which species used its trunk to touch a mark on its forehead while looking in a mirror at the Bronx Zoo?",
           "answer": "Asian elephant / Indian elephant",
           "hostNotes": [
-            "She touched a mark on her forehead with her trunk."
+            "Her name was Happy."
           ]
         },
         {
@@ -25,11 +25,8 @@
           "answer": "Common chimpanzee / chimpanzee / chimp"
         },
         {
-          "prompt": "Which New Zealand parrot used pebbles to preen despite missing its upper beak?",
-          "answer": "Kea",
-          "hostNotes": [
-            "Bruce lives at Willowbank Wildlife Reserve."
-          ]
+          "prompt": "Which member of the mongoose family teaches its pups to handle scorpions?",
+          "answer": "Meerkat"
         },
         {
           "prompt": "Which small reef fish runs cleaning stations where bigger fish queue to have parasites removed?",
@@ -82,11 +79,8 @@
           ]
         },
         {
-          "prompt": "Which fish protects swarms of mysid shrimp on its algae farm?",
-          "answer": "Longfin damselfish",
-          "hostNotes": [
-            "Waste from the shrimp fertilises the algae."
-          ]
+          "prompt": "Which beetle grows fungus in tunnels it chews through dead wood?",
+          "answer": "Ambrosia beetle"
         }
       ]
     },
@@ -138,20 +132,12 @@
         "answer": "Fungus-farming termite / Macrotermes / macrotermite"
       },
       {
-        "prompt": "Which beetle grows fungus for food in tunnels it chews through dead wood?",
-        "answer": "Ambrosia beetle"
-      },
-      {
         "prompt": "Which Indonesian cockatoo has made tools from wood and cardboard in captivity?",
         "answer": "Goffin's cockatoo"
       },
       {
         "prompt": "What dolphin uses a signature whistle that acts like an individual name?",
         "answer": "Bottlenose dolphin / bottlenose"
-      },
-      {
-        "prompt": "Which member of the mongoose family teaches its pups to handle scorpions?",
-        "answer": "Meerkat"
       },
       {
         "prompt": "What Galápagos finch uses a twig to probe for insects in bark?",

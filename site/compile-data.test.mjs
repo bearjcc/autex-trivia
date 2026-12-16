@@ -235,6 +235,57 @@ test('validateBank rejects a missing files list', (t) => {
   assert.ok(validateBank(tmp).errors.some((e) => e.includes('missing or empty "files"')));
 });
 
+test('validateBank catches reversed clues, aliases and repeated choices across playable sets', (t) => {
+  const first = makeSet('First');
+  const next = makeSet('Next');
+  first.questions[0] = { prompt: 'Vladimir Putin', answer: 'Russia' };
+  next.questions[0] = { prompt: 'President of Russia', answer: 'VLADIMIR  PUTIN / Putin' };
+  first.questions[1] = { prompt: 'Capital?', answer: 'Wellington / Wellington Harbour' };
+  first.questions[2] = { prompt: '  CAPITAL ', options: ['Wellington', 'Hamilton'], answer: 'Wellington' };
+  next.questions[1] = { prompt: 'capital', answer: 'Suva' };
+  next.questions[2] = { prompt: 'Capital?', options: ['Hamilton', 'Wellington'], answer: 'Hamilton' };
+  const tmp = writeBank(t, { id: 'alpha', sets: { first, next } });
+  const { errors, warnings } = validateBank(tmp);
+  assert.strictEqual(errors.length, 4);
+  assert.match(errors.join('\n'), /vladimir putin.*first q1.*next q1/i);
+  assert.match(errors.join('\n'), /duplicate answer.*wellington.*first q2.*first q3/i);
+  assert.match(errors.join('\n'), /duplicate question.*first q2.*next q2/);
+  assert.match(errors.join('\n'), /duplicate question.*first q3.*next q3/);
+  assert.strictEqual(warnings.length, 1);
+  assert.match(warnings[0], /russia.*next q1.*first q1/i);
+});
+
+test('validateBank distinguishes images and checks whole names across families', (t) => {
+  const first = makeSet('First');
+  const next = makeSet('Next');
+  first.questions[0] = { prompt: 'Name the country', image: 'https://example.org/a.svg', answer: 'Fiji' };
+  first.questions[1] = { prompt: 'Name the country', image: 'https://example.org/b.svg', answer: 'Samoa' };
+  first.questions[2] = { prompt: 'Who leads Samoa?', answer: 'Someone' };
+  first.questions[3] = { prompt: 'Samoan capital', answer: 'Apia' };
+  first.questions[4].prompt = 'Putin';
+  next.questions[0].answer = 'Name the country';
+  next.questions[1].answer = 'Vladimir Putin';
+  const tmp = writeBank(t, { id: 'alpha', sets: { first } }, { id: 'beta', sets: { next } });
+  const { errors, warnings } = validateBank(tmp);
+  assert.strictEqual(errors.length, 2);
+  assert.ok(errors.every((e) => /name the country.*beta\.json/i.test(e)));
+  assert.strictEqual(warnings.length, 2);
+  assert.match(warnings.join('\n'), /samoa.*first q3.*first q2/i);
+  assert.match(warnings.join('\n'), /putin.*first q5.*next q2/i);
+});
+
+test('validateBank compares accented variants once per clue and checks for self-reveals', (t) => {
+  const set = makeSet('Names');
+  set.questions[1] = { prompt: 'Heaviest parrot', answer: 'K\u0101k\u0101p\u014d / Kakapo' };
+  set.questions[2] = { prompt: 'KAKAPO!', answer: 'Night parrot' };
+  set.questions[3] = { prompt: 'kiwi', answer: 'Kiwi / kiwifruit' };
+  const { errors, warnings } = validateBank(writeBank(t, { id: 'birds', sets: { names: set } }));
+  assert.strictEqual(errors.length, 1);
+  assert.match(errors[0], /kakapo.*names q3.*names q2/);
+  assert.strictEqual(warnings.length, 1);
+  assert.match(warnings[0], /names q4.*own answer/);
+});
+
 test('validators check set, option and spare images but exclude spares from duplicate answers', (t) => {
   const alpha = makeSet('Alpha');
   const beta = makeSet('Beta');
@@ -256,10 +307,12 @@ test('validators check set, option and spare images but exclude spares from dupl
     { id: 'beta', sets: { first: beta }, spares: { easy: [{ ...spare, image: 'assets/missing-spare.png' }] } },
   );
   const bank = validateBank(tmp);
-  assert.strictEqual(bank.warnings.filter((w) => w.includes('shared answer')).length, 1);
-  assert.strictEqual(bank.warnings.filter((w) => w.includes('spare only')).length, 0);
-  for (const errors of [bank.errors, validateAssets(tmp)]) {
-    assert.strictEqual(errors.length, 4);
+  assert.strictEqual(bank.errors.filter((e) => e.includes('shared answer')).length, 1);
+  assert.ok(![...bank.errors, ...bank.warnings].some((e) => e.includes('spare only')));
+  assert.strictEqual(bank.errors.length, 5);
+  const assets = validateAssets(tmp);
+  assert.strictEqual(assets.length, 4);
+  for (const errors of [bank.errors, assets]) {
     for (const name of ['question', 'real', 'fake', 'spare']) {
       assert.strictEqual(errors.filter((e) => e.includes(`missing-${name}.png`)).length, 1);
     }

@@ -90,7 +90,7 @@ Family bank: [`human-traits-animals.md`](../ideas/human-traits-animals.md).
 - Each prompt is a **short descriptive question** (one tight sentence is fine) that should point to **one** species.
 - Mark **close synonyms** only (e.g. `Orca / killer whale`), listed inline in the answer.
 - If a second species fits, tighten the clue instead of adding more answers.
-- **Same species** may score on multiple clues in one night when the behaviours differ (e.g. ant fungus-farming vs tandem-running teaching; bottlenose dolphin on different clues).
+- Use each species once across playable sets, even when the behaviours differ.
 
 ## Cultural nods (country family)
 
