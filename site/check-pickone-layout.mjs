@@ -58,20 +58,23 @@ function progressPayload(stageKey, qIndex) {
   const slots = Array(9).fill(null);
   slots[0] = stageKey;
   return {
-    version: 3,
     slots,
     pool: [],
     playedStages: {},
     teams: [{ id: 't1', name: 'Autex' }],
     teamsReady: true,
-    teamSetupMode: false,
     revealed: Array(9).fill(true),
     openingRevealDone: true,
     openingNext: 9,
+    pendingRevealSlot: null,
+    splashSlot: null,
+    splashTitle: null,
     rounds: [],
     archives: [],
     questionReveals: {},
     shuffleRoulette: null,
+    optionSessionSeed: 0x12345678,
+    nightStartedAt: Date.now(),
     session: {
       slotIndex: 0,
       stageKey,

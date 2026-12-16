@@ -35,20 +35,23 @@ function freshProgress() {
     .slice(0, 9);
   while (slots.length < 9) slots.push(null);
   return {
-    version: 3,
     slots: slots.slice(0, 9),
     pool: Object.keys(DATA.stages).filter((k) => !slots.includes(k)),
     playedStages: {},
     teams: [{ id: 't1', name: 'Team A' }, { id: 't2', name: 'Team B' }],
     teamsReady: true,
-    teamSetupMode: false,
     revealed: Array(9).fill(false),
     openingRevealDone: false,
     openingNext: 0,
+    pendingRevealSlot: null,
+    splashSlot: null,
+    splashTitle: null,
     rounds: [],
     archives: [],
     questionReveals: {},
     shuffleRoulette: null,
+    optionSessionSeed: 0x12345678,
+    nightStartedAt: Date.now(),
     session: null,
   };
 }
@@ -119,7 +122,14 @@ for (const stageKey of stageKeys) {
   await page.evaluate(
     ({ key, stageKey }) => {
       const p = JSON.parse(localStorage.getItem(key));
-      p.session = { slotIndex: 0, stageKey, phase: 'intro', qIndex: 0, answerReveal: 0 };
+      p.session = {
+        slotIndex: 0,
+        stageKey,
+        phase: 'intro',
+        qIndex: 0,
+        answerIndex: 0,
+        answerReveal: 0,
+      };
       localStorage.setItem(key, JSON.stringify(p));
     },
     { key: KEY, stageKey },
@@ -157,6 +167,7 @@ await page.evaluate(() => {
     stageKey: Object.keys(window.TRIVIA_DATA.stages)[0],
     phase: 'question',
     qIndex: 2,
+    answerIndex: 0,
     answerReveal: 0,
   };
   localStorage.setItem('autex-trivia-host-v1', JSON.stringify(p));

@@ -1,3 +1,173 @@
+(function (global) {
+  function isPlainObject(v) {
+    return Boolean(v) && typeof v === 'object' && !Array.isArray(v);
+  }
+
+  function isInt(v) {
+    return typeof v === 'number' && Number.isInteger(v);
+  }
+
+  function emptyRevealState(gridSize) {
+    return {
+      revealed: Array(gridSize).fill(false),
+      openingRevealDone: false,
+      openingNext: 0,
+      pendingRevealSlot: null,
+      splashSlot: null,
+      splashTitle: null,
+    };
+  }
+
+  function createFreshProgress(data, SD, OS) {
+    const gridSize = data.gridSize || 9;
+    const playedStages = {};
+    const eligible = SD.freshNightEligibleKeys(playedStages, data.stages, data.familyNextStage);
+    const { slots, pool } = SD.dealSlotsFromPool(
+      eligible,
+      gridSize,
+      data.stages,
+      playedStages,
+      data.familyNextStage,
+    );
+    return {
+      slots,
+      pool,
+      playedStages,
+      session: null,
+      teams: [],
+      teamsReady: false,
+      rounds: [],
+      archives: [],
+      questionReveals: {},
+      ...emptyRevealState(gridSize),
+      shuffleRoulette: null,
+      optionSessionSeed: OS.createSessionSeed() >>> 0,
+      nightStartedAt: null,
+    };
+  }
+
+  function isValidSession(s, data, gridSize) {
+    if (!isPlainObject(s)) return false;
+    if (!isInt(s.slotIndex) || s.slotIndex < 0 || s.slotIndex >= gridSize) return false;
+    if (typeof s.stageKey !== 'string' || !data.stages[s.stageKey]) return false;
+    if (s.phase === 'scores') return isPlainObject(s.draftScores);
+    if (s.phase !== 'intro' && s.phase !== 'question' && s.phase !== 'answers') return false;
+    return isInt(s.qIndex) && isInt(s.answerIndex) && isInt(s.answerReveal);
+  }
+
+  function isValidRoulette(r, gridSize) {
+    if (!isPlainObject(r)) return false;
+    if (r.phase !== 'reveal' && r.phase !== 'roulette' && r.phase !== 'landed') return false;
+    if (!isInt(r.targetSlot) || r.targetSlot < 0 || r.targetSlot >= gridSize) return false;
+    if (typeof r.targetStageKey !== 'string' || !r.targetStageKey) return false;
+    if (!Array.isArray(r.schedule) || !r.schedule.every(isInt)) return false;
+    if (!isInt(r.step)) return false;
+    if (r.highlight !== null && !isInt(r.highlight)) return false;
+    return true;
+  }
+
+  function validateProgressShape(raw, data) {
+    const gridSize = data.gridSize || 9;
+    if (!isPlainObject(raw)) throw new Error('progress must be an object');
+    if (
+      !Array.isArray(raw.slots) ||
+      raw.slots.length !== gridSize ||
+      !raw.slots.every((k) => k === null || (typeof k === 'string' && k.length > 0))
+    ) {
+      throw new Error('invalid slots');
+    }
+    if (!Array.isArray(raw.pool) || !raw.pool.every((k) => typeof k === 'string')) {
+      throw new Error('invalid pool');
+    }
+    if (!isPlainObject(raw.playedStages)) throw new Error('invalid playedStages');
+    if (
+      !Array.isArray(raw.teams) ||
+      !raw.teams.every((t) => isPlainObject(t) && typeof t.id === 'string' && typeof t.name === 'string')
+    ) {
+      throw new Error('invalid teams');
+    }
+    if (typeof raw.teamsReady !== 'boolean') throw new Error('invalid teamsReady');
+    if (!Array.isArray(raw.rounds)) throw new Error('invalid rounds');
+    if (!Array.isArray(raw.archives)) throw new Error('invalid archives');
+    if (!isPlainObject(raw.questionReveals)) throw new Error('invalid questionReveals');
+    if (
+      !Array.isArray(raw.revealed) ||
+      raw.revealed.length !== gridSize ||
+      !raw.revealed.every((v) => typeof v === 'boolean')
+    ) {
+      throw new Error('invalid revealed');
+    }
+    if (typeof raw.openingRevealDone !== 'boolean') throw new Error('invalid openingRevealDone');
+    if (!isInt(raw.openingNext)) throw new Error('invalid openingNext');
+    if (raw.pendingRevealSlot !== null && !isInt(raw.pendingRevealSlot)) {
+      throw new Error('invalid pendingRevealSlot');
+    }
+    if (raw.splashSlot !== null && !isInt(raw.splashSlot)) throw new Error('invalid splashSlot');
+    if (raw.splashTitle !== null && typeof raw.splashTitle !== 'string') {
+      throw new Error('invalid splashTitle');
+    }
+    if (raw.shuffleRoulette !== null && !isValidRoulette(raw.shuffleRoulette, gridSize)) {
+      throw new Error('invalid shuffleRoulette');
+    }
+    if (typeof raw.optionSessionSeed !== 'number' || !Number.isFinite(raw.optionSessionSeed)) {
+      throw new Error('invalid optionSessionSeed');
+    }
+    if (raw.nightStartedAt !== null && (typeof raw.nightStartedAt !== 'number' || !Number.isFinite(raw.nightStartedAt))) {
+      throw new Error('invalid nightStartedAt');
+    }
+    if (raw.session !== null && !isValidSession(raw.session, data, gridSize)) {
+      throw new Error('invalid session');
+    }
+  }
+
+  function enforceBoardValidity(p, data, SD) {
+    const played = p.playedStages;
+    const pool = SD.sanitizePool(p.pool, played, data.stages, data.familyNextStage);
+    const slots = SD.boardIsValid(p.slots, played, data.stages, data.familyNextStage)
+      ? [...p.slots]
+      : SD.repairBoardSlots(p.slots, pool, played, data.stages, data.familyNextStage);
+    return { ...p, slots, pool };
+  }
+
+  function validateProgress(raw, data, SD) {
+    validateProgressShape(raw, data);
+    const normalized = {
+      slots: [...raw.slots],
+      pool: [...raw.pool],
+      playedStages: { ...raw.playedStages },
+      session: raw.session ? { ...raw.session } : null,
+      teams: raw.teams.map((t) => ({ id: t.id, name: t.name })),
+      teamsReady: raw.teamsReady,
+      rounds: raw.rounds.map((r) => ({ ...r, scores: r.scores ? { ...r.scores } : {} })),
+      archives: raw.archives.slice(),
+      questionReveals: { ...raw.questionReveals },
+      revealed: [...raw.revealed],
+      openingRevealDone: raw.openingRevealDone,
+      openingNext: raw.openingNext,
+      pendingRevealSlot: raw.pendingRevealSlot,
+      splashSlot: raw.splashSlot,
+      splashTitle: raw.splashTitle,
+      shuffleRoulette: raw.shuffleRoulette
+        ? { ...raw.shuffleRoulette, schedule: [...raw.shuffleRoulette.schedule] }
+        : null,
+      optionSessionSeed: raw.optionSessionSeed >>> 0,
+      nightStartedAt: raw.nightStartedAt,
+    };
+    return enforceBoardValidity(normalized, data, SD);
+  }
+
+  function parseProgress(rawText, data, SD) {
+    const parsed = JSON.parse(rawText);
+    return validateProgress(parsed, data, SD);
+  }
+
+  global.TriviaHostProgress = {
+    createFreshProgress,
+    validateProgress,
+    parseProgress,
+  };
+})(typeof window !== 'undefined' ? window : globalThis);
+
 window.TriviaHostBoot = function () {
   const DATA = window.TRIVIA_DATA;
   if (!DATA) return;
@@ -10,25 +180,15 @@ window.TriviaHostBoot = function () {
   }
   const STORAGE_KEY = 'autex-trivia-host-v1';
   const GRID_SIZE = DATA.gridSize || 9;
-  const POINTS_PER_STAGE = DATA.pointsPerStage || 6;
   const R = window.TriviaReveal;
   const SD = window.ShuffleDeal;
   const OS = window.TriviaOptionShuffle;
-  function ensureOptionSessionSeed() {
-    if (
-      typeof progress.optionSessionSeed !== 'number' ||
-      !Number.isFinite(progress.optionSessionSeed)
-    ) {
-      progress.optionSessionSeed = OS.createSessionSeed();
-      save();
-    }
-    return progress.optionSessionSeed >>> 0;
-  }
+  const HP = window.TriviaHostProgress;
   const OPT_LETTERS = 'ABCDEFGHIJ';
   const SHUFFLE_LAND_MS = 1500;
 
   function presentedQuestion(stageKey, qIndex, seed) {
-    const useSeed = seed != null ? seed : optionSessionSeed;
+    const useSeed = seed != null ? seed : progress.optionSessionSeed >>> 0;
     const q = DATA.stages[stageKey]?.questions[qIndex];
     if (!q || !OS.isPickQuestion(q)) return q;
     return OS.applyPresentation(q, stageKey, qIndex, useSeed);
@@ -59,104 +219,21 @@ window.TriviaHostBoot = function () {
     return `t${Date.now().toString(36)}${Math.random().toString(36).slice(2, 6)}`;
   }
 
-  function emptyRevealState() {
-    return {
-      revealed: Array(GRID_SIZE).fill(false),
-      openingRevealDone: false,
-      openingNext: 0,
-      pendingRevealSlot: null,
-      splashSlot: null,
-      splashTitle: null,
-    };
-  }
-
   function freshProgress() {
-    const playedStages = {};
-    const eligible = SD.freshNightEligibleKeys(playedStages, DATA.stages, DATA.familyNextStage);
-    const { slots, pool } = SD.dealSlotsFromPool(
-      eligible,
-      GRID_SIZE,
-      DATA.stages,
-      playedStages,
-      DATA.familyNextStage,
-    );
-    return {
-      version: 3,
-      slots,
-      pool,
-      playedStages,
-      session: null,
-      teams: [],
-      teamsReady: false,
-      rounds: [],
-      archives: [],
-      questionReveals: {},
-      teamSetupMode: false,
-      ...emptyRevealState(),
-      optionSessionSeed: OS.createSessionSeed(),
-      nightStartedAt: null,
-    };
-  }
-
-  function ensureProgress(p) {
-    if (!p.revealed || p.revealed.length !== GRID_SIZE) {
-      const wasPlaying = p.openingRevealDone === true;
-      p.revealed = Array(GRID_SIZE).fill(wasPlaying);
-      p.openingRevealDone = wasPlaying;
-      p.openingNext = wasPlaying ? GRID_SIZE : 0;
-      p.pendingRevealSlot = null;
-      p.splashSlot = null;
-      p.splashTitle = null;
-    }
-    if (!p.teams) p.teams = [];
-    if (!p.rounds) p.rounds = [];
-    if (!p.archives) p.archives = [];
-    if (!p.questionReveals) p.questionReveals = {};
-    if (p.teamsReady == null) p.teamsReady = false;
-    if (p.teamSetupMode == null) p.teamSetupMode = false;
-    if (p.shuffleRoulette === undefined) p.shuffleRoulette = null;
-    else if (p.shuffleRoulette && !p.shuffleRoulette.schedule) p.shuffleRoulette = null;
-    if (p.pool && DATA.familyNextStage) {
-      p.pool = SD.sanitizePool(p.pool, p.playedStages || {}, DATA.stages, DATA.familyNextStage);
-    }
-    if (p.slots && DATA.familyNextStage) {
-      if (!p.pool) p.pool = [];
-      const played = p.playedStages || {};
-      if (!SD.boardIsValid(p.slots, played, DATA.stages, DATA.familyNextStage)) {
-        p.slots = SD.repairBoardSlots(
-          p.slots,
-          p.pool,
-          played,
-          DATA.stages,
-          DATA.familyNextStage,
-        );
-      }
-    }
-    if (typeof p.optionSessionSeed !== 'number' || !Number.isFinite(p.optionSessionSeed)) {
-      p.optionSessionSeed = OS.createSessionSeed();
-    }
-    if (p.nightStartedAt == null) p.nightStartedAt = null;
-    if (p.session && p.session.answerReveal == null) {
-      p.session.answerReveal = 0;
-    }
-    p.version = 3;
+    return HP.createFreshProgress(DATA, SD, OS);
   }
 
   function loadProgress() {
     try {
       const raw = localStorage.getItem(STORAGE_KEY);
       if (!raw) return freshProgress();
-      const p = JSON.parse(raw);
-      if (!p.slots || p.slots.length !== GRID_SIZE) return freshProgress();
-      ensureProgress(p);
-      return p;
+      return HP.parseProgress(raw, DATA, SD);
     } catch {
       return freshProgress();
     }
   }
 
   let progress = loadProgress();
-  let optionSessionSeed = ensureOptionSessionSeed();
 
   let presenterPopupBlockedEl = null;
 
@@ -246,7 +323,7 @@ window.TriviaHostBoot = function () {
     if (!r || r.phase !== 'landed') return;
     clearRouletteTimer();
     const slot = r.targetSlot;
-    const key = r.targetStageKey || r.landKey || progress.slots[slot];
+    const key = r.targetStageKey || progress.slots[slot];
     progress.shuffleRoulette = null;
     save();
     if (key) startStage(slot, key);
@@ -258,10 +335,8 @@ window.TriviaHostBoot = function () {
     if (!r) return;
     clearRouletteTimer();
     const slot = r.targetSlot;
-    const key = r.targetStageKey || progress.slots[slot];
     r.phase = 'landed';
     r.highlight = slot;
-    r.landKey = key;
     r.step = r.schedule.length;
     save();
     render();
@@ -583,7 +658,7 @@ window.TriviaHostBoot = function () {
   }
 
   function showTeamSetup() {
-    return !progress.teamsReady || progress.teamSetupMode || teamSetupFromSettings;
+    return !progress.teamsReady || teamSetupFromSettings;
   }
 
   function completeStageAfterScores(sess) {
@@ -654,7 +729,6 @@ window.TriviaHostBoot = function () {
     progress.splashTitle = null;
     progress.shuffleRoulette = null;
     progress.teamsReady = false;
-    progress.teamSetupMode = false;
     teamSetupFromSettings = false;
     revealTimer.clear();
     clearRouletteTimer();
@@ -671,6 +745,7 @@ window.TriviaHostBoot = function () {
       phase: 'intro',
       qIndex: 0,
       answerIndex: 0,
+      answerReveal: 0,
     };
     save();
   }
@@ -861,7 +936,6 @@ window.TriviaHostBoot = function () {
   function finishTeamSetup() {
     pruneTeams();
     progress.teamsReady = true;
-    progress.teamSetupMode = false;
     teamSetupFromSettings = false;
     if (!progress.nightStartedAt) progress.nightStartedAt = Date.now();
     save();
@@ -1271,7 +1345,7 @@ window.TriviaHostBoot = function () {
 
   function buildPresenterSnapshot() {
     const at = Date.now();
-    const seed = optionSessionSeed;
+    const seed = progress.optionSessionSeed >>> 0;
     const snap = {
       at,
       audienceAlive: true,
@@ -1781,9 +1855,11 @@ window.TriviaHostBoot = function () {
       const reader = new FileReader();
       reader.onload = () => {
         try {
-          progress = JSON.parse(reader.result);
-          ensureProgress(progress);
-          optionSessionSeed = progress.optionSessionSeed >>> 0;
+          const next = HP.parseProgress(reader.result, DATA, SD);
+          revealTimer.clear();
+          clearRouletteTimer();
+          progress = next;
+          teamSetupFromSettings = false;
           if (OS._clearCache) OS._clearCache();
           save();
           renderSettingsPanel();
@@ -1832,6 +1908,7 @@ window.TriviaHostBoot = function () {
       revealTimer.clear();
       clearRouletteTimer();
       progress = freshProgress();
+      if (OS._clearCache) OS._clearCache();
       teamSetupFromSettings = false;
       save();
       backdrop.remove();

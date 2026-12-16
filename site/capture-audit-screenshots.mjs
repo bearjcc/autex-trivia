@@ -34,13 +34,11 @@ const rounds = [
 
 function baseProgress(overrides = {}) {
   return {
-    version: 3,
     slots: legit.slots,
     pool: legit.pool,
     playedStages: legit.playedStages,
     teams,
     teamsReady: true,
-    teamSetupMode: false,
     rounds,
     archives: [],
     questionReveals: {},

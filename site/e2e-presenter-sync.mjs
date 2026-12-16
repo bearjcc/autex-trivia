@@ -45,13 +45,11 @@ function sessionProgress(stageKey, qIndex) {
   const slots = Array(9).fill(null);
   slots[0] = stageKey;
   return {
-    version: 3,
     slots,
     pool: Object.keys(DATA.stages).filter((k) => k !== stageKey).slice(0, 20),
     playedStages: {},
     teams: [{ id: 't1', name: 'Team A' }],
     teamsReady: true,
-    teamSetupMode: false,
     revealed: [true, ...Array(8).fill(false)],
     openingRevealDone: true,
     openingNext: 9,
@@ -77,13 +75,11 @@ function sessionProgress(stageKey, qIndex) {
 
 function boardProgress(slots, extra = {}) {
   return {
-    version: 3,
     slots,
     pool: Object.keys(DATA.stages).filter((k) => !slots.includes(k)).slice(0, 30),
     playedStages: {},
     teams: [{ id: 't1', name: 'Team A' }],
     teamsReady: true,
-    teamSetupMode: false,
     revealed: slots.map((k) => !!k),
     openingRevealDone: true,
     openingNext: 9,

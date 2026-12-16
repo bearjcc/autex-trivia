@@ -16,13 +16,11 @@ const teams = [
 
 function baseProgress(overrides = {}) {
   return {
-    version: 3,
     slots: legit.slots,
     pool: legit.pool,
     playedStages: legit.playedStages,
     teams,
     teamsReady: true,
-    teamSetupMode: false,
     rounds: [],
     archives: [],
     questionReveals: {},
@@ -33,6 +31,8 @@ function baseProgress(overrides = {}) {
     splashSlot: null,
     splashTitle: null,
     shuffleRoulette: null,
+    optionSessionSeed: 0xcafebabe,
+    nightStartedAt: Date.now() - 5 * 60000,
     session: null,
     ...overrides,
   };
