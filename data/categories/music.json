@@ -38,42 +38,42 @@
       "hostIntro": "Each lyric is short one word. Write it down, or sing it to yourself first.",
       "questions": [
         {
-          "prompt": "If you liked it then you should have put a ___ on it",
+          "prompt": "Up in the club, we just broke up. If you liked it then you should have put a ___ on it",
           "answer": "ring",
           "hostNotes": [
             "Single Ladies by Beyoncé."
           ]
         },
         {
-          "prompt": "But you didn't have to ___ me off",
+          "prompt": "But you didn't have to ___ me off. Make out like it never happened and that we were nothing",
           "answer": "cut",
           "hostNotes": [
             "Somebody That I Used to Know by Gotye featuring Kimbra."
           ]
         },
         {
-          "prompt": "I got you, and that's all I ___",
+          "prompt": "I got you, that's all I ___. I won't forget, that's a whole lot",
           "answer": "want",
           "hostNotes": [
             "I Got You by Split Enz."
           ]
         },
         {
-          "prompt": "Thunder only happens when it's ___",
+          "prompt": "Thunder only happens when it's ___. Players only love you when they're playing",
           "answer": "raining",
           "hostNotes": [
             "Dreams by Fleetwood Mac."
           ]
         },
         {
-          "prompt": "When I was a broken ___",
-          "answer": "soul",
+          "prompt": "Don't stray, don't ever go away. I should be much too ___ for this",
+          "answer": "smart",
           "hostNotes": [
-            "From a verse of Sway by Bic Runga."
+            "Opening of Sway by Bic Runga."
           ]
         },
         {
-          "prompt": "You can dance, you can jive, having the time of your ___",
+          "prompt": "You can dance, you can jive, having the time of your ___. See that girl, watch that scene, digging the dancing queen",
           "answer": "life",
           "hostNotes": [
             "Dancing Queen by ABBA."

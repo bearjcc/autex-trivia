@@ -6,7 +6,7 @@ Pop and NZ hits for the Autex design team (mostly Kiwi women under 30, plus some
 
 **Not duplicated:** Warriors crowd victory chant lives in [warriors.md](warriors.md) — do not reuse here.
 
-**Lyrics:** One short quoted line per clue (~fair dealing). **Verify** against Genius (or label text) before play. Blank is **not** the song title word.
+**Lyrics:** A short couplet per clue (two sung lines). **Verify** against the artist or label text before play. The couplet must fit one song. Blank is **not** the song title word.
 
 **Stage 2 lyric audit (Dec 2026):** Lines checked against mirrored lyric corpora on GitHub (Genius blocked from Cloud Agent egress). Full source lines in the [R2 verification table](#r2-lyric-verification-full-source-lines).
 
@@ -33,35 +33,35 @@ Prompt = **song title** (year optional). Answer = **artist** (accept featured ar
 
 ## Stage 2 set — complete the lyrics
 
-**Different songs** from Stage 1. Prompt = one line with **___**; answer = missing word(s). Song named in notes only (host can say "from *[title]*").
+**Different songs** from Stage 1. Prompt = a couplet with **___**; answer = missing word. Song named in notes only (host can say "from *[title]*").
 
 **Five** clues · **2 female-fronted / 3 male-fronted** on board.
 
-| ID | Prompt (one line) | Answer | Song (not on R1) | Lead | Diff | Used | Notes | Source |
+| ID | Prompt (couplet) | Answer | Song (not on R1) | Lead | Diff | Used | Notes | Source |
 |----|-------------------|--------|------------------|------|------|------|-------|--------|
-| music-r2-01 | If you liked it then you should have put a ___ on it | ring | *Single Ladies (Put a Ring on It)* — Beyoncé | f | 1 | | | [Genius](https://genius.com/Beyonce-single-ladies-put-a-ring-on-it-lyrics) |
-| music-r2-02 | But you didn't have to ___ me off | cut | *Somebody That I Used to Know* — Gotye feat. Kimbra | m | 2 | | | [Genius](https://genius.com/Gotye-somebody-that-i-used-to-know-lyrics) |
-| music-r2-03 | I got you, and that's all I ___ | want | *I Got You* — Split Enz | m | 3 | | NZ | [Genius](https://genius.com/Split-enz-i-got-you-lyrics) |
-| music-r2-04 | Thunder only happens when it's ___ | raining | *Dreams* — Fleetwood Mac | f | 4 | | | [Genius](https://genius.com/Fleetwood-mac-dreams-lyrics) |
-| music-r2-05 | When I was a broken ___ | soul | *Sway* — Bic Runga | f | 5 | | **Curve ball** — verse, not title | [Genius](https://genius.com/Bic-runga-sway-lyrics) |
-| music-r2-06 | You can dance, you can jive, having the time of your ___ | life | *Dancing Queen* — ABBA | f | 6 | | Promoted from hard spares Dec 2026. | [Genius](https://genius.com/Abba-dancing-queen-lyrics) |
+| music-r2-01 | Up in the club, we just broke up. If you liked it then you should have put a ___ on it | ring | *Single Ladies (Put a Ring on It)* — Beyoncé | f | 1 | | | [SingleLadies.txt](https://raw.githubusercontent.com/coelho-cassi/AVA/master/Text2Emotion/Lyrics/SingleLadies.txt) |
+| music-r2-02 | But you didn't have to ___ me off. Make out like it never happened and that we were nothing | cut | *Somebody That I Used to Know* — Gotye feat. Kimbra | m | 2 | | | [0675](https://raw.githubusercontent.com/imrituraj/music-sentimental-analysis-lyrics/master/happy_songs_lyrics/0675_Somebody%20That%20I%20Used%20to%20Know.txt) |
+| music-r2-03 | I got you, that's all I ___. I won't forget, that's a whole lot | want | *I Got You* — Split Enz | m | 3 | | NZ. Chorus only; "I got you" alone fits other songs. | [Neil Finn](https://www.neilfinn.com/i-got-you) |
+| music-r2-04 | Thunder only happens when it's ___. Players only love you when they're playing | raining | *Dreams* — Fleetwood Mac | f | 4 | | | [14972.txt](https://raw.githubusercontent.com/mathigatti/pop-lyrics-dataset/master/lyrics/fleetwood-mac/14972.txt) |
+| music-r2-05 | Don't stray, don't ever go away. I should be much too ___ for this | smart | *Sway* — Bic Runga | f | 5 | | **Curve ball.** "When I was a broken soul" is The Perishers, not this song. | [Bic Runga archive](https://alwaysontherun.net/bicrunga.htm) |
+| music-r2-06 | You can dance, you can jive, having the time of your ___. See that girl, watch that scene, digging the dancing queen | life | *Dancing Queen* — ABBA | f | 6 | | Promoted from hard spares Dec 2026. | [ABBA](https://abbasite.com/tracks/dancing-queen/) |
 
 ### Stage 2 lyric verification (full source lines)
 
 Fetched Dec 2026 (Genius/AZLyrics not reachable from agent VM; GitHub lyric mirrors used).
 
-| ID | Artist | Song | Full source line used for clue | Verified via |
+| ID | Artist | Song | Full source lines used for clue | Verified via |
 |----|--------|------|----------------------------------|--------------|
-| music-r2-01 | Beyoncé | *Single Ladies* | If you liked it then you should have put a ring on it | [SingleLadies.txt](https://raw.githubusercontent.com/coelho-cassi/AVA/master/Text2Emotion/Lyrics/SingleLadies.txt) |
-| music-r2-02 | ABBA | *Dancing Queen* | You can dance, you can jive, having the time of your life | [Dancing Queen.txt](https://raw.githubusercontent.com/NickLargey/TextMiningAssignment3/main/Training%20Songs/Pop/Dancing%20Queen.txt) |
-| music-r2-03 | Gotye feat. Kimbra | *Somebody That I Used to Know* | But you didn't have to cut me off | [0675_Somebody That I Used to Know.txt](https://raw.githubusercontent.com/imrituraj/music-sentimental-analysis-lyrics/master/happy_songs_lyrics/0675_Somebody%20That%20I%20Used%20to%20Know.txt) |
-| music-r2-04 | Prince | *Kiss* | You don't have to be cool to rule my world | [Prince-kiss.txt](https://raw.githubusercontent.com/francois-codes/happikaraoke/master/songs-library/Prince-kiss.txt) |
-| music-r2-05 | Split Enz | *I Got You* | I got you, and that's all I want | [I Got You.txt](https://raw.githubusercontent.com/NickLargey/TextMiningAssignment3/main/Training%20Songs/Rock/I%20Got%20You.txt) |
-| music-r2-06 | Crowded House | *Weather With You* | Julius Caesar and the Roman Empire / Couldn't conquer the blue sky | [28429.txt](https://raw.githubusercontent.com/ChrVas/MYE003-Information-Retrieval/master/data/28429.txt) |
-| music-r2-07 | Fleetwood Mac | *Dreams* | Thunder only happens when it's raining | [14972.txt](https://raw.githubusercontent.com/mathigatti/pop-lyrics-dataset/master/lyrics/fleetwood-mac/14972.txt) |
-| music-r2-08 | Bic Runga | *Sway* | When I was a broken soul | [Sway.txt](https://raw.githubusercontent.com/NickLargey/TextMiningAssignment3/main/Training%20Songs/Pop/Sway.txt) |
+| music-r2-01 | Beyoncé | *Single Ladies* | Up in the club, we just broke up / If you liked it then you should have put a ring on it | [SingleLadies.txt](https://raw.githubusercontent.com/coelho-cassi/AVA/master/Text2Emotion/Lyrics/SingleLadies.txt) |
+| music-r2-02 | Gotye feat. Kimbra | *Somebody That I Used to Know* | But you didn't have to cut me off / Make out like it never happened and that we were nothing | [0675](https://raw.githubusercontent.com/imrituraj/music-sentimental-analysis-lyrics/master/happy_songs_lyrics/0675_Somebody%20That%20I%20Used%20to%20Know.txt) |
+| music-r2-03 | Split Enz | *I Got You* | I got you, that's all I want / I won't forget, that's a whole lot | [Neil Finn](https://www.neilfinn.com/i-got-you) |
+| music-r2-04 | Fleetwood Mac | *Dreams* | Thunder only happens when it's raining / Players only love you when they're playing | [14972.txt](https://raw.githubusercontent.com/mathigatti/pop-lyrics-dataset/master/lyrics/fleetwood-mac/14972.txt) |
+| music-r2-05 | Bic Runga | *Sway* | Don't stray, don't ever go away / I should be much too smart for this | [Bic Runga archive](https://alwaysontherun.net/bicrunga.htm) |
+| music-r2-06 | ABBA | *Dancing Queen* | You can dance, you can jive, having the time of your life / See that girl, watch that scene, digging the dancing queen | [ABBA](https://abbasite.com/tracks/dancing-queen/) |
 
-**Board moves (Dec 2026):** **music-r2-03** *Team* / moon, **music-r2-07** *Wuthering Heights*, **music-r2-08** *Green Light* / it → [hard spares](#hard-spares-tie-breakers--head-to-head) (too hard or too guessable). Backfilled with Gotye, *Dreams*, Bic *Sway* verse.
+The old "broken soul" line is *Sway* by The Perishers, not Bic Runga. Prince *Kiss* and Crowded House *Weather With You* stay in [hard spares](#hard-spares-tie-breakers--head-to-head).
+
+**Board moves (Dec 2026):** **music-r2-03** *Team* / moon, **music-r2-07** *Wuthering Heights*, **music-r2-08** *Green Light* / it → [hard spares](#hard-spares-tie-breakers--head-to-head) (too hard or too guessable). Backfilled with Gotye, *Dreams*, Bic *Sway*.
 
 ## Stage 3 — TBD
 
