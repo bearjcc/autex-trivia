@@ -66,8 +66,8 @@
         },
         {
           "prompt": "Name the country from its outline",
-          "answer": "Cuba",
-          "image": "assets/flags/outlines/cuba.svg"
+          "answer": "Samoa",
+          "image": "assets/flags/outlines/samoa.svg"
         },
         {
           "prompt": "Name the country from its outline",
@@ -214,8 +214,8 @@
       },
       {
         "prompt": "Name the country from its outline",
-        "answer": "Samoa",
-        "image": "assets/flags/outlines/samoa.svg"
+        "answer": "Cuba",
+        "image": "assets/flags/outlines/cuba.svg"
       },
       {
         "prompt": "Name the country from its outline",

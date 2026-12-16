@@ -59,7 +59,7 @@ Silhouette on screen; **English** country/territory name. **No overlap** with St
 | countries-s2-01 | Name the country (outline) | Chile | `assets/flags/outlines/chile.svg` | 1 | | Long, narrow Pacific coast |
 | countries-s2-02 | Name the country (outline) | Madagascar | `assets/flags/outlines/madagascar.svg` | 2 | | **Not Japan** — **日本** reserved for Stage 3 |
 | countries-s2-03 | Name the state / island (outline) | Tasmania | `assets/flags/outlines/tasmania.svg` | 3 | | |
-| countries-s2-04 | Name the country (outline) | Cuba | `assets/flags/outlines/cuba.svg` | 4 | | |
+| countries-s2-04 | Name the country (outline) | Samoa | `assets/flags/outlines/samoa.svg` | 4 | | |
 | countries-s2-05 | Name the country (outline) | Sri Lanka | `assets/flags/outlines/sri-lanka.svg` | 5 | | **Curve ball** |
 | countries-s2-06 | Name the country (outline) | Malta | `assets/flags/outlines/malta.svg` | 6 | | Promoted from Stage 2 hard spares Dec 2026. |
 
@@ -70,7 +70,7 @@ Silhouette on screen; **English** country/territory name. **No overlap** with St
 | Name the country (outline) | Malta | `assets/flags/outlines/malta.svg` | |
 | Name the country (outline) | Bahrain | `assets/flags/outlines/bahrain.svg` | |
 | Name the country (outline) | Tonga | `assets/flags/outlines/tonga.svg` | Add fetch when needed; not Fiji |
-| Name the country (outline) | Samoa | `assets/flags/outlines/samoa.svg` | Was **s2-04** |
+| Name the country (outline) | Cuba | `assets/flags/outlines/cuba.svg` | Was **s2-04** |
 | Name the country (outline) | Italy | `assets/flags/outlines/italy.svg` | Reserved for [World leaders](world-leaders.md) |
 | Name the country (outline) | Iceland | `assets/flags/outlines/iceland.svg` | Was **s2-07** |
 
