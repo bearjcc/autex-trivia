@@ -1,5 +1,5 @@
 {
-  "id": "human-traits-animals",
+  "id": "animals",
   "sets": {
     "behaviour": {
       "title": "Almost human",
@@ -123,6 +123,91 @@
           "answer": "Day octopus / Octopus cyanea"
         }
       ]
+    },
+    "records": {
+      "title": "Animal records",
+      "difficulty": 1,
+      "hostIntro": "Fastest, heaviest, longest. Name the animal that holds each record.",
+      "questions": [
+        {
+          "prompt": "Fastest land animal",
+          "answer": "Cheetah"
+        },
+        {
+          "prompt": "Heaviest animal",
+          "answer": "Blue whale"
+        },
+        {
+          "prompt": "Largest living bird",
+          "answer": "Ostrich"
+        },
+        {
+          "prompt": "Longest mammal pregnancy",
+          "answer": "African elephant / elephant",
+          "hostNotes": [
+            "Pregnancy lasts about 22 months.",
+            "Frilled sharks and alpine salamanders can take over three years."
+          ]
+        },
+        {
+          "prompt": "Lightest mammal",
+          "answer": "Etruscan shrew / shrew",
+          "hostNotes": [
+            "It weighs about two grams.",
+            "Kitti's hog-nosed bat, the bumblebee bat, is shorter."
+          ]
+        },
+        {
+          "prompt": "Which fish is often called the fastest swimmer in the ocean?",
+          "answer": "Sailfish / black marlin",
+          "hostNotes": [
+            "Their top speeds are disputed."
+          ]
+        }
+      ]
+    },
+    "wildlife": {
+      "title": "Wild New Zealand",
+      "difficulty": 2,
+      "hostIntro": "We're closer to home now. Name the animal from its unusual feature or claim to fame.",
+      "questions": [
+        {
+          "prompt": "New Zealand's alpine parrot",
+          "answer": "Kea"
+        },
+        {
+          "prompt": "Heaviest parrot",
+          "answer": "K\u0101k\u0101p\u014d",
+          "hostNotes": [
+            "It's the only flightless parrot."
+          ]
+        },
+        {
+          "prompt": "Which New Zealand reptile has a third eye on top of its head?",
+          "answer": "Tuatara",
+          "hostNotes": [
+            "It looks like a lizard but belongs to a different order."
+          ]
+        },
+        {
+          "prompt": "New Zealand's rarest dolphin",
+          "answer": "M\u0101ui dolphin",
+          "hostNotes": [
+            "It's a subspecies of Hector's dolphin."
+          ]
+        },
+        {
+          "prompt": "Which giant w\u0113t\u0101 has a name often translated as 'god of ugly things'?",
+          "answer": "W\u0113t\u0101punga / Wetapunga"
+        },
+        {
+          "prompt": "Only mammals capable of powered flight",
+          "answer": "Bats",
+          "hostNotes": [
+            "New Zealand has two surviving native species."
+          ]
+        }
+      ]
     }
   },
   "spares": {
@@ -140,7 +225,7 @@
         "answer": "Bottlenose dolphin / bottlenose"
       },
       {
-        "prompt": "What Galápagos finch uses a twig to probe for insects in bark?",
+        "prompt": "What Gal\u00e1pagos finch uses a twig to probe for insects in bark?",
         "answer": "Woodpecker finch",
         "hostNotes": [
           "It's one of Darwin's finches."
@@ -164,6 +249,33 @@
       {
         "prompt": "Which burrowing mammal hunts prairie dogs alongside coyotes?",
         "answer": "American badger / badger"
+      },
+      {
+        "prompt": "Most venomous snake by LD\u2085\u2080 in mice",
+        "answer": "Inland taipan",
+        "hostNotes": [
+          "It lives in inland Australia."
+        ]
+      },
+      {
+        "prompt": "Largest living lizard",
+        "answer": "Komodo dragon"
+      },
+      {
+        "prompt": "What lights up the cave ceilings at Waitomo?",
+        "answer": "Arachnocampa luminosa / glow-worm"
+      },
+      {
+        "prompt": "Which giant w\u0113t\u0101 ranks among the world's heaviest insects?",
+        "answer": "W\u0113t\u0101punga / Wetapunga"
+      },
+      {
+        "prompt": "Name a native land mammal of New Zealand",
+        "answer": "Bat / long-tailed bat / short-tailed bat"
+      },
+      {
+        "prompt": "Which flightless New Zealand bird lays an egg up to a fifth of its body weight?",
+        "answer": "Kiwi"
       }
     ],
     "easy": [
