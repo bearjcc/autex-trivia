@@ -8,7 +8,7 @@
 
 **Family rule:** no **country or territory** answered twice across Stages 1–3 on the main boards (see overlap notes below).
 
-**Cultural nods:** **Malaysia** Stage 1 · **China** Stage 3 ([format.md](../docs/format.md#cultural-nods-country-family)).
+**Cultural nods:** **Malaysia** and **Brazil** Stage 1, **China** Stage 3 ([format.md](../docs/format.md#cultural-nods-country-family)).
 
 **Paper answers:** English country/territory names; macrons where the bank uses them ([format.md](../docs/format.md#paper-answer-rules-bank-wide)).
 
@@ -20,7 +20,7 @@
 |----|------------------------|--------|-------|------|------|-------|
 | countries-s1-01 | Name the country | Fiji | `assets/flags/fiji.svg` | 1 | | Pacific warm-up |
 | countries-s1-02 | Name the country | Malaysia | `assets/flags/malaysia.svg` | 2 | | **Cultural nod** |
-| countries-s1-03 | Name the country | Tuvalu | `assets/flags/tuvalu.svg` | 3 | | |
+| countries-s1-03 | Name the country | Brazil | `assets/flags/brazil.svg` | 3 | | **Cultural nod** |
 | countries-s1-04 | Name the country | Papua New Guinea | `assets/flags/papua-new-guinea.svg` | 4 | | |
 | countries-s1-05 | Name this flag (official name) | Tino Rangatiratanga | `assets/flags/tino-rangatiratanga.svg` | 5 | | **Curve ball** — not a UN state |
 | countries-s1-06 | Name the country | Nepal | `assets/flags/nepal.svg` | 6 | | Non-rectangular flag; promoted from Stage 1 hard spares Dec 2026. |
@@ -31,6 +31,7 @@
 |-------------|--------|-------|-------|
 | Name the country | Nepal | `assets/flags/nepal.svg` | Non-rectangular flag |
 | Name the country | Mozambique | `assets/flags/mozambique.svg` | |
+| Name the country | Tuvalu | `assets/flags/tuvalu.svg` | Was **s1-03** |
 | Name the country | Kiribati | `assets/flags/kiribati.svg` | |
 | Name the territory | Tokelau | `assets/flags/tokelau.svg` | NZ territory |
 | Name the country | Solomon Islands | `assets/flags/solomon-islands.svg` | |
@@ -46,7 +47,6 @@
 | Name the country | Samoa | Cafeteria flag — too easy for Stage 1 default |
 | Name the country | Tonga | Same |
 | Name the country or territory | Cook Islands | | |
-| Name the country | Brazil | `assets/flags/brazil.svg` | Was **s1-02** |
 | Name the country | Niue | `assets/flags/niue.svg` | Was **s1-04** |
 | Name the country | Vanuatu | `assets/flags/vanuatu.svg` | Was **s1-06** |
 

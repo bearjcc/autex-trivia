@@ -18,8 +18,8 @@
         },
         {
           "prompt": "Name the country",
-          "answer": "Tuvalu",
-          "image": "assets/flags/tuvalu.svg"
+          "answer": "Brazil",
+          "image": "assets/flags/brazil.svg"
         },
         {
           "prompt": "Name the country",
@@ -189,8 +189,8 @@
       },
       {
         "prompt": "Name the country",
-        "answer": "Brazil",
-        "image": "assets/flags/brazil.svg"
+        "answer": "Tuvalu",
+        "image": "assets/flags/tuvalu.svg"
       },
       {
         "prompt": "Name the country",
