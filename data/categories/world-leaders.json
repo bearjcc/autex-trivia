@@ -4,7 +4,7 @@
     "countries": {
       "title": "Who leads where?",
       "difficulty": 1,
-      "hostIntro": "I'll give you a leader's name. Write down the country they lead or once led.",
+      "hostIntro": "I'll give you a leader's name. Write down the country they lead.",
       "questions": [
         {
           "prompt": "Vladimir Putin",
@@ -21,21 +21,24 @@
           ]
         },
         {
-          "prompt": "Nelson Mandela",
-          "answer": "South Africa",
+          "prompt": "Emmanuel Macron",
+          "answer": "France",
           "hostNotes": [
-            "South Africa's first president after apartheid."
+            "President"
           ]
         },
         {
-          "prompt": "Pope Leo XIV",
-          "answer": "Vatican City / the Vatican"
+          "prompt": "Robert Francis Prevost",
+          "answer": "Vatican City",
+          "hostNotes": [
+            "Pope Leo XIV"
+          ]
         },
         {
-          "prompt": "Barack Obama",
-          "answer": "United States / USA",
+          "prompt": "Carl Gustaf",
+          "answer": "Sweden",
           "hostNotes": [
-            "The first Black president of the United States."
+            "King"
           ]
         },
         {
@@ -54,18 +57,18 @@
       "questions": [
         {
           "prompt": "New Zealand's first female prime minister",
-          "answer": "Jenny Shipley / Shipley",
+          "answer": "Jenny Shipley",
           "hostNotes": [
             "Shipley took office in 1997. Helen Clark was the first woman to become prime minister following a general election, in 1999."
           ]
         },
         {
           "prompt": "Mexico's first female president",
-          "answer": "Claudia Sheinbaum / Sheinbaum"
+          "answer": "Claudia Sheinbaum"
         },
         {
           "prompt": "Germany's first female chancellor",
-          "answer": "Angela Merkel / Merkel"
+          "answer": "Angela Merkel"
         },
         {
           "prompt": "India's first female prime minister",
@@ -73,59 +76,59 @@
         },
         {
           "prompt": "Ireland's first female president",
-          "answer": "Mary Robinson / Robinson"
+          "answer": "Mary Robinson"
         },
         {
           "prompt": "Italy's first female prime minister",
-          "answer": "Giorgia Meloni / Meloni"
+          "answer": "Giorgia Meloni"
         }
       ]
     },
     "politicians": {
-      "title": "Where in the world?",
+      "title": "Who's in charge?",
       "difficulty": 3,
-      "hostIntro": "Put these politicians on the map. Even for a local leader, I want the country.",
+      "hostIntro": "I'll give you a country. Write down its current prime minister or president.",
       "questions": [
         {
-          "prompt": "Nayib Bukele",
-          "answer": "El Salvador",
+          "prompt": "United States",
+          "answer": "Donald Trump",
           "hostNotes": [
             "President"
           ]
         },
         {
-          "prompt": "Mette Frederiksen",
-          "answer": "Denmark",
+          "prompt": "Canada",
+          "answer": "Mark Carney",
+          "hostNotes": [
+            "Prime minister. He succeeded Justin Trudeau."
+          ]
+        },
+        {
+          "prompt": "United Kingdom",
+          "answer": "Andy Burnham",
+          "hostNotes": [
+            "Prime minister since July 2026. Formerly mayor of Greater Manchester."
+          ]
+        },
+        {
+          "prompt": "Argentina",
+          "answer": "Javier Milei",
+          "hostNotes": [
+            "President"
+          ]
+        },
+        {
+          "prompt": "Denmark",
+          "answer": "Mette Frederiksen",
           "hostNotes": [
             "Prime minister"
           ]
         },
         {
-          "prompt": "Mark Carney",
-          "answer": "Canada",
+          "prompt": "El Salvador",
+          "answer": "Nayib Bukele",
           "hostNotes": [
-            "He succeeded Justin Trudeau as prime minister."
-          ]
-        },
-        {
-          "prompt": "Andy Burnham",
-          "answer": "United Kingdom / UK",
-          "hostNotes": [
-            "Elected mayor of Greater Manchester in 2017."
-          ]
-        },
-        {
-          "prompt": "Kaja Kallas",
-          "answer": "Estonia",
-          "hostNotes": [
-            "She was prime minister from 2021 to 2024."
-          ]
-        },
-        {
-          "prompt": "Ulf Kristersson",
-          "answer": "Sweden",
-          "hostNotes": [
-            "He became prime minister under the Tidö Agreement."
+            "President"
           ]
         }
       ]
