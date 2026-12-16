@@ -17,7 +17,7 @@ test('every set can open independently of difficulty and file order', () => {
 });
 
 test('scoring can draw any remaining set from the same file', () => {
-  for (const [family, count] of [['carolina', 4], ['greek-roots', 5], ['math', 5]]) {
+  for (const [family, count] of [['carolina', 3], ['greek-roots', 5], ['math', 5]]) {
     const keys = Object.keys(stages).filter(k => SD.stageFamily(k) === family);
     assert.equal(keys.length, count);
     const [first, ...others] = keys;

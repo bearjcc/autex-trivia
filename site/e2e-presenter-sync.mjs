@@ -91,14 +91,14 @@ try {
   await presenter.locator('.presenter-onscreen--live').waitFor({ state: 'detached' });
   await checkCue(places, 0);
 
-  const phrases = DATA.stages['carolina:phrases'];
+  const words = DATA.stages['carolina:words'];
   await seedPage(audience, makeProgress(DATA, {
-    session: makeSession(phrases.key, { phase: 'answers' }),
+    session: makeSession(words.key, { phase: 'answers' }),
   }));
-  await checkCue(phrases, 0);
+  await checkCue(words, 0);
   await command(next);
   await presenter.locator('.presenter-onscreen--live').waitFor();
-  assert.equal(await audience.locator('.answer-reveal').textContent(), phrases.questions[0].answer);
+  assert.equal(await audience.locator('.answer-reveal').textContent(), words.questions[0].answer);
 
   const board = makeProgress(DATA);
   await seedPage(audience, board);

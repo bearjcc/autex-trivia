@@ -1,27 +1,10 @@
 # Carolinaese
 
-**On-air title:** **Got to Be NC**
+The [Carolina family](../data/categories/carolina.json) has three sets of six: words, odd one out and [places](carolina-places.md).
 
-**Host (intro):** **Got to Be NC** is the state’s official **agriculture and food** marketing brand (NC Department of Agriculture & Consumer Services; [gottobenc.com](https://www.gottobenc.com/)). Fine to say on air before Bear’s dialect round.
+Bear reads each clue aloud. Teams write the Kiwi equivalent for words or the letter of the odd one out for multiple choice. Save the explanations for the reveal.
 
-**Carolina / Southern US** words and phrases Bear (American, from North Carolina **28 years** in the **Triangle and Asheville** areas plus **one year in South Carolina**, now in NZ) uses in trivia.
-
-**Stages:**
-
-| Stage | Format | Players write |
-|-------|--------|----------------|
-| **1-2** | **Translate it**: Bear reads a word or saying; teams write the Kiwi equivalent | Translation (see **Notes** for accepted answers) |
-| **3** | **[Spot the fake](../docs/format.md#stage-format-spot-the-fake)** — Bear reads **3–4** terms; **one is invented** | The **fake** term only |
-
-**Board rule:** Translate stages use terms **Bear has heard in NC/SC**. Spot-the-fake sets mix attested Carolina/Southern items (for reveals) with verified **non-terms** (Dec 2026 web/DARE-style checks in **Notes**).
-
-**Host:** Bear’s **accent is part of the fun**. Do not give away translations or which term is fake before answers are in. Default **1 point** per row ([format.md](../docs/format.md#scoring-default)).
-
-**Paper answers:** Short English words or phrases.
-
-**Gender balance:** not applicable.
-
-**Verified as of:** 13 December 2026 (Bear review).
+For translations, use only words Bear heard in the Carolinas (28 years around the Triangle and Asheville, one year in South Carolina).
 
 **Event assignment:** none yet.
 
@@ -30,8 +13,9 @@
 | Term | Note |
 |------|------|
 | **mash** (the button) | Listed online as “Southern”; Bear has **never** heard it in NC/SC. **Press** / **push** there. DARE *mash* is other regions; **internet-only** for this family. |
+| **tump over** | Bear never heard it in either Carolina. |
 
-## Stage 1 set — translate it
+## Words (`carolina:words`)
 
 Six terms, easiest first.
 
@@ -40,35 +24,20 @@ Six terms, easiest first.
 | carolinaese-s1-01 | **y’all** | You (plural) | 1 | | **Also:** you all, **you lot**, **youse**, you guys. NC/SC everyday. DARE. |
 | carolinaese-s1-02 | **buggy** | Shopping trolley | 2 | | **Also:** shopping cart, trolley, cart. Grocery **buggy** in NC/SC. DARE *buggy*. |
 | carolinaese-s1-03 | **pocketbook** | Handbag | 3 | | **Also:** purse, bag. DARE *pocketbook*. |
-| carolinaese-s1-07 | **no-see-um** | Biting midge | 4 | | **Also:** sandfly. On **s3-01** list. |
-| carolinaese-s1-08 | **cattywampus** | Askew | 5 | | **Also:** crooked, kitty-corner, skew-whiff, **on the skew**. |
+| carolinaese-s1-07 | **no-see-um** | Biting midge | 4 | | **Also:** sandfly. |
+| carolinaese-s1-08 | **cattywampus** | Askew | 5 | | **Also:** crooked, diagonal. |
 | carolinaese-s1-09 | **hush puppy** | Deep-fried cornmeal ball | 6 | | **Also:** corn fritter, savoury corn fritter. NC/SC fish camp and barbecue side. |
 
-## Stage 2 set — translate it
+## Carolina odd one out (`carolina:fake`)
 
-Six sayings, easiest first.
-
-| ID | Prompt (Bear reads) | Answer | Diff | Used | Notes |
-|----|---------------------|--------|------|------|-------|
-| carolinaese-s2-02 | **a month of Sundays** | A long time | 1 | | **Also:** ages, yonks, donkey's years. |
-| carolinaese-s2-03 | **all the way** (e.g. "burger **all the way**") | With everything | 2 | | **Also:** fully loaded, the works, all toppings/condiments. Sandwiches generally in the Carolinas; hot dog example: chilli, slaw, mustard, onions. |
-| carolinaese-s2-05 | **Get 'er done** | Get it done | 3 | | **Also:** finish it, you got this, **kia kaha** (**host:** cheer-on spirit, not literal *stay strong*). Larry the Cable Guy popularised nationally; Bear heard in NC. |
-| carolinaese-s2-06 | **fixin' to** | About to | 4 | | Wider Southern. **Also:** going to, bout to. |
-| carolinaese-s2-07 | **might could** | Might be able to | 5 | | **Also:** could possibly. On **s3-04** list. |
-| carolinaese-s2-08 | **tump over** | Tip over | 6 | | **Also:** knock over. On **s3-04** list. |
-
-## Stage 3 set — spot the fake
-
-**Optional.** **Five sets** if the room did well. Bear reads the whole **Prompt** list once; players write the **fake** only. After scoring, host reads **Notes** (meanings + why the fake fails).
-
-| ID | Prompt (Bear reads the list) | Answer (fake) | Diff | Used | Notes |
-|----|------------------------------|---------------|------|------|-------|
-| carolinaese-s3-01 | **Tar Heel** · **chiggerfoot** · **no-see-um** | chiggerfoot | 1 | | **Fake:** **chiggerfoot** — no attested Southern/Carolina term (Dec 2026: no DARE-style hit, no credible dialect corpus); resembles **chigger** (real parasite) + “foot”. **Real:** **Tar Heel** = North Carolinian; UNC **Tar Heels**; **Tar Heel State**. **no-see-um** = tiny biting midge / sand gnat (you “no see ’um” but feel the bite). |
-| carolinaese-s3-02 | **gully washer** · **frog strangler** · **ditch-slapper** | ditch-slapper | 2 | | **Fake:** **ditch-slapper** — no attested rain idiom (Dec 2026 web/DARE-style search empty). **Real:** **gully washer** = torrential downpour that gullies the road. **frog strangler** = very heavy rain (Southern/colonial American idiom; DARE *frog strangler* / *gullywasher* kin). Spelling **gully washer** (two words). |
-| carolinaese-s3-03 | **It’s Bo Time** · **Bo-Berry Biscuit** · **Cheerwine** · **Cook Out tray** · **Bo-Grit pie** | Bo-Grit pie | 3 | | **Fake:** **Bo-Grit pie** — not a Bojangles/Carolina chain menu product (Dec 2026: no Bojangles or regional chain item by this name). **Real:** **It’s Bo Time** = Bojangles’ slogan (Charlotte, NC, 1977). **Bo-Berry Biscuit** = Bojangles’ blueberry biscuit. **Cheerwine** = NC-born cherry soft drink (since 1917). **Cook Out tray** = order style at **Cook Out** (NC burger/BBQ chain): tray combo with milkshake, etc. |
-| carolinaese-s3-04 | **might could** · **liked to** · **tump over** · **tump sidewise** | tump sidewise | 4 | | **Fake:** **tump sidewise** — no attested dialect phrase (Dec 2026 search empty; joke extension of **tump**). **Real:** **might could** = might be able to (Southern double modal; Bear heard in NC/SC). **liked to** = nearly / almost (“I liked to have fainted”). **tump over** = tip over / knock over (DARE *tump*; upland South). |
-| carolinaese-s3-05 | **mudcat** · **crawdad** · **chow-chow** · **slough kitten** | slough kitten | 5 | | **Fake:** **slough kitten** — no attested Carolinas food/critter term (Dec 2026 search empty). **Real:** **mudcat** = **catfish**, especially **flathead** / **bullhead**, in NC speech; **mudcat stew** in eastern NC fish-house culture (DARE *mud cat*). **crawdad** = **crayfish** (Southern). **chow-chow** = tangy **relish** (cabbage/onion/pepper mix) common in Carolinas pantries. |
-| carolinaese-s3-06 | **livermush** · **pimento cheese** · **boiled peanuts** · **boiled peanut butter** | boiled peanut butter | 6 | | Promoted from hard spares Dec 2026. **Fake:** **boiled peanut butter** — not a Carolina staple name. **Real:** **livermush** (NC breakfast mush); **pimento cheese**; **boiled peanuts**. |
+| ID | Prompt | Answer | Diff | Used | Notes |
+|----|--------|--------|------|------|-------|
+| carolinaese-s3-07 | Invented menu item | Gush Puppy | 1 | | [Slush Puppie](https://slushpuppieofthetriad.com/) is a frozen drink. [Hush puppies](https://order.midwoodsmokehouse.com/menu/midwood-smokehouse-central-1401-central-ave) are fried cornmeal balls. |
+| carolinaese-s3-02 | Invented term for heavy rain | ditch-slapper | 2 | | [DARE](https://dare.wisc.edu/surveys/survey-results/1965-1970/weather/b25/) records gully washer and frog strangler for downpours. |
+| carolinaese-s3-03 | Invented name | Bo-Grit pie | 3 | | Bojangles uses "It's Bo Time" and sells the Bo-Berry Biscuit. Cheerwine is a cherry soft drink. A [Cook Out tray](https://www.newsobserver.com/living/food-drink/article257326662.html) is a combo meal. |
+| carolinaese-s3-08 | Outsider, not a position | dingbatter | 4 | | [NC State](https://news.ncsu.edu/2018/06/six-nc-expressions/) records this on Ocracoke. [Cattywampus](https://dare.wisc.edu/words/word-of-the-month-archive/catawampus/) and [whopperjawed](https://www.worldwidewords.org/qa-who4.html) can mean askew. Catty-corner means diagonally opposite. |
+| carolinaese-s3-05 | Invented name for food or a critter | slough kitten | 5 | | A mudcat is a catfish. A [crawdad](https://dare.wisc.edu/words/quarterly-updates/quarterly-update-8/crawdad/) is a crayfish. |
+| carolinaese-s3-06 | Not a traditional Carolina staple | boiled peanut butter | 6 | | [Boiled peanuts](https://blog.ncagr.gov/2016/04/14/got-to-be-nc-recipes-ballpark-boiled-peanuts/), [livermush and pimento cheese](https://www.chefdenise.com/all/food-north-carolina-is-known-for) are traditional. [Boiled peanut butter](https://shiftychevre.com/what-to-do-with-boiled-peanuts/) exists as a recipe. |
 
 ## Deep South / rural (not Bear’s Carolinas)
 
@@ -84,7 +53,7 @@ Translate swap-ins only.
 | Prompt | Answer | Notes |
 |--------|--------|-------|
 | **It’s Bo Time** | Time for fried chicken | Also keen for a feed, Bojangles. On **s3-03** list. |
-| **liked to** | Nearly | On **s3-04** list. |
+| **liked to** | Nearly | "I liked to faint" means "I nearly fainted". |
 
 ## Hard spares — spot the fake (tie-breakers)
 
@@ -92,16 +61,3 @@ Translate swap-ins only.
 |---------------|---------------|-------|
 | **holler** · **redd up** · **branch-slammer** | branch-slammer | **Fake:** no attested term. **Real:** **holler** = small valley (western NC) or shout. **redd up** = tidy up (Appalachian/Pittsburgh spillover into upland NC). |
 | **chigger** · **redbug** · **chiggerheel** | chiggerheel | **Fake:** **chiggerheel** invented. **Real:** **chigger** / **redbug** = same harvest mite; itchy summer bites. |
-| **livermush** · **pimento cheese** · **boiled peanuts** · **boiled peanut butter** | boiled peanut butter | Dropped for **s3-05** **mudcat** set (Dec 2026). |
-
-## Sources (fact-check Dec 2026)
-
-| Topic | Reference |
-|-------|-----------|
-| DARE / regional | Harvard DARE senses where cited; invented terms lack corpus hits (noted per S3 row) |
-| NC symbols | Tar Heel; UNC athletics |
-| Weather idioms | *frog strangler*, *gully washer* — Southern colloquial, DARE-adjacent summaries |
-| Food / brands | Bojangles.com; Cheerwine.com; Cook Out menu culture |
-| **mudcat** / **chow-chow** | DARE *mud cat*; Carolina foodways (mudcat stew; chow-chow relish) |
-| Bear board | NC Triangle, Asheville, SC personal usage on translate stages |
-| On-air title | NC DA&CS **Got to Be NC** agriculture & food marketing ([gottobenc.com](https://www.gottobenc.com/)) |

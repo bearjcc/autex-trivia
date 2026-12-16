@@ -35,63 +35,22 @@
         }
       ]
     },
-    "phrases": {
-      "title": "Carolina sayings",
-      "difficulty": 2,
-      "hostIntro": "If someone in Carolina said this to you, what would they mean? Give me the Kiwi equivalent.",
-      "questions": [
-        {
-          "prompt": "a month of Sundays",
-          "answer": "A long time, ages, yonks, donkey’s years"
-        },
-        {
-          "prompt": "all the way, as in 'a burger all the way'",
-          "answer": "With everything, fully loaded, the works, all toppings and condiments",
-          "hostNotes": [
-            "On a Carolina hot dog, that's chilli, slaw, mustard and onions."
-          ]
-        },
-        {
-          "prompt": "Get ’er done",
-          "answer": "Get it done / finish it / you got this / kia kaha",
-          "hostNotes": [
-            "Bear heard it in North Carolina as a cheer.",
-            "Larry the Cable Guy made it famous."
-          ]
-        },
-        {
-          "prompt": "fixin’ to",
-          "answer": "About to / going to / 'bout to",
-          "hostNotes": [
-            "You'll hear this across the American South."
-          ]
-        },
-        {
-          "prompt": "might could",
-          "answer": "Might be able to / could possibly"
-        },
-        {
-          "prompt": "tump over",
-          "answer": "Tip over / knock over"
-        }
-      ]
-    },
     "fake": {
-      "title": "Carolina or made up?",
+      "title": "Carolina odd one out",
       "difficulty": 3,
-      "hostIntro": "Most of these are real Carolina words, sayings or foods. Write down the letter of the one we invented.",
+      "hostIntro": "Write down the letter of the one that doesn't fit.",
       "questions": [
         {
-          "prompt": "Which one is made up?",
-          "answer": "chiggerfoot",
+          "prompt": "Which one did we invent for the menu?",
+          "answer": "Gush Puppy",
           "options": [
-            "Tar Heel",
-            "chiggerfoot",
-            "no-see-um"
+            "Slush Puppie",
+            "hush puppy",
+            "Gush Puppy"
           ],
           "hostNotes": [
-            "A Tar Heel is a North Carolinian, hence UNC's team name.",
-            "A no-see-um is a tiny biting midge."
+            "Slush Puppie is a brand of slushie.",
+            "A hush puppy is a ball of deep-fried cornmeal batter."
           ]
         },
         {
@@ -125,18 +84,18 @@
           ]
         },
         {
-          "prompt": "Which expression is made up?",
-          "answer": "tump sidewise",
+          "prompt": "Which word describes an outsider rather than how something is positioned?",
+          "answer": "dingbatter",
           "options": [
-            "might could",
-            "liked to",
-            "tump over",
-            "tump sidewise"
+            "cattywampus",
+            "whopperjawed",
+            "catty-corner",
+            "dingbatter"
           ],
           "hostNotes": [
-            "'Might could' means 'might be able to'.",
-            "'I liked to faint' means 'I nearly fainted'.",
-            "To tump something over is to tip it over."
+            "On Ocracoke in the Outer Banks, a dingbatter is an outsider, often a tourist.",
+            "A crooked picture can be cattywampus or whopperjawed.",
+            "A shop catty-corner from you is diagonally across the street."
           ]
         },
         {
@@ -155,7 +114,7 @@
           ]
         },
         {
-          "prompt": "Which Carolina staple is made up?",
+          "prompt": "Which isn't a traditional Carolina staple?",
           "answer": "boiled peanut butter",
           "options": [
             "livermush",

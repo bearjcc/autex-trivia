@@ -14,18 +14,18 @@ const OS = sandbox.globalThis.TriviaOptionShuffle;
 const { compileQuestion } = sandbox.globalThis.TriviaCompile;
 
 const sample = compileQuestion({
-  prompt: 'Which one is made up?',
-  options: ['Tar Heel', 'chiggerfoot', 'no-see-um'],
-  answer: 'chiggerfoot',
+  prompt: 'Which one did we invent for the menu?',
+  options: ['Slush Puppie', 'hush puppy', 'Gush Puppy'],
+  answer: 'Gush Puppy',
 });
 
 test('answer letter matches correct option text after shuffle', () => {
   for (let seed = 1; seed < 80; seed++) {
     const p = OS.applyPresentation(sample, 'carolina:fake', 0, seed);
-    const idx = p.options.findIndex(({ text }) => OS.normText(text) === OS.normText('chiggerfoot'));
+    const idx = p.options.findIndex(({ text }) => OS.normText(text) === OS.normText(sample.answer));
     assert.ok(idx >= 0);
     assert.equal(p.correctIndex, idx);
-    assert.equal(p.answer, `${'ABC'[idx]}, chiggerfoot`);
+    assert.equal(p.answer, `${'ABC'[idx]}, Gush Puppy`);
   }
 });
 
@@ -34,7 +34,7 @@ test('order is stable for the same session seed', () => {
   const b = OS.applyPresentation(sample, 'carolina:fake', 0, 12345);
   assert.deepEqual(a.options, b.options);
   assert.equal(a.correctIndex, b.correctIndex);
-  assert.deepEqual(sample.options.map(o => o.text), ['Tar Heel', 'chiggerfoot', 'no-see-um']);
+  assert.deepEqual(sample.options.map(o => o.text), ['Slush Puppie', 'hush puppy', 'Gush Puppy']);
 });
 
 test('order varies across session seeds', () => {
@@ -58,7 +58,7 @@ test('different question indices get independent shuffles', () => {
 test('applyPresentation preserves prompts and pairs images with shuffled options', () => {
   const textPresented = OS.applyPresentation(sample, 'carolina:fake', 0, 99);
   assert.equal(textPresented.prompt, sample.prompt);
-  assert.match(textPresented.answer, /^[A-C], chiggerfoot$/);
+  assert.match(textPresented.answer, /^[A-C], Gush Puppy$/);
 
   const logoSample = compileQuestion({
     prompt: 'Which team is fake?',
