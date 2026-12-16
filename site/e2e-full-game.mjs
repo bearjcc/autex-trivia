@@ -4,56 +4,25 @@
  * Run: python3 -m http.server 8777 (repo root), then node site/e2e-full-game.mjs
  */
 import { chromium } from 'playwright';
-import { readFileSync } from 'node:fs';
-import path from 'node:path';
-import { fileURLToPath } from 'node:url';
-import vm from 'node:vm';
+import {
+  DEFAULT_BASE as BASE,
+  STORAGE_KEY as KEY,
+  launchOptions,
+  loadCompiledBank,
+  makeProgress,
+  makeSession,
+} from './test-helpers.mjs';
 
-const REPO = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
-const BASE = process.env.TRIVIA_TEST_BASE || 'http://localhost:8777/index.html';
-const KEY = 'autex-trivia-host-v1';
-
-const sandbox = { globalThis: {} };
-sandbox.globalThis.window = sandbox.globalThis;
-vm.runInNewContext(readFileSync(path.join(REPO, 'site/compile-data.js'), 'utf8'), sandbox);
-const { compileCategories } = sandbox.globalThis.TriviaCompile;
-const manifest = JSON.parse(readFileSync(path.join(REPO, 'data/categories.json'), 'utf8'));
-const DATA = compileCategories(
-  manifest.files.map((f) =>
-    JSON.parse(readFileSync(path.join(REPO, 'data/categories', f), 'utf8')),
-  ),
-);
-
-const launchOpts = {
-  executablePath: process.env.PLAYWRIGHT_EXECUTABLE_PATH || '/usr/local/bin/google-chrome',
-  args: ['--no-sandbox'],
-};
+const { DATA } = loadCompiledBank();
+const launchOpts = launchOptions();
 
 function freshProgress() {
-  const slots = Object.keys(DATA.stages)
-    .filter((k) => k.endsWith(':s1'))
-    .slice(0, 9);
-  while (slots.length < 9) slots.push(null);
-  return {
-    slots: slots.slice(0, 9),
-    pool: Object.keys(DATA.stages).filter((k) => !slots.includes(k)),
-    playedStages: {},
+  return makeProgress(DATA, {
     teams: [{ id: 't1', name: 'Team A' }, { id: 't2', name: 'Team B' }],
-    teamsReady: true,
     revealed: Array(9).fill(false),
     openingRevealDone: false,
     openingNext: 0,
-    pendingRevealSlot: null,
-    splashSlot: null,
-    splashTitle: null,
-    rounds: [],
-    archives: [],
-    questionReveals: {},
-    shuffleRoulette: null,
-    optionSessionSeed: 0x12345678,
-    nightStartedAt: Date.now(),
-    session: null,
-  };
+  });
 }
 
 async function key(page, k) {
@@ -120,19 +89,12 @@ for (const stageKey of stageKeys) {
   await page.waitForFunction(() => window.TRIVIA_DATA);
 
   await page.evaluate(
-    ({ key, stageKey }) => {
+    ({ key, sess }) => {
       const p = JSON.parse(localStorage.getItem(key));
-      p.session = {
-        slotIndex: 0,
-        stageKey,
-        phase: 'intro',
-        qIndex: 0,
-        answerIndex: 0,
-        answerReveal: 0,
-      };
+      p.session = sess;
       localStorage.setItem(key, JSON.stringify(p));
     },
-    { key: KEY, stageKey },
+    { key: KEY, sess: makeSession(stageKey, { phase: 'intro' }) },
   );
   await page.reload({ waitUntil: 'networkidle' });
   await page.waitForSelector('.intro-title', { timeout: 10000 });

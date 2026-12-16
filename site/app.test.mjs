@@ -4,16 +4,9 @@ import { test } from 'node:test';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import vm from 'node:vm';
+import { loadCompiledBank, makeProgress, makeSession } from './test-helpers.mjs';
 
 const dir = path.dirname(fileURLToPath(import.meta.url));
-const repo = path.resolve(dir, '..');
-
-function loadBank() {
-  const manifest = JSON.parse(readFileSync(path.join(repo, 'data/categories.json'), 'utf8'));
-  return manifest.files.map((f) =>
-    JSON.parse(readFileSync(path.join(repo, 'data/categories', f), 'utf8')),
-  );
-}
 
 function makeSandbox() {
   const sandbox = {
@@ -41,7 +34,8 @@ function makeSandbox() {
   for (const file of ['compile-data.js', 'shuffle-deal.js', 'option-shuffle.js', 'reveal.js', 'app.js']) {
     vm.runInNewContext(readFileSync(path.join(dir, file), 'utf8'), sandbox);
   }
-  const DATA = sandbox.TriviaCompile.compileCategories(loadBank());
+  const { categories } = loadCompiledBank();
+  const DATA = sandbox.TriviaCompile.compileCategories(categories);
   return {
     sandbox,
     DATA,
@@ -576,4 +570,17 @@ test('presenter boots directly from sync without question data, guides file:// o
   assert.match(httpRun.dom.app.querySelector('.presenter-waiting').textContent, /not responding/);
   httpRun.getOnSnapshot()({ ...snap, at: 15000 });
   assert.equal(httpRun.dom.app.querySelector('.presenter-answer').textContent, 'Fiji');
+});
+
+test('shared test-helpers fixtures match current progress schema', () => {
+  const { DATA, SD, HP } = makeSandbox();
+  const board = makeProgress(DATA);
+  const validatedBoard = HP.validateProgress(board, DATA, SD);
+  assert.equal(validatedBoard.slots.length, 9);
+
+  const stageKey = board.slots[0];
+  const mid = makeProgress(DATA, { session: makeSession(stageKey, { phase: 'question', qIndex: 2 }) });
+  const validatedMid = HP.validateProgress(mid, DATA, SD);
+  assert.equal(validatedMid.session.stageKey, stageKey);
+  assert.equal(validatedMid.session.qIndex, 2);
 });

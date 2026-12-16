@@ -5,25 +5,16 @@
  * Requires: static host on :8777, Playwright chromium.
  */
 import { chromium } from 'playwright';
-import { readFileSync } from 'node:fs';
-import path from 'node:path';
-import { fileURLToPath } from 'node:url';
-import vm from 'node:vm';
+import {
+  DEFAULT_BASE as BASE,
+  STORAGE_KEY as KEY,
+  launchOptions,
+  loadCompiledBank,
+  makeProgress,
+  makeSession,
+} from './test-helpers.mjs';
 
-const REPO = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
-const BASE = process.env.TRIVIA_TEST_BASE || 'http://localhost:8777/index.html';
-const KEY = 'autex-trivia-host-v1';
-
-const sandbox = { globalThis: {} };
-sandbox.globalThis.window = sandbox.globalThis;
-vm.runInNewContext(readFileSync(path.join(REPO, 'site/compile-data.js'), 'utf8'), sandbox);
-const { compileCategories } = sandbox.globalThis.TriviaCompile;
-
-const manifest = JSON.parse(readFileSync(path.join(REPO, 'data/categories.json'), 'utf8'));
-const categories = manifest.files.map((f) =>
-  JSON.parse(readFileSync(path.join(REPO, 'data/categories', f), 'utf8')),
-);
-const DATA = compileCategories(categories);
+const { DATA } = loadCompiledBank();
 
 function isMultiImageQuestion(q) {
   return (
@@ -57,33 +48,12 @@ function collectCases() {
 function progressPayload(stageKey, qIndex) {
   const slots = Array(9).fill(null);
   slots[0] = stageKey;
-  return {
+  return makeProgress(DATA, {
     slots,
     pool: [],
-    playedStages: {},
     teams: [{ id: 't1', name: 'Autex' }],
-    teamsReady: true,
-    revealed: Array(9).fill(true),
-    openingRevealDone: true,
-    openingNext: 9,
-    pendingRevealSlot: null,
-    splashSlot: null,
-    splashTitle: null,
-    rounds: [],
-    archives: [],
-    questionReveals: {},
-    shuffleRoulette: null,
-    optionSessionSeed: 0x12345678,
-    nightStartedAt: Date.now(),
-    session: {
-      slotIndex: 0,
-      stageKey,
-      phase: 'question',
-      qIndex,
-      answerIndex: qIndex,
-      answerReveal: 0,
-    },
-  };
+    session: makeSession(stageKey, { phase: 'question', qIndex, answerIndex: qIndex }),
+  });
 }
 
 const cases = collectCases();
@@ -92,11 +62,7 @@ const viewports = [
   { name: '1920x1080', width: 1920, height: 1080 },
 ];
 
-const browser = await chromium.launch({
-  channel: process.env.PLAYWRIGHT_CHANNEL,
-  executablePath: process.env.PLAYWRIGHT_EXECUTABLE_PATH || '/usr/local/bin/google-chrome',
-  args: ['--no-sandbox'],
-});
+const browser = await chromium.launch(launchOptions());
 const errors = [];
 
 for (const vp of viewports) {

@@ -3,33 +3,18 @@
  * Two-window presenter sync: option order, no answer leak, 1:1 command delivery.
  */
 import { chromium } from 'playwright';
-import { readFileSync } from 'node:fs';
-import path from 'node:path';
-import { fileURLToPath } from 'node:url';
-import vm from 'node:vm';
+import {
+  DEFAULT_BASE as BASE,
+  STORAGE_KEY as KEY,
+  launchOptions,
+  loadCompiledBank,
+  makeProgress,
+  makeSession,
+} from './test-helpers.mjs';
 
-const REPO = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
-const BASE = process.env.TRIVIA_TEST_BASE || 'http://localhost:8777/index.html';
-const KEY = 'autex-trivia-host-v1';
 const FIXED_SEED = 0xdecafbad;
-
-const sandbox = { globalThis: {} };
-sandbox.globalThis.window = sandbox.globalThis;
-vm.runInNewContext(readFileSync(path.join(REPO, 'site/compile-data.js'), 'utf8'), sandbox);
-const { compileCategories } = sandbox.globalThis.TriviaCompile;
-const manifest = JSON.parse(readFileSync(path.join(REPO, 'data/categories.json'), 'utf8'));
-const DATA = compileCategories(
-  manifest.files.map((f) =>
-    JSON.parse(readFileSync(path.join(REPO, 'data/categories', f), 'utf8')),
-  ),
-);
-
-const launchOpts = {
-  args: ['--no-sandbox'],
-  ...(process.env.PLAYWRIGHT_EXECUTABLE_PATH
-    ? { executablePath: process.env.PLAYWRIGHT_EXECUTABLE_PATH }
-    : {}),
-};
+const { DATA } = loadCompiledBank();
+const launchOpts = launchOptions();
 
 function pickPickOneSession() {
   for (const stageKey of Object.keys(DATA.stages)) {
@@ -46,57 +31,23 @@ function pickPickOneSession() {
 function sessionProgress(stageKey, qIndex) {
   const slots = Array(9).fill(null);
   slots[0] = stageKey;
-  return {
+  return makeProgress(DATA, {
     slots,
     pool: Object.keys(DATA.stages).filter((k) => k !== stageKey).slice(0, 20),
-    playedStages: {},
-    teams: [{ id: 't1', name: 'Team A' }],
-    teamsReady: true,
     revealed: [true, ...Array(8).fill(false)],
-    openingRevealDone: true,
-    openingNext: 9,
-    rounds: [],
-    archives: [],
-    questionReveals: {},
     optionSessionSeed: FIXED_SEED,
-    nightStartedAt: Date.now() - 60000,
-    session: {
-      slotIndex: 0,
-      stageKey,
-      phase: 'question',
-      qIndex,
-      answerIndex: 0,
-      answerReveal: 0,
-    },
-    pendingRevealSlot: null,
-    splashSlot: null,
-    splashTitle: null,
-    shuffleRoulette: null,
-  };
+    session: makeSession(stageKey, { phase: 'question', qIndex }),
+  });
 }
 
 function boardProgress(slots, extra = {}) {
-  return {
+  return makeProgress(DATA, {
     slots,
     pool: Object.keys(DATA.stages).filter((k) => !slots.includes(k)).slice(0, 30),
-    playedStages: {},
-    teams: [{ id: 't1', name: 'Team A' }],
-    teamsReady: true,
     revealed: slots.map((k) => !!k),
-    openingRevealDone: true,
-    openingNext: 9,
-    rounds: [],
-    archives: [],
-    questionReveals: {},
     optionSessionSeed: FIXED_SEED,
-    nightStartedAt: Date.now() - 60000,
-    session: null,
-    pendingRevealSlot: null,
-    splashSlot: null,
-    splashTitle: null,
-    shuffleRoulette: null,
     ...extra,
-  };
+  });
 }
 
 async function readFingerprint(page) {
