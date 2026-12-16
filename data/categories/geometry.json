@@ -11,11 +11,8 @@
           "answer": "Parallel lines / parallel"
         },
         {
-          "prompt": "Which geometry textbook did Euclid write?",
-          "answer": "Euclid's Elements / Elements",
-          "hostNotes": [
-            "Hippocrates of Chios wrote an earlier Elements, now lost."
-          ]
+          "prompt": "A doughnut-shaped surface in topology",
+          "answer": "Torus"
         },
         {
           "prompt": "Number of Platonic solids",
@@ -34,7 +31,7 @@
           "answer": "Skew lines"
         },
         {
-          "prompt": "What do the interior angles of a Euclidean triangle add up to?",
+          "prompt": "What do the interior angles of a triangle on a flat plane add up to?",
           "answer": "180° / 180 degrees"
         }
       ]

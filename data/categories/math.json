@@ -1,0 +1,161 @@
+{
+  "id": "math",
+  "sets": {
+    "patterns": {
+      "title": "Shapes and patterns",
+      "difficulty": 1,
+      "hostIntro": "Give me the maths term for each shape or pattern.",
+      "questions": [
+        {
+          "prompt": "A surface with only one side and one edge",
+          "answer": "M\u00f6bius strip / Mobius strip / Moebius strip"
+        },
+        {
+          "prompt": "Which Greek letter names the golden ratio?",
+          "answer": "Phi / \u03c6"
+        },
+        {
+          "prompt": "Covering a flat surface with shapes that leave no gaps or overlaps",
+          "answer": "Tessellation"
+        },
+        {
+          "prompt": "A shape that looks the same at every scale",
+          "answer": "Fractal"
+        },
+        {
+          "prompt": "What do you call circles of different sizes that share a centre?",
+          "answer": "Concentric circles / Concentric"
+        },
+        {
+          "prompt": "A 3D solid whose faces are flat polygons",
+          "answer": "Polyhedron / Polyhedra"
+        }
+      ]
+    },
+    "people": {
+      "title": "Mathematicians",
+      "difficulty": 2,
+      "hostIntro": "Name the mathematician. A surname is enough.",
+      "questions": [
+        {
+          "prompt": "Who gave his name to the sequence 1, 1, 2, 3, 5, 8?",
+          "answer": "Fibonacci"
+        },
+        {
+          "prompt": "She wrote what's often called the first computer program, for Babbage's Analytical Engine",
+          "answer": "Ada Lovelace / Lovelace"
+        },
+        {
+          "prompt": "Greek mathematician who wrote the 13 books of Elements",
+          "answer": "Euclid"
+        },
+        {
+          "prompt": "NASA mathematician who checked John Glenn's orbital calculations",
+          "answer": "Katherine Johnson / Johnson"
+        },
+        {
+          "prompt": "Whose Last Theorem did Andrew Wiles prove?",
+          "answer": "Fermat"
+        },
+        {
+          "prompt": "Whose theorem links continuous symmetries to conservation laws?",
+          "answer": "Emmy Noether / Noether"
+        }
+      ]
+    },
+    "equations": {
+      "title": "Name the equation",
+      "difficulty": 3,
+      "hostIntro": "Name the formula, law or method on screen. If you see several lines, give one name for the whole set.",
+      "questions": [
+        {
+          "image": "assets/math/pythagoras.svg",
+          "answer": "Pythagoras' theorem",
+          "hostNotes": ["Accept Pythagoras or the Pythagorean theorem."]
+        },
+        {
+          "image": "assets/math/second-law.svg",
+          "answer": "Newton's second law of motion",
+          "hostNotes": ["Accept Newton's second law. The net force equals mass times acceleration."]
+        },
+        {
+          "image": "assets/math/quadratic.svg",
+          "answer": "Quadratic formula",
+          "hostNotes": ["It gives the roots of a quadratic equation."]
+        },
+        {
+          "image": "assets/math/gravitation.svg",
+          "answer": "Newton's law of gravitation",
+          "hostNotes": ["Accept universal gravitation. Doubling the distance cuts the force to a quarter."]
+        },
+        {
+          "image": "assets/math/euclid.svg",
+          "answer": "Euclidean algorithm",
+          "hostNotes": ["Accept Euclid's algorithm. The last non-zero remainder, 6, is the greatest common divisor of 48 and 18."]
+        },
+        {
+          "image": "assets/math/maxwell.svg",
+          "answer": "Maxwell's equations",
+          "hostNotes": ["These four equations predict that electromagnetic waves travel at the speed of light in a vacuum."]
+        }
+      ]
+    },
+    "theorems": {
+      "title": "Famous problems",
+      "difficulty": 3,
+      "hostIntro": "Give me the missing word or name behind each maths problem or prize.",
+      "questions": [
+        {
+          "prompt": "In P vs NP, what does the N stand for?",
+          "answer": "Nondeterministic / Non-deterministic"
+        },
+        {
+          "prompt": "In which field do scientists use the Navier-Stokes equations to model flow?",
+          "answer": "Fluid dynamics / Fluids / Fluid mechanics"
+        },
+        {
+          "prompt": "Riemann ___ function",
+          "answer": "Zeta / Zeta function"
+        },
+        {
+          "prompt": "Which maths prize is awarded every four years to mathematicians under 40?",
+          "answer": "Fields Medal"
+        },
+        {
+          "prompt": "Which Millennium Prize Problem about simply connected 3-manifolds did Grigori Perelman solve?",
+          "answer": "Poincar\u00e9 conjecture / Poincare conjecture"
+        },
+        {
+          "prompt": "G\u00f6del's ___ theorems",
+          "answer": "Incompleteness"
+        }
+      ]
+    }
+  },
+  "spares": {
+    "easy": [
+      {
+        "prompt": "An expression like 3x\u00b2 + 2, with only non-negative whole-number powers of x",
+        "answer": "Polynomial"
+      },
+      {
+        "prompt": "A number like 6 or 28, equal to the sum of its positive divisors apart from itself",
+        "answer": "Perfect number / Perfect"
+      }
+    ],
+    "hard": [
+      {
+        "prompt": "A one-sided, closed surface that needs four dimensions to avoid crossing itself",
+        "answer": "Klein bottle"
+      },
+      {
+        "prompt": "Alexandrian mathematician killed in 415 AD",
+        "answer": "Hypatia"
+      },
+      {
+        "prompt": "In Euler's identity, what does e^(i\u03c0) + 1 equal?",
+        "answer": "Zero / 0"
+      }
+    ]
+  }
+}
