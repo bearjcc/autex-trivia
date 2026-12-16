@@ -124,9 +124,12 @@
           "hostNotes": ["Accept universal gravitation. Doubling the distance cuts the force to a quarter."]
         },
         {
-          "image": "assets/math/euclid.svg",
-          "answer": "Euclidean algorithm",
-          "hostNotes": ["Accept Euclid's algorithm. The last non-zero remainder, 6, is the greatest common divisor of 48 and 18."]
+          "image": "assets/math/euler.svg",
+          "answer": "Euler's identity",
+          "hostNotes": [
+            "Accept Euler's formula.",
+            "Same statement as e to the i pi equals -1."
+          ]
         },
         {
           "image": "assets/math/maxwell.svg",
@@ -186,10 +189,6 @@
       {
         "prompt": "Alexandrian mathematician killed in 415 AD",
         "answer": "Hypatia"
-      },
-      {
-        "prompt": "In Euler's identity, what does e^(i\u03c0) + 1 equal?",
-        "answer": "Zero / 0"
       },
       {
         "prompt": "Name a Platonic solid with only triangular faces",
