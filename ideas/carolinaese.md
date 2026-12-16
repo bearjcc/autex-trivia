@@ -25,8 +25,8 @@ Six terms, easiest first.
 | carolinaese-s1-02 | **buggy** | Shopping trolley | 2 | | **Also:** shopping cart, trolley, cart. Grocery **buggy** in NC/SC. DARE *buggy*. |
 | carolinaese-s1-03 | **pocketbook** | Handbag | 3 | | **Also:** purse, bag. DARE *pocketbook*. |
 | carolinaese-s1-07 | **no-see-um** | Biting midge | 4 | | **Also:** sandfly. |
-| carolinaese-s1-08 | **cattywampus** | Askew | 5 | | **Also:** crooked, diagonal. |
-| carolinaese-s1-09 | **hush puppy** | Deep-fried cornmeal ball | 6 | | **Also:** corn fritter, savoury corn fritter. NC/SC fish camp and barbecue side. |
+| carolinaese-s1-10 | **Tar Heel** | A North Carolinian | 5 | | The University of North Carolina's teams are the Tar Heels. |
+| carolinaese-s1-11 | **liked to** | Nearly / almost | 6 | | "I liked to have fainted" means "I nearly fainted". |
 
 ## Carolina odd one out (`carolina:fake`)
 
@@ -53,7 +53,6 @@ Translate swap-ins only.
 | Prompt | Answer | Notes |
 |--------|--------|-------|
 | **It’s Bo Time** | Time for fried chicken | Also keen for a feed, Bojangles. On **s3-03** list. |
-| **liked to** | Nearly | "I liked to faint" means "I nearly fainted". |
 
 ## Hard spares — spot the fake (tie-breakers)
 

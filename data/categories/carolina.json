@@ -23,14 +23,17 @@
           "answer": "Biting midge / sandfly"
         },
         {
-          "prompt": "cattywampus",
-          "answer": "Askew, crooked, kitty-corner, skew-whiff, on the skew"
+          "prompt": "Tar Heel",
+          "answer": "Someone from North Carolina",
+          "hostNotes": [
+            "That's where the University of North Carolina's teams get their name."
+          ]
         },
         {
-          "prompt": "hush puppy",
-          "answer": "Deep-fried cornmeal ball / corn fritter / savoury corn fritter",
+          "prompt": "liked to, as in 'I liked to have fainted'",
+          "answer": "Nearly / almost",
           "hostNotes": [
-            "A side dish at Carolina fish camps and barbecues."
+            "I nearly fainted."
           ]
         }
       ]
