@@ -2,7 +2,7 @@
 
 [Playable sets](../data/categories/history.json)
 
-**Paper answers:** One name or term per clue. Accept surnames for Cooper, Mabo and Wake, and either name for Bastion Point. Reasonable spellings score.
+**Paper answers:** One name or term per clue. Accept surnames for Cooper and Wake. Reasonable spellings score.
 
 ## Ancient civilisations
 
@@ -20,11 +20,11 @@
 | ID | Prompt | Answer | Diff | Used | Notes |
 |---|---|---|---|---|---|
 | history-s2-01 | What the yellow disc represents on the Aboriginal flag first flown in Adelaide in 1971 | The sun | 1 | | First raised at a land rights rally. [AIATSIS](https://aiatsis.gov.au/explore/aboriginal-flag) |
-| history-s2-02 | Anangu name for the red monolith handed back with Kata Tjuta in 1985 | Uluru | 2 | | [National Museum of Australia](https://www.nma.gov.au/defining-moments/resources/uluru-handback-anangu) |
-| history-s2-03 | Leader of the 1975 land march from the Far North to Parliament | Whina Cooper | 3 | | [NZHistory](https://nzhistory.govt.nz/whina-cooper-leads-land-march-parliament) |
-| history-s2-04 | Auckland headland occupied for 506 days in 1977 and 1978 | Bastion Point | 4 | | Also Takaparawhau. [NZHistory](https://nzhistory.govt.nz/occupation-bastion-point-begins) |
-| history-s2-05 | Taranaki settlement known for peaceful resistance, invaded on 5 November 1881 | Parihaka | 5 | | [NZHistory](https://nzhistory.govt.nz/te-ra-o-te-pahua-invasion-pacifist-settlement-parihaka) |
-| history-s2-06 | Torres Strait Islander who gave his name to the 1992 native title ruling | Eddie Mabo | 6 | | [National Museum of Australia](https://www.nma.gov.au/defining-moments/resources/mabo-decision) |
+| history-s2-02 | Andean people who built Machu Picchu in the 15th century | Inca | 2 | | Also Incas or Inka. [UNESCO](https://whc.unesco.org/en/list/274/) |
+| history-s2-03 | Leader of the 1975 Maori land march from the Far North to Parliament | Whina Cooper | 3 | | [NZHistory](https://nzhistory.govt.nz/whina-cooper-leads-land-march-parliament) |
+| history-s2-04 | Lakota leader who joined Buffalo Bill's Wild West show in 1885 | Sitting Bull | 4 | | [Buffalo Bill Center of the West](https://centerofthewest.org/2016/06/01/treasures-colorized-postcard-sitting-bull/) |
+| history-s2-05 | Indigenous people whose parliament first met in northern Norway in 1989 | Sami | 5 | | Also Saami. [Sami Parliament](https://sametinget.no/about-the-sami-parliament), [Swedish Institute](https://sweden.se/life/people/sami-in-sweden) |
+| history-s2-06 | Southern African people who painted eland on the rock walls of the Drakensberg | San | 6 | | [UNESCO](https://whc.unesco.org/en/list/985/), [rock art survey](https://whc.unesco.org/uploads/nominations/985.pdf) |
 
 ## The world wars
 

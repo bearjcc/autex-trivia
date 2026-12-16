@@ -38,7 +38,7 @@
     "first-nations": {
       "title": "First Nations",
       "difficulty": 2,
-      "hostIntro": "These clues are all about land rights in Aotearoa and Australia. Surnames are fine for the two people.",
+      "hostIntro": "We're looking at Indigenous histories around the world. Start with a flag symbol, then name the peoples and leaders.",
       "questions": [
         {
           "prompt": "What the yellow disc represents on the Aboriginal flag first flown in Adelaide in 1971",
@@ -48,32 +48,32 @@
           ]
         },
         {
-          "prompt": "A\u1e49angu name for the red monolith handed back with Kata Tju\u1e6fa in 1985",
-          "answer": "Ulu\u1e5fu"
+          "prompt": "Andean people who built Machu Picchu in the 15th century",
+          "answer": "Inca / Incas / Inka"
         },
         {
-          "prompt": "Leader of the 1975 land march from the Far North to Parliament",
+          "prompt": "Leader of the 1975 M\u0101ori land march from the Far North to Parliament",
           "answer": "Whina Cooper / Cooper",
           "hostNotes": [
             "She was 79 when the march set out from Te H\u0101pua."
           ]
         },
         {
-          "prompt": "Auckland headland occupied for 506 days in 1977 and 1978",
-          "answer": "Bastion Point / Takaparawhau",
+          "prompt": "Lakota leader who joined Buffalo Bill's Wild West show in 1885",
+          "answer": "Sitting Bull"
+        },
+        {
+          "prompt": "Indigenous people whose parliament first met in northern Norway in 1989",
+          "answer": "S\u00e1mi / Saami",
           "hostNotes": [
-            "Ng\u0101ti Wh\u0101tua opposed plans for a private housing development on the land."
+            "Their homeland also extends into Sweden, Finland and Russia."
           ]
         },
         {
-          "prompt": "Taranaki settlement known for peaceful resistance, invaded on 5 November 1881",
-          "answer": "Parihaka"
-        },
-        {
-          "prompt": "Torres Strait Islander who gave his name to the 1992 native title ruling",
-          "answer": "Eddie Mabo / Mabo / Eddie Koiki Mabo",
+          "prompt": "Southern African people who painted eland on the rock walls of the Drakensberg",
+          "answer": "San",
           "hostNotes": [
-            "The ruling rejected the idea of terra nullius, or land belonging to no one."
+            "The rock paintings in Maloti-Drakensberg Park span some 4,000 years."
           ]
         }
       ]
