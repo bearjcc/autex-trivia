@@ -1,44 +1,18 @@
 {
   "id": "my-category",
-  "title": "My category",
-  "hostIntro": "Optional one-line intro the host reads once.",
-  "stages": {
-    "s1": [
-      {
-        "prompt": "First question prompt",
-        "answer": "Answer",
-        "hostNotes": [
-          "Optional host-only notes"
-        ]
-      },
-      {
-        "prompt": "Second question",
-        "answer": "Answer"
-      },
-      {
-        "prompt": "Third question",
-        "answer": "Answer"
-      },
-      {
-        "prompt": "Fourth question",
-        "answer": "Answer"
-      },
-      {
-        "prompt": "Fifth question",
-        "answer": "Answer"
-      },
-      {
-        "prompt": "Sixth question",
-        "answer": "Answer"
-      }
-    ]
-  },
-  "spares": {
-    "hard": [
-      {
-        "prompt": "Hard spare prompt",
-        "answer": "Answer"
-      }
-    ]
+  "sets": {
+    "colours": {
+      "title": "Name the colour",
+      "difficulty": 1,
+      "hostIntro": "I'll describe a familiar sight. Write down the colour I'm looking for.",
+      "questions": [
+        { "prompt": "The centre of a traditional archery target", "answer": "Gold / yellow" },
+        { "prompt": "The light that tells you to go", "answer": "Green" },
+        { "prompt": "The cross on the Swiss flag", "answer": "White" },
+        { "prompt": "The disc on the Japanese flag", "answer": "Red / crimson" },
+        { "prompt": "The All Blacks' home jersey", "answer": "Black" },
+        { "prompt": "The outermost band of a rainbow", "answer": "Red" }
+      ]
+    }
   }
 }

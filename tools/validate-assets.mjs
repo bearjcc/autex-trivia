@@ -5,6 +5,14 @@ import { fileURLToPath } from 'url';
 
 const REPO = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 
+export function checkImage(repoDir, image, loc, errors) {
+  if (typeof image !== 'string' || !image.trim()) {
+    errors.push(`${loc}: image must be a non-empty string`);
+  } else if (!/^https?:/i.test(image) && !fs.existsSync(path.join(repoDir, image))) {
+    errors.push(`${loc}: missing image ${image}`);
+  }
+}
+
 export function validateAssets(repoDir = REPO) {
   const manifestPath = path.join(repoDir, 'data/categories.json');
   const manifest = JSON.parse(fs.readFileSync(manifestPath, 'utf8'));
@@ -12,13 +20,7 @@ export function validateAssets(repoDir = REPO) {
     return ['data/categories.json: missing or empty "files" list'];
   }
 
-  const missing = [];
-
-  function check(rel, loc) {
-    if (!rel || /^https?:/i.test(rel)) return;
-    const p = path.join(repoDir, rel);
-    if (!fs.existsSync(p)) missing.push(`${loc}: ${rel}`);
-  }
+  const errors = [];
 
   function walk(node, loc) {
     if (!node || typeof node !== 'object') return;
@@ -26,15 +28,9 @@ export function validateAssets(repoDir = REPO) {
       node.forEach((item, i) => walk(item, `${loc}[${i}]`));
       return;
     }
-    if (typeof node.image === 'string') check(node.image, loc);
-    if (Array.isArray(node.images)) node.images.forEach((img) => check(img, loc));
     for (const [k, v] of Object.entries(node)) {
-      if (k === 'images' || !v || typeof v !== 'object') continue;
-      if (k === 'options' && Array.isArray(v)) {
-        v.forEach((opt, i) => walk(opt, `${loc} opt${i}`));
-      } else {
-        walk(v, loc);
-      }
+      if (k === 'image') checkImage(repoDir, v, loc, errors);
+      else walk(v, `${loc}.${k}`);
     }
   }
 
@@ -43,13 +39,13 @@ export function validateAssets(repoDir = REPO) {
     walk(cat, file);
   }
 
-  return missing;
+  return errors;
 }
 
 if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
-  const missing = validateAssets(REPO);
-  if (missing.length) {
-    console.error(missing.join('\n'));
+  const errors = validateAssets(REPO);
+  if (errors.length) {
+    console.error(errors.join('\n'));
     process.exit(1);
   }
   console.log('validate-assets: OK');

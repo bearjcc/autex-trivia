@@ -1,83 +1,60 @@
 {
   "id": "geometry",
-  "title": "Geometry",
-  "stages": {
-    "s1": [
-      {
-        "prompt": "Lines in a flat plane that never meet",
-        "answer": "Parallel",
-        "hostNotes": [
-          "Same plane, never meet: parallel in Euclidean geometry",
-          "Skew lines need different planes (3D only)"
-        ]
-      },
-      {
-        "prompt": "Most influential geometry textbook ever",
-        "answer": "Euclid's Elements",
-        "hostNotes": [
-          "Not strictly the first",
-          "earlier Elements (e.g. Hippocrates of Chios) are lost"
-        ]
-      },
-      {
-        "prompt": "Number of Platonic solids",
-        "answer": "5"
-      },
-      {
-        "prompt": "Degrees of freedom of an object free to move and rotate in 3D",
-        "answer": "6",
-        "hostNotes": [
-          "Must say 3D",
-          "in 2D it is 3"
-        ]
-      },
-      {
-        "prompt": "Non-parallel lines that never meet",
-        "answer": "Skew lines",
-        "hostNotes": [
-          "Only possible in 3D"
-        ]
-      },
-      {
-        "prompt": "Angle sum of a Euclidean triangle",
-        "answer": "180°",
-        "accept": [
-          "180 degrees"
-        ],
-        "hostNotes": [
-          "Also: 180 degrees"
-        ],
-        "editorNotes": [
-          "Promoted from hard spares Dec 2026"
-        ]
-      }
-    ]
+  "sets": {
+    "space": {
+      "title": "Geometry",
+      "difficulty": 1,
+      "hostIntro": "Think lines, shapes and solids. I'll ask you for a name or a number.",
+      "questions": [
+        {
+          "prompt": "What do you call straight lines in the same plane that never meet?",
+          "answer": "Parallel lines / parallel"
+        },
+        {
+          "prompt": "Which geometry textbook did Euclid write?",
+          "answer": "Euclid's Elements / Elements",
+          "hostNotes": [
+            "Hippocrates of Chios wrote an earlier Elements, now lost."
+          ]
+        },
+        {
+          "prompt": "Number of Platonic solids",
+          "answer": "5"
+        },
+        {
+          "prompt": "How many degrees of freedom does a rigid body have in 3D?",
+          "answer": "6",
+          "hostNotes": [
+            "Three ways to move and three ways to rotate.",
+            "In 2D there are only three degrees of freedom."
+          ]
+        },
+        {
+          "prompt": "Non-parallel lines that never meet",
+          "answer": "Skew lines",
+          "hostNotes": [
+            "No single plane contains both lines."
+          ]
+        },
+        {
+          "prompt": "What do the interior angles of a Euclidean triangle add up to?",
+          "answer": "180° / 180 degrees"
+        }
+      ]
+    }
   },
   "spares": {
     "hard": [
       {
-        "prompt": "Angle sum of a Euclidean triangle",
-        "answer": "180°",
+        "prompt": "Name a Platonic solid with only triangular faces",
+        "answer": "Tetrahedron / octahedron / icosahedron",
         "hostNotes": [
-          "Accept 180 degrees"
-        ],
-        "accept": [
-          "180 degrees"
+          "They have four, eight and twenty faces respectively."
         ]
       },
       {
-        "prompt": "Platonic solid with triangular faces only",
-        "answer": "Tetrahedron",
-        "hostNotes": [
-          "Four faces"
-        ]
-      },
-      {
-        "prompt": "Curve traced by a circle rolling on a line",
-        "answer": "Cycloid",
-        "hostNotes": [
-          "Design / mechanics link"
-        ]
+        "prompt": "What curve does a point on a wheel's rim trace as it rolls along a straight line?",
+        "answer": "Cycloid"
       }
     ]
   }

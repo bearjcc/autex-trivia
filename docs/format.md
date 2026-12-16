@@ -1,35 +1,25 @@
 # Game format
 
-Autex design team trivia uses **category families** in the bank: many families have **three stages** (easy → harder → very hard). On the night, a **category grid** drives play; each tile is one **stage** of one family (not the whole family at once).
+Each tile is a **set** of six clues. A **family** groups sets that cannot appear together on the board. Each family has [one JSON file](editing.md#families-and-sets).
 
 **Historical note:** Broadcast **Jeopardy!** uses buzzers, dollars, and answer-as-question rules. Autex nights use **written answers**, **self-scoring**, and a **host-led** grid (see below). We are closer to a pub quiz than televised Jeopardy!.
 
 ## How a night runs
 
-1. A **category grid** is on screen. **Someone picks a tile** (any unused slot).
-2. The host reads **all of that category’s questions one by one** (**six** per stage in the bank and host build; see [stage rules](#stage-rules-within-a-category)) while players write answers on **paper** (pens; no phones), **solo** or in **2-person teams** (one combined score per pair).
-3. When that category **stage** is finished, the host goes through the answers; **players score their own sheets** (host confirms disputes if needed).
-4. Back at the grid, the **played tile is removed**. If that family has a **next stage** (S1 → S2, or S2 → S3), put the **sequel tile** in the **same slot**. If there is no next stage, fill the slot with a **fresh category** from the pool (another family’s Stage 1, or an unplayed stage already queued).
-5. **Repeat** until the grid is empty or time runs out.
+1. Pick a tile. The host reads the short presenter-only introduction to tell players what to write.
+2. The host presents all six clues in order. Players write answers on paper (pens, no phones), solo or in pairs with one combined score.
+3. The host reveals the answers. Players score their own sheets and the host settles disputes.
+4. Scoring removes the played tile. Repeat until the board is empty or time runs out.
 
-**Shuffle:** On the grid, the host can choose **Shuffle** (bar under the tiles, or **S** / **0**). Every **unplayed** category on the board goes back into the pool (sequel tiles return as their stage, e.g. Stage 2, so sequels are not lost). Played stages never return. The app deals a fresh set of up to nine from the pool (no two stages from the same family on one board), runs the usual category reveal for the new board, then **randomly picks** one of those tiles (roulette highlight) and opens that category. Shuffle is off when nothing is available beyond the current board.
+## How a family runs
 
-**Grid size** is configurable in the host app and slide deck. A **default suggestion** is **nine tiles** (3×3); treat that as a repo default, not a fixed Bear decision.
+**Deal:** The game picks one random unplayed set per family. Up to nine families appear on the board (3x3); the rest wait in a queue. Each tile shows the set title and one to three difficulty dots. The dots do not affect selection, play order or points.
 
-**Tile labels:** Each tile shows that stage’s **on-air title** from the category file (see [`ideas/README.md`](../ideas/README.md)). **Sequel** stages append the stage number, e.g. **Got to Be NC 2**, **Countries 3**.
+**After scoring:** Another random unplayed set from the same family takes the same slot. When that family has no sets left, the first family in the queue fills the slot (first in, first out). If the queue is empty, the slot stays empty.
 
-**Stage 3 optional:** If S2 goes well, the **S3 sequel tile** can appear in that slot; if the room struggled, skip S3 and refill with something else. An **S3 sequel tile may sit unpicked** on the grid; that is fine.
+**Shuffle** (button, **S** or **0**) redeals the board, then randomly picks and opens a tile. Each family keeps its selected set, even if it returns to the queue. Played sets stay out.
 
-## Stage rules (within a category)
-
-When a tile is picked, the host runs **that stage only**:
-
-1. Host introduces the category (column title may stay secret for [hidden-word](#category-type-hidden-category-word) types until the pattern emerges).
-2. Read **six** clues **in difficulty order** (`Diff` 1 → higher) from the bank row for that **stage** only (families with fewer than six ready rows are omitted from the host data until the bank is filled).
-3. **Stage 2** (sequel tile): harder twist on the same family; **fresh scored answers** (no repeat from Stage 1 in that family), except [Animals with human traits](#animals-with-human-traits-answer-style) where the same species may recur when the clue describes different behaviour.
-4. **Stage 3** (sequel tile, optional): **six** very hard clues when that stage is in the build; host offers this tile **only if the room did well** on S1–S2; otherwise leave it unpicked or swap the slot. Unused Stage 3 rungs stay in the bank as **spares**. Some families use a different **stage format** in Stage 3 only (see [Spot the fake](#stage-format-spot-the-fake)); Stages 1–2 keep that family’s usual format.
-
-**Board size:** Every playable stage in the host data has **exactly six** clues on the default board (see [`ideas/`](ideas/) — extra rows move to that family's spares, not deleted). A **spot-the-fake** row counts as **one clue** even though the host reads several terms.
+**Start a new night** keeps the board and played history. **Reset game** clears both and starts over. The game uses fresh browser storage; older saves remain separate.
 
 ### Scoring (default)
 
@@ -39,19 +29,19 @@ When a tile is picked, the host runs **that stage only**:
 
 ### Counting roots scoring
 
-In [`counting-roots.md`](../ideas/counting-roots.md), each stage fixes how many words players write:
+The set determines how many words players write:
 
-| Stage | Root | Words per answer | Max points per clue |
-|-------|------|------------------|---------------------|
-| 1 | Mono | **1** | 1 |
-| 2 | Bi / Di | **2** (both genuine **bi-** or **di-** words) | 2 |
-| 3 | Poly | **3** (all genuine **poly-** words) | 3 |
+| Set | Words per answer | Max points per clue |
+|-----|------------------|---------------------|
+| ISO or Mono | One answer, including phrases such as isopropyl alcohol | 1 |
+| Bi/Di | **2** (both genuine **bi-** or **di-** words) | 2 |
+| Poly | **3** (all genuine **poly-** words) | 3 |
 
 Mark each word right or wrong; do not require all words for any partial credit.
 
 ### Counting roots coherent phrases
 
-Stages **2** and **3** of [counting roots](../ideas/counting-roots.md) use **multi-word answers that name one thing**:
+**Bi/Di** and **Poly** use [multi-word answers that name one thing](../ideas/counting-roots.md):
 
 - Words form a single **noun phrase** (modifiers + **head noun**), not a shopping list.
 - The clue describes **that thing**; the bank’s **Image idea** column is what you could project.
@@ -60,7 +50,7 @@ Stages **2** and **3** of [counting roots](../ideas/counting-roots.md) use **mul
 
 Accept **reasonable spelling** unless the category says otherwise; macrons optional on paper if the English answer is clear.
 
-Each category file notes anything **awkward on paper** under **Paper answers** (see [`ideas/README.md`](../ideas/README.md)).
+Note anything awkward on paper under **Paper answers** in the [ideas bank](../ideas/README.md).
 
 ### Paper-answer rules (bank-wide)
 
@@ -71,54 +61,35 @@ Each category file notes anything **awkward on paper** under **Paper answers** (
 
 #### Answer length on paper
 
-Answers are **easy to write down**, preferably **one word**, sometimes **two or three** (think **Jeopardy!**). Note **short accepted forms** in **Notes** when the full fact is longer (e.g. **NRC**, **√2**).
+Answers should be easy to write down, preferably one word, sometimes two or three. Include accepted short forms in the answer itself.
 
-**Pick-one** rows (**spot-the-fake** and similar): label options **A**, **B**, **C**, **D**. Players write **only the letter**. The answer key gives **letter + item** (e.g. `C, Piedmont Pelicans`). The host app shows letters on the question and answer screens, including **multi-image** logo clues.
+**Choices:** Players write only the letter. The game shuffles the [options](editing.md#choices), assigns letters and saves the order. The reveal shows the letter and item (e.g. `C, Piedmont Pelicans`). A choice counts as one clue, even with several images.
 
 ## Category families (bank)
 
-| Family | Stage 1 | Stage 2 | Stage 3 | Bank |
-|--------|---------|---------|---------|------|
-| **Counting roots** | Mono (1 word) | Bi / Di (2 words) | Poly (3 words) | [`counting-roots.md`](../ideas/counting-roots.md) |
-| **Countries** | Flag | Outline map | Endonym | [`countries.md`](../ideas/countries.md) |
-| **Te reo** | Everyday words | Place names → English | Place-name meanings | [`te-reo.md`](../ideas/te-reo.md) |
-| **Superlative animals** | Global extremes | NZ animals | *TBD* | [`superlative-animals.md`](../ideas/superlative-animals.md), [`nz-animals.md`](../ideas/nz-animals.md) |
-| **Sci-fi on screen** | Sci-fi & fantasy | Made in NZ | *TBD* | [`sci-fi-fantasy.md`](../ideas/sci-fi-fantasy.md), [`made-in-nz.md`](../ideas/made-in-nz.md) |
-| **Geometry** | Vocabulary | *TBD* | *TBD* | [`geometry.md`](../ideas/geometry.md) |
-| **Named in honour** | Name the thing | Name the person | Hard eponyms (person) | [`named-in-honour.md`](../ideas/named-in-honour.md) |
-| **Warriors** | Men's NRL | NRLW | *TBD* | [`warriors.md`](../ideas/warriors.md) |
-| **Music** | Name artist | Lyric blank | *TBD* | [`music.md`](../ideas/music.md) |
-| **Hyper** | hyper- words | *TBD* (hypo-) | *TBD* | [`hyper.md`](../ideas/hyper.md) |
-| **Iso** | iso- words | *TBD* | Buried **iso** (optional) | [`iso.md`](../ideas/iso.md) |
-| **Tongue twisters** | Host reads | Team reader twist | *TBD* | [`tongue-twisters.md`](../ideas/tongue-twisters.md) |
-| **World leaders** | Leader → country | Country + role → leader | Hard leaders | [`world-leaders.md`](../ideas/world-leaders.md) (Stage 3 in file) |
-| **Animals with human traits** | Tool use, self-awareness, grief | Farms, tool manufacture, rhyme in song | Mutualism with fishers, historic orca | [`human-traits-animals.md`](../ideas/human-traits-animals.md) |
-| **Design deep cuts** | Type, print, UX terms | Acoustics specs, curves, signage | G3 continuity, Class-A surfacing | [`design-deep-cuts.md`](../ideas/design-deep-cuts.md) |
-| **Got to Be NC** (Carolinaese) | Translate: y’all, buggy… | Translate: cattywampus… | Spot the fake (5 sets) | [`carolinaese.md`](../ideas/carolinaese.md) |
-| **In My Mind I'm Going to Carolina** (places) | Spot the fictional (six rows: place sets + team-logo Q6) | — | — | [`carolina-places.md`](../ideas/carolina-places.md) |
+The [family files](../data/categories/) define the playable sets. Research for one family can span several [ideas files](../ideas/):
 
-Stage 3 **TBD** rows are intentional gaps; the ideas file holds a one-line suggestion until Bear commissions a full set.
+- `counting-roots.json` groups [ISO](../ideas/iso.md) with [Mono, Bi/Di and Poly](../ideas/counting-roots.md).
+- `carolina.json` groups [Carolina places](../ideas/carolina-places.md) with [Carolinaese](../ideas/carolinaese.md).
 
-### Stage format: Spot the fake
+<a id="stage-format-spot-the-fake"></a>
 
-Reusable **stage** mechanic (any family; first use: [Carolinaese](../ideas/carolinaese.md) Stage 3).
+### Spot the fake
 
-1. Host reads **3–4** items aloud, or projects options labelled **A–D** (terms, titles, names, logos — whatever the bank specifies).
+1. Host reads the choices aloud or projects labelled options (terms, titles, names or logos).
 2. **Exactly one** item is **invented** or not attested; the rest are real within the category rules.
 3. Players write **only the letter** of the fake ([answer length on paper](#answer-length-on-paper)).
 4. **1 point** per row if correct; no partial credit for listing reals.
-5. Bank **Notes** must include: verification that the fake is **not** a real term/product; **one-line host reveal** for each real item (meaning, who/what it is).
+5. Keep verification in `ideas/`. Use `hostNotes` for brief reveal cues about the real items.
 6. **Fakes must match the real items' tells** so nothing gives them away: **™** marks, wordmark style, image format and background, and similar production cues. If reals show a small trademark, the fake needs one in the same place and scale.
-
-Document fakes with how they were checked (e.g. DARE, product menu, web corpus). Other families may adopt the same format in Stage 2 or 3 by stating it in the category file header.
 
 ### Animals with human traits (answer style)
 
 Family bank: [`human-traits-animals.md`](../ideas/human-traits-animals.md).
 
 - Each prompt is a **short descriptive question** (one tight sentence is fine) that should point to **one** species.
-- Mark **close synonyms** only (e.g. **orca** / **killer whale**), listed in that row’s **Notes**.
-- No wide “name any animal that…” ACCEPT lists; if players argue a second species, the clue text should be tightened in the bank, not expanded at the table.
+- Mark **close synonyms** only (e.g. `Orca / killer whale`), listed inline in the answer.
+- If a second species fits, tighten the clue instead of adding more answers.
 - **Same species** may score on multiple clues in one night when the behaviours differ (e.g. ant fungus-farming vs tandem-running teaching; bottlenose dolphin on different clues).
 
 ## Cultural nods (country family)
@@ -127,10 +98,10 @@ When the room includes players from specific home countries, tuck a **gimme** in
 
 | Player home | Nod (Dec 2026 roster) | Where |
 |-------------|------------------------|--------|
-| China | **中国** → **China** | [`countries` Stage 3](../ideas/countries.md#stage-3-set--endonym) |
-| Malaysia | **Jalur Gemilang** → **Malaysia** | [`countries` Stage 1](../ideas/countries.md#stage-1-set--flag) |
+| China | China in Chinese script | [Endonyms](../ideas/countries.md) |
+| Malaysia | Jalur Gemilang | [Flags](../ideas/countries.md) |
 
-**Family rule:** no **country or territory** scores twice in the same family across Stages 1–3 (main boards). Tie-break spares may repeat; document swaps in the family file.
+**Family rule:** no country or territory scores twice across playable sets in this family. Tie-break spares may repeat; document swaps in `ideas/`.
 
 ## What we do not do
 
@@ -141,7 +112,7 @@ When the room includes players from specific home countries, tuck a **gimme** in
 ## Clues
 
 - **Short prompts**, not full sentences (e.g. `Heaviest parrot`, not "Which bird is the heaviest parrot?").
-- Optional host notes in the ideas bank cover wording caveats, accepted alternates, and sources.
+- Put variants in the answer, brief presenter cues in `hostNotes` and sources in `ideas/`.
 - **Image-clued** and **animated (GIF)** clues: the on-screen asset is the clue; the bank may store a brief host line (see below).
 
 ## Category type: image-clued
@@ -160,7 +131,7 @@ The **image is shown on screen** (projector / slide). Players answer from what t
 
 Same as image-clued, but the file is a **looped GIF** (or short silent video). Motion carries information (timing, rhythm).
 
-- Example: [`assets/poly/polyrhythmic-polygons.gif`](../assets/poly/SOURCES.md) (Counting roots Stage 3 — **Polychromic Polyrhythmic Polygons**).
+- Example: [`assets/poly/polyrhythmic-polygons.gif`](../assets/poly/SOURCES.md) (Poly: **Polychromic Polyrhythmic Polygons**).
 
 **Private office trivia:** Indigenous and cultural flags often have **copyright or protocol conditions** beyond generic Creative Commons. Record them in the bank; internal Autex nights only unless wider permission.
 
@@ -168,17 +139,15 @@ Same as image-clued, but the file is a **looped GIF** (or short silent video). M
 
 ## Category type: hidden category word
 
-Some families keep the **theme word secret** until players spot the pattern. The host reads only the **prompt**; players infer the morpheme from answers.
+For a hidden pattern, use a title and spoken introduction that tell players what to give without naming the root.
 
 **Morpheme rule:** Each scored answer must contain the hidden affix as a **genuine root** (Greek **μόνος** *monos*; Latin **bi-**; Greek **di-**; Greek **πολύς** *poly*; etc.), not a **letter coincidence**. Reject **biology** (*bios* = life), **digital** (*digit*), **bin** (storage), **dinosaur**, and similar traps documented per family.
 
 **Curve balls:** Real dictionary words only; mark in the bank (pronunciation hide, buried root, hidden Latin like **biscuit** ← *bis coctus*).
 
-**Counting roots** runs **Mono → Bi/Di → Poly** in one family ([`counting-roots.md`](../ideas/counting-roots.md)): answer length matches the stage (1 / 2 / 3 words); Stages 2–3 follow [coherent noun phrases](#counting-roots-coherent-phrases); [per-word scoring](#counting-roots-scoring).
-
 ## Spares (ideas bank)
 
-Every category file includes:
+In `ideas/`, keep spares separate from playable sets:
 
 | Section | Purpose |
 |---------|---------|
@@ -208,7 +177,8 @@ Mostly Kiwi women under 30 with design degrees, plus some older members, men, ov
 
 | Location | Purpose |
 |----------|---------|
-| [`ideas/`](../ideas/) | Question bank (categories and families) |
+| [`data/categories/`](../data/categories/) | Playable sets and spares, one file per family |
+| [`ideas/`](../ideas/) | Research and fact-check notes |
 | [`assets/`](../assets/) | Images/GIFs for image-clued categories |
 | [`events/`](../events/) | One file per night: which families and clue IDs run |
 | [`docs/format.md`](format.md) | This document |

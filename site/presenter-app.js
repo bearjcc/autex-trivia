@@ -2,7 +2,7 @@ window.TriviaPresenterBoot = function () {
   if (window.TriviaPresenterBoot._started) return;
   window.TriviaPresenterBoot._started = true;
   const SYNC = window.TriviaHostSync;
-  const STORAGE_KEY = 'autex-trivia-host-v1';
+  const STORAGE_KEY = 'autex-trivia-host-v2';
   let snapshot = null;
   let lastAt = 0;
   const openedAt = Date.now();
@@ -64,9 +64,9 @@ window.TriviaPresenterBoot = function () {
   function renderBar(shell, snap) {
     const bar = el('header', 'presenter-bar');
     const title = el('div', 'presenter-bar-title');
-    if (snap.stageNum) {
+    if (snap.difficulty) {
       const pips = el('span', 'presenter-pips');
-      for (let i = 0; i < snap.stageNum; i++) pips.appendChild(el('span', 'presenter-pip'));
+      for (let i = 0; i < snap.difficulty; i++) pips.appendChild(el('span', 'presenter-pip'));
       title.appendChild(pips);
     }
     title.appendChild(el('span', 'presenter-category', snap.categoryLabel || 'Autex trivia'));
@@ -168,7 +168,7 @@ window.TriviaPresenterBoot = function () {
       renderScores(main, snap);
     } else if (mode === 'intro') {
       const cue = el('section', 'presenter-cue');
-      cue.appendChild(el('p', 'presenter-intro', snap.hostIntro || snap.categoryLabel));
+      cue.appendChild(el('p', 'presenter-intro', snap.hostIntro));
       main.appendChild(cue);
     } else if (mode === 'team-setup') {
       const cue = el('section', 'presenter-cue');

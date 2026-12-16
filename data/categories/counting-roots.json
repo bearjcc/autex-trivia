@@ -1,133 +1,200 @@
 {
   "id": "counting-roots",
-  "title": "Counting roots",
-  "stages": {
-    "s1": [
-      {
-        "prompt": "One colour only (design / print)",
-        "answer": "Monochrome",
-        "hostNotes": [
-          "Mono- + chrōma"
-        ]
-      },
-      {
-        "prompt": "Solo speech on stage",
-        "answer": "Monologue",
-        "hostNotes": [
-          "Mono- + logos"
-        ]
-      },
-      {
-        "prompt": "Dull, single-tone delivery",
-        "answer": "Monotonous",
-        "hostNotes": [
-          "Mono- + tonos"
-        ]
-      },
-      {
-        "prompt": "Speaks only one language",
-        "answer": "Monoglot",
-        "hostNotes": [
-          "Mono- + glōtta"
-        ]
-      },
-      {
-        "prompt": "Cloistered figure; from Greek alone",
-        "answer": "Monk",
-        "hostNotes": [
-          "Monachos ← monos"
-        ]
-      },
-      {
-        "prompt": "Known by one name only (e.g. Lorde)",
-        "answer": "Mononymous",
-        "editorNotes": [
-          "Promoted from Stage 1 hard spares Dec 2026.",
-          "Promoted from Stage 1 hard spares Dec 2026"
-        ]
-      }
-    ],
-    "s2": [
-      {
-        "prompt": "Dual-prescription field glasses",
-        "answer": "Bifocal binoculars"
-      },
-      {
-        "prompt": "Vowel slide shared by two languages",
-        "answer": "Bilingual diphthong"
-      },
-      {
-        "prompt": "Altarpiece showing two body forms",
-        "answer": "Dimorphic diptych"
-      },
-      {
-        "prompt": "Satirical figure with two party rosettes and two rings",
-        "answer": "Bipartisan bigamist"
-      },
-      {
-        "prompt": "Cartoon snack walking on two legs (hidden bis-)",
-        "answer": "Bipedal biscuit",
-        "hostNotes": [
-          "Curve ball: bis coctus"
-        ]
-      },
-      {
-        "prompt": "Plane towing two-language banner",
-        "answer": "Bilingual biplane",
-        "editorNotes": [
-          "Promoted from Stage 2 hard spares Dec 2026.",
-          "Promoted from Stage 2 hard spares Dec 2026"
-        ]
-      }
-    ],
-    "s3": [
-      {
-        "prompt": "Pacific person fluent in many tongues with an open relationship",
-        "answer": "Polynesian polyamorous polyglot",
-        "hostNotes": [
-          "Not a caricature of a real colleague"
-        ]
-      },
-      {
-        "prompt": "Colonial cnidarian with life-stage shape change",
-        "answer": "Polymorphic polygonal polyp"
-      },
-      {
-        "prompt": "Shapes pulsing different colours and beats",
-        "answer": "Polychromic polyrhythmic polygons",
-        "images": [
-          "assets/poly/polyrhythmic-polygons.gif"
-        ]
-      },
-      {
-        "prompt": "Scholar bust tagged with long words and pantheon",
-        "answer": "Polysyllabic polytheist polymath"
-      },
-      {
-        "prompt": "Singing Cyclops with many wives (myth cartoon)",
-        "answer": "Polyphonic polygamous Polyphemus",
-        "hostNotes": [
-          "Closer",
-          "Odysseus foe",
-          "all roots genuine"
-        ]
-      },
-      {
-        "prompt": "Crystal grain under a microscope",
-        "answer": "Polycrystalline polymer polyhedron",
-        "editorNotes": [
-          "Promoted from Stage 3 hard spares Dec 2026.",
-          "Promoted from Stage 3 hard spares Dec 2026"
-        ]
-      }
-    ]
+  "sets": {
+    "mono": {
+      "title": "Mono",
+      "difficulty": 1,
+      "hostIntro": "The Greek word monos means one or alone. Find a word from that root, even when it's in disguise.",
+      "questions": [
+        {
+          "prompt": "One colour only in design and print",
+          "answer": "Monochrome / monochromatic",
+          "hostNotes": [
+            "Mono- + chroma (colour)."
+          ]
+        },
+        {
+          "prompt": "Solo speech on stage, perhaps by a comedian",
+          "answer": "Monologue",
+          "hostNotes": [
+            "Mono- + logos (speech)."
+          ]
+        },
+        {
+          "prompt": "Dull, single-tone delivery",
+          "answer": "Monotone / monotonous",
+          "hostNotes": [
+            "Mono- + tonos (tone)."
+          ]
+        },
+        {
+          "prompt": "Speaks only one language",
+          "answer": "Monoglot / monolingual",
+          "hostNotes": [
+            "Mono- + glotta (tongue)."
+          ]
+        },
+        {
+          "prompt": "Cloistered figure; from Greek alone",
+          "answer": "Monk",
+          "hostNotes": [
+            "Monk comes from monachos, someone who lives alone."
+          ]
+        },
+        {
+          "prompt": "Known by one name only (e.g. Lorde)",
+          "answer": "Mononymous / mononym",
+          "hostNotes": [
+            "Mono- + onyma (name)."
+          ]
+        }
+      ]
+    },
+    "bi-di": {
+      "title": "Bi/Di",
+      "difficulty": 2,
+      "hostIntro": "Give me a two-word answer. Both words have a root meaning two or twice, from Latin or Greek.",
+      "questions": [
+        {
+          "prompt": "Dual-prescription field glasses",
+          "answer": "Bifocal binoculars",
+          "hostNotes": [
+            "Two focal lengths, two eyes."
+          ]
+        },
+        {
+          "prompt": "Vowel slide shared by two languages",
+          "answer": "Bilingual diphthong",
+          "hostNotes": [
+            "Two languages, two vowel sounds."
+          ]
+        },
+        {
+          "prompt": "Altarpiece showing two body forms",
+          "answer": "Dimorphic diptych",
+          "hostNotes": [
+            "Two forms, two hinged panels."
+          ]
+        },
+        {
+          "prompt": "Satirical figure with two party rosettes and two rings",
+          "answer": "Bipartisan bigamist",
+          "hostNotes": [
+            "Two parties, two marriages."
+          ]
+        },
+        {
+          "prompt": "Cartoon snack walking on two legs",
+          "answer": "Bipedal biscuit",
+          "hostNotes": [
+            "Biscuit comes from bis coctus, twice baked."
+          ]
+        },
+        {
+          "prompt": "Plane towing two-language banner",
+          "answer": "Bilingual biplane",
+          "hostNotes": [
+            "Two languages, two sets of wings."
+          ]
+        }
+      ]
+    },
+    "poly": {
+      "title": "Poly",
+      "difficulty": 3,
+      "hostIntro": "Poly is Greek for many. I want a three-word phrase, and every word starts with poly.",
+      "questions": [
+        {
+          "prompt": "Pacific person fluent in many tongues with an open relationship",
+          "answer": "Polynesian polyamorous polyglot",
+          "hostNotes": [
+            "Polynesia means many islands."
+          ]
+        },
+        {
+          "prompt": "Colonial cnidarian with life-stage shape change",
+          "answer": "Polymorphic polygonal polyp",
+          "hostNotes": [
+            "A polyp is a life stage of many corals and jellyfish."
+          ]
+        },
+        {
+          "prompt": "Shapes pulsing different colours and beats",
+          "answer": "Polychromic polyrhythmic polygons",
+          "image": "assets/poly/polyrhythmic-polygons.gif"
+        },
+        {
+          "prompt": "Scholar bust tagged with long words and pantheon",
+          "answer": "Polysyllabic polytheist polymath",
+          "hostNotes": [
+            "A polymath knows many subjects."
+          ]
+        },
+        {
+          "prompt": "Singing Cyclops with many wives",
+          "answer": "Polyphonic polygamous Polyphemus",
+          "hostNotes": [
+            "Polyphemus was the Cyclops who trapped Odysseus."
+          ]
+        },
+        {
+          "prompt": "Crystal grain under a microscope",
+          "answer": "Polycrystalline polymer polyhedron",
+          "hostNotes": [
+            "Polymer comes from poly- + meros (part)."
+          ]
+        }
+      ]
+    },
+    "iso": {
+      "title": "ISO",
+      "difficulty": 1,
+      "hostIntro": "Iso comes from the Greek for equal. Look for those three letters together, sometimes hidden inside the answer.",
+      "questions": [
+        {
+          "prompt": "2-propanol, aka rubbing alcohol",
+          "answer": "Isopropyl alcohol / isopropanol"
+        },
+        {
+          "prompt": "Triangle with two equal sides",
+          "answer": "Isosceles",
+          "hostNotes": [
+            "Iso- + skelos (leg)."
+          ]
+        },
+        {
+          "prompt": "Lines on a weather map joining equal pressure",
+          "answer": "Isobar / isobars",
+          "hostNotes": [
+            "Iso- + baros (pressure)."
+          ]
+        },
+        {
+          "prompt": "Three letters for a camera sensitivity setting",
+          "answer": "ISO",
+          "hostNotes": [
+            "Say the letters I, S, O."
+          ]
+        },
+        {
+          "prompt": "Different properties in different directions, like wood grain",
+          "answer": "Anisotropic",
+          "hostNotes": [
+            "An- (not) + iso- + tropos (direction)."
+          ]
+        },
+        {
+          "prompt": "Pupils of unequal size",
+          "answer": "Anisocoria",
+          "hostNotes": [
+            "An- (not) + iso- + kore (pupil)."
+          ]
+        }
+      ]
+    }
   },
   "spares": {
     "hard": [
-      {
-        "prompt": "Known by one name only (e.g. Lorde)",
-        "answer": "Mononymous"
-      },
       {
         "prompt": "Egg-laying mammal order (platypus)",
         "answer": "Monotreme"
@@ -141,31 +208,63 @@
         "answer": "Monolith"
       },
       {
-        "prompt": "Silent killer gas (single technical word)",
-        "answer": "Monoxide",
-        "hostNotes": [
-          "Host may require carbon monoxide as chat gloss only, scored word Monoxide"
-        ]
+        "prompt": "Carbon ___, a colourless, odourless gas",
+        "answer": "Monoxide"
       },
       {
         "prompt": "One marriage partner (relationship style)",
-        "answer": "Monogamy",
-        "hostNotes": [
-          "Was s1-02"
-        ]
+        "answer": "Monogamy"
       },
       {
         "prompt": "Train on a single rail",
-        "answer": "Monorail",
-        "hostNotes": [
-          "Was s1-04"
-        ]
+        "answer": "Monorail"
       },
       {
         "prompt": "Board game; one seller (Greek roots)",
-        "answer": "Monopoly",
+        "answer": "Monopoly"
+      },
+      {
+        "prompt": "Foam plastic precursor (e.g. MDI)",
+        "answer": "Diisocyanate / methylene diphenyl diisocyanate",
         "hostNotes": [
-          "Was s1-06"
+          "Di- means two isocyanate groups."
+        ]
+      }
+    ],
+    "easy": [
+      {
+        "prompt": "Map line joining equal temperature",
+        "answer": "Isotherm",
+        "hostNotes": [
+          "Iso- + therme (heat)."
+        ]
+      },
+      {
+        "prompt": "Crustacean group including woodlice",
+        "answer": "Isopod",
+        "hostNotes": [
+          "Iso- + pous (foot)."
+        ]
+      },
+      {
+        "prompt": "Sports-drink category (e.g. Powerade)",
+        "answer": "Isotonic",
+        "hostNotes": [
+          "Iso- + tonos (tension)."
+        ]
+      },
+      {
+        "prompt": "Drawing style with 120° axes",
+        "answer": "Isometric",
+        "hostNotes": [
+          "Iso- + metron (measure)."
+        ]
+      },
+      {
+        "prompt": "Atom variant with same element, different neutrons",
+        "answer": "Isotope",
+        "hostNotes": [
+          "Iso- + topos (place)."
         ]
       }
     ]

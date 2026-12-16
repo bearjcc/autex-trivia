@@ -1,323 +1,193 @@
 {
   "id": "human-traits-animals",
-  "title": "Animals with human traits",
-  "stages": {
-    "s1": [
-      {
-        "prompt": "What marine mammal floats on its back and bashes shellfish open with a rock held on its chest?",
-        "answer": "Sea otter",
-        "hostNotes": [
-          "Also southern sea otter. Stone anvil use, not manufacture. Shumaker et al.",
-          "classic ethology."
-        ]
-      },
-      {
-        "prompt": "What animal was the first elephant shown to pass the mirror mark test, touching the mark on its head with its trunk?",
-        "answer": "Asian elephant",
-        "accept": [
-          "Indian elephant"
-        ],
-        "hostNotes": [
-          "Also: Indian elephant",
-          "Plotnik, de Waal & Reiss (2006) PNAS."
-        ]
-      },
-      {
-        "prompt": "What great ape at a Swiss zoo was filmed in 2010 repeatedly carrying and grooming the dried body of its dead infant?",
-        "answer": "Common chimpanzee",
-        "accept": [
-          "chimpanzee",
-          "chimp"
-        ],
-        "hostNotes": [
-          "Also: chimpanzee, chimp",
-          "Anderson et al",
-          "(2011) Current Biology."
-        ]
-      },
-      {
-        "prompt": "What New Zealand parrot, born without an upper beak, was seen holding pebbles to preen its feathers (the Willowbank bird Bruce)?",
-        "answer": "Kea",
-        "hostNotes": [
-          "Bastos et al",
-          "(2021) Scientific Reports."
-        ]
-      },
-      {
-        "prompt": "What small reef fish runs cleaning stations where bigger fish queue to have parasites picked from their skin, mouths, and gills?",
-        "answer": "Cleaner wrasse",
-        "hostNotes": [
-          "Also: cleaner fish, Labroides. Grutter (1999) Coral Reefs",
-          "Bshary & Grutter (2006) Biology Letters."
-        ]
-      },
-      {
-        "prompt": "What bird on African mammals removes ticks but also pecks at wound blood?",
-        "answer": "Oxpecker",
-        "accept": [
-          "red-billed or yellow-billed oxpecker"
-        ],
-        "hostNotes": [
-          "Also: red-billed or yellow-billed oxpecker"
-        ],
-        "editorNotes": [
-          "Promoted from hard spares Dec 2026"
-        ]
-      }
-    ],
-    "s2": [
-      {
-        "prompt": "What ant cuts fresh leaves into pieces to grow a underground garden of fungus it eats?",
-        "answer": "Leafcutter ant",
-        "hostNotes": [
-          "Also: Atta, Acromyrmex",
-          "Schultz & Brady (2004) PNAS."
-        ]
-      },
-      {
-        "prompt": "What reef fish keeps a turf-algae garden on the reef, defending its patch, weeding unwanted algae, and biting live coral to clear ground so the lawn can spread?",
-        "answer": "Damselfish",
-        "hostNotes": [
-          "Also: farmerfish, Stegastes nigricans",
-          "Reef turf-algae garden, weeds and bites coral"
-        ],
-        "editorNotes": [
-          "Hata & Kato 2002/2006 MEPS; Jones et al. 2006; Ceccarelli et al. 2001 review"
-        ]
-      },
-      {
-        "prompt": "What bird from New Caledonia cuts pandanus leaves into hooked probes to pull grubs from dead wood?",
-        "answer": "New Caledonian crow",
-        "accept": [
-          "NC crow"
-        ],
-        "hostNotes": [
-          "Also: NC crow",
-          "Manufactures tools, per Shumaker et al",
-          "Hunt & Gray (2004) Science."
-        ]
-      },
-      {
-        "prompt": "What whale’s long song repeats rhyme-like themes at the ends of phrases?",
-        "answer": "Humpback whale",
-        "hostNotes": [
-          "“Rhyme” = rhyme-like structure in ethology, not human poetry. Guinee & Payne (1988) Ethology",
-          "Arnon et al. (2025) Science doi:10.1126/science.adq7055."
-        ]
-      },
-      {
-        "prompt": "What European rock ant leads a nest-mate to food by tandem running, pausing until the follower catches up?",
-        "answer": "Rock ant",
-        "hostNotes": [
-          "Also: Temnothorax albipennis",
-          "Tandem running to food, pauses for follower"
-        ],
-        "editorNotes": [
-          "Franks & Richardson (2006) Nature"
-        ]
-      },
-      {
-        "prompt": "What fish keeps captive mysid shrimps in its algae farm and eats their swarms as fertilizer?",
-        "answer": "Longfin damselfish",
-        "hostNotes": [
-          "Brooker et al",
-          "(2020) Nat",
-          "Ecol"
-        ],
-        "editorNotes": [
-          "Promoted from hard spares Dec 2026"
-        ]
-      }
-    ],
-    "s3": [
-      {
-        "prompt": "What bird guides people to wild bee nests so it can eat wax left when the hive is opened?",
-        "answer": "Greater honeyguide",
-        "accept": [
-          "honeyguide"
-        ],
-        "hostNotes": [
-          "Also: honeyguide",
-          "Spottiswoode, Begg & Begg (2016) Science (Hadza mutualism)."
-        ]
-      },
-      {
-        "prompt": "What dolphins in Laguna, Brazil, work with artisanal net fishers to herd mullet into the nets?",
-        "answer": "Bottlenose dolphin",
-        "accept": [
-          "bottlenose"
-        ],
-        "hostNotes": [
-          "Also: bottlenose",
-          "Laguna / Santa Catarina",
-          "Daura-Jorge et al"
-        ]
-      },
-      {
-        "prompt": "What dolphin in Myanmar cooperates with cast-net fishers, driving fish toward the thrown nets?",
-        "answer": "Irrawaddy dolphin",
-        "hostNotes": [
-          "Tun (2008) and later cooperative-fishing reports."
-        ]
-      },
-      {
-        "prompt": "What killer whale was part of the historic Eden, NSW, partnership with shore whalers (including Old Tom at Twofold Bay)?",
-        "answer": "Killer whale",
-        "accept": [
-          "orca"
-        ],
-        "hostNotes": [
-          "Also: orca. Oral history plus documentation",
-          "historiography, not present-day behaviour."
-        ]
-      },
-      {
-        "prompt": "What coral-trout species does a headstand and shimmy to signal a moray eel toward prey hiding in the reef?",
-        "answer": "Coral trout",
-        "hostNotes": [
-          "Also: leopard coral trout, Plectropomus leopardus. Coordinated hunting with morays: Bshary, Hohner & Ait-el-Mjdoub",
-          "referential signal: Vail, Manica & Bshary (2013) Nature Communications doi:10.1038/ncomms2781."
-        ]
-      },
-      {
-        "prompt": "What day octopus leads mixed hunting groups with goatfish and groupers in the Red Sea?",
-        "answer": "Day octopus",
-        "hostNotes": [
-          "Also: Octopus cyanea"
-        ],
-        "editorNotes": [
-          "Promoted from hard spares Dec 2026"
-        ]
-      }
-    ]
+  "sets": {
+    "behaviour": {
+      "title": "Almost human",
+      "difficulty": 1,
+      "hostIntro": "I'll describe a very human habit. Name the animal caught doing it.",
+      "questions": [
+        {
+          "prompt": "Which marine mammal floats on its back and uses a rock to crack shellfish?",
+          "answer": "Sea otter / southern sea otter",
+          "hostNotes": [
+            "It balances the stone on its chest like an anvil."
+          ]
+        },
+        {
+          "prompt": "Which elephant species was first shown to recognise itself in a mirror?",
+          "answer": "Asian elephant / Indian elephant",
+          "hostNotes": [
+            "She touched a mark on her forehead with her trunk."
+          ]
+        },
+        {
+          "prompt": "Which great ape was filmed at a Swiss zoo carrying and grooming her dead infant?",
+          "answer": "Common chimpanzee / chimpanzee / chimp"
+        },
+        {
+          "prompt": "Which New Zealand parrot used pebbles to preen despite missing its upper beak?",
+          "answer": "Kea",
+          "hostNotes": [
+            "Bruce lives at Willowbank Wildlife Reserve."
+          ]
+        },
+        {
+          "prompt": "Which small reef fish runs cleaning stations where bigger fish queue to have parasites removed?",
+          "answer": "Cleaner wrasse / cleaner fish / Labroides",
+          "hostNotes": [
+            "It even cleans inside mouths and gills."
+          ]
+        },
+        {
+          "prompt": "Which bird picks ticks off African mammals but also drinks blood from their wounds?",
+          "answer": "Oxpecker / red-billed oxpecker / yellow-billed oxpecker",
+          "hostNotes": [
+            "It can be both a helper and a parasite."
+          ]
+        }
+      ]
+    },
+    "trades": {
+      "title": "Animal trades",
+      "difficulty": 2,
+      "hostIntro": "Farmers, teachers and toolmakers, but none of them human. Name the animal doing the job.",
+      "questions": [
+        {
+          "prompt": "Which ant cuts up fresh leaves to grow fungus for food underground?",
+          "answer": "Leafcutter ant / Atta / Acromyrmex"
+        },
+        {
+          "prompt": "Which reef fish weeds and defends its own garden of algae?",
+          "answer": "Damselfish / farmerfish / Stegastes nigricans",
+          "hostNotes": [
+            "It bites live coral to make room for the garden."
+          ]
+        },
+        {
+          "prompt": "Which bird from New Caledonia cuts pandanus leaves into tools to extract grubs?",
+          "answer": "New Caledonian crow / NC crow",
+          "hostNotes": [
+            "It also makes hooks from twigs."
+          ]
+        },
+        {
+          "prompt": "Which whale sings long songs with repeated phrase endings that sound like rhymes?",
+          "answer": "Humpback whale"
+        },
+        {
+          "prompt": "Which European ant leads a nest-mate to food, pausing until the follower catches up?",
+          "answer": "Rock ant / Temnothorax albipennis",
+          "hostNotes": [
+            "This is called tandem running."
+          ]
+        },
+        {
+          "prompt": "Which fish protects swarms of mysid shrimp on its algae farm?",
+          "answer": "Longfin damselfish",
+          "hostNotes": [
+            "Waste from the shrimp fertilises the algae."
+          ]
+        }
+      ]
+    },
+    "hunting": {
+      "title": "Hunting partners",
+      "difficulty": 3,
+      "hostIntro": "These animals team up with another species to find food. Tell me which animal I'm describing.",
+      "questions": [
+        {
+          "prompt": "Which bird leads people to wild bee nests so it can eat the leftover wax?",
+          "answer": "Greater honeyguide / honeyguide",
+          "hostNotes": [
+            "Hadza honey hunters work with these birds in Tanzania."
+          ]
+        },
+        {
+          "prompt": "Which dolphins herd mullet towards fishers' nets in Laguna, Brazil?",
+          "answer": "Bottlenose dolphin / bottlenose",
+          "hostNotes": [
+            "Laguna is in the state of Santa Catarina."
+          ]
+        },
+        {
+          "prompt": "Which dolphin in Myanmar drives fish towards cast nets?",
+          "answer": "Irrawaddy dolphin"
+        },
+        {
+          "prompt": "Which species of whale once helped shore whalers at Eden in New South Wales?",
+          "answer": "Killer whale / orca",
+          "hostNotes": [
+            "Old Tom was one of the whales at Twofold Bay."
+          ]
+        },
+        {
+          "prompt": "Which reef fish does a headstand and shimmies to show a moray eel where prey is hiding?",
+          "answer": "Coral trout / leopard coral trout / Plectropomus leopardus"
+        },
+        {
+          "prompt": "Which octopus hunts alongside goatfish and groupers in the Red Sea?",
+          "answer": "Day octopus / Octopus cyanea"
+        }
+      ]
+    }
   },
   "spares": {
     "hard": [
       {
-        "prompt": "What bird on African mammals removes ticks but also pecks at wound blood?",
-        "answer": "Oxpecker",
-        "hostNotes": [
-          "Also: red-billed or yellow-billed oxpecker",
-          "Partly mutualistic, partly parasitic",
-          "Weeks (2000) Behavioral Ecology"
-        ],
-        "accept": [
-          "red-billed or yellow-billed oxpecker"
-        ]
+        "prompt": "Which mound-building insect grows fungus on chewed plant material?",
+        "answer": "Fungus-farming termite / Macrotermes / macrotermite"
       },
       {
-        "prompt": "What fish keeps captive mysid shrimps in its algae farm and eats their swarms as fertilizer?",
-        "answer": "Longfin damselfish",
-        "hostNotes": [
-          "Brooker et al",
-          "(2020) Nat",
-          "Ecol"
-        ]
+        "prompt": "Which beetle grows fungus for food in tunnels it chews through dead wood?",
+        "answer": "Ambrosia beetle"
       },
       {
-        "prompt": "What termite farms fungus inside its nest mounds on processed plant material?",
-        "answer": "Fungus-farming termite",
-        "hostNotes": [
-          "Also: Macrotermes, macrotermite",
-          "Schultz & Aanen reviews"
-        ]
-      },
-      {
-        "prompt": "What beetle farms ambrosia fungus in tunnels it chews through dead wood?",
-        "answer": "Ambrosia beetle",
-        "hostNotes": [
-          "Agricultural symbiosis with ambrosia fungi."
-        ]
-      },
-      {
-        "prompt": "What cockatoo from Indonesia fashions tools from wood and cardboard in captivity studies?",
-        "answer": "Goffin's cockatoo",
-        "hostNotes": [
-          "Auersperg et al",
-          "Manufacture",
-          "overlaps s2-03 theme"
-        ]
+        "prompt": "Which Indonesian cockatoo has made tools from wood and cardboard in captivity?",
+        "answer": "Goffin's cockatoo"
       },
       {
         "prompt": "What dolphin uses a signature whistle that acts like an individual name?",
-        "answer": "Bottlenose dolphin",
-        "hostNotes": [
-          "Janik & Slater literature",
-          "Spare while s3-02 uses Laguna bottlenose"
-        ]
+        "answer": "Bottlenose dolphin / bottlenose"
       },
       {
-        "prompt": "What meerkat was shown to actively teach pups how to handle scorpions?",
-        "answer": "Meerkat",
-        "hostNotes": [
-          "Thornton & McAuliffe (2006) Nature."
-        ]
+        "prompt": "Which member of the mongoose family teaches its pups to handle scorpions?",
+        "answer": "Meerkat"
       },
       {
         "prompt": "What Galápagos finch uses a twig to probe for insects in bark?",
         "answer": "Woodpecker finch",
         "hostNotes": [
-          "Too hard for default Stage 1",
-          "Classic Darwin finch tool use"
+          "It's one of Darwin's finches."
         ]
       },
       {
         "prompt": "What marsh snail wounds cordgrass so a fungus it eats can grow on the plant?",
-        "answer": "Marsh periwinkle",
-        "hostNotes": [
-          "Also: Littoraria irrorata",
-          "Silliman & Newell (2003) PNAS"
-        ]
+        "answer": "Marsh periwinkle / Littoraria irrorata"
       },
       {
-        "prompt": "What ant herds aphids and “milks” them for honeydew?",
-        "answer": "Ant",
-        "hostNotes": [
-          "Specify: yellow meadow ant, wood ant, etc",
-          "Stadler & Dixon (2005) Ecology"
-        ]
+        "prompt": "Which insect herds aphids and milks them for honeydew?",
+        "answer": "Ant / yellow meadow ant / wood ant"
       },
       {
-        "prompt": "What leafcutter ant grows antibiotic Pseudonocardia bacteria on its body to protect its fungus garden?",
+        "prompt": "Which ant grows bacteria on its body to protect its fungus garden?",
         "answer": "Leafcutter ant",
         "hostNotes": [
-          "Currie et al",
-          "(1999) Science",
-          "Currie et al"
+          "The bacteria, called Pseudonocardia, produce antibiotics."
         ]
       },
       {
-        "prompt": "What day octopus leads mixed hunting groups with goatfish and groupers in the Red Sea?",
-        "answer": "Day octopus",
-        "hostNotes": [
-          "Also: Octopus cyanea",
-          "Sampaio et al",
-          "(2024) Nat"
-        ]
-      },
-      {
-        "prompt": "What American badger hunts prairie dogs alongside coyotes, with the pair often catching more together?",
-        "answer": "American badger",
-        "hostNotes": [
-          "Minta, Minta & Lott (1992) Journal of Mammalogy 73:814–820."
-        ]
+        "prompt": "Which burrowing mammal hunts prairie dogs alongside coyotes?",
+        "answer": "American badger / badger"
       }
     ],
     "easy": [
       {
-        "prompt": "What otter uses a rock as an anvil but does not shape the rock into a new tool?",
-        "answer": "Sea otter",
-        "hostNotes": [
-          "Reinforces use vs manufacture."
-        ]
+        "prompt": "Which otter uses an unshaped rock as an anvil to crack shellfish?",
+        "answer": "Sea otter / southern sea otter"
       },
       {
-        "prompt": "What chimp strips side branches off a stick to fish for termites?",
-        "answer": "Common chimpanzee",
-        "hostNotes": [
-          "Manufacture",
-          "overlaps s2-03 theme"
-        ]
+        "prompt": "Which great ape strips side branches off a stick to fish for termites?",
+        "answer": "Common chimpanzee / chimpanzee / chimp"
       }
     ]
   }

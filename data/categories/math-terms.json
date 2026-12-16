@@ -1,149 +1,117 @@
 {
   "id": "math-terms",
-  "title": "Math Terms",
-  "stages": {
-    "s1": [
-      {
-        "prompt": "A surface with only one side and one edge",
-        "answer": "Möbius strip",
-        "accept": [
-          "Mobius strip",
-          "Moebius strip"
-        ],
-        "hostNotes": [
-          "Also: Mobius / Moebius spellings",
-          "Classic one-sided band."
-        ]
-      },
-      {
-        "prompt": "Which Greek letter names the golden ratio?",
-        "answer": "Phi",
-        "accept": [
-          "φ"
-        ]
-      },
-      {
-        "prompt": "Tiling a plane with shapes and no gaps",
-        "answer": "Tessellation"
-      },
-      {
-        "prompt": "A shape that looks the same at every scale",
-        "answer": "Fractal"
-      },
-      {
-        "prompt": "The sequence 1, 1, 2, 3, 5, 8 is named after him",
-        "answer": "Fibonacci"
-      },
-      {
-        "prompt": "A 3D solid whose faces are flat polygons",
-        "answer": "Polyhedron",
-        "accept": [
-          "Polyhedra"
-        ]
-      }
-    ],
-    "s2": [
-      {
-        "prompt": "An expression built from variables and powers, like 3x² + 2",
-        "answer": "Polynomial"
-      },
-      {
-        "prompt": "Navier-Stokes belongs most famously to which field?",
-        "answer": "Fluid dynamics",
-        "accept": [
-          "Fluids",
-          "Fluid mechanics"
-        ]
-      },
-      {
-        "prompt": "A doughnut-shaped surface in topology",
-        "answer": "Torus"
-      },
-      {
-        "prompt": "She wrote what's often called the first computer program, for Babbage's Analytical Engine",
-        "answer": "Ada Lovelace",
-        "accept": [
-          "Lovelace",
-          "Augusta Ada Lovelace"
-        ]
-      },
-      {
-        "prompt": "NASA mathematician who checked John Glenn's orbital calculations",
-        "answer": "Katherine Johnson",
-        "accept": [
-          "Johnson"
-        ]
-      },
-      {
-        "prompt": "A whole number equal to the sum of its proper divisors (like 6 or 28)",
-        "answer": "Perfect number",
-        "accept": [
-          "Perfect"
-        ]
-      }
-    ],
-    "s3": [
-      {
-        "prompt": "In P vs NP, what does the N stand for?",
-        "answer": "Nondeterministic",
-        "accept": [
-          "Non-deterministic"
-        ]
-      },
-      {
-        "prompt": "His Last Theorem was proved by Andrew Wiles",
-        "answer": "Fermat"
-      },
-      {
-        "prompt": "Riemann ___ function",
-        "answer": "Zeta",
-        "accept": [
-          "Zeta function"
-        ]
-      },
-      {
-        "prompt": "Math prize often called the Nobel of mathematics, for under-40s every four years",
-        "answer": "Fields Medal",
-        "accept": [
-          "Fields medal"
-        ]
-      },
-      {
-        "prompt": "Her theorem links symmetries to conservation laws",
-        "answer": "Emmy Noether",
-        "accept": [
-          "Noether"
-        ]
-      },
-      {
-        "prompt": "Gödel's ___ theorems",
-        "answer": "Incompleteness"
-      }
-    ]
+  "sets": {
+    "patterns": {
+      "title": "Shapes and patterns",
+      "difficulty": 1,
+      "hostIntro": "Picture the shape or pattern I describe, then give me the mathematical name or the person behind it.",
+      "questions": [
+        {
+          "prompt": "A surface with only one side and one edge",
+          "answer": "Möbius strip / Mobius strip / Moebius strip"
+        },
+        {
+          "prompt": "Which Greek letter names the golden ratio?",
+          "answer": "Phi / φ"
+        },
+        {
+          "prompt": "Covering a flat surface with shapes that leave no gaps or overlaps",
+          "answer": "Tessellation"
+        },
+        {
+          "prompt": "A shape that looks the same at every scale",
+          "answer": "Fractal"
+        },
+        {
+          "prompt": "Who gave his name to the sequence 1, 1, 2, 3, 5, 8?",
+          "answer": "Fibonacci"
+        },
+        {
+          "prompt": "A 3D solid whose faces are flat polygons",
+          "answer": "Polyhedron / Polyhedra"
+        }
+      ]
+    },
+    "people": {
+      "title": "Numbers and names",
+      "difficulty": 2,
+      "hostIntro": "Some clues lead to mathematical terms, others to mathematicians. Tell me which one fits.",
+      "questions": [
+        {
+          "prompt": "An expression like 3x² + 2, with only non-negative whole-number powers of x",
+          "answer": "Polynomial"
+        },
+        {
+          "prompt": "In which field do scientists use the Navier-Stokes equations to model flow?",
+          "answer": "Fluid dynamics / Fluids / Fluid mechanics"
+        },
+        {
+          "prompt": "A doughnut-shaped surface in topology",
+          "answer": "Torus"
+        },
+        {
+          "prompt": "She wrote what's often called the first computer program, for Babbage's Analytical Engine",
+          "answer": "Ada Lovelace / Lovelace / Augusta Ada Lovelace"
+        },
+        {
+          "prompt": "NASA mathematician who checked John Glenn's orbital calculations",
+          "answer": "Katherine Johnson / Johnson"
+        },
+        {
+          "prompt": "A number like 6 or 28, equal to the sum of its positive divisors apart from itself",
+          "answer": "Perfect number / Perfect"
+        }
+      ]
+    },
+    "theorems": {
+      "title": "Famous problems",
+      "difficulty": 3,
+      "hostIntro": "Think theorems, prizes and unsolved problems. Supply the missing term or the mathematician's name.",
+      "questions": [
+        {
+          "prompt": "In P vs NP, what does the N stand for?",
+          "answer": "Nondeterministic / Non-deterministic"
+        },
+        {
+          "prompt": "Whose Last Theorem did Andrew Wiles prove?",
+          "answer": "Fermat"
+        },
+        {
+          "prompt": "Riemann ___ function",
+          "answer": "Zeta / Zeta function"
+        },
+        {
+          "prompt": "Which maths prize is awarded every four years to mathematicians under 40?",
+          "answer": "Fields Medal"
+        },
+        {
+          "prompt": "Whose theorem links continuous symmetries to conservation laws?",
+          "answer": "Emmy Noether / Noether"
+        },
+        {
+          "prompt": "Gödel's ___ theorems",
+          "answer": "Incompleteness"
+        }
+      ]
+    }
   },
   "spares": {
     "hard": [
       {
-        "prompt": "A closed surface with no inside or outside, in four dimensions",
+        "prompt": "A one-sided, closed surface that needs four dimensions to avoid crossing itself",
         "answer": "Klein bottle"
       },
       {
-        "prompt": "Millennium problem about simply connected 3-manifolds, solved by Perelman",
-        "answer": "Poincaré conjecture",
-        "accept": [
-          "Poincare conjecture"
-        ]
+        "prompt": "Which Millennium Prize Problem about simply connected 3-manifolds did Grigori Perelman solve?",
+        "answer": "Poincaré conjecture / Poincare conjecture"
       },
       {
         "prompt": "Alexandrian mathematician killed in 415 AD",
         "answer": "Hypatia"
       },
       {
-        "prompt": "In Euler's identity e^(iπ) + 1, the result is ___",
-        "answer": "Zero",
-        "accept": [
-          "0"
-        ]
+        "prompt": "In Euler's identity, what does e^(iπ) + 1 equal?",
+        "answer": "Zero / 0"
       }
     ]
   }

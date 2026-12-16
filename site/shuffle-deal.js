@@ -16,90 +16,32 @@
     return !!(key && stages[key] && !playedStages[key]);
   }
 
-  function familiesInBuild(stages) {
-    const fams = new Set();
-    Object.keys(stages).forEach((key) => fams.add(stageFamily(key)));
-    return [...fams];
-  }
-
-  function familyStageChain(fam, familyNextStage, stages) {
-    const chain = [];
-    let key = `${fam}:s1`;
-    if (!stages[key]) return chain;
-    chain.push(key);
-    for (let guard = 0; guard < 8; guard++) {
-      const st = key.split(':')[1];
-      const next = familyNextStage[fam]?.[st];
-      if (!next || !stages[next]) break;
-      chain.push(next);
-      key = next;
-    }
-    return chain;
-  }
-
-  /** Next unplayed stage for this family (S1 until played, then S2, etc.). */
-  function nextStageKeyForFamily(fam, playedStages, familyNextStage, stages) {
-    for (const key of familyStageChain(fam, familyNextStage, stages)) {
-      if (!playedStages[key]) return key;
-    }
-    return null;
-  }
-
-  function isEligibleStageKey(key, playedStages, familyNextStage, stages) {
-    if (!validStageKey(key, stages, playedStages)) return false;
-    const fam = stageFamily(key);
-    return nextStageKeyForFamily(fam, playedStages, familyNextStage, stages) === key;
-  }
-
-  function dedupePool(keys, stages, playedStages, familyNextStage) {
-    const seen = new Set();
-    const out = [];
-    keys.forEach((key) => {
-      if (!isEligibleStageKey(key, playedStages, familyNextStage, stages) || seen.has(key)) return;
-      seen.add(key);
-      out.push(key);
+  function sanitizePool(pool, playedStages, stages, slots = []) {
+    const seen = new Set(slots.filter(Boolean).map(stageFamily));
+    return pool.filter((key) => {
+      if (!validStageKey(key, stages, playedStages)) return false;
+      const family = stageFamily(key);
+      if (seen.has(family)) return false;
+      seen.add(family);
+      return true;
     });
-    return out;
   }
 
-  function sanitizePool(pool, playedStages, stages, familyNextStage) {
-    return dedupePool(pool || [], stages, playedStages, familyNextStage);
+  // Pick sets only on the first deal and after scoring. The board and pool
+  // hold those exact keys until played, including across saves and shuffles.
+  function freshNightEligibleKeys(playedStages, stages) {
+    return sanitizePool(shuffle(Object.keys(stages)), playedStages, stages);
   }
 
-  function allNextStageKeys(playedStages, stages, familyNextStage) {
-    return familiesInBuild(stages)
-      .map((fam) => nextStageKeyForFamily(fam, playedStages, familyNextStage, stages))
-      .filter(Boolean);
+  function shuffleEligibleKeys({ slots, pool, playedStages }, stages) {
+    return sanitizePool([...slots, ...pool], playedStages, stages);
   }
 
-  /** Unplayed board + pool + each family's next stage (one key per family). */
-  function shuffleEligibleKeys(progress, stages, gridSize, familyNextStage) {
-    const playedStages = progress.playedStages || {};
-    const eligible = [];
-    const famSeen = new Set();
-    const add = (key) => {
-      if (!isEligibleStageKey(key, playedStages, familyNextStage, stages)) return;
-      const fam = stageFamily(key);
-      if (famSeen.has(fam)) return;
-      famSeen.add(fam);
-      eligible.push(key);
-    };
-    sanitizePool(progress.pool, playedStages, stages, familyNextStage).forEach(add);
-    (progress.slots || []).forEach((key) => {
-      if (key) add(key);
-    });
-    familiesInBuild(stages).forEach((fam) => {
-      const next = nextStageKeyForFamily(fam, playedStages, familyNextStage, stages);
-      if (next) add(next);
-    });
-    return eligible;
-  }
-
-  function boardIsValid(slots, playedStages, stages, familyNextStage) {
+  function boardIsValid(slots, playedStages, stages) {
     const famSeen = new Set();
     for (const key of slots || []) {
       if (!key) continue;
-      if (!isEligibleStageKey(key, playedStages, familyNextStage, stages)) return false;
+      if (!validStageKey(key, stages, playedStages)) return false;
       const fam = stageFamily(key);
       if (famSeen.has(fam)) return false;
       famSeen.add(fam);
@@ -107,103 +49,66 @@
     return true;
   }
 
-  /** Mirror host refillSlot: consumes from the front of pool. */
-  function refillSlotAt(slots, pool, playedStages, index, stages, familyNextStage) {
-    const cleaned = sanitizePool(pool, playedStages, stages, familyNextStage);
+  function refillSlotAt(slots, pool, playedStages, index, stages) {
+    const cleaned = sanitizePool(pool, playedStages, stages, slots);
     pool.length = 0;
     pool.push(...cleaned);
-    const onBoard = new Set(
-      slots.map((key, i) => (i !== index && key ? stageFamily(key) : null)).filter(Boolean),
-    );
-    while (pool.length) {
-      const key = pool.shift();
-      if (!isEligibleStageKey(key, playedStages, familyNextStage, stages)) continue;
-      if (onBoard.has(stageFamily(key))) continue;
-      slots[index] = key;
-      return;
-    }
-    slots[index] = null;
+    slots[index] = pool.shift() ?? null;
   }
 
-  /** Mark a slot's stage played, then place its sequel or refill from the front of pool. */
-  function completeSlotStage(slots, pool, playedStages, slotIndex, stageKey, stages, familyNextStage) {
+  function completeSlotStage(slots, pool, playedStages, slotIndex, stageKey, stages) {
     const key = stageKey || slots[slotIndex];
     if (!key) return null;
     playedStages[key] = true;
-    const [fam, st] = key.split(':');
-    const sequel = familyNextStage[fam]?.[st] || null;
-    if (sequel && isEligibleStageKey(sequel, playedStages, familyNextStage, stages)) {
-      slots[slotIndex] = sequel;
-      return sequel;
+    const family = stageFamily(key);
+    const remaining = Object.keys(stages).filter(
+      (k) => stageFamily(k) === family && !playedStages[k],
+    );
+    if (remaining.length) {
+      slots[slotIndex] = remaining[Math.floor(Math.random() * remaining.length)];
+    } else {
+      refillSlotAt(slots, pool, playedStages, slotIndex, stages);
     }
-    refillSlotAt(slots, pool, playedStages, slotIndex, stages, familyNextStage);
     return slots[slotIndex];
   }
 
-  function repairBoardSlots(slots, pool, playedStages, stages, familyNextStage) {
+  function repairBoardSlots(slots, pool, playedStages, stages) {
     const nextSlots = [...slots];
     const famKept = new Set();
     for (let i = 0; i < nextSlots.length; i++) {
       const key = nextSlots[i];
       if (!key) continue;
       const fam = stageFamily(key);
-      const ok =
-        isEligibleStageKey(key, playedStages, familyNextStage, stages) && !famKept.has(fam);
+      const ok = validStageKey(key, stages, playedStages) && !famKept.has(fam);
       if (!ok) nextSlots[i] = null;
       else famKept.add(fam);
     }
     for (let i = 0; i < nextSlots.length; i++) {
       if (nextSlots[i] == null) {
-        refillSlotAt(nextSlots, pool, playedStages, i, stages, familyNextStage);
+        refillSlotAt(nextSlots, pool, playedStages, i, stages);
       }
     }
     return nextSlots;
   }
 
-  function dealSlotsFromPool(pool, gridSize, stages, playedStages, familyNextStage) {
-    const bag = shuffle(
-      dedupePool(pool, stages, playedStages, familyNextStage || {}),
-    );
-    const picked = [];
-    const familiesUsed = new Set();
-    for (const key of bag) {
-      if (picked.length >= gridSize) break;
-      const fam = stageFamily(key);
-      if (familiesUsed.has(fam)) continue;
-      familiesUsed.add(fam);
-      picked.push(key);
-    }
+  function dealSlotsFromPool(pool, gridSize, stages, playedStages) {
+    const bag = shuffle(sanitizePool(pool, playedStages, stages));
+    const picked = bag.splice(0, gridSize);
     const slots = Array(gridSize).fill(null);
     picked.forEach((key, i) => {
       slots[i] = key;
     });
-    const pickedSet = new Set(picked);
-    const restSource = pool.filter((k) => !pickedSet.has(k));
-    const rest = familyNextStage
-      ? dedupePool(restSource, stages, playedStages, familyNextStage)
-      : dedupePool(restSource, stages, playedStages, {});
-    return { slots, pool: rest, picked };
-  }
-
-  function freshNightEligibleKeys(playedStages, stages, familyNextStage) {
-    return allNextStageKeys(playedStages || {}, stages, familyNextStage);
+    return { slots, pool: bag, picked };
   }
 
   global.ShuffleDeal = {
     stageFamily,
-    shuffle,
-    familyStageChain,
-    nextStageKeyForFamily,
-    isEligibleStageKey,
     boardIsValid,
-    refillSlotAt,
     completeSlotStage,
     repairBoardSlots,
     shuffleEligibleKeys,
     dealSlotsFromPool,
-    dedupePool,
     sanitizePool,
     freshNightEligibleKeys,
-    allNextStageKeys,
   };
 })(typeof window !== 'undefined' ? window : globalThis);

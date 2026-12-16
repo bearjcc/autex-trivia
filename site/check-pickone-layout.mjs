@@ -1,62 +1,36 @@
 #!/usr/bin/env node
 /**
- * Every pick-one / spot-the-fake question must fit without option wrapping.
+ * Every multiple-choice question must fit without option wrapping.
  * Run from repo root: node site/check-pickone-layout.mjs
  * Requires: static host on :8777, Playwright chromium.
  */
 import { chromium } from 'playwright';
 import {
-  DEFAULT_BASE as BASE,
-  STORAGE_KEY as KEY,
   launchOptions,
   loadCompiledBank,
   makeProgress,
   makeSession,
+  seedPage,
 } from './test-helpers.mjs';
 
 const { DATA } = loadCompiledBank();
 
-function isMultiImageQuestion(q) {
-  return (
-    q?.spotImages?.length >= 2 &&
-    q.spotOptions?.length >= 2 &&
-    q.spotImages.every((src) => src && src.length > 0)
-  );
-}
-
-function isChoiceQuestion(q) {
-  if (q.kind !== 'pick-one' && q.kind !== 'spot-the-fake') return false;
-  return (q.spotOptions?.length || 0) >= 2;
-}
-
-function collectCases() {
-  const cases = [];
-  Object.entries(DATA.stages).forEach(([stageKey, st]) => {
-    st.questions.forEach((q, qi) => {
-      if (!isChoiceQuestion(q)) return;
-      cases.push({
-        stageKey,
-        qi,
-        textGrid: !isMultiImageQuestion(q),
-        label: `${stageKey} q${qi + 1}`,
-      });
+const cases = [];
+for (const { key, questions } of Object.values(DATA.stages)) {
+  questions.forEach(({ options }, qIndex) => {
+    if (!options?.length) return;
+    cases.push({
+      payload: makeProgress(DATA, { session: makeSession(key, { qIndex }) }),
+      textGrid: !options.every((option) => option.image),
+      count: options.length,
+      label: `${key} q${qIndex + 1}`,
     });
   });
-  return cases;
+}
+if (!cases.some((c) => c.textGrid) || !cases.some((c) => !c.textGrid)) {
+  throw new Error('Expected both text and image choices in the bank');
 }
 
-function progressPayload(stageKey, qIndex) {
-  const slots = Array(9).fill(null);
-  slots[0] = stageKey;
-  return makeProgress(DATA, {
-    slots,
-    pool: [],
-    teams: [{ id: 't1', name: 'Autex' }],
-    session: makeSession(stageKey, { phase: 'question', qIndex, answerIndex: qIndex }),
-  });
-}
-
-const cases = collectCases();
 const viewports = [
   { name: '1280x720', width: 1280, height: 720 },
   { name: '1920x1080', width: 1920, height: 1080 },
@@ -68,31 +42,15 @@ const errors = [];
 for (const vp of viewports) {
   const context = await browser.newContext({ viewport: { width: vp.width, height: vp.height } });
   const page = await context.newPage();
-  await page.goto(BASE, { waitUntil: 'networkidle' });
 
   for (const c of cases) {
-    await page.evaluate(
-      ({ key, payload }) => localStorage.setItem(key, JSON.stringify(payload)),
-      { key: KEY, payload: progressPayload(c.stageKey, c.qi) },
-    );
-    await page.goto(`${BASE}?check=${encodeURIComponent(c.label)}&vp=${vp.name}&t=${Date.now()}`, {
-      waitUntil: 'networkidle',
+    await seedPage(page, c.payload);
+    await page.waitForSelector(c.textGrid ? '.pick-grid[data-pick-option-font-px]' : '.team-grid', {
+      timeout: 15000,
     });
-    await page.waitForFunction(() => window.TRIVIA_DATA);
+    await page.evaluate(() => document.fonts.ready);
 
-    if (c.textGrid) {
-      await page.waitForSelector('.pick-grid', { timeout: 15000 });
-      await page.waitForFunction(
-        () => document.querySelector('.pick-grid')?.dataset?.pickOptionFontPx,
-        null,
-        { timeout: 15000 },
-      );
-    } else {
-      await page.waitForSelector('.team-grid', { timeout: 15000 });
-    }
-    await page.waitForTimeout(120);
-
-    const fail = await page.evaluate(({ textGrid }) => {
+    const fail = await page.evaluate(({ textGrid, count }) => {
       const problems = [];
       const app = document.getElementById('app');
       if (app.getBoundingClientRect().height > window.innerHeight + 1) {
@@ -101,21 +59,22 @@ for (const vp of viewports) {
       if (document.documentElement.scrollWidth > window.innerWidth + 1) {
         problems.push('horizontal scroll');
       }
-      const textWraps = (el) => el.getClientRects().length > 1;
+      const labels = document.querySelectorAll(textGrid ? '.pick-option' : '.pick-label');
+      if (labels.length !== count) problems.push(`expected ${count} options, saw ${labels.length}`);
       if (textGrid) {
         const region = document.querySelector('.question-options-region');
         const grid = document.querySelector('.pick-grid');
         if (grid.getBoundingClientRect().width > region.clientWidth + 1) {
           problems.push('grid wider than region');
         }
-        document.querySelectorAll('.pick-option').forEach((el) => {
+        labels.forEach((el) => {
           const t = el.textContent?.slice(0, 48) || '?';
           if (getComputedStyle(el).whiteSpace !== 'nowrap') problems.push(`not nowrap: ${t}`);
-          if (textWraps(el)) problems.push(`wrap: ${t}`);
+          if (el.getClientRects().length > 1) problems.push(`wrap: ${t}`);
         });
       }
       return problems;
-    }, { textGrid: c.textGrid });
+    }, { textGrid: c.textGrid, count: c.count });
 
     if (fail.length) {
       errors.push(`${vp.name} ${c.label}:\n  ${fail.join('\n  ')}`);
@@ -130,4 +89,4 @@ if (errors.length) {
   console.error('check-pickone-layout FAILED:\n' + errors.join('\n'));
   process.exit(1);
 }
-console.log(`check-pickone-layout: OK (${cases.length} questions × ${viewports.length} viewports)`);
+console.log(`check-pickone-layout: OK (${cases.length} questions x ${viewports.length} viewports)`);

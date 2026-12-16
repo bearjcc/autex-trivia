@@ -1,80 +1,50 @@
 {
   "id": "hyper",
-  "title": "Hyper",
-  "stages": {
-    "s1": [
-      {
-        "prompt": "Can't sit still",
-        "answer": "Hyperactive"
-      },
-      {
-        "prompt": "Clickable text on a web page",
-        "answer": "Hyperlink",
-        "hostNotes": [
-          "Design-adjacent"
-        ]
-      },
-      {
-        "prompt": "Opposite of hypothermic",
-        "answer": "Hyperthermia",
-        "accept": [
-          "hyperthermia",
-          "hyperthermic"
-        ],
-        "hostNotes": [
-          "Accept hyperthermia or hyperthermic"
-        ]
-      },
-      {
-        "prompt": "High blood pressure",
-        "answer": "Hypertension"
-      },
-      {
-        "prompt": "World's tallest known living tree, a California coast redwood",
-        "answer": "Hyperion",
-        "hostNotes": [
-          "Curve ball: hy-PEER-ee-ən, not HY-per-ion",
-          "Coast redwood, tallest known living tree"
-        ]
-      },
-      {
-        "prompt": "Rocket fuels that ignite on contact",
-        "answer": "Hypergolic",
-        "hostNotes": [
-          "Wikipedia – Hypergolic propellant"
-        ],
-        "editorNotes": [
-          "Promoted from hard spares Dec 2026"
-        ]
-      }
-    ]
+  "sets": {
+    "words": {
+      "title": "Hyper",
+      "difficulty": 1,
+      "hostIntro": "Hyper is Greek for over or beyond. Every answer begins with those five letters.",
+      "questions": [
+        {
+          "prompt": "Can't sit still",
+          "answer": "Hyperactive"
+        },
+        {
+          "prompt": "Clickable text on a web page",
+          "answer": "Hyperlink"
+        },
+        {
+          "prompt": "Abnormally high body temperature",
+          "answer": "Hyperthermia / hyperthermic"
+        },
+        {
+          "prompt": "High blood pressure",
+          "answer": "Hypertension"
+        },
+        {
+          "prompt": "World's tallest known living tree, a California coast redwood",
+          "answer": "Hyperion",
+          "hostNotes": [
+            "Pronounced hy-PEER-ee-ən."
+          ]
+        },
+        {
+          "prompt": "Describes rocket propellants that ignite on contact with each other",
+          "answer": "Hypergolic"
+        }
+      ]
+    }
   },
   "spares": {
-    "hard": [
-      {
-        "prompt": "Rocket fuels that ignite on contact",
-        "answer": "Hypergolic",
-        "hostNotes": [
-          "Coined with hyper- + fuel sense",
-          "Wikipedia: Hypergolic propellant"
-        ]
-      }
-    ],
     "easy": [
       {
         "prompt": "Exaggeration as a figure of speech",
-        "answer": "Hyperbole",
-        "hostNotes": [
-          "Was hyper-02"
-        ]
+        "answer": "Hyperbole"
       },
       {
         "prompt": "A Pringle is a ___ paraboloid",
-        "answer": "Hyperbolic",
-        "hostNotes": [
-          "Geometry sense",
-          "was hyper-04"
-        ]
+        "answer": "Hyperbolic"
       }
     ]
   }

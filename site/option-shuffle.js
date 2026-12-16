@@ -1,10 +1,10 @@
 /**
- * Deterministic per-question option order from an in-memory session seed (set once per page load).
+ * Deterministic per-question option order from the saved game seed.
  */
 (function (global) {
-  const LETTERS = 'ABCDEFGHIJ';
-
-  const presentationCache = new Map();
+  function optionLetter(index) {
+    return String.fromCharCode(65 + index);
+  }
 
   function createSessionSeed() {
     return (Math.floor(Math.random() * 0xffffffff) >>> 0) ^ (Date.now() & 0xffffffff);
@@ -37,22 +37,6 @@
       .replace(/\s+/g, ' ');
   }
 
-  function canonicalOptions(q) {
-    return Array.isArray(q?.pickOptions) ? q.pickOptions : [];
-  }
-
-  function answerTextFromQuestion(q) {
-    return String(q.answerText ?? q.answer ?? '').trim();
-  }
-
-  function isPickQuestion(q) {
-    if (!q) return false;
-    return (
-      (q.kind === 'pick-one' || q.kind === 'spot-the-fake') &&
-      canonicalOptions(q).length >= 2
-    );
-  }
-
   function shuffleIndices(n, seed) {
     const rng = mulberry32(seed);
     const idx = Array.from({ length: n }, (_, i) => i);
@@ -63,62 +47,20 @@
     return idx;
   }
 
-  function presentPickQuestion(q, stageKey, qIndex, sessionSeed) {
-    const cacheKey = `${sessionSeed}|${stageKey}|${qIndex}`;
-    if (presentationCache.has(cacheKey)) {
-      return presentationCache.get(cacheKey);
-    }
-    const canonical = canonicalOptions(q);
-    const answerText = answerTextFromQuestion(q);
-    const perm = shuffleIndices(canonical.length, hashQuestionSeed(sessionSeed, stageKey, qIndex));
-    const spotOptions = [];
-    const spotImages = [];
-    let answerLetter = null;
-    let answerDisplay = answerText;
-
-    perm.forEach((origI, displayI) => {
-      const letter = LETTERS[displayI];
-      const text = canonical[origI].text;
-      const image = canonical[origI].image || '';
-      spotOptions.push(text);
-      spotImages.push(image);
-      if (normText(text) === normText(answerText)) {
-        answerLetter = letter;
-        answerDisplay = `${letter}, ${text}`;
-      }
-    });
-
-    const hasImages = canonical.some((c) => c.image);
-    const out = {
-      spotOptions,
-      spotImages: hasImages ? spotImages : null,
-      answerLetter,
-      answer: answerDisplay,
-    };
-    presentationCache.set(cacheKey, out);
-    return out;
-  }
-
   function applyPresentation(q, stageKey, qIndex, sessionSeed) {
-    if (!isPickQuestion(q)) return q;
-    const p = presentPickQuestion(q, stageKey, qIndex, sessionSeed);
+    if (!q.options) return q;
+    const order = shuffleIndices(q.options.length, hashQuestionSeed(sessionSeed, stageKey, qIndex));
+    const options = order.map((index) => q.options[index]);
+    const answer = normText(q.answer);
+    const correctIndex = options.findIndex(({ text }) => normText(text) === answer);
+    if (correctIndex < 0) throw new Error(`${stageKey} question ${qIndex + 1}: no matching option`);
     return {
       ...q,
-      spotOptions: p.spotOptions,
-      spotImages: p.spotImages,
-      answerLetter: p.answerLetter,
-      answer: p.answer,
+      options,
+      correctIndex,
+      answer: `${optionLetter(correctIndex)}, ${options[correctIndex].text}`,
     };
   }
 
-  global.TriviaOptionShuffle = {
-    createSessionSeed,
-    presentPickQuestion,
-    applyPresentation,
-    isPickQuestion,
-    hashQuestionSeed,
-    shuffleIndices,
-    normText,
-    _clearCache: () => presentationCache.clear(),
-  };
+  global.TriviaOptionShuffle = { createSessionSeed, applyPresentation, optionLetter, normText };
 })(typeof window !== 'undefined' ? window : globalThis);

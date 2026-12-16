@@ -1,262 +1,147 @@
 {
   "id": "design-deep-cuts",
-  "title": "Design deep cuts",
-  "stages": {
-    "s1": [
-      {
-        "prompt": "In four-colour print, what does the letter K stand for in CMYK?",
-        "answer": "Key",
-        "hostNotes": [
-          "Not “black plate” alone on the night; K = key (density)",
-          "ISO 12647 / standard print usage."
-        ]
-      },
-      {
-        "prompt": "What typographic term means adjusting space between one pair of letters, not the whole line?",
-        "answer": "Kerning",
-        "hostNotes": [
-          "Not tracking (word/line spacing)",
-          "Bringhurst, The Elements of Typographic Style."
-        ]
-      },
-      {
-        "prompt": "What design term describes how an object’s shape seems to invite a particular use or grip?",
-        "answer": "Affordance",
-        "hostNotes": [
-          "Don Norman popularised it in The Design of Everyday Things (1988)",
-          "J. J. Gibson coined affordance in ecological psychology (1979)."
-        ]
-      },
-      {
-        "prompt": "Which numbered colour system (e.g. 186 C, Pantone 448 C) is the usual print and brand swatch reference?",
-        "answer": "Pantone",
-        "accept": [
-          "PMS (Pantone Matching System)"
-        ],
-        "hostNotes": [
-          "Also: PMS (Pantone Matching System)",
-          "Company name scores."
-        ]
-      },
-      {
-        "prompt": "What three-word English phrase is Dieter Rams’s famous Braun design motto?",
-        "answer": "Less but better",
-        "hostNotes": [
-          "Also: Weniger, aber besser (German)",
-          "Rams, Vitsoe “10 principles” context."
-        ]
-      },
-      {
-        "prompt": "Who founded the Bauhaus in Weimar in 1919?",
-        "answer": "Walter Gropius",
-        "accept": [
-          "Gropius"
-        ],
-        "hostNotes": [
-          "Also: Gropius"
-        ],
-        "editorNotes": [
-          "Promoted from hard spares Dec 2026"
-        ]
-      }
-    ],
-    "s2": [
-      {
-        "prompt": "On acoustic panel datasheets, what does NRC stand for, a single number from 0 to 1 averaged across test bands?",
-        "answer": "Noise reduction coefficient",
-        "accept": [
-          "noise reduction coefficient (lower case)"
-        ],
-        "hostNotes": [
-          "Also: noise reduction coefficient (lower case)",
-          "ASTM C423 / ISO 11654 context",
-          "Autex-relevant Not the sabin or Sabine (see named-in-honour S3)"
-        ]
-      },
-      {
-        "prompt": "ISO A-series paper keeps the same shape when halved; what ratio links long and short sides?",
-        "answer": "Square root of 2",
-        "accept": [
-          "√2",
-          "root 2",
-          "1.414…"
-        ],
-        "hostNotes": [
-          "Also: √2, root 2, 1.414…. ISO 216",
-          "each step is half area at same aspect."
-        ]
-      },
-      {
-        "prompt": "Which French Renault engineer’s name is on the parametric curves now standard in CAD?",
-        "answer": "Pierre Bézier",
-        "accept": [
-          "Bézier (surname only)"
-        ],
-        "hostNotes": [
-          "Also: Bézier (surname only). Renault body design, 1960s",
-          "curves formalised with Bernstein polynomials."
-        ]
-      },
-      {
-        "prompt": "What dummy Latin placeholder text comes from a scrambled passage in Cicero’s De finibus bonorum et malorum?",
-        "answer": "Lorem ipsum",
-        "hostNotes": [
-          "McCorduck (1996) and standard design-history accounts",
-          "not classical authors at random."
-        ]
-      },
-      {
-        "prompt": "Which British designer co-created the Transport typeface and national road-sign pictograms with Jock Kinneir?",
-        "answer": "Margaret Calvert",
-        "accept": [
-          "Calvert"
-        ],
-        "hostNotes": [
-          "Also: Calvert",
-          "UK Department for Transport system (1960s–)."
-        ]
-      },
-      {
-        "prompt": "In Gestalt perception, what principle says nearby shapes read as one group?",
-        "answer": "Proximity",
-        "accept": [
-          "law of proximity"
-        ],
-        "hostNotes": [
-          "Differs from similarity or closure."
-        ],
-        "editorNotes": [
-          "Promoted from hard spares Dec 2026"
-        ]
-      }
-    ],
-    "s3": [
-      {
-        "prompt": "In surfacing, what continuity level comes after curvature (G2), favoured for hulls, wings, and Class-A panels?",
-        "answer": "G3",
-        "hostNotes": [
-          "Also: G3 continuity, torsion (continuous), acceleration, curvature rate (CAD UI labels). G0 position ·",
-          "in some surfacing tools the G3 slot is labelled torsion or acceleration for curvature-rate",
-          "G3 is typical in Alias, Rhinoceros-class Class-A toolchains."
-        ]
-      },
-      {
-        "prompt": "Which Citroën mathematician developed the stable de Casteljau algorithm for those curves before Bézier’s public Renault work?",
-        "answer": "Paul de Casteljau",
-        "accept": [
-          "de Casteljau"
-        ],
-        "hostNotes": [
-          "Also: de Casteljau. Citroën internal reports from 1959",
-          "publication later than Bézier’s. Pair with s2-03."
-        ]
-      },
-      {
-        "prompt": "Which Irish modernist designed the E-1027 house and its adjustable side table of the same name?",
-        "answer": "Eileen Gray",
-        "accept": [
-          "Gray"
-        ],
-        "hostNotes": [
-          "Also: Gray. Transat / E-1027 furniture",
-          "not Ray Eames (different lineage)."
-        ]
-      },
-      {
-        "prompt": "What was the typeface Helvetica called on its 1957 release from Haas’s Foundry?",
-        "answer": "Neue Haas Grotesk",
-        "accept": [
-          "Neue Haas Grotesk (no umlaut on paper OK)"
-        ],
-        "hostNotes": [
-          "Also: Neue Haas Grotesk (no umlaut on paper OK). Linotype / Haas history",
-          "not “Helvetica” yet."
-        ]
-      },
-      {
-        "prompt": "Which physicist’s stepped lens pattern squeezes light in lighthouses, headlights, and slim LED luminaires?",
-        "answer": "Fresnel",
-        "accept": [
-          "Augustin-Jean Fresnel"
-        ],
-        "hostNotes": [
-          "Also: Augustin-Jean Fresnel. Annular prismatic “Fresnel” lens",
-          "lighting and interiors crossover."
-        ]
-      },
-      {
-        "prompt": "Which designer pair’s LCW plywood chair came from their “leg splint” plywood experiments?",
-        "answer": "Charles and Ray Eames",
-        "accept": [
-          "Eames",
-          "Charles Eames",
-          "Ray Eames"
-        ],
-        "hostNotes": [
-          "Accept pair or either name with host judgment."
-        ],
-        "editorNotes": [
-          "Promoted from hard spares Dec 2026"
-        ]
-      }
-    ]
+  "sets": {
+    "studio": {
+      "title": "Design studio",
+      "difficulty": 1,
+      "hostIntro": "From type to colour, I'll describe a familiar part of design. Name the term, person or phrase.",
+      "questions": [
+        {
+          "prompt": "What does the K in CMYK stand for?",
+          "answer": "Key",
+          "hostNotes": [
+            "The key plate usually prints black."
+          ]
+        },
+        {
+          "prompt": "What do typographers call adjusting the space between two particular letters?",
+          "answer": "Kerning",
+          "hostNotes": [
+            "Tracking adjusts spacing across a whole run of text."
+          ]
+        },
+        {
+          "prompt": "A handle suggests you should pull it. What design term describes that invitation?",
+          "answer": "Affordance",
+          "hostNotes": [
+            "Psychologist J. J. Gibson coined the term. Don Norman popularised it in design."
+          ]
+        },
+        {
+          "prompt": "Which colour matching system uses swatch codes like 186 C and 448 C?",
+          "answer": "Pantone / PMS / Pantone Matching System"
+        },
+        {
+          "prompt": "What three words sum up Dieter Rams's design philosophy at Braun?",
+          "answer": "Less but better / Weniger, aber besser"
+        },
+        {
+          "prompt": "Who founded the Bauhaus in Weimar in 1919?",
+          "answer": "Walter Gropius / Gropius"
+        }
+      ]
+    },
+    "details": {
+      "title": "Design details",
+      "difficulty": 2,
+      "hostIntro": "Paper sizes, road signs and acoustic panels are all fair game. Give me the name or number that fits each clue.",
+      "questions": [
+        {
+          "prompt": "What does NRC stand for on an acoustic panel datasheet?",
+          "answer": "Noise reduction coefficient",
+          "hostNotes": [
+            "It averages sound absorption at four frequencies."
+          ]
+        },
+        {
+          "prompt": "On A-series paper, what's the ratio of the long side to the short side?",
+          "answer": "Square root of 2 / √2 / root 2 / 1.414…",
+          "hostNotes": [
+            "Cut an A4 sheet in half and both A5 sheets keep that shape."
+          ]
+        },
+        {
+          "prompt": "Which Renault engineer gave his name to the curves used in CAD and vector graphics?",
+          "answer": "Pierre Bézier / Bézier",
+          "hostNotes": [
+            "He used the curves to design car bodies in the 1960s.",
+            "The maths behind them uses Bernstein polynomials."
+          ]
+        },
+        {
+          "prompt": "Which two words open the scrambled Latin that designers use as placeholder text?",
+          "answer": "Lorem ipsum",
+          "hostNotes": [
+            "It comes from Cicero's De finibus bonorum et malorum."
+          ]
+        },
+        {
+          "prompt": "Who designed Britain's road signs and the Transport typeface with Jock Kinneir?",
+          "answer": "Margaret Calvert / Calvert",
+          "hostNotes": [
+            "Their signs went up across Britain in the 1960s."
+          ]
+        },
+        {
+          "prompt": "Which Gestalt principle makes us see shapes close together as a group?",
+          "answer": "Proximity / law of proximity"
+        }
+      ]
+    },
+    "origins": {
+      "title": "Design deep cuts",
+      "difficulty": 3,
+      "hostIntro": "Who designed it, or what did they call it? We're going back to the origins of some familiar designs.",
+      "questions": [
+        {
+          "prompt": "In surface design, what level of continuity comes after curvature continuity, G2?",
+          "answer": "G3 / G3 continuity / continuous torsion / acceleration / curvature rate",
+          "hostNotes": [
+            "At G3, even the rate of change of curvature matches.",
+            "Designers use it for smooth joins on car bodies and hulls."
+          ]
+        },
+        {
+          "prompt": "Which Citroën mathematician devised a way to draw Bézier curves by repeatedly joining points?",
+          "answer": "Paul de Casteljau / de Casteljau",
+          "hostNotes": [
+            "His 1959 work stayed inside Citroën while Bézier published first."
+          ]
+        },
+        {
+          "prompt": "Which Irish modernist designed both the E-1027 house and its adjustable side table?",
+          "answer": "Eileen Gray / Gray",
+          "hostNotes": [
+            "She also designed the Transat chair."
+          ]
+        },
+        {
+          "prompt": "What did the Haas foundry call Helvetica when it launched in 1957?",
+          "answer": "Neue Haas Grotesk"
+        },
+        {
+          "prompt": "Which physicist gave his name to the stepped lens used in lighthouses and headlights?",
+          "answer": "Fresnel / Augustin-Jean Fresnel",
+          "hostNotes": [
+            "Concentric rings focus the light without the bulk of a solid lens."
+          ]
+        },
+        {
+          "prompt": "Which design duo turned experiments with moulded plywood leg splints into the LCW chair?",
+          "answer": "Charles and Ray Eames / Eames / Charles Eames / Ray Eames"
+        }
+      ]
+    }
   },
   "spares": {
     "hard": [
       {
-        "prompt": "Who founded the Bauhaus in Weimar in 1919?",
-        "answer": "Walter Gropius",
-        "hostNotes": [
-          "Standard design-history."
-        ]
+        "prompt": "Which Baghdad-born architect designed the MAXXI museum in Rome?",
+        "answer": "Zaha Hadid / Hadid"
       },
       {
-        "prompt": "Whose Baghdad museum was the first major work of Zaha Hadid built in the Middle East (2000–2010s)?",
-        "answer": "Zaha Hadid",
-        "hostNotes": [
-          "Also: Hadid",
-          "Spare person row (f)"
-        ],
-        "accept": [
-          "Hadid"
-        ]
-      },
-      {
-        "prompt": "Which designer pair’s LCW plywood chair came from their “leg splint” plywood experiments?",
-        "answer": "Charles and Ray Eames",
-        "hostNotes": [
-          "Also: Eames, Charles Eames, Ray Eames",
-          "Accept pair or either name with host judgment"
-        ],
-        "accept": [
-          "Eames",
-          "Charles Eames",
-          "Ray Eames"
-        ]
-      },
-      {
-        "prompt": "In Gestalt perception, what principle says nearby shapes read as one group?",
-        "answer": "Proximity",
-        "hostNotes": [
-          "Also: law of proximity",
-          "Differs from similarity or closure"
-        ],
-        "accept": [
-          "law of proximity"
-        ]
-      },
-      {
-        "prompt": "About 1.618…, what ratio name do designers cite for proportional grids?",
-        "answer": "Golden ratio",
-        "hostNotes": [
-          "Also: phi, φ",
-          "Overlaps geometry family TBD",
-          "fine as spare"
-        ],
-        "accept": [
-          "phi",
-          "φ"
-        ]
+        "prompt": "What ratio, roughly 1.618 to 1, do designers use for proportional grids?",
+        "answer": "Golden ratio / phi / φ"
       }
     ]
   }

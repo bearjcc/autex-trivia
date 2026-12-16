@@ -1,0 +1,285 @@
+{
+  "id": "carolina",
+  "sets": {
+    "words": {
+      "title": "Got to Be NC",
+      "difficulty": 1,
+      "hostIntro": "I'll give you a word you might hear in North Carolina. Tell me what you'd call it here in New Zealand.",
+      "questions": [
+        {
+          "prompt": "y’all",
+          "answer": "You [plural], youse, you guys, etc."
+        },
+        {
+          "prompt": "buggy",
+          "answer": "Shopping trolley / shopping cart"
+        },
+        {
+          "prompt": "pocketbook",
+          "answer": "Handbag / purse"
+        },
+        {
+          "prompt": "Coke",
+          "answer": "Fizzy drink, soft drink, soda, pop, lemonade",
+          "hostNotes": [
+            "Order a Coke down South and they might ask, 'What kind?'"
+          ]
+        },
+        {
+          "prompt": "sweet tea",
+          "answer": "Iced tea / sweet iced tea"
+        },
+        {
+          "prompt": "biscuit (breakfast)",
+          "answer": "Scone / savoury scone",
+          "hostNotes": [
+            "Think breakfast with gravy, not a sweet biscuit."
+          ]
+        }
+      ]
+    },
+    "phrases": {
+      "title": "Carolina sayings",
+      "difficulty": 2,
+      "hostIntro": "If someone in Carolina said this to you, what would they mean? Give me the Kiwi equivalent.",
+      "questions": [
+        {
+          "prompt": "cattywampus",
+          "answer": "Askew, crooked, kitty-corner, skew-whiff, on the skew"
+        },
+        {
+          "prompt": "a month of Sundays",
+          "answer": "A long time, ages, yonks, donkey’s years"
+        },
+        {
+          "prompt": "all the way, as in 'a burger all the way'",
+          "answer": "With everything, fully loaded, the works, all toppings and condiments",
+          "hostNotes": [
+            "On a Carolina hot dog, that's chilli, slaw, mustard and onions."
+          ]
+        },
+        {
+          "prompt": "hush puppy",
+          "answer": "Corn fritter / savoury corn fritter / deep-fried cornmeal ball",
+          "hostNotes": [
+            "A side dish at Carolina fish camps and barbecues."
+          ]
+        },
+        {
+          "prompt": "Get ’er done",
+          "answer": "Get it done / finish it / you got this / kia kaha",
+          "hostNotes": [
+            "Bear heard it in North Carolina as a cheer.",
+            "Larry the Cable Guy made it famous."
+          ]
+        },
+        {
+          "prompt": "fixin’ to",
+          "answer": "About to / going to / 'bout to",
+          "hostNotes": [
+            "You'll hear this across the American South."
+          ]
+        }
+      ]
+    },
+    "fake": {
+      "title": "Carolina or made up?",
+      "difficulty": 3,
+      "hostIntro": "Most of these are real Carolina words, sayings or foods. Write down the letter of the one we invented.",
+      "questions": [
+        {
+          "prompt": "Which one is made up?",
+          "answer": "chiggerfoot",
+          "options": [
+            "Tar Heel",
+            "chiggerfoot",
+            "no-see-um"
+          ],
+          "hostNotes": [
+            "A Tar Heel is a North Carolinian, hence UNC's team name.",
+            "A no-see-um is a tiny biting midge."
+          ]
+        },
+        {
+          "prompt": "Which term for heavy rain is made up?",
+          "answer": "ditch-slapper",
+          "options": [
+            "gully washer",
+            "frog strangler",
+            "ditch-slapper"
+          ],
+          "hostNotes": [
+            "A gully washer can wash a channel through a dirt road.",
+            "A frog strangler is another name for a downpour."
+          ]
+        },
+        {
+          "prompt": "Which one did we make up?",
+          "answer": "Bo-Grit pie",
+          "options": [
+            "It’s Bo Time",
+            "Bo-Berry Biscuit",
+            "Cheerwine",
+            "Cook Out tray",
+            "Bo-Grit pie"
+          ],
+          "hostNotes": [
+            "Bojangles started in Charlotte in 1977. Its slogan is \"It's Bo Time\".",
+            "Its Bo-Berry Biscuit is full of blueberries.",
+            "North Carolina's been drinking Cheerwine cherry soda since 1917.",
+            "A Cook Out tray is a combo meal."
+          ]
+        },
+        {
+          "prompt": "Which expression is made up?",
+          "answer": "tump sidewise",
+          "options": [
+            "might could",
+            "liked to",
+            "tump over",
+            "tump sidewise"
+          ],
+          "hostNotes": [
+            "'Might could' means 'might be able to'.",
+            "'I liked to faint' means 'I nearly fainted'.",
+            "To tump something over is to tip it over."
+          ]
+        },
+        {
+          "prompt": "Which Carolina word for food or a critter is made up?",
+          "answer": "slough kitten",
+          "options": [
+            "mudcat",
+            "crawdad",
+            "chow-chow",
+            "slough kitten"
+          ],
+          "hostNotes": [
+            "A mudcat is a catfish, sometimes used in fish stew.",
+            "A crawdad is a freshwater crayfish.",
+            "Chow-chow is a tangy relish."
+          ]
+        },
+        {
+          "prompt": "Which Carolina staple is made up?",
+          "answer": "boiled peanut butter",
+          "options": [
+            "livermush",
+            "pimento cheese",
+            "boiled peanuts",
+            "boiled peanut butter"
+          ],
+          "hostNotes": [
+            "Livermush is a North Carolina breakfast favourite.",
+            "Pimento cheese is a popular sandwich spread.",
+            "Roadside stalls sell boiled peanuts."
+          ]
+        }
+      ]
+    },
+    "places": {
+      "title": "In My Mind I'm Going to Carolina",
+      "difficulty": 1,
+      "hostIntro": "We're looking for the odd one out. Write its letter. We'll start with place names and finish with baseball logos.",
+      "questions": [
+        {
+          "prompt": "Which town in the Carolinas is fictional?",
+          "answer": "Mayberry",
+          "options": [
+            "Mooresville",
+            "Morrisville",
+            "Mayberry"
+          ],
+          "hostNotes": [
+            "Mount Airy inspired Mayberry in The Andy Griffith Show.",
+            "Mooresville is near Lake Norman.",
+            "Morrisville is in North Carolina's Research Triangle."
+          ]
+        },
+        {
+          "prompt": "Which town is in Maine rather than the Carolinas?",
+          "answer": "Blue Hill",
+          "options": [
+            "Rock Hill",
+            "Chapel Hill",
+            "Blue Hill"
+          ],
+          "hostNotes": [
+            "Rock Hill is in York County, South Carolina.",
+            "James Taylor grew up in Chapel Hill, home of UNC."
+          ]
+        },
+        {
+          "prompt": "Which name belongs to a place in Florida, not the Carolinas?",
+          "answer": "Okeechobee",
+          "options": [
+            "Occoneechee",
+            "Ocracoke",
+            "Okeechobee"
+          ],
+          "hostNotes": [
+            "Okeechobee is both a city and a lake in Florida.",
+            "Occoneechee Mountain is a state natural area in North Carolina.",
+            "Ocracoke is an island in the Outer Banks."
+          ]
+        },
+        {
+          "prompt": "Which one isn't a community in North Carolina?",
+          "answer": "Possum Kingdom",
+          "options": [
+            "Bat Cave",
+            "Lizard Lick",
+            "Possum Kingdom"
+          ],
+          "hostNotes": [
+            "Possum Kingdom Lake is a reservoir in Texas.",
+            "Bat Cave in Henderson County takes its name from a cave.",
+            "Lizard Lick is just east of Raleigh."
+          ]
+        },
+        {
+          "prompt": "Which one is outside the Carolinas?",
+          "answer": "Intercourse",
+          "options": [
+            "Middlesex",
+            "Climax",
+            "Intercourse"
+          ],
+          "hostNotes": [
+            "Intercourse is in Pennsylvania's Amish country.",
+            "Middlesex is in Nash County, North Carolina.",
+            "Climax is near Greensboro."
+          ]
+        },
+        {
+          "prompt": "Which Carolina baseball team is made up?",
+          "answer": "Piedmont Pelicans",
+          "options": [
+            {
+              "text": "Burlington Sock Puppets",
+              "image": "assets/teams/real/burlington-sock-puppets.png"
+            },
+            {
+              "text": "Hickory Crawdads",
+              "image": "assets/teams/real/hickory-crawdads.svg"
+            },
+            {
+              "text": "Asheville Tourists",
+              "image": "assets/teams/real/asheville-tourists.svg"
+            },
+            {
+              "text": "Piedmont Pelicans",
+              "image": "assets/teams/fake/piedmont-pelicans-marked.jpg"
+            }
+          ],
+          "hostNotes": [
+            "The Piedmont is real, but it's a long way inland for pelicans.",
+            "Burlington used to be a sock mill town.",
+            "Crawdads are freshwater crustaceans found in North Carolina.",
+            "The Asheville Tourists had their name before the town's tourism boom."
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,113 +1,99 @@
 {
   "id": "superlative-animals",
-  "title": "Superlative animals",
-  "stages": {
-    "s1": [
-      {
-        "prompt": "Fastest land animal",
-        "answer": "Cheetah"
-      },
-      {
-        "prompt": "Largest animal (by weight)",
-        "answer": "Blue whale"
-      },
-      {
-        "prompt": "Largest bird",
-        "answer": "Ostrich",
-        "hostNotes": [
-          "Extinct moa excluded by not-extinct rule"
-        ]
-      },
-      {
-        "prompt": "Longest mammal pregnancy",
-        "answer": "African elephant (~22 months)",
-        "hostNotes": [
-          "Must say mammal",
-          "frilled shark and alpine salamander can gestate 3+ years"
-        ]
-      },
-      {
-        "prompt": "Lightest mammal",
-        "answer": "Etruscan shrew (~2 g)",
-        "hostNotes": [
-          "Must say lightest",
-          "by length, bumblebee bat / Kitti's hog-nosed bat wins",
-          "decide whether shrew alone scores"
-        ]
-      },
-      {
-        "prompt": "Fastest marine animal (burst speed)",
-        "answer": "Sailfish",
-        "editorNotes": [
-          "Promoted from hard spares Dec 2026.",
-          "Promoted from hard spares Dec 2026"
-        ]
-      }
-    ],
-    "s2": [
-      {
-        "prompt": "Alpine parrot",
-        "answer": "Kea"
-      },
-      {
-        "prompt": "Heaviest parrot",
-        "answer": "Kākāpō",
-        "hostNotes": [
-          "Only flightless parrot"
-        ]
-      },
-      {
-        "prompt": "Has a third eye",
-        "answer": "Tuatara",
-        "hostNotes": [
-          "Not a lizard"
-        ]
-      },
-      {
-        "prompt": "Rarest dolphin",
-        "answer": "Māui dolphin",
-        "hostNotes": [
-          "Hector's subspecies"
-        ]
-      },
-      {
-        "prompt": "'God of ugly things'",
-        "answer": "Wētāpunga",
-        "hostNotes": [
-          "Curve ball"
-        ]
-      },
-      {
-        "prompt": "Only mammals that can fly",
-        "answer": "Bats",
-        "hostNotes": [
-          "Two native NZ species."
-        ],
-        "editorNotes": [
-          "Promoted from hard spares Dec 2026"
-        ]
-      }
-    ]
+  "sets": {
+    "records": {
+      "title": "Animal records",
+      "difficulty": 1,
+      "hostIntro": "Fastest, heaviest, longest. Name the animal that holds each record.",
+      "questions": [
+        {
+          "prompt": "Fastest land animal",
+          "answer": "Cheetah"
+        },
+        {
+          "prompt": "Heaviest animal",
+          "answer": "Blue whale"
+        },
+        {
+          "prompt": "Largest living bird",
+          "answer": "Ostrich"
+        },
+        {
+          "prompt": "Longest mammal pregnancy",
+          "answer": "African elephant / elephant",
+          "hostNotes": [
+            "Pregnancy lasts about 22 months.",
+            "Frilled sharks and alpine salamanders can take over three years."
+          ]
+        },
+        {
+          "prompt": "Lightest mammal",
+          "answer": "Etruscan shrew / shrew",
+          "hostNotes": [
+            "It weighs about two grams.",
+            "Kitti's hog-nosed bat, the bumblebee bat, is shorter."
+          ]
+        },
+        {
+          "prompt": "Which fish is often called the fastest swimmer in the ocean?",
+          "answer": "Sailfish / black marlin",
+          "hostNotes": [
+            "Their top speeds are disputed."
+          ]
+        }
+      ]
+    },
+    "wildlife": {
+      "title": "Wild New Zealand",
+      "difficulty": 2,
+      "hostIntro": "We're closer to home now. Name the animal from its unusual feature or claim to fame.",
+      "questions": [
+        {
+          "prompt": "New Zealand's alpine parrot",
+          "answer": "Kea"
+        },
+        {
+          "prompt": "Heaviest parrot",
+          "answer": "Kākāpō",
+          "hostNotes": [
+            "It's the only flightless parrot."
+          ]
+        },
+        {
+          "prompt": "Which New Zealand reptile has a third eye on top of its head?",
+          "answer": "Tuatara",
+          "hostNotes": [
+            "It looks like a lizard but belongs to a different order."
+          ]
+        },
+        {
+          "prompt": "New Zealand's rarest dolphin",
+          "answer": "Māui dolphin",
+          "hostNotes": [
+            "It's a subspecies of Hector's dolphin."
+          ]
+        },
+        {
+          "prompt": "Which giant wētā has a name often translated as 'god of ugly things'?",
+          "answer": "Wētāpunga / Wetapunga"
+        },
+        {
+          "prompt": "Only mammals capable of powered flight",
+          "answer": "Bats",
+          "hostNotes": [
+            "New Zealand has two surviving native species."
+          ]
+        }
+      ]
+    }
   },
   "spares": {
     "hard": [
       {
-        "prompt": "Fastest marine animal (reaches ~130 km/h in bursts)",
-        "answer": "Sailfish",
-        "hostNotes": [
-          "Accept black marlin in older texts",
-          "define marine"
-        ],
-        "accept": [
-          "black marlin"
-        ]
-      },
-      {
-        "prompt": "Most venomous snake (by LD₅₀ on mice)",
+        "prompt": "Most venomous snake by LD₅₀ in mice",
         "answer": "Inland taipan",
         "hostNotes": [
-          "Australian",
-          "room may guess funnel-web (spider)"
+          "It lives in inland Australia."
         ]
       },
       {
@@ -115,46 +101,20 @@
         "answer": "Komodo dragon"
       },
       {
-        "prompt": "Only mammals that can fly",
-        "answer": "Bats",
-        "hostNotes": [
-          "Global superlative echo",
-          "NZ has two native species"
-        ]
+        "prompt": "What lights up the cave ceilings at Waitomo?",
+        "answer": "Arachnocampa luminosa / glow-worm"
       },
       {
-        "prompt": "Glow-worm caves icon (North Island tourist caves)",
-        "answer": "Arachnocampa luminosa",
-        "hostNotes": [
-          "Accept glow-worm"
-        ],
-        "accept": [
-          "glow-worm"
-        ]
+        "prompt": "Which giant wētā ranks among the world's heaviest insects?",
+        "answer": "Wētāpunga / Wetapunga"
       },
       {
-        "prompt": "World's heaviest insect (giant wētā)",
-        "answer": "Wetapunga",
-        "hostNotes": [
-          "Accept wētāpunga if not on board"
-        ],
-        "accept": [
-          "wētāpunga"
-        ]
+        "prompt": "Name a native land mammal of New Zealand",
+        "answer": "Bat / long-tailed bat / short-tailed bat"
       },
       {
-        "prompt": "Native land mammal",
-        "answer": "Bats (long-tailed and short-tailed)",
-        "hostNotes": [
-          "Was board-03"
-        ]
-      },
-      {
-        "prompt": "Biggest egg for its body size",
-        "answer": "Kiwi",
-        "hostNotes": [
-          "Was board-05"
-        ]
+        "prompt": "Which flightless New Zealand bird lays an egg up to a fifth of its body weight?",
+        "answer": "Kiwi"
       }
     ]
   }

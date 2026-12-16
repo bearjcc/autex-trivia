@@ -1,210 +1,126 @@
 {
   "id": "sci-fi-on-screen",
-  "title": "Sci-fi on screen",
-  "stages": {
-    "s1": [
-      {
-        "prompt": "Wookiee co-pilot of the Millennium Falcon",
-        "answer": "Chewbacca"
-      },
-      {
-        "prompt": "Captain America's best friend",
-        "answer": "Bucky Barnes",
-        "accept": [
-          "Winter Soldier"
-        ],
-        "hostNotes": [
-          "Accept Winter Soldier"
-        ]
-      },
-      {
-        "prompt": "Catwoman's real name",
-        "answer": "Selina Kyle"
-      },
-      {
-        "prompt": "Desert planet in Dune",
-        "answer": "Arrakis",
-        "accept": [
-          "Dune"
-        ],
-        "hostNotes": [
-          "Accept Dune"
-        ]
-      },
-      {
-        "prompt": "Would fail a Voight-Kampff test",
-        "answer": "Replicant",
-        "accept": [
-          "android"
-        ],
-        "hostNotes": [
-          "Blade Runner",
-          "accept android (the novel's term)"
-        ]
-      },
-      {
-        "prompt": "Spacing Guild navigators' drug in Dune",
-        "answer": "Spice",
-        "accept": [
-          "melange"
-        ],
-        "hostNotes": [
-          "Also: melange"
-        ],
-        "editorNotes": [
-          "Promoted from hard spares Dec 2026"
-        ]
-      }
-    ],
-    "s2": [
-      {
-        "prompt": "Guided Frodo and Sam into Mordor",
-        "answer": "Gollum",
-        "accept": [
-          "Sméagol"
-        ],
-        "hostNotes": [
-          "Accept Sméagol"
-        ]
-      },
-      {
-        "prompt": "Elf queen played by Cate Blanchett",
-        "answer": "Galadriel",
-        "hostNotes": [
-          "Lord of the Rings"
-        ]
-      },
-      {
-        "prompt": "Kiwi vampire flatmate mockumentary",
-        "answer": "What We Do in the Shadows",
-        "hostNotes": [
-          "2014 film"
-        ]
-      },
-      {
-        "prompt": "Volcano that played Mount Doom",
-        "answer": "Mount Ngauruhoe",
-        "hostNotes": [
-          "Tongariro National Park"
-        ]
-      },
-      {
-        "prompt": "Wairarapa pinnacles in Return of the King (Paths of the Dead)",
-        "answer": "Putangirua Pinnacles",
-        "hostNotes": [
-          "Curve ball"
-        ]
-      },
-      {
-        "prompt": "Hobbit trilogy world première city (2012)",
-        "answer": "Wellington",
-        "hostNotes": [
-          "Red carpet on Courtenay Place."
-        ],
-        "editorNotes": [
-          "Promoted from hard spares Dec 2026"
-        ]
-      }
-    ]
+  "sets": {
+    "screen": {
+      "title": "Sci-fi on screen",
+      "difficulty": 1,
+      "hostIntro": "From the Millennium Falcon to the deserts of Dune, name the character, place or thing in the clue.",
+      "questions": [
+        {
+          "prompt": "Wookiee co-pilot of the Millennium Falcon",
+          "answer": "Chewbacca"
+        },
+        {
+          "prompt": "Captain America's best friend",
+          "answer": "Bucky Barnes / Winter Soldier"
+        },
+        {
+          "prompt": "Catwoman's real name",
+          "answer": "Selina Kyle"
+        },
+        {
+          "prompt": "Desert planet in Dune",
+          "answer": "Arrakis / Dune"
+        },
+        {
+          "prompt": "What is the Voight-Kampff test designed to detect in Blade Runner?",
+          "answer": "Replicant / android",
+          "hostNotes": [
+            "The novel calls them androids."
+          ]
+        },
+        {
+          "prompt": "Spacing Guild navigators' drug in Dune",
+          "answer": "Spice / melange"
+        }
+      ]
+    },
+    "kiwi": {
+      "title": "Made in New Zealand",
+      "difficulty": 2,
+      "hostIntro": "These films have a New Zealand connection. Name the character, film or real location I'm after.",
+      "questions": [
+        {
+          "prompt": "Guided Frodo and Sam into Mordor",
+          "answer": "Gollum / Sméagol"
+        },
+        {
+          "prompt": "Elf queen played by Cate Blanchett",
+          "answer": "Galadriel",
+          "hostNotes": [
+            "She plays the role in The Lord of the Rings."
+          ]
+        },
+        {
+          "prompt": "Kiwi vampire flatmate mockumentary",
+          "answer": "What We Do in the Shadows",
+          "hostNotes": [
+            "The film came out in 2014."
+          ]
+        },
+        {
+          "prompt": "Volcano that played Mount Doom",
+          "answer": "Mount Ngauruhoe",
+          "hostNotes": [
+            "It's in Tongariro National Park."
+          ]
+        },
+        {
+          "prompt": "Which Wairarapa pinnacles appear on the Paths of the Dead in The Return of the King?",
+          "answer": "Putangirua Pinnacles"
+        },
+        {
+          "prompt": "Which city hosted the world première of the first Hobbit film in 2012?",
+          "answer": "Wellington",
+          "hostNotes": [
+            "The red carpet ran along Courtenay Place."
+          ]
+        }
+      ]
+    }
   },
   "spares": {
     "hard": [
       {
-        "prompt": "Spacing Guild navigators' drug in Dune",
-        "answer": "Spice",
-        "hostNotes": [
-          "Accept melange"
-        ],
-        "accept": [
-          "melange"
-        ]
-      },
-      {
-        "prompt": "Number of rings of power forged by Celebrimbor (canonical count)",
+        "prompt": "How many Rings of Power did Celebrimbor forge for the Elves?",
         "answer": "Three",
         "hostNotes": [
-          "For Elves",
-          "trap: Twenty forged in total"
+          "There were twenty Rings of Power in all."
         ]
       },
       {
-        "prompt": "Name of the AI in 2001",
-        "answer": "HAL 9000",
-        "hostNotes": [
-          "Accept HAL"
-        ],
-        "accept": [
-          "HAL"
-        ]
+        "prompt": "Name the AI in 2001: A Space Odyssey",
+        "answer": "HAL 9000 / HAL"
       },
       {
-        "prompt": "Tongariro sidelit scrub where Isengard was built",
-        "answer": "Ohakune / Rangipo Desert",
-        "hostNotes": [
-          "Accept Rangipo",
-          "specialist LOTR location"
-        ],
-        "accept": [
-          "Rangipo"
-        ]
-      },
-      {
-        "prompt": "Hobbit trilogy world première city (2012)",
-        "answer": "Wellington",
-        "hostNotes": [
-          "Red carpet on Courtenay Place"
-        ]
+        "prompt": "Name a filming location near Mount Ruapehu used for Mordor",
+        "answer": "Ohakune / Rangipo Desert / Rangipo"
       }
     ],
     "easy": [
       {
         "prompt": "Two-Face's real name",
-        "answer": "Harvey Dent",
-        "hostNotes": [
-          "Do not say \"alter ego\", Two-Face is the alter ego"
-        ],
-        "editorNotes": [
-          "Swap-in for `sci-fi-fantasy-03` only if you rebalance the board"
-        ]
+        "answer": "Harvey Dent"
       },
       {
-        "prompt": "Town that's home to the Hobbiton set",
-        "answer": "Matamata",
-        "hostNotes": [
-          "Was made-in-nz-02",
-          "soft for high rungs"
-        ]
+        "prompt": "Which Waikato town is near the Hobbiton set?",
+        "answer": "Matamata"
       },
       {
         "prompt": "Coromandel sea arch in Narnia: Prince Caspian",
-        "answer": "Cathedral Cove",
-        "hostNotes": [
-          "Accept Te Whanganui-A-Hei"
-        ],
-        "accept": [
-          "Te Whanganui-A-Hei"
-        ]
+        "answer": "Cathedral Cove / Te Whanganui-A-Hei"
       },
       {
         "prompt": "Wellington company behind Avatar's effects",
-        "answer": "Wētā FX",
-        "hostNotes": [
-          "Was made-in-nz-04"
-        ]
+        "answer": "Wētā FX / Weta Digital"
       },
       {
         "prompt": "Wellington suburb housing Stone Street Studios",
-        "answer": "Miramar",
-        "hostNotes": [
-          "Was made-in-nz-05"
-        ]
+        "answer": "Miramar"
       },
       {
         "prompt": "Upper Hutt regional park that stood in for Rivendell",
-        "answer": "Kaitoke Regional Park",
-        "hostNotes": [
-          "Was made-in-nz-06"
-        ]
+        "answer": "Kaitoke Regional Park"
       }
     ]
   }

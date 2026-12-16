@@ -95,6 +95,7 @@ body.presenter-mode {
 }
 
 .presenter-answer-row {
+  max-width: 100%;
   display: flex;
   align-items: baseline;
   flex-wrap: wrap;
@@ -105,7 +106,8 @@ body.presenter-mode {
   margin: 0;
   color: var(--accent);
   font-family: var(--font-display);
-  font-size: 3.4rem;
+  font-size: min(3.4rem, 9vw);
+  overflow-wrap: anywhere;
   font-weight: 700;
   line-height: 1.02;
 }

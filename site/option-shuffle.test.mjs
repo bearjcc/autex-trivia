@@ -14,41 +14,34 @@ const OS = sandbox.globalThis.TriviaOptionShuffle;
 const { compileQuestion } = sandbox.globalThis.TriviaCompile;
 
 const sample = compileQuestion({
-  kind: 'pick-one',
-  lead: 'Which one is made up?',
-  options: [
-    { text: 'Tar Heel' },
-    { text: 'chiggerfoot' },
-    { text: 'no-see-um' },
-  ],
+  prompt: 'Which one is made up?',
+  options: ['Tar Heel', 'chiggerfoot', 'no-see-um'],
   answer: 'chiggerfoot',
 });
 
 test('answer letter matches correct option text after shuffle', () => {
   for (let seed = 1; seed < 80; seed++) {
-    const p = OS.presentPickQuestion(sample, 'carolinaese:s3', 0, seed);
-    const idx = p.spotOptions.findIndex((t) => OS.normText(t) === OS.normText('chiggerfoot'));
+    const p = OS.applyPresentation(sample, 'carolina:fake', 0, seed);
+    const idx = p.options.findIndex(({ text }) => OS.normText(text) === OS.normText('chiggerfoot'));
     assert.ok(idx >= 0);
-    assert.equal(p.answerLetter, 'ABCDEFGHIJ'[idx]);
-    assert.ok(p.answer.includes('chiggerfoot'));
+    assert.equal(p.correctIndex, idx);
+    assert.equal(p.answer, `${'ABC'[idx]}, chiggerfoot`);
   }
 });
 
 test('order is stable for the same session seed', () => {
-  const a = OS.presentPickQuestion(sample, 'carolinaese:s3', 0, 12345);
-  const b = OS.presentPickQuestion(sample, 'carolinaese:s3', 0, 12345);
-  assert.deepEqual(a.spotOptions, b.spotOptions);
-  assert.equal(a.answerLetter, b.answerLetter);
-  const c = OS.applyPresentation(sample, 'carolinaese:s3', 0, 12345);
-  assert.deepEqual(c.spotOptions, a.spotOptions);
+  const a = OS.applyPresentation(sample, 'carolina:fake', 0, 12345);
+  const b = OS.applyPresentation(sample, 'carolina:fake', 0, 12345);
+  assert.deepEqual(a.options, b.options);
+  assert.equal(a.correctIndex, b.correctIndex);
+  assert.deepEqual(sample.options.map(o => o.text), ['Tar Heel', 'chiggerfoot', 'no-see-um']);
 });
 
 test('order varies across session seeds', () => {
   const orders = new Set();
   for (let seed = 1; seed <= 40; seed++) {
-    OS._clearCache();
-    const p = OS.presentPickQuestion(sample, 'carolinaese:s3', 0, seed);
-    orders.add(p.spotOptions.join('|'));
+    const p = OS.applyPresentation(sample, 'carolina:fake', 0, seed);
+    orders.add(p.options.map(o => o.text).join('|'));
   }
   assert.ok(orders.size >= 3, 'expected varied slot orders across seeds');
 });
@@ -56,21 +49,19 @@ test('order varies across session seeds', () => {
 test('different question indices get independent shuffles', () => {
   const seen = new Set();
   for (let qIndex = 0; qIndex < 6; qIndex++) {
-    OS._clearCache();
-    const p = OS.presentPickQuestion(sample, 'carolinaese:s3', qIndex, 424242);
-    seen.add(p.spotOptions.join('|'));
+    const p = OS.applyPresentation(sample, 'carolina:fake', qIndex, 424242);
+    seen.add(p.options.map(o => o.text).join('|'));
   }
   assert.ok(seen.size >= 2, 'expected more than one order across question indices');
 });
 
-test('applyPresentation preserves kind and pairs images with shuffled options', () => {
-  const textPresented = OS.applyPresentation(sample, 'carolinaese:s3', 0, 99);
-  assert.equal(textPresented.kind, 'pick-one');
+test('applyPresentation preserves prompts and pairs images with shuffled options', () => {
+  const textPresented = OS.applyPresentation(sample, 'carolina:fake', 0, 99);
+  assert.equal(textPresented.prompt, sample.prompt);
   assert.match(textPresented.answer, /^[A-C], chiggerfoot$/);
 
   const logoSample = compileQuestion({
-    kind: 'spot-the-fake',
-    lead: 'Which team is fake?',
+    prompt: 'Which team is fake?',
     options: [
       { text: 'One', image: 'img/1.png' },
       { text: 'Two', image: 'img/2.png' },
@@ -78,13 +69,13 @@ test('applyPresentation preserves kind and pairs images with shuffled options', 
     ],
     answer: 'Two',
   });
-  const logoPresented = OS.applyPresentation(logoSample, 'carolina-places:s1', 5, 99);
-  assert.equal(logoPresented.kind, 'spot-the-fake');
+  const logoPresented = OS.applyPresentation(logoSample, 'carolina:places', 5, 99);
+  assert.equal(logoPresented.prompt, logoSample.prompt);
   const expectedImage = { One: 'img/1.png', Two: 'img/2.png', Three: 'img/3.png' };
-  logoPresented.spotOptions.forEach((text, i) => {
-    assert.equal(logoPresented.spotImages[i], expectedImage[text]);
+  logoPresented.options.forEach(({ text, image }) => {
+    assert.equal(image, expectedImage[text]);
   });
-  const twoIdx = logoPresented.spotOptions.indexOf('Two');
-  assert.equal(logoPresented.answerLetter, 'ABC'[twoIdx]);
+  const twoIdx = logoPresented.options.findIndex(o => o.text === 'Two');
+  assert.equal(logoPresented.correctIndex, twoIdx);
   assert.equal(logoPresented.answer, `${'ABC'[twoIdx]}, Two`);
 });

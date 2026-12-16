@@ -1,41 +1,25 @@
 #!/usr/bin/env node
-/**
- * Play through board + one stage per category (question + answer reveal).
- * Run: python3 -m http.server 8777 (repo root), then node site/e2e-full-game.mjs
- */
+/** Play the entire bank from one board, including refills, answers and scoring. */
+import assert from 'node:assert/strict';
 import { chromium } from 'playwright';
 import {
-  DEFAULT_BASE as BASE,
-  STORAGE_KEY as KEY,
+  checkHiddenAnswer,
   launchOptions,
   loadCompiledBank,
+  loadShuffleDeal,
   makeProgress,
-  makeSession,
+  readProgress,
+  seedPage,
 } from './test-helpers.mjs';
 
 const { DATA } = loadCompiledBank();
-const launchOpts = launchOptions();
-
-function freshProgress() {
-  return makeProgress(DATA, {
-    teams: [{ id: 't1', name: 'Team A' }, { id: 't2', name: 'Team B' }],
-    revealed: Array(9).fill(false),
-    openingRevealDone: false,
-    openingNext: 0,
-  });
-}
-
-async function key(page, k) {
-  await page.keyboard.press(k);
-  await page.waitForTimeout(80);
-}
-
-const browser = await chromium.launch(launchOpts);
-const context = await browser.newContext({ viewport: { width: 1280, height: 720 } });
-const page = await context.newPage();
+const SD = loadShuffleDeal();
+const stageKeys = Object.keys(DATA.stages).sort();
+const browser = await chromium.launch(launchOptions());
+const page = await browser.newPage({ viewport: { width: 1280, height: 720 }, reducedMotion: 'reduce' });
 const consoleErrors = [];
 page.on('console', (msg) => {
-  if (msg.type() === 'error') consoleErrors.push(msg.text());
+  if (msg.type() === 'error' && !msg.location().url.includes('favicon')) consoleErrors.push(msg.text());
 });
 page.on('pageerror', (e) => consoleErrors.push(String(e)));
 page.on('requestfailed', (req) => {
@@ -43,129 +27,106 @@ page.on('requestfailed', (req) => {
   if (!u.includes('favicon')) consoleErrors.push(`request failed: ${u}`);
 });
 
-const errors = [];
+const next = () => page.keyboard.press('Space');
+let shuffled = false;
 
-async function goFresh() {
-  await page.goto(BASE, { waitUntil: 'networkidle' });
-  await page.evaluate(
-    ({ key, payload }) => localStorage.setItem(key, JSON.stringify(payload)),
-    { key: KEY, payload: freshProgress() },
-  );
-  await page.goto(`${BASE}?e2e=${Date.now()}`, { waitUntil: 'networkidle' });
-  await page.waitForFunction(() => window.TRIVIA_DATA && document.querySelector('.grid'));
-}
-
-await goFresh();
-
-// Reveal all tiles
-for (let i = 0; i < 12; i++) {
-  await key(page, ' ');
-  const done = await page.evaluate(() => {
-    const tiles = document.querySelectorAll('.tile--filled:not(:disabled)');
-    return tiles.length >= 1 && !document.querySelector('.tile--blank:not(.tile--landing)');
-  });
-  if (done) break;
-}
-
-const stageKeys = Object.keys(DATA.stages).sort();
-for (const stageKey of stageKeys) {
-  const st = DATA.stages[stageKey];
-  await page.evaluate(
-    ({ key, stageKey, stLabel }) => {
-      const slots = Array(9).fill(null);
-      slots[0] = stageKey;
-      const payload = JSON.parse(localStorage.getItem(key));
-      payload.slots = slots;
-      payload.pool = [];
-      payload.revealed = Array(9).fill(true);
-      payload.openingRevealDone = true;
-      payload.session = null;
-      payload.shuffleRoulette = null;
-      localStorage.setItem(key, JSON.stringify(payload));
-    },
-    { key: KEY, stageKey, stLabel: st.tileLabel },
-  );
-  await page.reload({ waitUntil: 'networkidle' });
-  await page.waitForFunction(() => window.TRIVIA_DATA);
-
-  await page.evaluate(
-    ({ key, sess }) => {
-      const p = JSON.parse(localStorage.getItem(key));
-      p.session = sess;
-      localStorage.setItem(key, JSON.stringify(p));
-    },
-    { key: KEY, sess: makeSession(stageKey, { phase: 'intro' }) },
-  );
-  await page.reload({ waitUntil: 'networkidle' });
-  await page.waitForSelector('.intro-title', { timeout: 10000 });
-  await key(page, ' '); // intro -> q0
-
-  async function advanceToScores(maxPresses) {
-    for (let i = 0; i < maxPresses; i++) {
-      if (await page.$('.scores-table')) return true;
-      await key(page, ' ');
-      await page.waitForTimeout(60);
+async function playSet(stage) {
+  const { key, questions, tileLabel, difficulty } = stage;
+  assert.equal(await page.locator('.intro-title').textContent(), tileLabel);
+  assert.equal(await page.locator('.intro-body .difficulty-pip').count(), difficulty);
+  await next();
+  const orders = [];
+  for (const [i, q] of questions.entries()) {
+    const { labels } = await checkHiddenAnswer(page, q);
+    orders.push(labels);
+    if (labels.some((label, j) => label.slice(3) !== q.options[j].text)) shuffled = true;
+    if (key === 'carolina:fake' && i === 2) {
+      const before = await readProgress(page);
+      await page.reload({ waitUntil: 'networkidle' });
+      assert.deepEqual(await readProgress(page), before, 'Saved game changed on reload');
+      assert.deepEqual((await checkHiddenAnswer(page, q)).labels, labels, 'Options changed on reload');
     }
-    return false;
+    if (q.image) {
+      assert.ok((await page.locator('.hero-img').getAttribute('src')).endsWith(q.image));
+    }
+    if (q.options?.every((o) => o.image)) {
+      const logos = page.locator('.team-logo-slot img');
+      for (const [index, label] of labels.entries()) {
+        assert.equal(await logos.count(), index);
+        await next();
+        const option = q.options.find((o) => o.text === label.slice(3));
+        assert.ok((await logos.nth(index).getAttribute('src')).endsWith(option.image));
+      }
+      assert.deepEqual((await checkHiddenAnswer(page, q)).labels, labels);
+    }
+    await next();
   }
 
-  const presses = 6 * st.questions.length * 3 + 12;
-  if (!(await advanceToScores(presses))) {
-    errors.push(`${stageKey}: expected scores screen after category`);
-  } else {
-    await key(page, ' ');
-    await page.waitForSelector('.grid', { timeout: 8000 });
+  for (const [i, q] of questions.entries()) {
+    const { labels, correct } = await checkHiddenAnswer(page, q);
+    assert.deepEqual(labels, orders[i], `${key} question ${i + 1}: option order changed`);
+    await next();
+    if (q.options) {
+      assert.deepEqual(await page.locator('.pick-build-correct').allTextContents(), [correct]);
+      assert.equal(await page.locator('.pick-build-dim').count(), labels.length - 1);
+    } else {
+      assert.equal(await page.locator('.answer-reveal').textContent(), q.answer);
+      const fits = await page.locator('.question-body').evaluate((body) => {
+        const answer = body.querySelector('.answer-reveal').getBoundingClientRect();
+        const clue = body.querySelector('.hero-img, .question-prompt-block');
+        return answer.bottom <= body.getBoundingClientRect().bottom + 1
+          && answer.top >= clue.getBoundingClientRect().bottom - 1;
+      });
+      assert.ok(fits, `${key} q${i + 1}: answer overlaps the clue or runs off screen`);
+    }
+    await next();
   }
+  await page.locator('.scores-table').waitFor();
+  await next();
+  await page.locator('.grid').waitFor();
 }
 
-// localStorage survives reload
-await goFresh();
-await page.evaluate(() => {
-  const p = JSON.parse(localStorage.getItem('autex-trivia-host-v1'));
-  p.openingRevealDone = true;
-  p.revealed = Array(9).fill(true);
-  p.session = {
-    slotIndex: 0,
-    stageKey: Object.keys(window.TRIVIA_DATA.stages)[0],
-    phase: 'question',
-    qIndex: 2,
-    answerIndex: 0,
-    answerReveal: 0,
-  };
-  localStorage.setItem('autex-trivia-host-v1', JSON.stringify(p));
-});
-await page.reload({ waitUntil: 'networkidle' });
-const survived = await page.evaluate(() => {
-  const p = JSON.parse(localStorage.getItem('autex-trivia-host-v1'));
-  return p.session?.qIndex === 2;
-});
-if (!survived) errors.push('localStorage session did not survive reload');
+try {
+  await seedPage(page, makeProgress(DATA, {
+    teams: [{ id: 't1', name: 'Team A' }, { id: 't2', name: 'Team B' }],
+    revealed: Array(DATA.gridSize).fill(false),
+    openingRevealDone: false,
+    openingNext: 0,
+  }));
+  assert.ok(await page.evaluate(async () => {
+    const css = document.querySelector('link[href*="site/style.css"]');
+    const base = new URL('../', css.href).pathname;
+    return base === window.TRIVIA_REPO_BASE && (await fetch(`${base}data/categories.json`)).ok;
+  }), 'repoBase + categories.json fetch failed');
+  for (let i = 0; i < DATA.gridSize; i++) {
+    await next();
+    await page.locator('.tile--filled').nth(i).waitFor();
+  }
 
-// GitHub Pages project sites serve at /autex-trivia/ — repoBase() derives from style.css href.
-const baseOk = await page.evaluate(async () => {
-  const link = document.querySelector('link[href*="site/style.css"]');
-  if (!link) return false;
-  const u = new URL(link.href, location.href);
-  const base = u.pathname.replace(/site\/style\.css.*/, '');
-  const res = await fetch(`${base}data/categories.json`);
-  return res.ok;
-});
-if (!baseOk) errors.push('repoBase + categories.json fetch failed');
-
-await browser.close();
-
-const badConsole = consoleErrors.filter(
-  (m) =>
-    !/favicon/i.test(m) &&
-    !/404.*File not found/i.test(m) &&
-    !/404 \(Not Found\)/i.test(m),
-);
-if (badConsole.length) {
-  errors.push('Console errors:\n' + badConsole.slice(0, 20).join('\n'));
+  let progress = await readProgress(page);
+  for (let i = 0; i < stageKeys.length; i++) {
+    const { slots, pool, playedStages } = progress;
+    assert.ok(SD.boardIsValid([...slots, ...pool], playedStages, DATA.stages));
+    const slot = slots.findIndex(Boolean);
+    assert.notEqual(slot, -1, `Board empty after ${i} sets`);
+    const stage = DATA.stages[slots[slot]];
+    const tile = page.locator('.tile').nth(slot);
+    assert.equal(await tile.locator('.difficulty-pip').count(), stage.difficulty);
+    await tile.click();
+    await playSet(stage);
+    progress = await readProgress(page);
+    assert.equal(progress.playedStages[stage.key], true);
+    assert.equal(progress.rounds[i].stageKey, stage.key);
+    if (progress.pendingRevealSlot !== null) {
+      await next();
+      await page.locator('.tile--filled:not(:disabled)').first().waitFor();
+    }
+  }
+  assert.deepEqual(Object.keys(progress.playedStages).sort(), stageKeys);
+  assert.deepEqual([...progress.slots, ...progress.pool].filter(Boolean), []);
+  assert.ok(shuffled, 'No choice order differed from the bank');
+  assert.deepEqual(consoleErrors, []);
+} finally {
+  await browser.close();
 }
-
-if (errors.length) {
-  console.error('e2e-full-game FAILED:\n' + errors.join('\n'));
-  process.exit(1);
-}
-console.log(`e2e-full-game: OK (${stageKeys.length} stages)`);
+console.log(`e2e-full-game: OK (${stageKeys.length} sets)`);

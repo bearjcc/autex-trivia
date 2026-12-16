@@ -1,157 +1,140 @@
 {
   "id": "named-in-honour",
-  "title": "Named in honour",
-  "stages": {
-    "s1": [
-      {
-        "prompt": "SI unit of force",
-        "answer": "Newton"
-      },
-      {
-        "prompt": "Strait between NZ's main islands",
-        "answer": "Cook Strait"
-      },
-      {
-        "prompt": "Snack named after an earl",
-        "answer": "Sandwich"
-      },
-      {
-        "prompt": "Programming language named after the first programmer",
-        "answer": "Ada"
-      },
-      {
-        "prompt": "Element 109, named after a physicist who helped discover nuclear fission",
-        "answer": "Meitnerium",
-        "hostNotes": [
-          "Curve ball"
-        ]
-      },
-      {
-        "prompt": "Meringue dessert named after a Russian ballerina",
-        "answer": "Pavlova",
-        "editorNotes": [
-          "Promoted from Stage 1 cut spares Dec 2026.",
-          "Promoted from Stage 1 cut spares Dec 2026"
-        ]
-      }
-    ],
-    "s2": [
-      {
-        "prompt": "Mocktail of ginger ale and grenadine",
-        "answer": "Shirley Temple"
-      },
-      {
-        "prompt": "Africa's largest lake",
-        "answer": "Queen Victoria",
-        "accept": [
-          "Lake Victoria"
-        ],
-        "hostNotes": [
-          "Accept Lake Victoria as the place"
-        ]
-      },
-      {
-        "prompt": "Sound the Interislander sails through to Picton",
-        "answer": "Queen Charlotte",
-        "hostNotes": [
-          "Queen Charlotte Sound"
-        ]
-      },
-      {
-        "prompt": "1850s women's trousers worn under a skirt",
-        "answer": "Amelia Bloomer",
-        "hostNotes": [
-          "Bloomers"
-        ]
-      },
-      {
-        "prompt": "Raised-dot writing system for touch reading",
-        "answer": "Louis Braille",
-        "hostNotes": [
-          "Curve ball · Wikipedia – Louis Braille"
-        ]
-      },
-      {
-        "prompt": "NASA's newest flagship space telescope",
-        "answer": "Nancy Grace Roman",
-        "hostNotes": [
-          "Roman Space Telescope."
-        ],
-        "editorNotes": [
-          "Promoted from hard spares Dec 2026"
-        ]
-      }
-    ],
-    "s3": [
-      {
-        "prompt": "The acoustics unit sabin measures absorption: one metric sabin equals one square metre of perfectly absorbing surface; the imperial sabin uses one square foot, named for whom?",
-        "answer": "Wallace Sabine",
-        "accept": [
-          "Sabine",
-          "Wallace Clement Sabine"
-        ],
-        "hostNotes": [
-          "Also: Sabine, Wallace Clement Sabine",
-          "Father of architectural acoustics (Harvard, 1890s, )",
-          "sabin = absorption of one unit area of open window Not NRC"
-        ]
-      },
-      {
-        "prompt": "The non-SI radioactivity unit curie (3.7×10¹⁰ disintegrations per second) was named at the 1910 International Congress of Radiology, for whom?",
-        "answer": "Curie",
-        "hostNotes": [
-          "Accept: Curie, Marie Curie, Pierre Curie, the Curies (any listed form scores)",
-          "The 1910 Congress voted the name in honour of Pierre Curie",
-          "Marie was present many later accounts treat the unit as memorialising both,"
-        ]
-      },
-      {
-        "prompt": "The bel and decibel used in acoustics and audio are named for which telephone inventor?",
-        "answer": "Alexander Graham Bell",
-        "accept": [
-          "Bell"
-        ],
-        "hostNotes": [
-          "Also: Bell. Bel = log₁₀ power ratio",
-          "decibel = one tenth of a bel."
-        ]
-      },
-      {
-        "prompt": "The Apgar score (0–10) given to newborns minutes after birth honours which American anaesthesiologist?",
-        "answer": "Virginia Apgar",
-        "accept": [
-          "Apgar"
-        ],
-        "hostNotes": [
-          "Also: Apgar",
-          "Obstetric quick assessment, 1952."
-        ]
-      },
-      {
-        "prompt": "ESA’s ExoMars rover, built for Mars drilling, is named for which crystallographer whose Photo 51 helped reveal DNA’s structure?",
-        "answer": "Rosalind Franklin",
-        "accept": [
-          "Franklin"
-        ],
-        "hostNotes": [
-          "Also: Franklin. ESA ExoMars Rosalind Franklin rover",
-          "overlaps theme with hard spare but distinct prompt. ESA – ExoMars"
-        ]
-      },
-      {
-        "prompt": "Which British surveyor-general of India is the world's highest peak named after?",
-        "answer": "George Everest",
-        "accept": [
-          "Everest"
-        ],
-        "hostNotes": [
-          "Peak English name is Mount Everest",
-          "This clue asks for the surveyor, not the mountain"
-        ],
-        "editorNotes": [
-          "Promoted from hard spares Dec 2026"
-        ]
-      }
-    ]
+  "sets": {
+    "things": {
+      "title": "Named in honour",
+      "difficulty": 1,
+      "hostIntro": "Each answer takes its name from a person. I want the thing named after them.",
+      "questions": [
+        {
+          "prompt": "SI unit of force",
+          "answer": "Newton",
+          "hostNotes": [
+            "Named after Isaac Newton."
+          ]
+        },
+        {
+          "prompt": "Strait between NZ's main islands",
+          "answer": "Cook Strait",
+          "hostNotes": [
+            "Named after Captain James Cook."
+          ]
+        },
+        {
+          "prompt": "Snack named after an earl",
+          "answer": "Sandwich",
+          "hostNotes": [
+            "John Montagu was the fourth Earl of Sandwich."
+          ]
+        },
+        {
+          "prompt": "Programming language named after the woman often called the first computer programmer",
+          "answer": "Ada",
+          "hostNotes": [
+            "Ada Lovelace wrote an algorithm for Babbage's Analytical Engine."
+          ]
+        },
+        {
+          "prompt": "Element 109, named after the physicist who helped explain nuclear fission",
+          "answer": "Meitnerium",
+          "hostNotes": [
+            "The physicist was Lise Meitner."
+          ]
+        },
+        {
+          "prompt": "Meringue dessert named after a Russian ballerina",
+          "answer": "Pavlova",
+          "hostNotes": [
+            "The ballerina was Anna Pavlova."
+          ]
+        }
+      ]
+    },
+    "people": {
+      "title": "Who was it named for?",
+      "difficulty": 2,
+      "hostIntro": "From a drink to a telescope, each of these is named after someone. Tell me who.",
+      "questions": [
+        {
+          "prompt": "Which child star gave her name to a mocktail of ginger ale and grenadine?",
+          "answer": "Shirley Temple"
+        },
+        {
+          "prompt": "Which queen gave her name to Africa's largest lake?",
+          "answer": "Queen Victoria / Lake Victoria"
+        },
+        {
+          "prompt": "Who gave her name to the sound the Interislander sails through to Picton?",
+          "answer": "Queen Charlotte / Queen Charlotte Sound"
+        },
+        {
+          "prompt": "Who gave her name to the loose trousers women wore under skirts in the 1850s?",
+          "answer": "Amelia Bloomer / Bloomer / bloomers"
+        },
+        {
+          "prompt": "Who gave his name to the system of raised dots read by touch?",
+          "answer": "Louis Braille / Braille"
+        },
+        {
+          "prompt": "Which astronomer gave her name to NASA's wide-field infrared space telescope?",
+          "answer": "Nancy Grace Roman / Roman / Roman Space Telescope"
+        }
+      ]
+    },
+    "science": {
+      "title": "Names in science",
+      "difficulty": 3,
+      "hostIntro": "These names turn up on units, tests and even a mountain. Who did they honour?",
+      "questions": [
+        {
+          "prompt": "Who is the sabin, a unit of sound absorption, named after?",
+          "answer": "Wallace Sabine / Sabine / Wallace Clement Sabine",
+          "hostNotes": [
+            "He pioneered architectural acoustics at Harvard in the 1890s.",
+            "A square metre of open window absorbs one metric sabin.",
+            "The imperial version uses a square foot."
+          ]
+        },
+        {
+          "prompt": "Who was the curie, a unit of radioactivity, named after?",
+          "answer": "Curie / Marie Curie / Pierre Curie / the Curies",
+          "hostNotes": [
+            "The 1910 congress honoured Pierre. Marie was there.",
+            "Later accounts often credit them both.",
+            "One curie is 37 billion decays per second."
+          ]
+        },
+        {
+          "prompt": "Which telephone inventor gave his name to the bel and the decibel?",
+          "answer": "Alexander Graham Bell / Bell",
+          "hostNotes": [
+            "A decibel is a tenth of a bel."
+          ]
+        },
+        {
+          "prompt": "Which American anaesthesiologist devised the Apgar score for newborns?",
+          "answer": "Virginia Apgar / Apgar",
+          "hostNotes": [
+            "She introduced the ten-point check in 1952.",
+            "Babies are usually checked one and five minutes after birth."
+          ]
+        },
+        {
+          "prompt": "Which crystallographer gave her name to the European Space Agency's ExoMars rover?",
+          "answer": "Rosalind Franklin / Franklin",
+          "hostNotes": [
+            "Her team's Photo 51 helped reveal the structure of DNA.",
+            "The rover is designed to drill beneath the surface of Mars."
+          ]
+        },
+        {
+          "prompt": "Which surveyor-general of India was the world's highest mountain named after?",
+          "answer": "George Everest / Everest",
+          "hostNotes": [
+            "His successor proposed the name Mount Everest."
+          ]
+        }
+      ]
+    }
   }
 }

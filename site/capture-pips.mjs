@@ -1,9 +1,9 @@
 import { chromium } from 'playwright';
 import { readFileSync } from 'node:fs';
+import { launchOptions, loadCompiledBank, makeProgress, seedPage } from './test-helpers.mjs';
 
-const KEY = 'autex-trivia-host-v1';
-const BASE = 'http://127.0.0.1:8777/index.html';
-const STORE = '/cursor/stores/self';
+const STORE = process.argv[2] || '/cursor/stores/self';
+const { DATA } = loadCompiledBank();
 
 const legit = JSON.parse(
   readFileSync(new URL('../tools/pips-screenshot-seed.json', import.meta.url), 'utf8'),
@@ -14,29 +14,7 @@ const teams = [
   { id: 't2', name: 'Wolves' },
 ];
 
-function baseProgress(overrides = {}) {
-  return {
-    slots: legit.slots,
-    pool: legit.pool,
-    playedStages: legit.playedStages,
-    teams,
-    teamsReady: true,
-    rounds: [],
-    archives: [],
-    questionReveals: {},
-    revealed: Array(9).fill(true),
-    openingRevealDone: true,
-    openingNext: 9,
-    pendingRevealSlot: null,
-    splashSlot: null,
-    splashTitle: null,
-    shuffleRoulette: null,
-    optionSessionSeed: 0xcafebabe,
-    nightStartedAt: Date.now() - 5 * 60000,
-    session: null,
-    ...overrides,
-  };
-}
+const board = makeProgress(DATA, { ...legit, teams });
 
 async function assertBoardLayout(page) {
   const fail = await page.evaluate(() => {
@@ -64,13 +42,8 @@ async function assertBoardLayout(page) {
 }
 
 async function seedAndShot(page, name, payload, waitSel) {
-  await page.evaluate(
-    ({ key, payload }) => localStorage.setItem(key, JSON.stringify(payload)),
-    { key: KEY, payload },
-  );
-  await page.goto(`${BASE}?shot=${name}&t=${Date.now()}`, { waitUntil: 'networkidle' });
-  await page.waitForFunction(() => window.TRIVIA_DATA);
-  if (waitSel) await page.waitForSelector(waitSel, { timeout: 15000 });
+  await seedPage(page, payload);
+  await page.waitForSelector(waitSel, { timeout: 15000 });
   await page.waitForFunction(
     () => Boolean(document.querySelector('.grid--9')?.dataset?.tileLabelFontPx),
     undefined,
@@ -81,26 +54,26 @@ async function seedAndShot(page, name, payload, waitSel) {
   await page.screenshot({ path: `${STORE}/pips_${name}_1280x720.png`, scale: 'css' });
 }
 
-const browser = await chromium.launch();
+const browser = await chromium.launch(launchOptions());
 const context = await browser.newContext({ viewport: { width: 1280, height: 720 } });
 const page = await context.newPage();
-await page.goto(BASE, { waitUntil: 'networkidle' });
-
-await seedAndShot(page, 'grid', baseProgress(), '.tile-label-slot');
+await seedAndShot(page, 'grid', board, '.tile-label-slot');
 const schedule = [0, 1, 2, 3, 4, 5, 6, 7, 8, 1, 2, 3, 4, 5, 7];
+const targetSlot = schedule.at(-1);
 await seedAndShot(
   page,
   'roulette',
-  baseProgress({
+  {
+    ...board,
     shuffleRoulette: {
       phase: 'roulette',
-      targetSlot: 7,
-      targetStageKey: 'carolinaese:s3',
+      targetSlot,
+      targetStageKey: board.slots[targetSlot],
       schedule,
       step: 12,
       highlight: schedule[11],
     },
-  }),
+  },
   '.tile--roulette',
 );
 

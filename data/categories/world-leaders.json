@@ -1,138 +1,131 @@
 {
   "id": "world-leaders",
-  "title": "World leaders",
-  "stages": {
-    "s1": [
-      {
-        "prompt": "Vladimir Putin",
-        "answer": "Russia (President)"
-      },
-      {
-        "prompt": "Volodymyr Zelensky",
-        "answer": "Ukraine (President)"
-      },
-      {
-        "prompt": "Giorgia Meloni",
-        "answer": "Italy (Prime Minister)",
-        "hostNotes": [
-          "First woman in the role"
-        ]
-      },
-      {
-        "prompt": "Pope Leo XIV",
-        "answer": "Vatican City (Pope)",
-        "hostNotes": [
-          "C→L: accept Leo XIV"
-        ]
-      },
-      {
-        "prompt": "Claudia Sheinbaum",
-        "answer": "Mexico (President)",
-        "hostNotes": [
-          "Curve ball: Mexico's first female president"
-        ]
-      },
-      {
-        "prompt": "Anthony Albanese",
-        "answer": "Australia (Prime Minister)",
-        "hostNotes": [
-          "m"
-        ],
-        "editorNotes": [
-          "promoted from hard spares Dec 2026",
-          "promoted from hard spares Dec 2026. Recheck incumbent before play"
-        ]
-      }
-    ],
-    "s2": [
-      {
-        "prompt": "Russia president",
-        "answer": "Vladimir Putin"
-      },
-      {
-        "prompt": "Ukraine president",
-        "answer": "Volodymyr Zelensky"
-      },
-      {
-        "prompt": "Italy prime minister",
-        "answer": "Giorgia Meloni",
-        "hostNotes": [
-          "First woman in the role"
-        ]
-      },
-      {
-        "prompt": "Vatican City pope",
-        "answer": "Pope Leo XIV",
-        "hostNotes": [
-          "C→L: accept Leo XIV"
-        ]
-      },
-      {
-        "prompt": "Mexico president",
-        "answer": "Claudia Sheinbaum",
-        "hostNotes": [
-          "Curve ball: Mexico's first female president"
-        ]
-      },
-      {
-        "prompt": "Australia prime minister",
-        "answer": "Anthony Albanese",
-        "hostNotes": [
-          "m"
-        ],
-        "editorNotes": [
-          "promoted from hard spares Dec 2026",
-          "promoted from hard spares Dec 2026. Recheck incumbent before play"
-        ]
-      }
-    ],
-    "s3": [
-      {
-        "prompt": "Nayib Bukele",
-        "answer": "El Salvador (President)",
-        "hostNotes": [
-          "Wikipedia – Nayib Bukele"
-        ]
-      },
-      {
-        "prompt": "Mette Frederiksen",
-        "answer": "Denmark (Prime Minister)",
-        "hostNotes": [
-          "f"
-        ]
-      },
-      {
-        "prompt": "Mark Carney",
-        "answer": "Canada (Prime Minister)",
-        "hostNotes": [
-          "PM from 2026. GitHub SamuelmdLow/Mark-Carney-Tracker (May 2026)",
-          "was Trudeau."
-        ]
-      },
-      {
-        "prompt": "Andy Burnham",
-        "answer": "United Kingdom (Prime Minister)",
-        "hostNotes": [
-          "PM from 20 Jul 2026 (succeeded Keir Starmer). gov.uk ministers list",
-          "BBC Jul 2026."
-        ]
-      },
-      {
-        "prompt": "Sanae Takaichi",
-        "answer": "Japan (Prime Minister)",
-        "hostNotes": [
-          "f. Reuters 21 Nov 2025",
-          "Asahi 22 Nov 2025 (PM)."
-        ]
-      },
-      {
-        "prompt": "Ulf Kristersson",
-        "answer": "Sweden (Prime Minister)",
-        "hostNotes": [
-          "m. PM since Tidö coalition (election Sep 2026)",
-          "Riksdagsmonitor ref May 2026"
-        ]
-      }
-    ]
+  "sets": {
+    "countries": {
+      "title": "Who leads where?",
+      "difficulty": 1,
+      "hostIntro": "I'll give you a leader's name. Write down the country they lead.",
+      "questions": [
+        {
+          "prompt": "Vladimir Putin",
+          "answer": "Russia",
+          "hostNotes": [
+            "President"
+          ]
+        },
+        {
+          "prompt": "Volodymyr Zelensky",
+          "answer": "Ukraine",
+          "hostNotes": [
+            "President"
+          ]
+        },
+        {
+          "prompt": "Giorgia Meloni",
+          "answer": "Italy",
+          "hostNotes": [
+            "Italy's first female prime minister."
+          ]
+        },
+        {
+          "prompt": "Pope Leo XIV",
+          "answer": "Vatican City / the Vatican"
+        },
+        {
+          "prompt": "Claudia Sheinbaum",
+          "answer": "Mexico",
+          "hostNotes": [
+            "Mexico's first female president."
+          ]
+        },
+        {
+          "prompt": "Anthony Albanese",
+          "answer": "Australia",
+          "hostNotes": [
+            "Prime minister"
+          ]
+        }
+      ]
+    },
+    "leaders": {
+      "title": "World leaders",
+      "difficulty": 2,
+      "hostIntro": "I'll give you a country and a job title. Name the person who holds the job.",
+      "questions": [
+        {
+          "prompt": "President of Russia",
+          "answer": "Vladimir Putin"
+        },
+        {
+          "prompt": "President of Ukraine",
+          "answer": "Volodymyr Zelensky"
+        },
+        {
+          "prompt": "Prime minister of Italy",
+          "answer": "Giorgia Meloni"
+        },
+        {
+          "prompt": "Which pope heads Vatican City?",
+          "answer": "Pope Leo XIV / Leo XIV"
+        },
+        {
+          "prompt": "President of Mexico",
+          "answer": "Claudia Sheinbaum"
+        },
+        {
+          "prompt": "Prime minister of Australia",
+          "answer": "Anthony Albanese"
+        }
+      ]
+    },
+    "politicians": {
+      "title": "Where in the world?",
+      "difficulty": 3,
+      "hostIntro": "Put these politicians on the map. Even for a local leader, I want the country.",
+      "questions": [
+        {
+          "prompt": "Nayib Bukele",
+          "answer": "El Salvador",
+          "hostNotes": [
+            "President"
+          ]
+        },
+        {
+          "prompt": "Mette Frederiksen",
+          "answer": "Denmark",
+          "hostNotes": [
+            "Prime minister"
+          ]
+        },
+        {
+          "prompt": "Mark Carney",
+          "answer": "Canada",
+          "hostNotes": [
+            "He succeeded Justin Trudeau as prime minister."
+          ]
+        },
+        {
+          "prompt": "Andy Burnham",
+          "answer": "United Kingdom / UK",
+          "hostNotes": [
+            "Elected mayor of Greater Manchester in 2017."
+          ]
+        },
+        {
+          "prompt": "Sanae Takaichi",
+          "answer": "Japan",
+          "hostNotes": [
+            "Prime minister"
+          ]
+        },
+        {
+          "prompt": "Ulf Kristersson",
+          "answer": "Sweden",
+          "hostNotes": [
+            "He became prime minister under the Tidö Agreement."
+          ]
+        }
+      ]
+    }
   }
 }

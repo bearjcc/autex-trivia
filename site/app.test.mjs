@@ -4,7 +4,7 @@ import { test } from 'node:test';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import vm from 'node:vm';
-import { loadCompiledBank, makeProgress, makeSession } from './test-helpers.mjs';
+import { STORAGE_KEY, loadCompiledBank, makeProgress, makeSession } from './test-helpers.mjs';
 
 const dir = path.dirname(fileURLToPath(import.meta.url));
 
@@ -243,6 +243,9 @@ test('parseProgress rejects invalid inputs and repairs invalid board state', () 
     JSON.stringify({ ...valid, slots: [] }),
     JSON.stringify({ ...valid, revealed: [true] }),
     JSON.stringify({ ...valid, optionSessionSeed: 'bad' }),
+    JSON.stringify({ ...valid, pool: ['iso:s1'] }),
+    JSON.stringify({ ...valid, session: makeSession(valid.slots[1]) }),
+    JSON.stringify({ ...valid, session: makeSession(valid.slots[0], { qIndex: 6 }) }),
     JSON.stringify({ ...valid, session: { slotIndex: 0, stageKey: 'nope:s1', phase: 'intro', qIndex: 0, answerIndex: 0, answerReveal: 0 } }),
     JSON.stringify({ ...valid, shuffleRoulette: { phase: 'roulette' } }),
   ]) {
@@ -251,13 +254,13 @@ test('parseProgress rejects invalid inputs and repairs invalid board state', () 
 
   const brokenBoard = {
     ...valid,
-    playedStages: { 'countries:s1': true },
-    slots: ['countries:s2', 'countries:s2', ...valid.slots.slice(2)],
-    pool: ['countries:s1', ...valid.pool],
+    playedStages: { 'countries:flags': true },
+    slots: ['countries:outlines', 'countries:outlines', ...valid.slots.slice(2)],
+    pool: ['countries:flags', ...valid.pool],
   };
   const repaired = HP.parseProgress(JSON.stringify(brokenBoard), DATA, SD);
-  assert.ok(SD.boardIsValid(repaired.slots, repaired.playedStages, DATA.stages, DATA.familyNextStage));
-  assert.ok(!repaired.pool.includes('countries:s1'));
+  assert.ok(SD.boardIsValid(repaired.slots, repaired.playedStages, DATA.stages));
+  assert.ok(!repaired.pool.includes('countries:flags'));
 });
 
 test('host import validates before replacing live game and reset refreshes option seed', () => {
@@ -273,7 +276,7 @@ test('host import validates before replacing live game and reset refreshes optio
   live.openingRevealDone = true;
   live.openingNext = 9;
   live.optionSessionSeed = 111111;
-  store.set('autex-trivia-host-v1', JSON.stringify(live));
+  store.set(STORAGE_KEY, JSON.stringify(live));
 
   sandbox.document = dom.document;
   sandbox.localStorage = {
@@ -297,7 +300,7 @@ test('host import validates before replacing live game and reset refreshes optio
   fileInputs[0].files = [{ text: JSON.stringify({ slots: [] }) }];
   fileInputs[0].dispatch('change');
   assert.equal(alerts.length, 1);
-  assert.equal(JSON.parse(store.get('autex-trivia-host-v1')).teams[0].name, 'Live Team');
+  assert.equal(JSON.parse(store.get(STORAGE_KEY)).teams[0].name, 'Live Team');
 
   // Valid import replaces live game and updates stored progress
   const imported = HP.createFreshProgress(DATA, SD, OS);
@@ -306,7 +309,7 @@ test('host import validates before replacing live game and reset refreshes optio
   imported.optionSessionSeed = 222222;
   fileInputs[0].files = [{ text: JSON.stringify(imported) }];
   fileInputs[0].dispatch('change');
-  const afterImport = JSON.parse(store.get('autex-trivia-host-v1'));
+  const afterImport = JSON.parse(store.get(STORAGE_KEY));
   assert.equal(afterImport.teams[0].name, 'Imported Team');
   assert.equal(afterImport.optionSessionSeed, 222222);
 
@@ -323,7 +326,7 @@ test('host import validates before replacing live game and reset refreshes optio
   } finally {
     OS.createSessionSeed = origCreate;
   }
-  const afterReset = JSON.parse(store.get('autex-trivia-host-v1'));
+  const afterReset = JSON.parse(store.get(STORAGE_KEY));
   assert.equal(afterReset.teams.length, 0);
   assert.equal(afterReset.optionSessionSeed, 333333);
 });
@@ -346,7 +349,7 @@ test('rankScores handles zero scores, tied leaders, and alphabetical tie-break',
     ],
   );
 
-  const rounds = [{ id: 'r1', stageKey: 'music:s1', tileLabel: 'Music', scores: { t1: 3, t2: 4, t3: 1 } }];
+  const rounds = [{ id: 'r1', stageKey: 'music:artists', tileLabel: 'Music', scores: { t1: 3, t2: 4, t3: 1 } }];
   const tied = HP.rankScores(teams, rounds, { t1: 2, t2: 1, t3: 2 });
   assert.deepEqual(
     tied.rows.map((r) => [r.name, r.round, r.total, r.leader]),
@@ -359,6 +362,32 @@ test('rankScores handles zero scores, tied leaders, and alphabetical tie-break',
   assert.equal(tied.byTeamId.t1.leader, true);
   assert.equal(tied.byTeamId.t2.leader, true);
   assert.equal(tied.byTeamId.t3.leader, false);
+});
+
+test('a new night keeps the drawn set and history without changing the old bank save', () => {
+  const { sandbox, DATA } = makeSandbox();
+  const dom = createFakeDom();
+  const p = makeProgress(DATA, {
+    playedStages: { 'counting-roots:poly': true },
+    session: makeSession('counting-roots:iso', { phase: 'scores', draftScores: { t1: 5 } }),
+  });
+  const store = new Map([[STORAGE_KEY, JSON.stringify(p)], ['autex-trivia-host-v1', 'old save']]);
+  sandbox.document = dom.document;
+  sandbox.localStorage = { getItem: k => store.get(k), setItem: (k, v) => store.set(k, v) };
+  sandbox.TRIVIA_DATA = DATA;
+  sandbox.TriviaHostBoot();
+  dom.app.querySelector('.scores-round-input').dispatch('keydown', { key: 'Enter', preventDefault() {} });
+  const scored = JSON.parse(store.get(STORAGE_KEY));
+  assert.ok(['counting-roots:mono', 'counting-roots:bi-di'].includes(scored.slots[0]));
+  const settings = dom.document.getElementById('settings-panel');
+  settings.querySelectorAll('button').find(b => b.textContent === 'Start a new night').dispatch('click');
+  const next = JSON.parse(store.get(STORAGE_KEY));
+  assert.deepEqual(next.slots, scored.slots);
+  assert.deepEqual(next.pool, scored.pool);
+  assert.deepEqual(next.playedStages, { 'counting-roots:poly': true, 'counting-roots:iso': true });
+  assert.deepEqual(next.rounds, []);
+  assert.equal(next.archives[0].rounds[0].tileLabel, 'ISO');
+  assert.equal(store.get('autex-trivia-host-v1'), 'old save');
 });
 
 test('scores screen updates totals in place and preserves Enter keyboard order', () => {
@@ -382,7 +411,7 @@ test('scores screen updates totals in place and preserves Enter keyboard order',
     phase: 'scores',
     draftScores: { t1: 0, t2: 0 },
   };
-  store.set('autex-trivia-host-v1', JSON.stringify(p));
+  store.set(STORAGE_KEY, JSON.stringify(p));
 
   sandbox.document = dom.document;
   sandbox.localStorage = {
@@ -417,7 +446,7 @@ test('scores screen updates totals in place and preserves Enter keyboard order',
   inputsBefore[0].dispatch('keydown', { key: 'Enter', preventDefault() {} });
   assert.equal(inputsBefore[1]._focused, 1);
   inputsBefore[1].dispatch('keydown', { key: 'Enter', preventDefault() {} });
-  const saved = JSON.parse(store.get('autex-trivia-host-v1'));
+  const saved = JSON.parse(store.get(STORAGE_KEY));
   assert.equal(saved.session, null);
   assert.equal(saved.rounds.length, 1);
   assert.deepEqual(saved.rounds[0].scores, { t1: 5, t2: 5 });
@@ -425,9 +454,9 @@ test('scores screen updates totals in place and preserves Enter keyboard order',
 
 test('board disables tiles and rejects presenter tile commands during roulette and landed hold', () => {
   for (const roulette of [
-    { phase: 'roulette', targetSlot: 0, targetStageKey: 'music:s1', schedule: [0, 1, 0], step: 1, highlight: 0 },
-    { phase: 'roulette', targetSlot: 0, targetStageKey: 'music:s1', schedule: [0, 1, 0], step: 3, highlight: 0 },
-    { phase: 'landed', targetSlot: 0, targetStageKey: 'music:s1', schedule: [0, 1, 0], step: 3, highlight: 0 },
+    { phase: 'roulette', targetSlot: 0, targetStageKey: 'music:artists', schedule: [0, 1, 0], step: 1, highlight: 0 },
+    { phase: 'roulette', targetSlot: 0, targetStageKey: 'music:artists', schedule: [0, 1, 0], step: 3, highlight: 0 },
+    { phase: 'landed', targetSlot: 0, targetStageKey: 'music:artists', schedule: [0, 1, 0], step: 3, highlight: 0 },
   ]) {
     const { sandbox, DATA, SD, OS, HP } = makeSandbox();
     const dom = createFakeDom();
@@ -443,7 +472,7 @@ test('board disables tiles and rejects presenter tile commands during roulette a
     p.openingNext = 9;
     roulette.targetStageKey = p.slots[0];
     p.shuffleRoulette = roulette;
-    store.set('autex-trivia-host-v1', JSON.stringify(p));
+    store.set(STORAGE_KEY, JSON.stringify(p));
 
     sandbox.setTimeout = () => 1;
     sandbox.clearTimeout = () => {};
@@ -478,7 +507,7 @@ test('board disables tiles and rejects presenter tile commands during roulette a
 
     // Remote tile command is ignored while roulette / landed hold is active
     onCommand({ type: 'tile', slotIndex: 0, source: 'presenter' });
-    const saved = JSON.parse(store.get('autex-trivia-host-v1'));
+    const saved = JSON.parse(store.get(STORAGE_KEY));
     assert.equal(saved.session, null);
   }
 });
@@ -539,7 +568,7 @@ test('presenter boots directly from sync without question data, guides file:// o
     at: 10000,
     nightStartedAt: 9000,
     categoryLabel: 'Countries',
-    stageNum: 1,
+    difficulty: 1,
     position: 'Question 1 of 6',
     prompt: 'Name the country',
     answer: 'Fiji',
