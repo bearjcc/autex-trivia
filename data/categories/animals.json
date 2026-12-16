@@ -1,167 +1,70 @@
 {
   "id": "animals",
   "sets": {
-    "behaviour": {
-      "title": "Almost human",
-      "difficulty": 1,
-      "hostIntro": "I'll describe a very human habit. Name the animal caught doing it.",
+    "hunting": {
+      "title": "What's for dinner?",
+      "difficulty": 3,
+      "hostIntro": "Name the animal from the way it gets its food.",
       "questions": [
         {
-          "prompt": "Which marine mammal floats on its back and uses a rock to crack shellfish?",
-          "answer": "Sea otter / southern sea otter",
-          "hostNotes": [
-            "It balances the stone on its chest like an anvil."
-          ]
+          "prompt": "Which animal floats on its back and cracks shellfish against a stone balanced on its chest?",
+          "answer": "Sea otter / southern sea otter"
         },
         {
-          "prompt": "Which species used its trunk to touch a mark on its forehead while looking in a mirror at the Bronx Zoo?",
-          "answer": "Asian elephant / Indian elephant",
-          "hostNotes": [
-            "Her name was Happy."
-          ]
+          "prompt": "Which African ape did Jane Goodall watch fishing for termites with a stripped twig?",
+          "answer": "Chimpanzee / chimp / common chimpanzee"
         },
         {
-          "prompt": "Which great ape was filmed at a Swiss zoo carrying and grooming her dead infant?",
-          "answer": "Common chimpanzee / chimpanzee / chimp"
-        },
-        {
-          "prompt": "Which member of the mongoose family teaches its pups to handle scorpions?",
+          "prompt": "Which animal stands guard on its hind legs while the rest of the mob digs for scorpions in the Kalahari?",
           "answer": "Meerkat"
         },
         {
-          "prompt": "Which small reef fish runs cleaning stations where bigger fish queue to have parasites removed?",
-          "answer": "Cleaner wrasse / cleaner fish / Labroides",
-          "hostNotes": [
-            "It even cleans inside mouths and gills."
-          ]
-        },
-        {
-          "prompt": "Which bird picks ticks off African mammals but also drinks blood from their wounds?",
-          "answer": "Oxpecker / red-billed oxpecker / yellow-billed oxpecker",
-          "hostNotes": [
-            "It can be both a helper and a parasite."
-          ]
-        }
-      ]
-    },
-    "trades": {
-      "title": "Animal trades",
-      "difficulty": 2,
-      "hostIntro": "Farmers, teachers and toolmakers, but none of them human. Name the animal doing the job.",
-      "questions": [
-        {
-          "prompt": "Which ant cuts up fresh leaves to grow fungus for food underground?",
+          "prompt": "Which insect marches home carrying a piece of leaf like a parasol to feed its underground fungus garden?",
           "answer": "Leafcutter ant / Atta / Acromyrmex"
         },
         {
-          "prompt": "Which reef fish weeds and defends its own garden of algae?",
-          "answer": "Damselfish / farmerfish / Stegastes nigricans",
+          "prompt": "Which marine mammal, famous for its songs, blows a net of bubbles to trap a shoal of fish?",
+          "answer": "Humpback whale / humpback"
+        },
+        {
+          "prompt": "Which African bird rides on the backs of rhinos and buffalo, picking ticks from their hides?",
+          "answer": "Oxpecker",
           "hostNotes": [
-            "It bites live coral to make room for the garden."
+            "It also drinks blood from open wounds."
           ]
-        },
-        {
-          "prompt": "Which bird from New Caledonia cuts pandanus leaves into tools to extract grubs?",
-          "answer": "New Caledonian crow / NC crow",
-          "hostNotes": [
-            "It also makes hooks from twigs."
-          ]
-        },
-        {
-          "prompt": "Which whale sings long songs with repeated phrase endings that sound like rhymes?",
-          "answer": "Humpback whale"
-        },
-        {
-          "prompt": "Which European ant leads a nest-mate to food, pausing until the follower catches up?",
-          "answer": "Rock ant / Temnothorax albipennis",
-          "hostNotes": [
-            "This is called tandem running."
-          ]
-        },
-        {
-          "prompt": "Which beetle grows fungus in tunnels it chews through dead wood?",
-          "answer": "Ambrosia beetle"
-        }
-      ]
-    },
-    "hunting": {
-      "title": "Hunting partners",
-      "difficulty": 3,
-      "hostIntro": "These animals team up with another species to find food. Tell me which animal I'm describing.",
-      "questions": [
-        {
-          "prompt": "Which bird leads people to wild bee nests so it can eat the leftover wax?",
-          "answer": "Greater honeyguide / honeyguide",
-          "hostNotes": [
-            "Hadza honey hunters work with these birds in Tanzania."
-          ]
-        },
-        {
-          "prompt": "Which dolphins herd mullet towards fishers' nets in Laguna, Brazil?",
-          "answer": "Bottlenose dolphin / bottlenose",
-          "hostNotes": [
-            "Laguna is in the state of Santa Catarina."
-          ]
-        },
-        {
-          "prompt": "Which dolphin in Myanmar drives fish towards cast nets?",
-          "answer": "Irrawaddy dolphin"
-        },
-        {
-          "prompt": "Which species of whale once helped shore whalers at Eden in New South Wales?",
-          "answer": "Killer whale / orca",
-          "hostNotes": [
-            "Old Tom was one of the whales at Twofold Bay."
-          ]
-        },
-        {
-          "prompt": "Which reef fish does a headstand and shimmies to show a moray eel where prey is hiding?",
-          "answer": "Coral trout / leopard coral trout / Plectropomus leopardus"
-        },
-        {
-          "prompt": "Which octopus hunts alongside goatfish and groupers in the Red Sea?",
-          "answer": "Day octopus / Octopus cyanea"
         }
       ]
     },
     "records": {
       "title": "Animal records",
       "difficulty": 1,
-      "hostIntro": "Fastest, heaviest, longest. Name the animal that holds each record.",
+      "hostIntro": "Name the living animal that holds each record.",
       "questions": [
         {
-          "prompt": "Fastest land animal",
+          "prompt": "Which animal holds the speed record on land?",
           "answer": "Cheetah"
         },
         {
-          "prompt": "Heaviest animal",
+          "prompt": "Which animal can weigh over 150 tonnes, more than any other on Earth?",
           "answer": "Blue whale"
         },
         {
-          "prompt": "Largest living bird",
+          "prompt": "Which bird is both the tallest and the heaviest in the world?",
           "answer": "Ostrich"
         },
         {
-          "prompt": "Longest mammal pregnancy",
-          "answer": "African elephant / elephant",
-          "hostNotes": [
-            "Pregnancy lasts about 22 months.",
-            "Frilled sharks and alpine salamanders can take over three years."
-          ]
+          "prompt": "At around 22 months, which mammal has the longest pregnancy?",
+          "answer": "African elephant / elephant"
         },
         {
-          "prompt": "Lightest mammal",
-          "answer": "Etruscan shrew / shrew",
-          "hostNotes": [
-            "It weighs about two grams.",
-            "Kitti's hog-nosed bat, the bumblebee bat, is shorter."
-          ]
+          "prompt": "Native to a handful of Indonesian islands, what's the world's largest lizard?",
+          "answer": "Komodo dragon"
         },
         {
-          "prompt": "Which fish is often called the fastest swimmer in the ocean?",
-          "answer": "Sailfish / black marlin",
+          "prompt": "The world's lightest mammal weighs about two grams. Complete its name: the Etruscan what?",
+          "answer": "Shrew / Etruscan shrew",
           "hostNotes": [
-            "Their top speeds are disputed."
+            "The bumblebee bat is shorter, but the Etruscan shrew is lighter on average."
           ]
         }
       ]
@@ -169,124 +72,39 @@
     "wildlife": {
       "title": "Wild New Zealand",
       "difficulty": 2,
-      "hostIntro": "We're closer to home now. Name the animal from its unusual feature or claim to fame.",
+      "hostIntro": "All six animals are native to New Zealand.",
       "questions": [
         {
-          "prompt": "New Zealand's alpine parrot",
+          "prompt": "Which bird is notorious for pulling the rubber seals off cars in the Southern Alps?",
           "answer": "Kea"
         },
         {
-          "prompt": "Heaviest parrot",
-          "answer": "K\u0101k\u0101p\u014d",
-          "hostNotes": [
-            "It's the only flightless parrot."
-          ]
+          "prompt": "What creatures give the Waitomo caves their starry ceilings?",
+          "answer": "Glow-worms / glowworms / Arachnocampa luminosa"
         },
         {
-          "prompt": "Which New Zealand reptile has a third eye on top of its head?",
+          "prompt": "Which reptile hatches with a visible third eye on top of its head?",
           "answer": "Tuatara",
           "hostNotes": [
             "It looks like a lizard but belongs to a different order."
           ]
         },
         {
-          "prompt": "New Zealand's rarest dolphin",
-          "answer": "M\u0101ui dolphin",
-          "hostNotes": [
-            "It's a subspecies of Hector's dolphin."
-          ]
+          "prompt": "Which flightless bird makes a deep booming call from a shallow bowl it digs in the ground?",
+          "answer": "K\u0101k\u0101p\u014d / kakapo"
         },
         {
-          "prompt": "Which giant w\u0113t\u0101 has a name often translated as 'god of ugly things'?",
-          "answer": "W\u0113t\u0101punga / Wetapunga"
+          "prompt": "Before people arrived, what were New Zealand's only native land mammals?",
+          "answer": "Bats / pekapeka / long-tailed bat / short-tailed bat"
         },
         {
-          "prompt": "Only mammals capable of powered flight",
-          "answer": "Bats",
+          "prompt": "Which giant insect from Little Barrier Island has a name often translated as 'god of ugly things'?",
+          "answer": "W\u0113t\u0101punga / Wetapunga",
           "hostNotes": [
-            "New Zealand has two surviving native species."
+            "Ask for the full name if a team says w\u0113t\u0101."
           ]
         }
       ]
     }
-  },
-  "spares": {
-    "hard": [
-      {
-        "prompt": "Which mound-building insect grows fungus on chewed plant material?",
-        "answer": "Fungus-farming termite / Macrotermes / macrotermite"
-      },
-      {
-        "prompt": "Which Indonesian cockatoo has made tools from wood and cardboard in captivity?",
-        "answer": "Goffin's cockatoo"
-      },
-      {
-        "prompt": "What dolphin uses a signature whistle that acts like an individual name?",
-        "answer": "Bottlenose dolphin / bottlenose"
-      },
-      {
-        "prompt": "What Gal\u00e1pagos finch uses a twig to probe for insects in bark?",
-        "answer": "Woodpecker finch",
-        "hostNotes": [
-          "It's one of Darwin's finches."
-        ]
-      },
-      {
-        "prompt": "What marsh snail wounds cordgrass so a fungus it eats can grow on the plant?",
-        "answer": "Marsh periwinkle / Littoraria irrorata"
-      },
-      {
-        "prompt": "Which insect herds aphids and milks them for honeydew?",
-        "answer": "Ant / yellow meadow ant / wood ant"
-      },
-      {
-        "prompt": "Which ant grows bacteria on its body to protect its fungus garden?",
-        "answer": "Leafcutter ant",
-        "hostNotes": [
-          "The bacteria, called Pseudonocardia, produce antibiotics."
-        ]
-      },
-      {
-        "prompt": "Which burrowing mammal hunts prairie dogs alongside coyotes?",
-        "answer": "American badger / badger"
-      },
-      {
-        "prompt": "Most venomous snake by LD\u2085\u2080 in mice",
-        "answer": "Inland taipan",
-        "hostNotes": [
-          "It lives in inland Australia."
-        ]
-      },
-      {
-        "prompt": "Largest living lizard",
-        "answer": "Komodo dragon"
-      },
-      {
-        "prompt": "What lights up the cave ceilings at Waitomo?",
-        "answer": "Arachnocampa luminosa / glow-worm"
-      },
-      {
-        "prompt": "Which giant w\u0113t\u0101 ranks among the world's heaviest insects?",
-        "answer": "W\u0113t\u0101punga / Wetapunga"
-      },
-      {
-        "prompt": "Name a native land mammal of New Zealand",
-        "answer": "Bat / long-tailed bat / short-tailed bat"
-      },
-      {
-        "prompt": "Which flightless New Zealand bird lays an egg up to a fifth of its body weight?",
-        "answer": "Kiwi"
-      }
-    ],
-    "easy": [
-      {
-        "prompt": "Which otter uses an unshaped rock as an anvil to crack shellfish?",
-        "answer": "Sea otter / southern sea otter"
-      },
-      {
-        "prompt": "Which great ape strips side branches off a stick to fish for termites?",
-        "answer": "Common chimpanzee / chimpanzee / chimp"
-      }
-    ]
   }
 }
