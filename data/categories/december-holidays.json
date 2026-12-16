@@ -1,0 +1,118 @@
+{
+  "id": "december-holidays",
+  "sets": {
+    "greetings": {
+      "title": "Merry Christmas around the world",
+      "difficulty": 3,
+      "hostIntro": "Each greeting means 'Merry Christmas'. Name the language or a country or territory where it's a national or official language.",
+      "questions": [
+        {
+          "prompt": "Manuia le Kirisimasi",
+          "answer": "Samoan / Samoa / American Samoa"
+        },
+        {
+          "prompt": "Maligayang Pasko",
+          "answer": "Filipino / Tagalog / Philippines"
+        },
+        {
+          "prompt": "Vrolijk kerstfeest",
+          "answer": "Dutch / Flemish / Netherlands / Belgium / Suriname / Aruba / Cura\u00e7ao / Sint Maarten"
+        },
+        {
+          "prompt": "Kilisimasi Fiefia",
+          "answer": "Tongan / Tonga"
+        },
+        {
+          "prompt": "Krismasi Njema",
+          "answer": "Swahili / Kiswahili / Kenya / Tanzania / Uganda / Rwanda / DR Congo"
+        },
+        {
+          "prompt": "Hyv\u00e4\u00e4 joulua",
+          "answer": "Finnish / Finland"
+        }
+      ]
+    },
+    "carols": {
+      "title": "Finish the carol",
+      "difficulty": 1,
+      "hostIntro": "Write the one missing word from each Christmas carol.",
+      "questions": [
+        {
+          "prompt": "All is calm, all is ___",
+          "answer": "bright",
+          "hostNotes": ["Silent Night"]
+        },
+        {
+          "prompt": "And a ___ in a pear tree",
+          "answer": "partridge",
+          "hostNotes": ["The Twelve Days of Christmas"]
+        },
+        {
+          "prompt": "Deck the halls with boughs of ___",
+          "answer": "holly",
+          "hostNotes": ["Deck the Halls"]
+        },
+        {
+          "prompt": "Now bring us some ___ pudding",
+          "answer": "figgy",
+          "hostNotes": ["We Wish You a Merry Christmas"]
+        },
+        {
+          "prompt": "O come, all ye faithful, joyful and ___",
+          "answer": "triumphant",
+          "hostNotes": ["O Come, All Ye Faithful"]
+        },
+        {
+          "prompt": "O ___ of comfort and joy",
+          "answer": "tidings",
+          "hostNotes": ["God Rest Ye Merry, Gentlemen"]
+        }
+      ]
+    },
+    "traditions": {
+      "title": "Holiday history and symbols",
+      "difficulty": 2,
+      "hostIntro": "From Christmas trees to ancient feasts, name what each clue describes.",
+      "questions": [
+        {
+          "prompt": "Which red-flowering native do Kiwis call their Christmas tree?",
+          "answer": "P\u014dhutukawa"
+        },
+        {
+          "prompt": "The plant people traditionally kiss under at Christmas",
+          "answer": "Mistletoe"
+        },
+        {
+          "prompt": "In the Hanukkah story, a day's supply of what burned for eight days?",
+          "answer": "Oil / olive oil",
+          "hostNotes": ["It kept the Temple menorah alight."]
+        },
+        {
+          "prompt": "What did families burn in the hearth that bakers now make from rolled sponge?",
+          "answer": "Yule log"
+        },
+        {
+          "prompt": "Hanukkah spinning top with a Hebrew letter on each of its four sides",
+          "answer": "Dreidel / sevivon"
+        },
+        {
+          "prompt": "Which festival opened with a public feast in ancient Rome on 17 December?",
+          "answer": "Saturnalia",
+          "hostNotes": ["It honoured Saturn, the Roman god of seed sowing."]
+        }
+      ]
+    }
+  },
+  "spares": {
+    "hard": [
+      {
+        "prompt": "Hebrew name for the helper candle used to light the other Hanukkah candles",
+        "answer": "Shamash"
+      },
+      {
+        "prompt": "Roman gift-giving day named for the little figures exchanged on 23 December",
+        "answer": "Sigillaria"
+      }
+    ]
+  }
+}
