@@ -18,10 +18,10 @@ Plain Markdown workspace for **Autex** design team trivia nights. Edit question 
 
 ## Workflow
 
-1. **Collect** — add rows under [`ideas/`](ideas/) (see [ideas/README.md](ideas/README.md)).
-2. **Assign** — edit [`events/eventN.md`](events/) with **families** and clue IDs for each **stage**.
-3. **Lock** — set **Used** on played clues; set event **Status** to `final`.
+1. **Draft and fact-check** in [`ideas/`](ideas/) (see [ideas/README.md](ideas/README.md)) and record night lineups in [`events/`](events/).
+2. **Publish to the host** by editing [`data/categories/`](data/categories/) (six questions per stage) and listing new files in [`data/categories.json`](data/categories.json); see [docs/editing.md](docs/editing.md).
+3. **Verify** with `node tools/check-data.mjs`, `node tools/validate-assets.mjs`, and `node --test site/*.test.mjs`.
 
 ## Format in brief
 
-**Category grid** (default nine tiles, 3×3): pick a stage, host reads up to five clues, self-score, sequel or refill. **Families** may run up to three stages. Written answers on paper (solo or pairs). **1 point** per answer by default. Details: [docs/format.md](docs/format.md).
+**Category grid** (default nine tiles, 3x3): pick a stage, host reads six clues, self-score, sequel or refill. **Families** may run up to three stages. Written answers on paper (solo or pairs). **1 point** per answer by default. Details: [docs/format.md](docs/format.md).

@@ -105,7 +105,3 @@ Show **native name in script**; write **country in English**. **Up to five** on 
 1. [`assets/flags/fetch-from-commons.sh`](../assets/flags/fetch-from-commons.sh) — Stage 1 flags.
 2. [`assets/flags/fetch-outlines.sh`](../assets/flags/fetch-outlines.sh) — Stage 2 outlines (incl. **Madagascar**).
 3. Full-screen images; crop busy locator maps to silhouette.
-
-## Legacy
-
-[`flags.md`](flags.md) and former [`place-names.md`](place-names.md) endonym section redirect here. IDs **`flags-r1-*`** → **`countries-s1-*`**, **`flags-r2-*`** → **`countries-s2-*`**, **`place-names-r2-*`** → **`countries-s3-*`**.

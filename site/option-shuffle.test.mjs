@@ -62,3 +62,29 @@ test('different question indices get independent shuffles', () => {
   }
   assert.ok(seen.size >= 2, 'expected more than one order across question indices');
 });
+
+test('applyPresentation preserves kind and pairs images with shuffled options', () => {
+  const textPresented = OS.applyPresentation(sample, 'carolinaese:s3', 0, 99);
+  assert.equal(textPresented.kind, 'pick-one');
+  assert.match(textPresented.answer, /^[A-C], chiggerfoot$/);
+
+  const logoSample = compileQuestion({
+    kind: 'spot-the-fake',
+    lead: 'Which team is fake?',
+    options: [
+      { text: 'One', image: 'img/1.png' },
+      { text: 'Two', image: 'img/2.png' },
+      { text: 'Three', image: 'img/3.png' },
+    ],
+    answer: 'Two',
+  });
+  const logoPresented = OS.applyPresentation(logoSample, 'carolina-places:s1', 5, 99);
+  assert.equal(logoPresented.kind, 'spot-the-fake');
+  const expectedImage = { One: 'img/1.png', Two: 'img/2.png', Three: 'img/3.png' };
+  logoPresented.spotOptions.forEach((text, i) => {
+    assert.equal(logoPresented.spotImages[i], expectedImage[text]);
+  });
+  const twoIdx = logoPresented.spotOptions.indexOf('Two');
+  assert.equal(logoPresented.answerLetter, 'ABC'[twoIdx]);
+  assert.equal(logoPresented.answer, `${'ABC'[twoIdx]}, Two`);
+});

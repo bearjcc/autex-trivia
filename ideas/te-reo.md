@@ -91,7 +91,3 @@ Te reo **place name** → **English** name (city, island, country). **Diff** eas
 | Paraparaumu | scraps at a fire / embers at a fire | Was **s3-05** |
 | Taupō | great shoulder | **Rejected gloss** — do not use; lake is **Taupō-nui-a-Tia** = cloak of **Tia** |
 | Taupō | great cloak of Tia | Use prompt **Taupō-nui-a-Tia** on board (**s3-02**) |
-
-## Legacy IDs
-
-Older **`place-names-r1-*`** rows map to **`te-reo-s2-*`** (same prompts). **`place-names-r2-*`** endonym clues moved to [`countries.md`](countries.md) Stage 3.

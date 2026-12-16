@@ -127,10 +127,3 @@ One-word **poly-** tie-breakers only (not Stage 3 format).
 **S2 (×2):** ten **bi-** / **di-** words on the five-clue board.
 
 **S3 (×3):** fifteen **poly-** words on the five-clue board.
-
-## Legacy IDs
-
-| Old ID | New ID |
-|--------|--------|
-| `mono-r2-NN` | `counting-roots-s1-NN` |
-| `poly-r1-NN` | superseded by `counting-roots-s3-NN` (triples) |

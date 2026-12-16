@@ -25,7 +25,7 @@ Open the category JSON. Each stage (`s1`, `s2`, `s3`) must have **exactly six** 
 }
 ```
 
-`hostNotes` is an **array of short strings** (presenter shows them as bullets). Keep each line scannable at a glance (about twelve words; cue words first). Put accepted spellings, the memory cue, and why each pick-one option is real or fake here. A plain string still loads in older exports, but new edits should use an array.
+`hostNotes` is an **array of short strings** (presenter shows them as bullets). Keep each line scannable at a glance (about twelve words; cue words first). Put accepted spellings, the memory cue, and why each pick-one option is real or fake here.
 
 Optional `editorNotes` (same array shape) is for repo editors only: promotion history, spare IDs, audit paper trails. It is never shown in the game or presenter UI.
 

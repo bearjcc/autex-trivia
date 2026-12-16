@@ -8,7 +8,7 @@ Each clue is a table row (or equivalent list) with:
 
 | Field | Meaning |
 |-------|---------|
-| **ID** | Stable id: `family-slug-sN-NN` (e.g. `te-reo-s2-03`, `countries-s1-02`) or legacy `category-NN` |
+| **ID** | Stable id: `family-slug-sN-NN` (e.g. `te-reo-s2-03`, `countries-s1-02`) |
 | **Prompt** | Short prompt (not a full sentence); **image-clued** categories may use a brief host line while the picture is on screen |
 | **Answer** | What scores; include acceptable variants in **Notes** if needed |
 | **Diff** | Difficulty rank within the category: `1` = easiest in that set, higher = harder |
@@ -64,8 +64,6 @@ See [docs/format.md](../docs/format.md#category-families-bank). Tiles are **one 
 | [te-reo.md](te-reo.md) | **Te reo** | S1 everyday · S2 place names · S3 meanings |
 | [countries.md](countries.md) | **Countries** | S1 flag · S2 outline · S3 endonym |
 | [counting-roots.md](counting-roots.md) | **Counting roots** | S1 one word · S2 two bi/di words · S3 three poly words |
-| [poly.md](poly.md) | Legacy redirect | → [counting-roots.md](counting-roots.md) |
-| [flags.md](flags.md) · [place-names.md](place-names.md) | Legacy redirects | → [countries.md](countries.md) / [te-reo.md](te-reo.md) |
 | [superlative-animals.md](superlative-animals.md) · [nz-animals.md](nz-animals.md) | Superlatives | S1 · S2 |
 | [sci-fi-fantasy.md](sci-fi-fantasy.md) · [made-in-nz.md](made-in-nz.md) | Sci-fi on screen | S1 · S2 |
 | [named-in-honour.md](named-in-honour.md) | Named in honour | S1 thing · S2 person · S3 person (hard) |

@@ -3,12 +3,6 @@
  * Loaded in browser and in Node tests via vm.
  */
 (function (global) {
-  const OPTION_LETTERS = 'ABCDEFGHIJ';
-
-  function stageFamily(stageKey) {
-    return stageKey.split(':')[0];
-  }
-
   function tileLabelFor(cat, stageId) {
     const block = cat.stages?.[stageId];
     if (block && typeof block === 'object' && !Array.isArray(block) && block.label) {
@@ -23,38 +17,14 @@
     return [];
   }
 
-  function normText(t) {
-    return String(t || '')
-      .trim()
-      .toLowerCase()
-      .replace(/\s+/g, ' ');
-  }
-
   function normalizeHostNotes(raw) {
-    if (!raw) return [];
-    if (Array.isArray(raw)) return raw.map((s) => String(s).trim()).filter(Boolean);
-    if (typeof raw === 'string' && raw.trim()) return [raw.trim()];
-    return [];
-  }
-
-  function resolveAnswerText(q, options) {
-    const texts = options.map((o) => (typeof o === 'string' ? o : o.text));
-    let raw = String(q.answer ?? '').trim();
-    if (/^[A-J]$/i.test(raw)) {
-      const byLetter = options.find(
-        (o) => typeof o === 'object' && o.letter && o.letter.toUpperCase() === raw.toUpperCase(),
-      );
-      if (byLetter) return typeof byLetter === 'string' ? byLetter : byLetter.text;
-      const i = raw.toUpperCase().charCodeAt(0) - 65;
-      return texts[i] || raw;
-    }
-    if (/^([A-J]),\s*/i.test(raw)) return raw.replace(/^[A-J],\s*/i, '').trim();
-    return raw;
+    if (!Array.isArray(raw)) return [];
+    return raw.map((s) => String(s).trim()).filter(Boolean);
   }
 
   function compileQuestion(q) {
     const kind = q.kind || 'standard';
-    let out = {
+    const out = {
       prompt: q.prompt || '',
       spotLead: null,
       answer: q.answer,
@@ -70,18 +40,16 @@
     };
 
     if (kind === 'pick-one' || kind === 'spot-the-fake') {
-      const options = q.options || [];
-      const pickOptions = options.map((o) => {
-        if (typeof o === 'string') return { text: o };
-        const row = { text: o.text };
-        if (o.image) row.image = o.image;
+      const pickOptions = (q.options || []).map((o) => {
+        const row = { text: String(o?.text ?? '').trim() };
+        if (o?.image) row.image = o.image;
         return row;
       });
       const texts = pickOptions.map((o) => o.text);
-      const answerText = resolveAnswerText(q, options);
+      const answerText = String(q.answer ?? '').trim();
       const hasImages = pickOptions.some((o) => o.image);
 
-      out.kind = kind === 'spot-the-fake' ? 'spot-the-fake' : 'pick-one';
+      out.kind = kind;
       out.spotLead = q.lead || null;
       out.pickOptions = pickOptions;
       out.answerText = answerText;
@@ -90,14 +58,11 @@
       if (hasImages) {
         out.spotImages = pickOptions.map((o) => o.image || '');
       }
-      out.prompt = texts.join(' · ');
+      out.prompt = texts.join(', ');
       return out;
     }
 
-    out.prompt = q.prompt || '';
-    out.answer = q.answer;
     if (q.images?.length) out.images = [...q.images];
-    if (!out.prompt && out.images.length) out.prompt = 'What country is this?';
     return out;
   }
 
@@ -153,6 +118,5 @@
     compileCategories,
     compileQuestion,
     tileLabelFor,
-    stageFamily,
   };
 })(typeof window !== 'undefined' ? window : globalThis);

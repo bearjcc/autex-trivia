@@ -1073,7 +1073,7 @@ window.TriviaHostBoot = function () {
 
   function isPickOneTextQuestion(q, hasTeamGrid) {
     if (hasTeamGrid || !q.spotOptions?.length) return false;
-    return q.kind === 'pick-one' || q.kind === 'spot-fake' || q.kind === 'spot-the-fake';
+    return q.kind === 'pick-one' || q.kind === 'spot-the-fake';
   }
 
   function appendQuestionPromptBlock(body, text) {
@@ -1088,18 +1088,16 @@ window.TriviaHostBoot = function () {
   function correctOptionIndex(q) {
     if (!q.spotOptions?.length) return -1;
     if (q.answerLetter) {
-      const want = String(q.answerLetter).toUpperCase();
-      const idx = want.charCodeAt(0) - 65;
+      const idx = String(q.answerLetter).toUpperCase().charCodeAt(0) - 65;
       if (idx >= 0 && idx < q.spotOptions.length) return idx;
     }
-    const raw = String(q.answer || '').replace(/^[A-Z],\s*/, '');
-    const want = OS.normText(raw);
+    const want = OS.normText(q.answerText ?? q.answer);
     return q.spotOptions.findIndex((t) => OS.normText(t) === want);
   }
 
   function standardAnswerText(q) {
     if (q.spotOptions?.length) return null;
-    return String(q.answer || '').replace(/^[A-Z],\s*/, '').trim() || q.answer;
+    return String(q.answer ?? '').trim();
   }
 
   function appendStandardAnswerSlot(body, q) {
@@ -1239,9 +1237,7 @@ window.TriviaHostBoot = function () {
 
   function snapshotAnswerFor(raw, presented) {
     if (!presented) return '';
-    if (presented.spotOptions?.length) return presented.answer || '';
-    const text = String(presented.answer || raw?.answer || '').trim();
-    return text.replace(/^[A-Z],\s*/, '');
+    return String(presented.answer ?? raw?.answer ?? '').trim();
   }
 
   function computeNextHint() {

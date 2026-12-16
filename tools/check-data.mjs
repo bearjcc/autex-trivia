@@ -11,7 +11,6 @@ import vm from 'vm';
 const REPO = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const CATEGORIES_DIR = path.join(REPO, 'data/categories');
 const MANIFEST_PATH = path.join(REPO, 'data/categories.json');
-const OPTION_LETTERS = 'ABCDEFGHIJ';
 const EM_DASH = '\u2014';
 
 const sandbox = { globalThis: {} };
@@ -82,10 +81,6 @@ function bracketsBalanced(text) {
 
 function checkHostNotes(q, loc) {
   if (q.hostNotes === undefined || q.hostNotes === null) return;
-  if (typeof q.hostNotes === 'string') {
-    if (q.hostNotes.trim()) err(`${loc}: hostNotes must be an array of strings`);
-    return;
-  }
   if (!Array.isArray(q.hostNotes)) {
     err(`${loc}: hostNotes must be an array of strings`);
     return;
@@ -121,12 +116,21 @@ function checkQuestion(q, ctx) {
   if (kind === 'pick-one' || kind === 'spot-the-fake') {
     const options = q.options || [];
     if (options.length < 2) err(`${loc}: pick-one needs at least 2 options`);
-    if (options.some((o) => o && typeof o === 'object' && o.letter)) {
-      err(`${loc}: option "letter" is assigned at display time — use text-only options`);
-    }
-    const texts = options.map((o) => (typeof o === 'string' ? o : o?.text ?? ''));
+    options.forEach((o, i) => {
+      if (!o || typeof o !== 'object' || Array.isArray(o)) {
+        err(`${loc}: options[${i}] must be an object with text`);
+        return;
+      }
+      if (typeof o.text !== 'string' || !o.text.trim()) {
+        err(`${loc}: options[${i}].text must be a non-empty string`);
+      }
+      if (o.letter !== undefined) {
+        err(`${loc}: option "letter" is assigned at display time; use { text } options`);
+      }
+    });
+    const texts = options.map((o) => (o && typeof o === 'object' && typeof o.text === 'string' ? o.text : ''));
     const ans = String(q.answer || '').trim();
-    if (/^[A-J]$/i.test(ans)) {
+    if (/^[A-J](?:$|,\s)/i.test(ans)) {
       err(`${loc}: answer must be option text, not letter ${ans}`);
     }
     const norm = (t) =>
