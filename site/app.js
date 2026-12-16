@@ -241,15 +241,6 @@ window.TriviaHostBoot = function () {
     localStorage.setItem(STORAGE_KEY, JSON.stringify(progress));
   }
 
-  function stageFamily(stageKey) {
-    return stageKey.split(':')[0];
-  }
-
-  function nextStageKey(stageKey) {
-    const [fam, st] = stageKey.split(':');
-    return DATA.familyNextStage[fam]?.[st] || null;
-  }
-
   /** Unplayed board tile returns to pool (sequel stage kept as-is; played stages never return). */
   function boardKeyForPool(key) {
     if (!key || progress.playedStages[key]) return null;
@@ -450,30 +441,6 @@ window.TriviaHostBoot = function () {
     else if (shuffleLandedHold()) finishShuffleLand();
   }
 
-  function refillSlot(index) {
-    progress.pool = SD.sanitizePool(
-      progress.pool,
-      progress.playedStages,
-      DATA.stages,
-      DATA.familyNextStage,
-    );
-    const onBoard = new Set(
-      progress.slots.map((key, i) => (i !== index && key ? stageFamily(key) : null)).filter(Boolean),
-    );
-    while (progress.pool.length) {
-      const key = progress.pool.shift();
-      if (
-        !SD.isEligibleStageKey(key, progress.playedStages, DATA.familyNextStage, DATA.stages)
-      ) {
-        continue;
-      }
-      if (onBoard.has(stageFamily(key))) continue;
-      progress.slots[index] = key;
-      return;
-    }
-    progress.slots[index] = null;
-  }
-
   function tileLabel(slotIndex) {
     const key = progress.slots[slotIndex];
     return key ? DATA.stages[key]?.tileLabel || 'Category' : '';
@@ -663,17 +630,15 @@ window.TriviaHostBoot = function () {
 
   function completeStageAfterScores(sess) {
     const slotIndex = sess.slotIndex;
-    const stageKey = sess.stageKey;
-    progress.playedStages[stageKey] = true;
-    const sequel = nextStageKey(stageKey);
-    if (
-      sequel &&
-      SD.isEligibleStageKey(sequel, progress.playedStages, DATA.familyNextStage, DATA.stages)
-    ) {
-      progress.slots[slotIndex] = sequel;
-    } else {
-      refillSlot(slotIndex);
-    }
+    SD.completeSlotStage(
+      progress.slots,
+      progress.pool,
+      progress.playedStages,
+      slotIndex,
+      sess.stageKey,
+      DATA.stages,
+      DATA.familyNextStage,
+    );
     progress.session = null;
     if (progress.slots[slotIndex]) {
       progress.revealed[slotIndex] = false;

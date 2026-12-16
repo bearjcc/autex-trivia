@@ -1,5 +1,5 @@
 import assert from 'node:assert';
-import { readFileSync, readdirSync } from 'node:fs';
+import { readFileSync } from 'node:fs';
 import { test } from 'node:test';
 import vm from 'node:vm';
 import path from 'node:path';
@@ -69,19 +69,61 @@ test('roulette target stage key matches the landed slot', () => {
   assert.equal(targetStageKey, slots[targetSlot]);
 });
 
-function simulateStageComplete(slots, pool, playedStages, slotIndex) {
-  const stageKey = slots[slotIndex];
-  assert.ok(stageKey);
-  playedStages[stageKey] = true;
-  const fam = SD.stageFamily(stageKey);
-  const st = stageKey.split(':')[1];
-  const sequel = familyNextStage[fam]?.[st];
-  if (sequel && stages[sequel] && SD.isEligibleStageKey(sequel, playedStages, familyNextStage, stages)) {
-    slots[slotIndex] = sequel;
-  } else {
-    SD.refillSlotAt(slots, pool, playedStages, slotIndex, stages, familyNextStage);
-  }
-}
+test('completeSlotStage prioritizes sequel over pool refill', () => {
+  const playedStages = {};
+  const slots = ['countries:s1', 'geometry:s1', ...Array(7).fill(null)];
+  const pool = ['music:s1', 'iso:s1'];
+  const placed = SD.completeSlotStage(
+    slots,
+    pool,
+    playedStages,
+    0,
+    'countries:s1',
+    stages,
+    familyNextStage,
+  );
+  assert.equal(playedStages['countries:s1'], true);
+  assert.equal(placed, 'countries:s2');
+  assert.equal(slots[0], 'countries:s2');
+  assert.deepEqual(pool, ['music:s1', 'iso:s1']);
+});
+
+test('completeSlotStage refills FIFO from pool and skips duplicate families on board', () => {
+  const playedStages = {};
+  const slots = ['geometry:s1', 'music:s1', ...Array(7).fill(null)];
+  const pool = ['music:s1', 'iso:s1', 'hyper:s1'];
+  const placed = SD.completeSlotStage(
+    slots,
+    pool,
+    playedStages,
+    0,
+    'geometry:s1',
+    stages,
+    familyNextStage,
+  );
+  assert.equal(playedStages['geometry:s1'], true);
+  assert.equal(placed, 'iso:s1');
+  assert.equal(slots[0], 'iso:s1');
+  assert.deepEqual(pool, ['hyper:s1']);
+});
+
+test('completeSlotStage sets slot to null when no sequel or eligible refill remains', () => {
+  const playedStages = {};
+  const slots = ['geometry:s1', 'music:s1', ...Array(7).fill(null)];
+  const pool = ['music:s1'];
+  const placed = SD.completeSlotStage(
+    slots,
+    pool,
+    playedStages,
+    0,
+    'geometry:s1',
+    stages,
+    familyNextStage,
+  );
+  assert.equal(placed, null);
+  assert.equal(slots[0], null);
+  assert.deepEqual(pool, []);
+});
 
 test('board stays valid through random completes and refills', () => {
   const playedStages = {};
@@ -94,7 +136,7 @@ test('board stays valid through random completes and refills', () => {
     const filled = slots.map((k, i) => (k ? i : -1)).filter((i) => i >= 0);
     if (!filled.length) break;
     const i = filled[Math.floor(Math.random() * filled.length)];
-    simulateStageComplete(slots, pool, playedStages, i);
+    SD.completeSlotStage(slots, pool, playedStages, i, slots[i], stages, familyNextStage);
     assert.ok(
       SD.boardIsValid(slots, playedStages, stages, familyNextStage),
       `invalid board after completing slot ${i} turn ${turn}`,

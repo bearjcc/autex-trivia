@@ -125,6 +125,21 @@
     slots[index] = null;
   }
 
+  /** Mark a slot's stage played, then place its sequel or refill from the front of pool. */
+  function completeSlotStage(slots, pool, playedStages, slotIndex, stageKey, stages, familyNextStage) {
+    const key = stageKey || slots[slotIndex];
+    if (!key) return null;
+    playedStages[key] = true;
+    const [fam, st] = key.split(':');
+    const sequel = familyNextStage[fam]?.[st] || null;
+    if (sequel && isEligibleStageKey(sequel, playedStages, familyNextStage, stages)) {
+      slots[slotIndex] = sequel;
+      return sequel;
+    }
+    refillSlotAt(slots, pool, playedStages, slotIndex, stages, familyNextStage);
+    return slots[slotIndex];
+  }
+
   function repairBoardSlots(slots, pool, playedStages, stages, familyNextStage) {
     const nextSlots = [...slots];
     const famKept = new Set();
@@ -182,6 +197,7 @@
     isEligibleStageKey,
     boardIsValid,
     refillSlotAt,
+    completeSlotStage,
     repairBoardSlots,
     shuffleEligibleKeys,
     dealSlotsFromPool,

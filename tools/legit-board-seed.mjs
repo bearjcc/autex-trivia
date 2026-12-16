@@ -23,24 +23,11 @@ const DATA = compileCategories(categories);
 const stages = DATA.stages;
 const familyNextStage = DATA.familyNextStage;
 
-function complete(slots, pool, playedStages, slotIndex) {
-  const stageKey = slots[slotIndex];
-  playedStages[stageKey] = true;
-  const fam = SD.stageFamily(stageKey);
-  const st = stageKey.split(':')[1];
-  const sequel = familyNextStage[fam]?.[st];
-  if (sequel && stages[sequel] && SD.isEligibleStageKey(sequel, playedStages, familyNextStage, stages)) {
-    slots[slotIndex] = sequel;
-  } else {
-    SD.refillSlotAt(slots, pool, playedStages, slotIndex, stages, familyNextStage);
-  }
-}
-
 function advanceFamily(slots, pool, playedStages, fam, untilSuffix) {
   let slot = slots.findIndex((k) => k && k.startsWith(`${fam}:`));
   assert.ok(slot >= 0, `family ${fam} not on board`);
   while (slots[slot] && slots[slot].startsWith(`${fam}:`) && !slots[slot].endsWith(untilSuffix)) {
-    complete(slots, pool, playedStages, slot);
+    SD.completeSlotStage(slots, pool, playedStages, slot, slots[slot], stages, familyNextStage);
   }
 }
 
