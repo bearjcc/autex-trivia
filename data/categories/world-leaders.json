@@ -4,7 +4,7 @@
     "countries": {
       "title": "Who leads where?",
       "difficulty": 1,
-      "hostIntro": "I'll give you a leader's name. Write down the country they lead.",
+      "hostIntro": "I'll give you a leader's name. Write down the country they lead or once led.",
       "questions": [
         {
           "prompt": "Vladimir Putin",
@@ -21,10 +21,10 @@
           ]
         },
         {
-          "prompt": "Giorgia Meloni",
-          "answer": "Italy",
+          "prompt": "Nelson Mandela",
+          "answer": "South Africa",
           "hostNotes": [
-            "Italy's first female prime minister."
+            "South Africa's first president after apartheid."
           ]
         },
         {
@@ -32,10 +32,10 @@
           "answer": "Vatican City / the Vatican"
         },
         {
-          "prompt": "Claudia Sheinbaum",
-          "answer": "Mexico",
+          "prompt": "Barack Obama",
+          "answer": "United States / USA",
           "hostNotes": [
-            "Mexico's first female president."
+            "The first Black president of the United States."
           ]
         },
         {
@@ -48,17 +48,20 @@
       ]
     },
     "leaders": {
-      "title": "World leaders",
+      "title": "Female firsts",
       "difficulty": 2,
-      "hostIntro": "Name the leader who made history in each country.",
+      "hostIntro": "Name the first woman to hold each office.",
       "questions": [
         {
-          "prompt": "First Black president of the United States",
-          "answer": "Barack Obama / Obama"
+          "prompt": "New Zealand's first female prime minister",
+          "answer": "Jenny Shipley / Shipley",
+          "hostNotes": [
+            "Shipley took office in 1997. Helen Clark was the first woman to become prime minister following a general election, in 1999."
+          ]
         },
         {
-          "prompt": "First president of South Africa after apartheid",
-          "answer": "Nelson Mandela / Mandela"
+          "prompt": "Mexico's first female president",
+          "answer": "Claudia Sheinbaum / Sheinbaum"
         },
         {
           "prompt": "Germany's first female chancellor",
@@ -73,8 +76,8 @@
           "answer": "Mary Robinson / Robinson"
         },
         {
-          "prompt": "Singapore's first prime minister, in office for 31 years",
-          "answer": "Lee Kuan Yew"
+          "prompt": "Italy's first female prime minister",
+          "answer": "Giorgia Meloni / Meloni"
         }
       ]
     },
