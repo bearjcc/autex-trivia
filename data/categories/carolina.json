@@ -4,7 +4,7 @@
     "words": {
       "title": "Got to Be NC",
       "difficulty": 1,
-      "hostIntro": "I'll give you a word you might hear in North Carolina. Tell me what you'd call it here in New Zealand.",
+      "hostIntro": "I'll give you a term you might hear in North Carolina. Tell me what it means in Kiwi English.",
       "questions": [
         {
           "prompt": "y’all",
@@ -19,21 +19,18 @@
           "answer": "Handbag / purse"
         },
         {
-          "prompt": "Coke",
-          "answer": "Fizzy drink, soft drink, soda, pop, lemonade",
-          "hostNotes": [
-            "Order a Coke down South and they might ask, 'What kind?'"
-          ]
+          "prompt": "no-see-um",
+          "answer": "Biting midge / sandfly"
         },
         {
-          "prompt": "sweet tea",
-          "answer": "Iced tea / sweet iced tea"
+          "prompt": "cattywampus",
+          "answer": "Askew, crooked, kitty-corner, skew-whiff, on the skew"
         },
         {
-          "prompt": "biscuit (breakfast)",
-          "answer": "Scone / savoury scone",
+          "prompt": "hush puppy",
+          "answer": "Deep-fried cornmeal ball / corn fritter / savoury corn fritter",
           "hostNotes": [
-            "Think breakfast with gravy, not a sweet biscuit."
+            "A side dish at Carolina fish camps and barbecues."
           ]
         }
       ]
@@ -44,10 +41,6 @@
       "hostIntro": "If someone in Carolina said this to you, what would they mean? Give me the Kiwi equivalent.",
       "questions": [
         {
-          "prompt": "cattywampus",
-          "answer": "Askew, crooked, kitty-corner, skew-whiff, on the skew"
-        },
-        {
           "prompt": "a month of Sundays",
           "answer": "A long time, ages, yonks, donkey’s years"
         },
@@ -56,13 +49,6 @@
           "answer": "With everything, fully loaded, the works, all toppings and condiments",
           "hostNotes": [
             "On a Carolina hot dog, that's chilli, slaw, mustard and onions."
-          ]
-        },
-        {
-          "prompt": "hush puppy",
-          "answer": "Corn fritter / savoury corn fritter / deep-fried cornmeal ball",
-          "hostNotes": [
-            "A side dish at Carolina fish camps and barbecues."
           ]
         },
         {
@@ -79,6 +65,14 @@
           "hostNotes": [
             "You'll hear this across the American South."
           ]
+        },
+        {
+          "prompt": "might could",
+          "answer": "Might be able to / could possibly"
+        },
+        {
+          "prompt": "tump over",
+          "answer": "Tip over / knock over"
         }
       ]
     },
