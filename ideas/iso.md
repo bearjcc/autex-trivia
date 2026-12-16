@@ -2,7 +2,7 @@
 
 **Category type:** [Hidden category word](../docs/format.md#category-type-hidden-category-word) — column title stays secret; each answer embeds Greek **ἴσος** (*isos*, **equal**) as a real **iso-** morpheme ([morpheme rule](../docs/format.md#category-type-hidden-category-word)).
 
-**Family:** Iso — **Stage 1** (**five** clues) · **Stage 2** *TBD* · **Stage 3** *TBD* (optional).
+**Family:** [Greek roots](greek-roots.md)
 
 **Paper answers:** Single-word answers (plus optional **ISO** letters) — fine on paper ([format.md](../docs/format.md#paper-answer-rules-bank-wide)).
 

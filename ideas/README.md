@@ -64,7 +64,7 @@ See [docs/format.md](../docs/format.md#category-families-bank). Tiles are **one 
 | [te-reo.md](te-reo.md) | **Te reo** | S1 everyday · S2 place names · S3 meanings |
 | [countries.md](countries.md) | **Countries** | S1 flag · S2 outline · S3 endonym |
 | [december-holidays.md](december-holidays.md) | December holidays | S1 greetings, S2 carols, S3 history and symbols |
-| [counting-roots.md](counting-roots.md) | **Counting roots** | S1 one word · S2 two bi/di words · S3 three poly words |
+| [Greek roots](greek-roots.md), [ISO](iso.md), [Hyper](hyper.md) | **Greek roots** | Mono, Bi/Di, Poly, ISO, Hyper |
 | [superlative-animals.md](superlative-animals.md) · [nz-animals.md](nz-animals.md) | Superlatives | S1 · S2 |
 | [sci-fi-fantasy.md](sci-fi-fantasy.md) · [made-in-nz.md](made-in-nz.md) | Sci-fi on screen | S1 · S2 |
 | [named-in-honour.md](named-in-honour.md) | Named in honour | S1 thing · S2 person · S3 person (hard) |
@@ -74,8 +74,7 @@ See [docs/format.md](../docs/format.md#category-families-bank). Tiles are **one 
 | [warriors.md](warriors.md) | Warriors | S1 men's · S2 NRLW |
 | [music.md](music.md) | Music | S1 artist · S2 lyrics |
 | [world-leaders.md](world-leaders.md) | World leaders | S1 L→C · S2 C→L |
-| [hyper.md](hyper.md) · [iso.md](iso.md) | Hidden morpheme | S1 |
 | [tongue-twisters.md](tongue-twisters.md) | Tongue twisters | S1 · S2 |
-| [geometry.md](geometry.md) · [geometry-diagrams.md](geometry-diagrams.md) | Geometry | S1 · diagrams placeholder |
+| [Geometry](geometry.md), [diagrams](geometry-diagrams.md) | Maths | Geometry, diagrams placeholder |
 | [history.md](history.md) | History | S1 ancient civilisations, S2 First Nations, S3 the world wars |
 | [human-traits-animals.md](human-traits-animals.md) | **Animals with human traits** | S1 familiar · S2 harder · S3 helps humans / obscure |

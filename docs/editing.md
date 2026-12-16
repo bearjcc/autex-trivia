@@ -4,7 +4,7 @@ The game reads JSON from `data/categories/`. Keep research, citations and editor
 
 ## Families and sets
 
-Keep sets that must never share a board in **one family file**. For example, `counting-roots.json` groups ISO, Mono, Bi/Di and Poly. `carolina.json` groups Carolina places and Carolinaese.
+Keep sets that must never share a board in **one family file**. For example, `greek-roots.json` groups Mono, Bi/Di, Poly, ISO and Hyper. `math.json` groups Geometry with the other maths sets.
 
 To add a family, copy `data/categories/_template.json` to `data/categories/<id>.json`. Use a stable lowercase slug for `id` and add the filename to `files` in `data/categories.json`.
 
@@ -14,7 +14,7 @@ Example with one playable set:
 
 ```json
 {
-  "id": "counting-roots",
+  "id": "greek-roots",
   "sets": {
     "mono": {
       "title": "Mono",

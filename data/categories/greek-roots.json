@@ -1,5 +1,5 @@
 {
-  "id": "counting-roots",
+  "id": "greek-roots",
   "sets": {
     "mono": {
       "title": "Mono",
@@ -188,6 +188,40 @@
           ]
         }
       ]
+    },
+    "hyper": {
+      "title": "Hyper",
+      "difficulty": 1,
+      "hostIntro": "Hyper is Greek for over or beyond. Every answer begins with those five letters.",
+      "questions": [
+        {
+          "prompt": "Can't sit still",
+          "answer": "Hyperactive"
+        },
+        {
+          "prompt": "Clickable text on a web page",
+          "answer": "Hyperlink"
+        },
+        {
+          "prompt": "Abnormally high body temperature",
+          "answer": "Hyperthermia / hyperthermic"
+        },
+        {
+          "prompt": "High blood pressure",
+          "answer": "Hypertension"
+        },
+        {
+          "prompt": "World's tallest known living tree, a California coast redwood",
+          "answer": "Hyperion",
+          "hostNotes": [
+            "Pronounced hy-PEER-ee-\u0259n."
+          ]
+        },
+        {
+          "prompt": "Describes rocket propellants that ignite on contact with each other",
+          "answer": "Hypergolic"
+        }
+      ]
     }
   },
   "spares": {
@@ -256,6 +290,14 @@
         "hostNotes": [
           "Iso- + metron (measure)."
         ]
+      },
+      {
+        "prompt": "Exaggeration as a figure of speech",
+        "answer": "Hyperbole"
+      },
+      {
+        "prompt": "A Pringle is a ___ paraboloid",
+        "answer": "Hyperbolic"
       }
     ]
   }

@@ -24,24 +24,24 @@ Each tile is a **set** of six clues. A **family** groups sets that cannot appear
 ### Scoring (default)
 
 - **1 point per correct answer** for ordinary one-word clues (adjustable on the night).
-- **[Counting roots](#counting-roots-scoring)** and other multi-word morpheme clues: **1 point per correct word** (partial credit).
+- **[Bi/Di and Poly](#greek-roots-scoring)**: **1 point per correct word** (partial credit).
 - Rank order in the bank is for **host pacing**, not Jeopardy dollar values.
 
-### Counting roots scoring
+### Greek roots scoring
 
 The set determines how many words players write:
 
 | Set | Words per answer | Max points per clue |
 |-----|------------------|---------------------|
-| ISO or Mono | One answer, including phrases such as isopropyl alcohol | 1 |
+| Mono, ISO or Hyper | One answer, including phrases such as isopropyl alcohol | 1 |
 | Bi/Di | **2** (both genuine **bi-** or **di-** words) | 2 |
 | Poly | **3** (all genuine **poly-** words) | 3 |
 
 Mark each word right or wrong; do not require all words for any partial credit.
 
-### Counting roots coherent phrases
+### Greek roots coherent phrases
 
-**Bi/Di** and **Poly** use [multi-word answers that name one thing](../ideas/counting-roots.md):
+**Bi/Di** and **Poly** use [multi-word answers that name one thing](../ideas/greek-roots.md):
 
 - Words form a single **noun phrase** (modifiers + **head noun**), not a shopping list.
 - The clue describes **that thing**; the bank’s **Image idea** column is what you could project.
@@ -56,7 +56,7 @@ Note anything awkward on paper under **Paper answers** in the [ideas bank](../id
 
 - **Answers** must be writable in **English** (words, proper names, numerals). Non-Latin script may appear **on screen as the clue only** (e.g. endonyms); players still write the **English** country or place name.
 - **Lyric blanks** and **tongue-twister** puzzles: scored answers are **short words or numbers** — fine on paper.
-- **Multi-word answers** when the category defines them (e.g. [Counting roots](#counting-roots-scoring)); see **per-word scoring** above.
+- **Multi-word answers** when the category defines them (e.g. [Bi/Di and Poly](#greek-roots-scoring)); see **per-word scoring** above.
 - Avoid clues whose only scored answer is **symbols**, bare yes/no, or **very long official titles** unless the host accepts a **short labelled form** (noted in the category file).
 
 #### Answer length on paper
@@ -69,7 +69,8 @@ Answers should be easy to write down, preferably one word, sometimes two or thre
 
 The [family files](../data/categories/) define the playable sets. Research for one family can span several [ideas files](../ideas/):
 
-- `counting-roots.json` groups [ISO](../ideas/iso.md) with [Mono, Bi/Di and Poly](../ideas/counting-roots.md).
+- `greek-roots.json` groups [Mono, Bi/Di and Poly](../ideas/greek-roots.md) with [ISO](../ideas/iso.md) and [Hyper](../ideas/hyper.md).
+- `math.json` includes [Geometry](../ideas/geometry.md) alongside Shapes and patterns, Mathematicians, Name the equation and Famous problems.
 - `carolina.json` groups [Carolina places](../ideas/carolina-places.md) with [Carolinaese](../ideas/carolinaese.md).
 
 <a id="stage-format-spot-the-fake"></a>

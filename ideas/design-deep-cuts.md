@@ -63,7 +63,7 @@ Five clues · harder.
 | Whose Baghdad museum was the first major work of **Zaha Hadid** built in the Middle East (2000–2010s)? | Zaha Hadid | **Also:** Hadid. Spare person row (f). |
 | Which designer pair’s **LCW** plywood chair came from their “leg splint” plywood experiments? | Charles and Ray Eames | **Also:** Eames, Charles Eames, Ray Eames. Accept pair or either name with host judgment. |
 | In Gestalt perception, what principle says **nearby** shapes read as one group? | Proximity | **Also:** law of proximity. Differs from **similarity** or **closure**. |
-| About **1.618…**, what ratio name do designers cite for proportional grids? | Golden ratio | **Also:** phi, φ. Overlaps geometry family TBD; fine as spare. |
+| About **1.618**, what ratio name do designers cite for proportional grids? | Golden ratio | **Also:** phi. Keep as a spare because Shapes and patterns already asks for phi. |
 
 ## Sources (fact-check Dec 2026)
 

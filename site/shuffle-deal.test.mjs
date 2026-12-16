@@ -17,9 +17,9 @@ test('every set can open independently of difficulty and file order', () => {
 });
 
 test('scoring can draw any remaining set from the same file', () => {
-  for (const family of ['carolina', 'counting-roots']) {
+  for (const [family, count] of [['carolina', 4], ['greek-roots', 5], ['math', 5]]) {
     const keys = Object.keys(stages).filter(k => SD.stageFamily(k) === family);
-    assert.equal(keys.length, 4);
+    assert.equal(keys.length, count);
     const [first, ...others] = keys;
     const seen = new Set();
     for (let i = 0; i < 40; i++) {
@@ -39,8 +39,8 @@ test('no family appears twice on a deal', () => {
 test('shuffle retains selected sets and excludes played sets and duplicate families', () => {
   const progress = {
     playedStages: { 'countries:flags': true },
-    slots: ['carolina:places', 'counting-roots:poly'],
-    pool: ['carolina:fake', 'counting-roots:iso', 'countries:flags', 'music:lyrics'],
+    slots: ['carolina:places', 'greek-roots:hyper', 'math:geometry'],
+    pool: ['carolina:fake', 'greek-roots:iso', 'math:patterns', 'countries:flags', 'music:lyrics'],
   };
   assert.deepEqual(SD.shuffleEligibleKeys(progress, stages), [...progress.slots, 'music:lyrics']);
 });
@@ -57,29 +57,29 @@ test('roulette target stage key matches the landed slot', () => {
 
 test('same-file refill can go from three dots to one before using the pool', () => {
   const playedStages = { 'countries:outlines': true };
-  const slots = ['countries:endonyms', 'geometry:space', ...Array(7).fill(null)];
-  const pool = ['music:artists', 'counting-roots:iso'];
+  const slots = ['countries:endonyms', 'math:geometry', ...Array(7).fill(null)];
+  const pool = ['music:artists', 'greek-roots:iso'];
   const placed = SD.completeSlotStage(slots, pool, playedStages, 0, slots[0], stages);
   assert.equal(playedStages['countries:endonyms'], true);
   assert.equal(placed, 'countries:flags');
   assert.equal(slots[0], 'countries:flags');
-  assert.deepEqual(pool, ['music:artists', 'counting-roots:iso']);
+  assert.deepEqual(pool, ['music:artists', 'greek-roots:iso']);
 });
 
 test('completeSlotStage refills FIFO from pool and skips duplicate families on board', () => {
-  const playedStages = {};
-  const slots = ['geometry:space', 'music:artists', ...Array(7).fill(null)];
-  const pool = ['music:lyrics', 'counting-roots:iso', 'hyper:words'];
+  const playedStages = { 'countries:flags': true, 'countries:outlines': true };
+  const slots = ['countries:endonyms', 'music:artists', ...Array(7).fill(null)];
+  const pool = ['music:lyrics', 'greek-roots:iso', 'math:geometry'];
   const placed = SD.completeSlotStage(slots, pool, playedStages, 0, slots[0], stages);
-  assert.equal(playedStages['geometry:space'], true);
-  assert.equal(placed, 'counting-roots:iso');
-  assert.equal(slots[0], 'counting-roots:iso');
-  assert.deepEqual(pool, ['hyper:words']);
+  assert.equal(playedStages['countries:endonyms'], true);
+  assert.equal(placed, 'greek-roots:iso');
+  assert.equal(slots[0], 'greek-roots:iso');
+  assert.deepEqual(pool, ['math:geometry']);
 });
 
 test('completeSlotStage sets slot to null when no eligible refill remains', () => {
-  const playedStages = {};
-  const slots = ['geometry:space', 'music:artists', ...Array(7).fill(null)];
+  const playedStages = { 'sci-fi-on-screen:kiwi': true };
+  const slots = ['sci-fi-on-screen:screen', 'music:artists', ...Array(7).fill(null)];
   const pool = ['music:artists'];
   const placed = SD.completeSlotStage(slots, pool, playedStages, 0, slots[0], stages);
   assert.equal(placed, null);
@@ -111,9 +111,9 @@ test('repair removes impossible duplicate families on the board', () => {
   const playedStages = { 'countries:flags': true };
   const slots = Array(9).fill(null);
   slots[0] = 'countries:outlines';
-  slots[1] = 'geometry:space';
+  slots[1] = 'math:geometry';
   slots[2] = 'countries:endonyms';
-  const pool = ['music:artists', 'counting-roots:iso'];
+  const pool = ['music:artists', 'greek-roots:iso'];
   const repaired = SD.repairBoardSlots(slots, pool, playedStages, stages);
   const fams = repaired.filter(Boolean).map((k) => k.split(':')[0]);
   assert.equal(new Set(fams).size, fams.length);

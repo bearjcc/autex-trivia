@@ -1,6 +1,6 @@
 # Poly category assets
 
-## `polyrhythmic-polygons.gif` (Counting roots S3 **counting-roots-s3-04**)
+## `polyrhythmic-polygons.gif` (Greek roots, Poly clue 3)
 
 **Purpose:** Animated clue for **Polychromic** **Polyrhythmic** **Polygons** — multicoloured polygons each pulsing on a different beat subdivision.
 

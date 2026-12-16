@@ -2,7 +2,7 @@
 
 **Category type:** [Image-clued](../docs/format.md#category-type-image-clued) — Bear will supply **2D diagrams** (solve-for-**x** style). Assets will live under `assets/geometry-diagrams/` once artwork is added.
 
-**Family:** [Geometry](geometry.md) — placeholder for **Stage 2** diagrams and/or **Stage 3** solve-for-**x** images (Bear-supplied).
+**Family:** [Maths](../data/categories/math.json), alongside [Geometry](geometry.md).
 
 **Status:** stub only — no ranked clues yet.
 

@@ -368,8 +368,8 @@ test('a new night keeps the drawn set and history without changing the old bank 
   const { sandbox, DATA } = makeSandbox();
   const dom = createFakeDom();
   const p = makeProgress(DATA, {
-    playedStages: { 'counting-roots:poly': true },
-    session: makeSession('counting-roots:iso', { phase: 'scores', draftScores: { t1: 5 } }),
+    playedStages: { 'greek-roots:poly': true },
+    session: makeSession('greek-roots:iso', { phase: 'scores', draftScores: { t1: 5 } }),
   });
   const store = new Map([[STORAGE_KEY, JSON.stringify(p)], ['autex-trivia-host-v1', 'old save']]);
   sandbox.document = dom.document;
@@ -378,13 +378,13 @@ test('a new night keeps the drawn set and history without changing the old bank 
   sandbox.TriviaHostBoot();
   dom.app.querySelector('.scores-round-input').dispatch('keydown', { key: 'Enter', preventDefault() {} });
   const scored = JSON.parse(store.get(STORAGE_KEY));
-  assert.ok(['counting-roots:mono', 'counting-roots:bi-di'].includes(scored.slots[0]));
+  assert.ok(['greek-roots:mono', 'greek-roots:bi-di', 'greek-roots:hyper'].includes(scored.slots[0]));
   const settings = dom.document.getElementById('settings-panel');
   settings.querySelectorAll('button').find(b => b.textContent === 'Start a new night').dispatch('click');
   const next = JSON.parse(store.get(STORAGE_KEY));
   assert.deepEqual(next.slots, scored.slots);
   assert.deepEqual(next.pool, scored.pool);
-  assert.deepEqual(next.playedStages, { 'counting-roots:poly': true, 'counting-roots:iso': true });
+  assert.deepEqual(next.playedStages, { 'greek-roots:poly': true, 'greek-roots:iso': true });
   assert.deepEqual(next.rounds, []);
   assert.equal(next.archives[0].rounds[0].tileLabel, 'ISO');
   assert.equal(store.get('autex-trivia-host-v1'), 'old save');

@@ -1,12 +1,12 @@
-# Counting roots (family)
+# Greek roots
 
-**Family:** [Stage 1](#stage-1-set--mono) **Mono** (one word) → [Stage 2](#stage-2-set--bi--di) **Bi / Di** (two words) → [Stage 3](#stage-3-set--poly-triple) **Poly** (three words). [Hidden category word](../docs/format.md#category-type-hidden-category-word) each stage.
+**Sets:** Mono, Bi/Di, Poly, [ISO](iso.md) and [Hyper](hyper.md). Bi/Di also accepts Latin roots meaning two or twice.
 
-**Word-count rule:** Scored answers use **exactly as many words as the stage number**; each word must carry the stage’s genuine root (**mono-**, **bi-** / **di-**, or **poly-**). Compounds like **carbon dioxide** or **carbon monoxide** are **not** Bi/Di answers (only one morpheme among the everyday name).
+**Word-count rule:** Mono takes one word, Bi/Di two and Poly three. Each word must carry the set's genuine root. Carbon dioxide does not qualify for Bi/Di because only one word has the root.
 
-**Coherent-phrase rule (Stages 2–3):** All words in the answer form **one drawable noun phrase** — modifier(s) + **head noun** naming a **single** thing (object, person, creature, scene). Reject lists of unrelated words (e.g. ~~bilingual binoculars~~). Clues describe **that thing**; **Image idea** notes what to show. See [format.md](../docs/format.md#counting-roots-coherent-phrases).
+**[Coherent phrases](../docs/format.md#greek-roots-coherent-phrases):** Bi/Di and Poly answers name one drawable thing, not a list of unrelated words. The clue describes that thing and **Image idea** notes what to show.
 
-**Scoring:** [1 point per correct word](../docs/format.md#counting-roots-scoring) — Stage 1 max **1**, Stage 2 max **2**, Stage 3 max **3** per clue. Word order: modifiers before head unless host announces otherwise.
+**[Scoring](../docs/format.md#greek-roots-scoring):** One point per answer for Mono, ISO and Hyper. One point per correct word for Bi/Di and Poly. Put modifiers before the noun unless the host says otherwise.
 
 **Paper answers:** Write each word in English (spaces between words).
 

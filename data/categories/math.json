@@ -32,6 +32,41 @@
         }
       ]
     },
+    "geometry": {
+      "title": "Geometry",
+      "difficulty": 1,
+      "hostIntro": "Think lines, shapes and solids. I'll ask you for a name or a number.",
+      "questions": [
+        {
+          "prompt": "What do you call straight lines in the same plane that never meet?",
+          "answer": "Parallel lines / parallel"
+        },
+        {
+          "prompt": "A doughnut-shaped surface in topology",
+          "answer": "Torus"
+        },
+        {
+          "prompt": "Number of Platonic solids",
+          "answer": "5"
+        },
+        {
+          "prompt": "How many degrees of freedom does a rigid body have in 3D?",
+          "answer": "6",
+          "hostNotes": [
+            "Three ways to move and three ways to rotate.",
+            "In 2D there are only three degrees of freedom."
+          ]
+        },
+        {
+          "prompt": "What do you call two straight lines that cannot lie in the same plane?",
+          "answer": "Skew lines"
+        },
+        {
+          "prompt": "What do the interior angles of a triangle on a flat plane add up to?",
+          "answer": "180\u00b0 / 180 degrees"
+        }
+      ]
+    },
     "people": {
       "title": "Mathematicians",
       "difficulty": 2,
@@ -155,6 +190,17 @@
       {
         "prompt": "In Euler's identity, what does e^(i\u03c0) + 1 equal?",
         "answer": "Zero / 0"
+      },
+      {
+        "prompt": "Name a Platonic solid with only triangular faces",
+        "answer": "Tetrahedron / octahedron / icosahedron",
+        "hostNotes": [
+          "They have four, eight and twenty faces respectively."
+        ]
+      },
+      {
+        "prompt": "What curve does a point on a wheel's rim trace as it rolls along a straight line?",
+        "answer": "Cycloid"
       }
     ]
   }

@@ -2,7 +2,7 @@
 
 Short prompts; plane and solid geometry.
 
-**Family:** Geometry — **Stage 1** (this file) · **Stage 2** *TBD* · **Stage 3** *TBD*.
+**Family:** [Maths](../data/categories/math.json)
 
 **Proposed use:** Stage 1 vocabulary.
 

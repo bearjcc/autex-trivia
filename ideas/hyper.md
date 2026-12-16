@@ -2,7 +2,7 @@
 
 **Category type:** [Hidden category word](../docs/format.md#category-type-hidden-category-word) — column title stays secret; each answer embeds Greek **ὑπέρ** (*hyper*, **over, beyond**) as a real morpheme (see [morpheme rule](../docs/format.md#category-type-hidden-category-word)).
 
-**Family:** Hyper — **Stage 1** (**five** clues incl. **Hyperion** curve) · **Stage 2** *TBD* · **Stage 3** *TBD*.
+**Family:** [Greek roots](greek-roots.md)
 
 **Paper answers:** Single-word answers — fine on paper ([format.md](../docs/format.md#paper-answer-rules-bank-wide)).
 
