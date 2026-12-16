@@ -1,0 +1,131 @@
+{
+  "id": "history",
+  "sets": {
+    "ancient-civilisations": {
+      "title": "Ancient civilisations",
+      "difficulty": 2,
+      "hostIntro": "Name the ancient find, place, people or script from each clue.",
+      "questions": [
+        {
+          "prompt": "Life-size army unearthed near Xi'an in 1974",
+          "answer": "Terracotta Army / Terracotta Warriors"
+        },
+        {
+          "prompt": "Slab bearing the same decree in hieroglyphs, Demotic and Greek",
+          "answer": "Rosetta Stone",
+          "hostNotes": [
+            "Three scripts, but only two languages: Egyptian and Greek."
+          ]
+        },
+        {
+          "prompt": "Ancient city in Jordan with a Treasury carved into a sandstone cliff",
+          "answer": "Petra"
+        },
+        {
+          "prompt": "Bronze Age civilisation that built the palace at Knossos on Crete",
+          "answer": "Minoans / Minoan civilisation"
+        },
+        {
+          "prompt": "Mesopotamian script made by pressing wedge-shaped marks into clay",
+          "answer": "Cuneiform"
+        },
+        {
+          "prompt": "River valley civilisation that built the Great Bath at Mohenjo-daro in present-day Pakistan",
+          "answer": "Indus Valley / Indus / Harappan"
+        }
+      ]
+    },
+    "first-nations": {
+      "title": "First Nations",
+      "difficulty": 2,
+      "hostIntro": "These clues are all about land rights in Aotearoa and Australia. Surnames are fine for the two people.",
+      "questions": [
+        {
+          "prompt": "What the yellow disc represents on the Aboriginal flag first flown in Adelaide in 1971",
+          "answer": "The sun",
+          "hostNotes": [
+            "The flag first flew at a land rights rally."
+          ]
+        },
+        {
+          "prompt": "A\u1e49angu name for the red monolith handed back with Kata Tju\u1e6fa in 1985",
+          "answer": "Ulu\u1e5fu"
+        },
+        {
+          "prompt": "Leader of the 1975 land march from the Far North to Parliament",
+          "answer": "Whina Cooper / Cooper",
+          "hostNotes": [
+            "She was 79 when the march set out from Te H\u0101pua."
+          ]
+        },
+        {
+          "prompt": "Auckland headland occupied for 506 days in 1977 and 1978",
+          "answer": "Bastion Point / Takaparawhau",
+          "hostNotes": [
+            "Ng\u0101ti Wh\u0101tua opposed plans for a private housing development on the land."
+          ]
+        },
+        {
+          "prompt": "Taranaki settlement known for peaceful resistance, invaded on 5 November 1881",
+          "answer": "Parihaka"
+        },
+        {
+          "prompt": "Torres Strait Islander who gave his name to the 1992 native title ruling",
+          "answer": "Eddie Mabo / Mabo / Eddie Koiki Mabo",
+          "hostNotes": [
+            "The ruling rejected the idea of terra nullius, or land belonging to no one."
+          ]
+        }
+      ]
+    },
+    "world-wars": {
+      "title": "The world wars",
+      "difficulty": 3,
+      "hostIntro": "We alternate between the two world wars, starting with the First. Name the place, person or battle.",
+      "questions": [
+        {
+          "prompt": "Peninsula where the Anzacs landed on 25 April 1915",
+          "answer": "Gallipoli / Gallipoli Peninsula / Gelibolu"
+        },
+        {
+          "prompt": "French port where the 'little ships' helped evacuate troops in 1940",
+          "answer": "Dunkirk / Dunkerque"
+        },
+        {
+          "prompt": "Archduke assassinated in Sarajevo in June 1914",
+          "answer": "Franz Ferdinand / Archduke Franz Ferdinand"
+        },
+        {
+          "prompt": "Pacific battle where the Japanese lost four aircraft carriers in June 1942",
+          "answer": "Midway / Battle of Midway"
+        },
+        {
+          "prompt": "French town whose walls New Zealand troops scaled with a ladder in November 1918",
+          "answer": "Le Quesnoy / Quesnoy",
+          "hostNotes": [
+            "The ladder was nine metres long. The town was liberated a week before the Armistice."
+          ]
+        },
+        {
+          "prompt": "New Zealand-born member of the French Resistance nicknamed the 'White Mouse'",
+          "answer": "Nancy Wake / Wake",
+          "hostNotes": [
+            "She was born in Wellington and grew up in Sydney."
+          ]
+        }
+      ]
+    }
+  },
+  "spares": {
+    "hard": [
+      {
+        "prompt": "Torres Strait island at the heart of the Mabo case",
+        "answer": "Mer / Murray Island"
+      },
+      {
+        "prompt": "Code name for the evacuation of Dunkirk",
+        "answer": "Operation Dynamo / Dynamo"
+      }
+    ]
+  }
+}
