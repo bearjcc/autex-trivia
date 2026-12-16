@@ -34,29 +34,9 @@
     },
     "carols": {
       "title": "Finish the carol",
-      "difficulty": 1,
+      "difficulty": 2,
       "hostIntro": "Write the one missing word from each Christmas carol.",
       "questions": [
-        {
-          "prompt": "All is calm, all is ___",
-          "answer": "bright",
-          "hostNotes": ["Silent Night"]
-        },
-        {
-          "prompt": "And a ___ in a pear tree",
-          "answer": "partridge",
-          "hostNotes": ["The Twelve Days of Christmas"]
-        },
-        {
-          "prompt": "Deck the halls with boughs of ___",
-          "answer": "holly",
-          "hostNotes": ["Deck the Halls"]
-        },
-        {
-          "prompt": "Now bring us some ___ pudding",
-          "answer": "figgy",
-          "hostNotes": ["We Wish You a Merry Christmas"]
-        },
         {
           "prompt": "O come, all ye faithful, joyful and ___",
           "answer": "triumphant",
@@ -66,6 +46,26 @@
           "prompt": "O ___ of comfort and joy",
           "answer": "tidings",
           "hostNotes": ["God Rest Ye Merry, Gentlemen"]
+        },
+        {
+          "prompt": "Good King Wenceslas looked out, on the feast of ___",
+          "answer": "Stephen",
+          "hostNotes": ["Good King Wenceslas"]
+        },
+        {
+          "prompt": "The cattle are ___, the poor baby wakes",
+          "answer": "lowing",
+          "hostNotes": ["Away in a Manger"]
+        },
+        {
+          "prompt": "Peace on earth and mercy mild, God and sinners ___",
+          "answer": "reconciled",
+          "hostNotes": ["Hark! The Herald Angels Sing"]
+        },
+        {
+          "prompt": "Silent night, holy night! Shepherds ___ at the sight",
+          "answer": "quake",
+          "hostNotes": ["Silent Night"]
         }
       ]
     },

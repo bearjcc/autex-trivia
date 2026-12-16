@@ -17,16 +17,16 @@ Show the greeting. Accept the language or a country or territory where it is a n
 
 ## Finish the carol
 
-Score just the missing word. The titles are for the host. Lyrics: [Christmas Corner carol book][carols].
+Score just the missing word. The titles are for the host. Lyrics: [A Christmas Carol Treasury][carols].
 
 | ID | Prompt | Answer | Diff | Used | Notes |
 |----|--------|--------|------|------|-------|
-| december-holidays-s2-01 | All is calm, all is ___ | bright | 1 | | Silent Night |
-| december-holidays-s2-02 | And a ___ in a pear tree | partridge | 2 | | The Twelve Days of Christmas |
-| december-holidays-s2-03 | Deck the halls with boughs of ___ | holly | 3 | | Deck the Halls |
-| december-holidays-s2-04 | Now bring us some ___ pudding | figgy | 4 | | We Wish You a Merry Christmas |
-| december-holidays-s2-05 | O come, all ye faithful, joyful and ___ | triumphant | 5 | | O Come, All Ye Faithful |
-| december-holidays-s2-06 | O ___ of comfort and joy | tidings | 6 | | God Rest Ye Merry, Gentlemen |
+| december-holidays-s2-01 | O come, all ye faithful, joyful and ___ | triumphant | 1 | | O Come, All Ye Faithful |
+| december-holidays-s2-02 | O ___ of comfort and joy | tidings | 2 | | God Rest Ye Merry, Gentlemen |
+| december-holidays-s2-03 | Good King Wenceslas looked out, on the feast of ___ | Stephen | 3 | | Good King Wenceslas |
+| december-holidays-s2-04 | The cattle are ___, the poor baby wakes | lowing | 4 | | Away in a Manger |
+| december-holidays-s2-05 | Peace on earth and mercy mild, God and sinners ___ | reconciled | 5 | | Hark! The Herald Angels Sing |
+| december-holidays-s2-06 | Silent night, holy night! Shepherds ___ at the sight | quake | 6 | | Silent Night |
 
 ## Holiday history and symbols
 
@@ -52,7 +52,7 @@ Score just the missing word. The titles are for the host. Lyrics: [Christmas Cor
 [dutch]: https://taalunie.org/index.php/informatie/112/the-taalunie
 [swahili]: https://afideva.com/major-languages/
 [finland]: https://finland.fi/christmas/thisisfinland-christmas-quiz/
-[carols]: https://www.christmas-corner.com/printables/christmas-carol-lyrics-printable.pdf
+[carols]: https://girlguidingstaffordshire.org.uk/wp-content/uploads/2017/10/A_Victorian_Carol_Book.pdf
 [doc]: https://www.doc.govt.nz/nature/native-plants/pohutukawa/
 [mistletoe]: https://www.english-heritage.org.uk/about/search-news/christmas-kisses/
 [hanukkah]: https://www.myjewishlearning.com/article/symbols-of-hanukkah/
