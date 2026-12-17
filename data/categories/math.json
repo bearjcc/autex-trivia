@@ -2,7 +2,7 @@
   "id": "math",
   "sets": {
     "patterns": {
-      "title": "Shapes and patterns",
+      "title": "2D Geometry",
       "difficulty": 1,
       "hostIntro": "Give me the maths term for each shape or pattern.",
       "questions": [
@@ -24,22 +24,26 @@
         },
         {
           "prompt": "What do you call circles of different sizes that share a centre?",
-          "answer": "Concentric circles / Concentric"
+          "answer": "Concentric"
         },
         {
-          "prompt": "A 3D solid whose faces are flat polygons",
-          "answer": "Polyhedron / Polyhedra"
+          "prompt": "What do the interior angles of a triangle on a flat plane add up to?",
+          "answer": "180\u00b0 / 180 degrees"
         }
       ]
     },
     "geometry": {
-      "title": "Geometry",
+      "title": "3D Geometry",
       "difficulty": 1,
       "hostIntro": "Think lines, shapes and solids. I'll ask you for a name or a number.",
       "questions": [
         {
+          "prompt": "A 3D solid whose faces are flat polygons",
+          "answer": "Polyhedron / Polyhedra"
+        },
+        {
           "prompt": "What do you call straight lines in the same plane that never meet?",
-          "answer": "Parallel lines / parallel"
+          "answer": "Parallel"
         },
         {
           "prompt": "A doughnut-shaped surface in topology",
@@ -47,10 +51,13 @@
         },
         {
           "prompt": "Number of Platonic solids",
-          "answer": "5"
+          "answer": "5 - tetrahedron, cube, octahedron, dodecahedron, and icosahedron",
+          "hostNotes": [
+            "A platonic solid is a regular convex polyhedron and vertex-transitive (there is an isometry that leaves a vertex fixed, and the vertices are related by the same pattern of adjacent vertices)."
+          ]
         },
         {
-          "prompt": "How many degrees of freedom does a rigid body have in 3D?",
+          "prompt": "How many degrees of freedom does a rigid body have in 3D space?",
           "answer": "6",
           "hostNotes": [
             "Three ways to move and three ways to rotate.",
@@ -58,12 +65,8 @@
           ]
         },
         {
-          "prompt": "What do you call two straight lines that cannot lie in the same plane?",
-          "answer": "Skew lines"
-        },
-        {
-          "prompt": "What do the interior angles of a triangle on a flat plane add up to?",
-          "answer": "180\u00b0 / 180 degrees"
+          "prompt": "What do you call two straight lines that do not lie in the same plane?",
+          "answer": "Skew"
         }
       ]
     },
@@ -78,23 +81,23 @@
         },
         {
           "prompt": "She wrote what's often called the first computer program, for Babbage's Analytical Engine",
-          "answer": "Ada Lovelace / Lovelace / Augusta Ada Lovelace"
+          "answer": "Augusta Ada Lovelace"
         },
         {
-          "prompt": "Greek mathematician who wrote the 13 books of Elements",
+          "prompt": "Greek mathematician who wrote the 13 books of Elements, the basis of geometry for two thousand years",
           "answer": "Euclid"
         },
         {
-          "prompt": "NASA mathematician who checked John Glenn's orbital calculations",
-          "answer": "Katherine Johnson / Johnson"
+          "prompt": "Featured in the movie 'Hidden Figures', NASA mathematician who checked John Glenn's orbital calculations",
+          "answer": "Katherine Johnson"
         },
         {
           "prompt": "Whose Last Theorem did Andrew Wiles prove?",
           "answer": "Fermat"
         },
         {
-          "prompt": "Whose theorem links continuous symmetries to conservation laws?",
-          "answer": "Emmy Noether / Noether"
+          "prompt": "Known as the 'mother of modern physics', who's theorem links continuous symmetries to conservation laws?",
+          "answer": "Emmy Noether"
         }
       ]
     },
@@ -105,23 +108,29 @@
       "questions": [
         {
           "image": "assets/math/pythagoras.svg",
-          "answer": "Pythagoras' theorem",
-          "hostNotes": ["Accept Pythagoras or the Pythagorean theorem."]
+          "answer": "Pythagoras' theorem"
         },
         {
-          "image": "assets/math/second-law.svg",
-          "answer": "Newton's second law of motion",
-          "hostNotes": ["Accept Newton's second law. The net force equals mass times acceleration."]
+          "image": "assets/math/laws-of-motion.svg",
+          "answer": "Newton's laws of motion",
+          "hostNotes": [
+            "Inertia, net force equals mass times acceleration, and equal and opposite reaction."
+          ]
         },
         {
           "image": "assets/math/quadratic.svg",
           "answer": "Quadratic formula",
-          "hostNotes": ["It gives the roots of a quadratic equation."]
+          "hostNotes": [
+            "It gives the roots of a quadratic equation."
+          ]
         },
         {
-          "image": "assets/math/gravitation.svg",
-          "answer": "Newton's law of gravitation",
-          "hostNotes": ["Accept universal gravitation. Doubling the distance cuts the force to a quarter."]
+          "image": "assets/math/schrodinger.svg",
+          "answer": "Schr\u00f6dinger's wave equation",
+          "hostNotes": [
+            "Accept Schr\u00f6dinger's equation.",
+            "Describes how a quantum wave function evolves over time."
+          ]
         },
         {
           "image": "assets/math/euler.svg",
@@ -134,7 +143,9 @@
         {
           "image": "assets/math/maxwell.svg",
           "answer": "Maxwell's equations",
-          "hostNotes": ["These four equations predict that electromagnetic waves travel at the speed of light in a vacuum."]
+          "hostNotes": [
+            "These four equations predict that electromagnetic waves travel at the speed of light in a vacuum."
+          ]
         }
       ]
     },
@@ -145,7 +156,7 @@
       "questions": [
         {
           "prompt": "In P vs NP, what does the N stand for?",
-          "answer": "Nondeterministic / Non-deterministic"
+          "answer": "Non-deterministic"
         },
         {
           "prompt": "In which field do scientists use the Navier-Stokes equations to model flow?",
@@ -177,8 +188,8 @@
         "answer": "Polynomial"
       },
       {
-        "prompt": "A number like 6 or 28, equal to the sum of its positive divisors apart from itself",
-        "answer": "Perfect number / Perfect"
+        "prompt": "A number equal to the sum of its positive divisors apart from itself such as 6 or 28",
+        "answer": "Perfect"
       }
     ],
     "hard": [

@@ -8,11 +8,11 @@
       "questions": [
         {
           "prompt": "Fruit mashed to make guacamole",
-          "answer": "Avocado / avo"
+          "answer": "Avocado"
         },
         {
           "prompt": "Nut ground with sugar to make marzipan",
-          "answer": "Almond / almonds"
+          "answer": "Almond"
         },
         {
           "prompt": "Fizzy drink made by fermenting sweet tea",
@@ -68,7 +68,7 @@
         },
         {
           "prompt": "Hardness scale that puts talc at 1 and diamond at 10",
-          "answer": "Mohs scale / Mohs"
+          "answer": "Mohs scale"
         }
       ]
     },
@@ -107,7 +107,7 @@
   "spares": {
     "hard": [
       {
-        "prompt": "Main compound that gives chillies their heat",
+        "prompt": "Main compound that gives chillies and pepper spraytheir heat",
         "answer": "Capsaicin"
       },
       {

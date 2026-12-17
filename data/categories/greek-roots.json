@@ -4,7 +4,7 @@
     "mono": {
       "title": "Mono",
       "difficulty": 1,
-      "hostIntro": "The Greek word monos means one or alone. Find a word from that root, even when it's in disguise.",
+      "hostIntro": "Words that start with mono.",
       "questions": [
         {
           "prompt": "One colour only in design and print",
@@ -53,7 +53,7 @@
     "bi-di": {
       "title": "Bi/Di",
       "difficulty": 2,
-      "hostIntro": "Give me a two-word answer. Both words have a root meaning two or twice, from Latin or Greek.",
+      "hostIntro": "A pair of words that start with bi or di.",
       "questions": [
         {
           "prompt": "Dual-prescription field glasses",
@@ -99,7 +99,7 @@
     "poly": {
       "title": "Poly",
       "difficulty": 3,
-      "hostIntro": "Poly is Greek for many. I want a three-word phrase, and every word starts with poly.",
+      "hostIntro": "PA three-word phrase, and every word starts with poly.",
       "questions": [
         {
           "prompt": "Pacific person fluent in many tongues with an open relationship",

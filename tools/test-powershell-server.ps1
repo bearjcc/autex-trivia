@@ -31,7 +31,8 @@ try {
         break
       }
       $lineTask = $proc.StandardOutput.ReadLineAsync()
-    } elseif ($proc.HasExited) {
+    }
+    elseif ($proc.HasExited) {
       break
     }
   }
@@ -54,7 +55,8 @@ try {
     throw "bad css mime: $cssCt"
   }
   Write-Output "test-powershell-server: OK ($announcedUrl)"
-} finally {
+}
+finally {
   if ($proc -and -not $proc.HasExited) {
     try { $proc.Kill() } catch { }
     try { $null = $proc.WaitForExit(3000) } catch { }

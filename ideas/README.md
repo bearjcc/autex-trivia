@@ -6,15 +6,15 @@ One file per **category**. Bear and assistants add prompts here before assigning
 
 Each clue is a table row (or equivalent list) with:
 
-| Field | Meaning |
-|-------|---------|
-| **ID** | Stable id: `family-slug-sN-NN` (e.g. `te-reo-s2-03`, `countries-s1-02`) |
+| Field      | Meaning                                                                                                                 |
+| ---------- | ----------------------------------------------------------------------------------------------------------------------- |
+| **ID**     | Stable id: `family-slug-sN-NN` (e.g. `te-reo-s2-03`, `countries-s1-02`)                                                 |
 | **Prompt** | Short prompt (not a full sentence); **image-clued** categories may use a brief host line while the picture is on screen |
-| **Answer** | What scores; include acceptable variants in **Notes** if needed |
-| **Diff** | Difficulty rank within the category: `1` = easiest in that set, higher = harder |
-| **Used** | Empty until played; then event id (e.g. `event1`) or `—` if dropped |
-| **Notes** | Wording caveats, accepted answers, sources, host asides |
-| **Image** | For [image-clued](../docs/format.md#category-type-image-clued) categories: repo path under `assets/` |
+| **Answer** | What scores; include acceptable variants in **Notes** if needed                                                         |
+| **Diff**   | Difficulty rank within the category: `1` = easiest in that set, higher = harder                                         |
+| **Used**   | Empty until played; then event id (e.g. `event1`) or `—` if dropped                                                     |
+| **Notes**  | Wording caveats, accepted answers, sources, host asides                                                                 |
+| **Image**  | For [image-clued](../docs/format.md#category-type-image-clued) categories: repo path under `assets/`                    |
 
 Record **source** and **licence** per image in the category file or [`assets/<category>/SOURCES.md`](../assets/flags/SOURCES.md).
 
@@ -59,22 +59,22 @@ Hard spares count toward the [30% gender rule](../docs/format.md#people-in-categ
 
 See [docs/format.md](../docs/format.md#category-families-bank). Tiles are **one stage each**; sequels follow the same family order when earned.
 
-| File | Family / category | Stages |
-|------|-------------------|--------|
-| [te-reo.md](te-reo.md) | **Te reo** | S1 everyday · S2 place names · S3 meanings |
-| [countries.md](countries.md) | **Countries** | S1 flag · S2 outline · S3 endonym |
-| [december-holidays.md](december-holidays.md) | December holidays | S1 greetings, S2 carols, S3 history and symbols |
-| [general-knowledge.md](general-knowledge.md)                                      | General knowledge                                        | Food and drink, Everyday science, Culture and idioms          |
-| [Greek roots](greek-roots.md), [ISO](iso.md), [Hyper](hyper.md) | **Greek roots** | Mono, Bi/Di, Poly, ISO, Hyper |
-| [superlative-animals.md](superlative-animals.md) · [nz-animals.md](nz-animals.md) | Superlatives | S1 · S2 |
-| [sci-fi-fantasy.md](sci-fi-fantasy.md) · [made-in-nz.md](made-in-nz.md) | Sci-fi on screen | S1 · S2 |
-| [named-in-honour.md](named-in-honour.md) | Named in honour | S1 thing · S2 person · S3 person (hard) |
-| [design-deep-cuts.md](design-deep-cuts.md) | **Design deep cuts** | S1 familiar · S2 harder · S3 surfacing / print |
-| [Carolinaese](carolinaese.md), [places](carolina-places.md)                      | **Carolina**                                             | Words, Carolina odd one out, places and team logos            |
-| [warriors.md](warriors.md) | Warriors | S1 men's · S2 NRLW |
-| [music.md](music.md) | Music | S1 artist · S2 lyrics |
-| [world-leaders.md](world-leaders.md) | World leaders | S1 L→C · S2 C→L |
-| [tongue-twisters.md](tongue-twisters.md) | Tongue twisters | S1 · S2 |
-| [Geometry](geometry.md), [diagrams](geometry-diagrams.md) | Maths | Geometry, diagrams placeholder |
-| [history.md](history.md) | History | S1 ancient civilisations, S2 First Nations, S3 the world wars |
-| [human-traits-animals.md](human-traits-animals.md) | **Animals with human traits** | S1 familiar · S2 harder · S3 helps humans / obscure |
+| File                                                                              | Family / category             | Stages                                                        |
+| --------------------------------------------------------------------------------- | ----------------------------- | ------------------------------------------------------------- |
+| [te-reo.md](te-reo.md)                                                            | **Te reo**                    | S1 everyday · S2 place names · S3 meanings                    |
+| [countries.md](countries.md)                                                      | **Countries**                 | S1 flag · S2 outline · S3 endonym                             |
+| [december-holidays.md](december-holidays.md)                                      | December holidays             | S1 greetings, S2 carols, S3 history and symbols               |
+| [general-knowledge.md](general-knowledge.md)                                      | General knowledge             | Food and drink, Everyday science, Culture and idioms          |
+| [Greek roots](greek-roots.md), [ISO](iso.md), [Hyper](hyper.md)                   | **Greek roots**               | Mono, Bi/Di, Poly, ISO, Hyper                                 |
+| [superlative-animals.md](superlative-animals.md) · [nz-animals.md](nz-animals.md) | Superlatives                  | S1 · S2                                                       |
+| [sci-fi-fantasy.md](sci-fi-fantasy.md) · [made-in-nz.md](made-in-nz.md)           | Sci-fi on screen              | S1 · S2                                                       |
+| [named-in-honour.md](named-in-honour.md)                                          | Named in honour               | S1 thing · S2 person · S3 person (hard)                       |
+| [design-deep-cuts.md](design-deep-cuts.md)                                        | **Design deep cuts**          | S1 familiar · S2 harder · S3 surfacing / print                |
+| [Carolinaese](carolinaese.md), [places](carolina-places.md)                       | **Carolina**                  | Words, Carolina odd one out, places and team logos            |
+| [warriors.md](warriors.md)                                                        | Warriors                      | S1 men's · S2 NRLW                                            |
+| [music.md](music.md)                                                              | Music                         | S1 artist · S2 lyrics                                         |
+| [world-leaders.md](world-leaders.md)                                              | World leaders                 | S1 L→C · S2 C→L                                               |
+| [tongue-twisters.md](tongue-twisters.md)                                          | Tongue twisters               | S1 · S2                                                       |
+| [Geometry](geometry.md), [diagrams](geometry-diagrams.md)                         | Maths                         | Geometry, diagrams placeholder                                |
+| [history.md](history.md)                                                          | History                       | S1 ancient civilisations, S2 First Nations, S3 the world wars |
+| [human-traits-animals.md](human-traits-animals.md)                                | **Animals with human traits** | S1 familiar · S2 harder · S3 helps humans / obscure           |

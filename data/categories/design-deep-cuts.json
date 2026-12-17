@@ -14,11 +14,8 @@
           ]
         },
         {
-          "prompt": "What do typographers call adjusting the space between two particular letters?",
-          "answer": "Kerning",
-          "hostNotes": [
-            "Tracking adjusts spacing across a whole run of text."
-          ]
+          "prompt": "What is the term for the adjustable spacing between letters?",
+          "answer": "Kerning"
         },
         {
           "prompt": "A handle suggests you should pull it. What design term describes that invitation?",
@@ -29,7 +26,7 @@
         },
         {
           "prompt": "Which colour matching system uses swatch codes like 186 C and 448 C?",
-          "answer": "Pantone / PMS / Pantone Matching System"
+          "answer": "Pantone"
         },
         {
           "prompt": "What three words sum up Dieter Rams's design philosophy at Braun?",
@@ -44,7 +41,7 @@
     "details": {
       "title": "Design details",
       "difficulty": 2,
-      "hostIntro": "Paper sizes, road signs and acoustic panels are all fair game. Give me the name or number that fits each clue.",
+      "hostIntro": "Paper sizes, placeholder text and acoustic panels are all fair game. Give me the name, term or number that fits each clue.",
       "questions": [
         {
           "prompt": "What does NRC stand for on an acoustic panel datasheet?",
@@ -61,26 +58,23 @@
           ]
         },
         {
-          "prompt": "Which Renault engineer gave his name to the curves used in CAD and vector graphics?",
-          "answer": "Pierre Bézier / Bézier",
+          "prompt": "Originally developed to shape Renault car bodies in the 1960s, what curves steered by control handles are standard in CAD and vector graphics?",
+          "answer": "Bézier curves / Bézier",
           "hostNotes": [
-            "He used the curves to design car bodies in the 1960s.",
+            "Named after Renault engineer Pierre Bézier.",
             "The maths behind them uses Bernstein polynomials."
           ]
         },
         {
-          "prompt": "Which two words open the scrambled Latin that designers use as placeholder text?",
+          "prompt": "Inspired by Cicero's 'De finibus bonorum et malorum', which two words open the scrambled Latin that designers use as placeholder text?",
           "answer": "Lorem ipsum",
           "hostNotes": [
-            "It comes from Cicero's De finibus bonorum et malorum."
+            "It comes from Cicero's 'On the ends of good and evil'."
           ]
         },
         {
-          "prompt": "Who designed Britain's road signs and the Transport typeface with Jock Kinneir?",
-          "answer": "Margaret Calvert / Calvert",
-          "hostNotes": [
-            "Their signs went up across Britain in the 1960s."
-          ]
+          "prompt": "Also applicable to software design, curb-cutting, lifts/elevators, and voice to text are all examples of what design principle?",
+          "answer": "Accessibility"
         },
         {
           "prompt": "Which Gestalt principle makes us see shapes close together as a group?",
@@ -91,28 +85,28 @@
     "origins": {
       "title": "Design deep cuts",
       "difficulty": 3,
-      "hostIntro": "Who designed it, or what did they call it? We're going back to the origins of some familiar designs.",
+      "hostIntro": "From surfacing and typography to lighting and furniture, give me the term, name or person behind each design clue.",
       "questions": [
         {
           "prompt": "In surface design, what level of continuity comes after curvature continuity, G2?",
-          "answer": "G3 / G3 continuity / continuous torsion / acceleration / curvature rate",
+          "answer": "torsion continuity / acceleration continuity",
           "hostNotes": [
             "At G3, even the rate of change of curvature matches.",
             "Designers use it for smooth joins on car bodies and hulls."
           ]
         },
         {
-          "prompt": "Which mathematician at Citro\u00ebn devised an algorithm for drawing curves by repeatedly joining control points?",
-          "answer": "Paul de Casteljau / de Casteljau",
+          "prompt": "Designed so the hook of a lowercase f does not collide with the dot of an i, what is a single glyph that merges two letters called?",
+          "answer": "Ligature",
           "hostNotes": [
-            "His 1959 work stayed inside Citro\u00ebn for years."
+            "Common pairs include fi, fl and the ampersand, which began as a ligature of the Latin word et."
           ]
         },
         {
-          "prompt": "Which Irish modernist designed both the E-1027 house and its adjustable side table?",
-          "answer": "Eileen Gray / Gray",
+          "prompt": "Listed on lamp datasheets alongside colour temperature, what three-letter rating measures how faithfully a light source reveals colours?",
+          "answer": "CRI / colour rendering index",
           "hostNotes": [
-            "She also designed the Transat chair."
+            "Sunlight scores 100; gallery and retail lighting usually aims for 90 or higher."
           ]
         },
         {
@@ -120,15 +114,15 @@
           "answer": "Neue Haas Grotesk"
         },
         {
-          "prompt": "Which physicist gave his name to the stepped lens used in lighthouses and headlights?",
-          "answer": "Fresnel / Augustin-Jean Fresnel",
+          "prompt": "Utilizing concentric rings to focus light without the bulk of a solid lens, which physicist gave his name to the stepped lens used in lighthouses and headlights?",
+          "answer": "Augustin-Jean Fresnel",
           "hostNotes": [
             "Concentric rings focus the light without the bulk of a solid lens."
           ]
         },
         {
           "prompt": "Which design duo turned experiments with moulded plywood leg splints into the LCW chair?",
-          "answer": "Charles and Ray Eames / Eames / Charles Eames / Ray Eames"
+          "answer": "Charles and Ray Eames"
         }
       ]
     }
@@ -137,7 +131,7 @@
     "hard": [
       {
         "prompt": "Which Baghdad-born architect designed the MAXXI museum in Rome?",
-        "answer": "Zaha Hadid / Hadid"
+        "answer": "Zaha Hadid"
       },
       {
         "prompt": "What ratio, roughly 1.618 to 1, do designers use for proportional grids?",

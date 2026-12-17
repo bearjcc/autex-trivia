@@ -4,7 +4,7 @@
     "flags": {
       "title": "Flags",
       "difficulty": 1,
-      "hostIntro": "Name the country that flies each flag. For one closer to home, I'll ask for the flag's own name.",
+      "hostIntro": "Name the country that flies each flag.",
       "questions": [
         {
           "prompt": "Name the country",

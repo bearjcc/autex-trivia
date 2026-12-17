@@ -21,10 +21,10 @@
           ]
         },
         {
-          "prompt": "Emmanuel Macron",
-          "answer": "France",
+          "prompt": "Laʻauli Leuatea Schmidt",
+          "answer": "Samoa",
           "hostNotes": [
-            "President"
+            "Prime minister"
           ]
         },
         {
@@ -42,11 +42,8 @@
           ]
         },
         {
-          "prompt": "Anthony Albanese",
-          "answer": "Australia",
-          "hostNotes": [
-            "Prime minister"
-          ]
+          "prompt": "Nayib Bukele",
+          "answer": "El Salvador"
         }
       ]
     },
@@ -90,8 +87,8 @@
       "hostIntro": "I'll give you a country. Write down its current prime minister or president.",
       "questions": [
         {
-          "prompt": "United States",
-          "answer": "Donald Trump",
+          "prompt": "France",
+          "answer": "Emmanuel Macron",
           "hostNotes": [
             "President"
           ]
@@ -125,10 +122,10 @@
           ]
         },
         {
-          "prompt": "El Salvador",
-          "answer": "Nayib Bukele",
+          "prompt": "Australia",
+          "answer": "Anthony Albanese",
           "hostNotes": [
-            "President"
+            "Prime minister"
           ]
         }
       ]

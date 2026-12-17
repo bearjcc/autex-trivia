@@ -8,7 +8,7 @@
       "questions": [
         {
           "prompt": "Manuia le Kirisimasi",
-          "answer": "Samoan / Samoa / American Samoa"
+          "answer": "Samoan"
         },
         {
           "prompt": "Maligayang Pasko",
@@ -20,11 +20,11 @@
         },
         {
           "prompt": "Kilisimasi Fiefia",
-          "answer": "Tongan / Tonga"
+          "answer": "Tongan"
         },
         {
           "prompt": "Krismasi Njema",
-          "answer": "Swahili / Kiswahili / Kenya / Tanzania / Uganda / Rwanda / DR Congo"
+          "answer": "Swahili"
         },
         {
           "prompt": "Hyv\u00e4\u00e4 joulua",
@@ -40,32 +40,44 @@
         {
           "prompt": "O come, all ye faithful, joyful and ___",
           "answer": "triumphant",
-          "hostNotes": ["O Come, All Ye Faithful"]
+          "hostNotes": [
+            "O Come, All Ye Faithful"
+          ]
         },
         {
           "prompt": "O ___ of comfort and joy",
           "answer": "tidings",
-          "hostNotes": ["God Rest Ye Merry, Gentlemen"]
+          "hostNotes": [
+            "God Rest Ye Merry, Gentlemen"
+          ]
         },
         {
           "prompt": "Good King Wenceslas looked out, on the feast of ___",
           "answer": "Stephen",
-          "hostNotes": ["Good King Wenceslas"]
+          "hostNotes": [
+            "Good King Wenceslas"
+          ]
         },
         {
           "prompt": "The cattle are ___, the poor baby wakes",
           "answer": "lowing",
-          "hostNotes": ["Away in a Manger"]
+          "hostNotes": [
+            "Away in a Manger"
+          ]
         },
         {
           "prompt": "Peace on earth and mercy mild, God and sinners ___",
           "answer": "reconciled",
-          "hostNotes": ["Hark! The Herald Angels Sing"]
+          "hostNotes": [
+            "Hark! The Herald Angels Sing"
+          ]
         },
         {
           "prompt": "Silent night, holy night! Shepherds ___ at the sight",
           "answer": "quake",
-          "hostNotes": ["Silent Night"]
+          "hostNotes": [
+            "Silent Night"
+          ]
         }
       ]
     },
@@ -85,7 +97,9 @@
         {
           "prompt": "In the Hanukkah story, a day's supply of what burned for eight days?",
           "answer": "Oil / olive oil",
-          "hostNotes": ["It kept the Temple menorah alight."]
+          "hostNotes": [
+            "It kept the Temple menorah alight."
+          ]
         },
         {
           "prompt": "What did families burn in the hearth that bakers now make from rolled sponge?",
@@ -98,7 +112,9 @@
         {
           "prompt": "Which festival opened with a public feast in ancient Rome on 17 December?",
           "answer": "Saturnalia",
-          "hostNotes": ["It honoured Saturn, the Roman god of seed sowing."]
+          "hostNotes": [
+            "It honoured Saturn, the Roman god of seed sowing."
+          ]
         }
       ]
     }

@@ -1,1 +1,26 @@
-{"slots":["tongue-twisters:puzzles","design-deep-cuts:details","world-leaders:politicians","math:geometry","animals:hunting","countries:endonyms","music:artists","greek-roots:hyper","carolina:fake"],"pool":["warriors:nrl","animals:records","named-in-honour:people","te-reo:words","december-holidays:greetings","sci-fi-on-screen:screen","history:ancient-civilisations"],"playedStages":{"tongue-twisters:sums":true,"design-deep-cuts:origins":true}}
+{
+    "slots": [
+        "tongue-twisters:puzzles",
+        "design-deep-cuts:details",
+        "world-leaders:politicians",
+        "math:geometry",
+        "animals:hunting",
+        "countries:endonyms",
+        "music:artists",
+        "greek-roots:hyper",
+        "carolina:fake"
+    ],
+    "pool": [
+        "warriors:nrl",
+        "animals:records",
+        "named-in-honour:people",
+        "te-reo:words",
+        "december-holidays:greetings",
+        "sci-fi-on-screen:screen",
+        "history:ancient-civilisations"
+    ],
+    "playedStages": {
+        "tongue-twisters:sums": true,
+        "design-deep-cuts:origins": true
+    }
+}

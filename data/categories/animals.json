@@ -2,29 +2,29 @@
   "id": "animals",
   "sets": {
     "hunting": {
-      "title": "What's for dinner?",
+      "title": "Farmers & Ranchers",
       "difficulty": 3,
       "hostIntro": "Name the animal from the way it gets its food.",
       "questions": [
         {
           "prompt": "Which animal floats on its back and cracks shellfish against a stone balanced on its chest?",
-          "answer": "Sea otter / southern sea otter"
+          "answer": "Sea otter"
         },
         {
-          "prompt": "Which African ape did Jane Goodall watch fishing for termites with a stripped twig?",
-          "answer": "Chimpanzee / chimp / common chimpanzee"
+          "prompt": "Which African animal is known to fish for termites with a stripped twig?",
+          "answer": "Chimpanzee"
         },
         {
           "prompt": "Which animal stands guard on its hind legs while the rest of the mob digs for scorpions in the Kalahari?",
           "answer": "Meerkat"
         },
         {
-          "prompt": "Which insect marches home carrying a piece of leaf like a parasol to feed its underground fungus garden?",
+          "prompt": "Which insect tends to a fungus in it's underground nest to use as an external stomach?",
           "answer": "Leafcutter ant / Atta / Acromyrmex"
         },
         {
-          "prompt": "Which marine mammal, famous for its songs, blows a net of bubbles to trap a shoal of fish?",
-          "answer": "Humpback whale / humpback"
+          "prompt": "This animal's songs can last 30 minutes or more and change each year: they are thought to utilize rhyming stanzas to help them teach and remember.",
+          "answer": "Humpback whale"
         },
         {
           "prompt": "Which African bird rides on the backs of rhinos and buffalo, picking ticks from their hides?",
@@ -54,18 +54,15 @@
         },
         {
           "prompt": "At around 22 months, which mammal has the longest pregnancy?",
-          "answer": "African elephant / elephant"
+          "answer": "African elephant"
         },
         {
           "prompt": "Native to a handful of Indonesian islands, what's the world's largest lizard?",
           "answer": "Komodo dragon"
         },
         {
-          "prompt": "The world's lightest mammal weighs about two grams. Complete its name: the Etruscan what?",
-          "answer": "Shrew / Etruscan shrew",
-          "hostNotes": [
-            "The bumblebee bat is shorter, but the Etruscan shrew is lighter on average."
-          ]
+          "prompt": "The world's lightest mammal weighs about two grams. The Etruscan what?",
+          "answer": "Shrew"
         }
       ]
     },
@@ -80,26 +77,23 @@
         },
         {
           "prompt": "What creatures give the Waitomo caves their starry ceilings?",
-          "answer": "Glow-worms / glowworms / Arachnocampa luminosa"
+          "answer": "Glow-worms / Arachnocampa luminosa"
         },
         {
           "prompt": "Which reptile hatches with a visible third eye on top of its head?",
-          "answer": "Tuatara",
-          "hostNotes": [
-            "It looks like a lizard but belongs to a different order."
-          ]
+          "answer": "Tuatara"
         },
         {
           "prompt": "Which flightless bird makes a deep booming call from a shallow bowl it digs in the ground?",
-          "answer": "K\u0101k\u0101p\u014d / kakapo"
+          "answer": "K\u0101k\u0101p\u014d"
         },
         {
           "prompt": "Before people arrived, what were New Zealand's only native land mammals?",
-          "answer": "Bats / pekapeka / long-tailed bat / short-tailed bat"
+          "answer": "Bats"
         },
         {
           "prompt": "Which giant insect from Little Barrier Island has a name often translated as 'god of ugly things'?",
-          "answer": "W\u0113t\u0101punga / Wetapunga",
+          "answer": "W\u0113t\u0101punga",
           "hostNotes": [
             "Ask for the full name if a team says w\u0113t\u0101."
           ]

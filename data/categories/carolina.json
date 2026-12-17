@@ -2,13 +2,13 @@
   "id": "carolina",
   "sets": {
     "words": {
-      "title": "Got to Be NC",
+      "title": "In My Mind I'm Going to Carolina",
       "difficulty": 1,
-      "hostIntro": "I'll give you a term you might hear in North Carolina. Tell me what it means in Kiwi English.",
+      "hostIntro": "I'll give you a term you might hear in North Carolina. Tell me what it means in Kiwi or International English.",
       "questions": [
         {
           "prompt": "y’all",
-          "answer": "You [plural], youse, you guys, etc."
+          "answer": "You [plural], youse, you guys"
         },
         {
           "prompt": "buggy",
@@ -20,17 +20,14 @@
         },
         {
           "prompt": "no-see-um",
-          "answer": "Biting midge / sandfly"
+          "answer": "Midge / sandfly"
         },
         {
           "prompt": "Tar Heel",
-          "answer": "Someone from North Carolina",
-          "hostNotes": [
-            "That's where the University of North Carolina's teams get their name."
-          ]
+          "answer": "Someone from North Carolina"
         },
         {
-          "prompt": "liked to, as in 'I liked to have fainted'",
+          "prompt": "liked to",
           "answer": "Nearly / almost",
           "hostNotes": [
             "I nearly fainted."
@@ -44,86 +41,76 @@
       "hostIntro": "Write down the letter of the one that doesn't fit.",
       "questions": [
         {
-          "prompt": "Which one did we invent for the menu?",
-          "answer": "Gush Puppy",
+          "prompt": "Which is not a common food in North Carolina?",
+          "answer": "gush puppy",
           "options": [
-            "Slush Puppie",
+            "slush puppie",
             "hush puppy",
-            "Gush Puppy"
-          ],
-          "hostNotes": [
-            "Slush Puppie is a brand of slushie.",
-            "A hush puppy is a ball of deep-fried cornmeal batter."
+            "gush puppie"
           ]
         },
         {
-          "prompt": "Which term for heavy rain is made up?",
-          "answer": "ditch-slapper",
+          "prompt": "Which of these is not a name for a groundhog?",
+          "answer": "ditch slapper",
           "options": [
-            "gully washer",
-            "frog strangler",
-            "ditch-slapper"
+            "whistle-pig",
+            "wood-chuck",
+            "slick-tail"
           ],
           "hostNotes": [
-            "A gully washer can wash a channel through a dirt road.",
-            "A frog strangler is another name for a downpour."
+            "A slicktail is a possom, the only North Carolina native marsupial."
           ]
         },
         {
-          "prompt": "Which one did we make up?",
-          "answer": "Bo-Grit pie",
+          "prompt": "Which company was not founded in North Carolina?",
+          "answer": "McCain",
           "options": [
-            "It’s Bo Time",
-            "Bo-Berry Biscuit",
-            "Cheerwine",
-            "Cook Out tray",
-            "Bo-Grit pie"
+            "Pepsi",
+            "Krispy Kreme",
+            "Vicks",
+            "McCain"
           ],
           "hostNotes": [
-            "Bojangles started in Charlotte in 1977. Its slogan is \"It's Bo Time\".",
-            "Its Bo-Berry Biscuit is full of blueberries.",
-            "North Carolina's been drinking Cheerwine cherry soda since 1917.",
-            "A Cook Out tray is a combo meal."
+            "Pepsi began as Brad's Drink at a New Bern drugstore. Caleb Bradham renamed it Pepsi-Cola in 1898.",
+            "Vernon Rudolph opened Krispy Kreme in Winston-Salem in 1937.",
+            "Lunsford Richardson made the Vicks salve in Greensboro in 1894.",
+            "The McCain brothers started McCain Foods in Florenceville, New Brunswick, in 1957."
           ]
         },
         {
-          "prompt": "Which word describes an outsider rather than how something is positioned?",
+          "prompt": "Which word does not mean askew or crooked?",
           "answer": "dingbatter",
           "options": [
             "cattywampus",
             "whopperjawed",
-            "catty-corner",
             "dingbatter"
           ],
           "hostNotes": [
             "On Ocracoke in the Outer Banks, a dingbatter is an outsider, often a tourist.",
-            "A crooked picture can be cattywampus or whopperjawed.",
-            "A shop catty-corner from you is diagonally across the street."
+            "A crooked picture can be cattywampus or whopperjawed."
           ]
         },
         {
-          "prompt": "Which Carolina word for food or a critter is made up?",
-          "answer": "slough kitten",
+          "prompt": "Which Carolina word for an edible critter I made up?",
+          "answer": "salpig",
           "options": [
             "mudcat",
             "crawdad",
-            "chow-chow",
-            "slough kitten"
+            "salpig"
           ],
           "hostNotes": [
             "A mudcat is a catfish, sometimes used in fish stew.",
-            "A crawdad is a freshwater crayfish.",
-            "Chow-chow is a tangy relish."
+            "A crawdad is a freshwater crayfish."
           ]
         },
         {
           "prompt": "Which isn't a traditional Carolina staple?",
-          "answer": "boiled peanut butter",
+          "answer": "roast crab",
           "options": [
             "livermush",
             "pimento cheese",
             "boiled peanuts",
-            "boiled peanut butter"
+            "roast crab"
           ],
           "hostNotes": [
             "Livermush is a North Carolina breakfast favourite.",
@@ -134,12 +121,12 @@
       ]
     },
     "places": {
-      "title": "In My Mind I'm Going to Carolina",
+      "title": "Got to Be NC",
       "difficulty": 1,
-      "hostIntro": "We're looking for the odd one out. Write its letter. We'll start with place names and finish with baseball logos.",
+      "hostIntro": "From the options, pick the one that's not a place in the Carolinas.",
       "questions": [
         {
-          "prompt": "Which town in the Carolinas is fictional?",
+          "prompt": "Which is not a town in North Carolina?",
           "answer": "Mayberry",
           "options": [
             "Mooresville",
@@ -153,62 +140,61 @@
           ]
         },
         {
-          "prompt": "Which town is in Maine rather than the Carolinas?",
-          "answer": "Blue Hill",
+          "prompt": "Which is not located in North Carolina?",
+          "answer": "Mount McKinley",
           "options": [
-            "Rock Hill",
-            "Chapel Hill",
-            "Blue Hill"
-          ],
-          "hostNotes": [
-            "Rock Hill is in York County, South Carolina.",
-            "James Taylor grew up in Chapel Hill, home of UNC."
+            "Mount Mitchell",
+            "Mount Airy",
+            "Mount McKinley"
           ]
         },
         {
-          "prompt": "Which name belongs to a place in Florida, not the Carolinas?",
-          "answer": "Okeechobee",
+          "prompt": "Which is not located in North Carolina?",
+          "answer": "Okinawa",
           "options": [
             "Occoneechee",
             "Ocracoke",
-            "Okeechobee"
+            "Okinawa",
+            "Oconaluftee"
           ],
           "hostNotes": [
-            "Okeechobee is both a city and a lake in Florida.",
-            "Occoneechee Mountain is a state natural area in North Carolina.",
-            "Ocracoke is an island in the Outer Banks."
+            "the fact these sound similar is purely coincidental",
+            "Occoneechee Mountain - named for the Occaneechi tribe",
+            "Ocracoke is an island in the Outer Banks - Algonquin",
+            "Oconaluftee - Cherokee",
+            "Okinawa is a prefecture in Japan."
           ]
         },
         {
-          "prompt": "Which one isn't a community in North Carolina?",
-          "answer": "Possum Kingdom",
+          "prompt": "Which is not located in North Carolina?",
+          "answer": "Cape Town",
           "options": [
-            "Bat Cave",
-            "Lizard Lick",
-            "Possum Kingdom"
+            "Cape Hatteras",
+            "Cape Lookout",
+            "Cape Town"
           ],
           "hostNotes": [
-            "Possum Kingdom Lake is a reservoir in Texas.",
-            "Bat Cave in Henderson County takes its name from a cave.",
-            "Lizard Lick is just east of Raleigh."
+            "Cape Town is in South Africa.",
+            "Cape Hatteras is the eastern point of North Carolina.",
+            "Cape Lookout is the south end of Core Banks, in Carteret County."
           ]
         },
         {
-          "prompt": "Which one is outside the Carolinas?",
-          "answer": "Intercourse",
+          "prompt": "",
+          "answer": "Easter Island",
           "options": [
-            "Middlesex",
-            "Climax",
-            "Intercourse"
+            "Harkers Island",
+            "Roanoke Island",
+            "Easter Island"
           ],
           "hostNotes": [
-            "Intercourse is in Pennsylvania's Amish country.",
-            "Middlesex is in Nash County, North Carolina.",
-            "Climax is near Greensboro."
+            "Easter Island is in Chile. Also called Rapa Nui.",
+            "Harkers Island is in Carteret County.",
+            "Roanoke Island is in Dare County. The city of Roanoke is in Virginia."
           ]
         },
         {
-          "prompt": "Which Carolina baseball team is made up?",
+          "prompt": "Baseball teams",
           "answer": "Piedmont Pelicans",
           "options": [
             {

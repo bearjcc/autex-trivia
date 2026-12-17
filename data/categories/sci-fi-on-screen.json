@@ -2,7 +2,7 @@
   "id": "sci-fi-on-screen",
   "sets": {
     "screen": {
-      "title": "Sci-fi on screen",
+      "title": "Sci-fi",
       "difficulty": 1,
       "hostIntro": "From the Millennium Falcon to the deserts of Dune, name the character, place or thing in the clue.",
       "questions": [
@@ -23,7 +23,7 @@
           "answer": "Arrakis"
         },
         {
-          "prompt": "What is the Voight-Kampff test designed to detect in Blade Runner?",
+          "prompt": "What is the Voight-Kampff test designed to detect?",
           "answer": "Replicant / android",
           "hostNotes": [
             "The novel calls them androids."
@@ -31,7 +31,7 @@
         },
         {
           "prompt": "Name the AI in 2001: A Space Odyssey",
-          "answer": "HAL 9000 / HAL"
+          "answer": "HAL 9000s"
         }
       ]
     },
@@ -46,13 +46,10 @@
         },
         {
           "prompt": "Elf queen played by Cate Blanchett",
-          "answer": "Galadriel",
-          "hostNotes": [
-            "She plays the role in The Lord of the Rings."
-          ]
+          "answer": "Galadriel"
         },
         {
-          "prompt": "Kiwi vampire flatmate mockumentary",
+          "prompt": "Vampire flatmate mockumentary",
           "answer": "What We Do in the Shadows",
           "hostNotes": [
             "The film came out in 2014."
@@ -66,12 +63,12 @@
           ]
         },
         {
-          "prompt": "Which Wairarapa pinnacles appear on the Paths of the Dead in The Return of the King?",
-          "answer": "Putangirua Pinnacles"
+          "prompt": "Which celebrated kiwi director made Thor: Ragnarok?",
+          "answer": "Taika Waititi"
         },
         {
-          "prompt": "Which Waikato town is near the Hobbiton set?",
-          "answer": "Matamata"
+          "prompt": "Wellington company behind Avatar's effects",
+          "answer": "Wētā FX / Wētā Digital"
         }
       ]
     }
@@ -79,10 +76,10 @@
   "spares": {
     "hard": [
       {
-        "prompt": "How many Rings of Power did Celebrimbor forge for the Elves?",
-        "answer": "Three",
+        "prompt": "How many Rings of Power did Celebrimbor forge in total?",
+        "answer": "Twenty",
         "hostNotes": [
-          "There were twenty Rings of Power in all."
+          "Three for the Elves, seven for the Dwarves, ten for Men."
         ]
       },
       {
@@ -103,10 +100,7 @@
         "prompt": "Coromandel sea arch in Narnia: Prince Caspian",
         "answer": "Cathedral Cove / Te Whanganui-A-Hei"
       },
-      {
-        "prompt": "Wellington company behind Avatar's effects",
-        "answer": "Wētā FX / Weta Digital"
-      },
+      ,
       {
         "prompt": "Wellington suburb housing Stone Street Studios",
         "answer": "Miramar"

@@ -4,7 +4,7 @@
     "things": {
       "title": "Named in honour",
       "difficulty": 1,
-      "hostIntro": "Each answer takes its name from a person. I want the thing named after them.",
+      "hostIntro": "Name the thing being described. For one question, I'll ask who it was named after.",
       "questions": [
         {
           "prompt": "SI unit of force",
@@ -14,10 +14,10 @@
           ]
         },
         {
-          "prompt": "Strait between NZ's main islands",
-          "answer": "Cook Strait",
+          "prompt": "Which explorer gave his name to both New Zealand's highest mountain and the island group that includes Rarotonga?",
+          "answer": "James Cook",
           "hostNotes": [
-            "Named after Captain James Cook."
+            "Aoraki / Mount Cook and the Cook Islands were both named after him."
           ]
         },
         {
@@ -53,42 +53,42 @@
     "people": {
       "title": "Who was it named for?",
       "difficulty": 2,
-      "hostIntro": "From a drink to a telescope, each of these is named after someone. Tell me who.",
+      "hostIntro": "Who was each of these named after? A surname is enough.",
       "questions": [
         {
-          "prompt": "Which child star gave her name to a mocktail of ginger ale and grenadine?",
+          "prompt": "Which child star was the ginger ale and grenadine mocktail named after?",
           "answer": "Shirley Temple"
         },
         {
-          "prompt": "Which queen gave her name to Africa's largest lake?",
-          "answer": "Queen Victoria / Lake Victoria"
+          "prompt": "Which queen was Africa's largest lake named after?",
+          "answer": "Queen Victoria"
         },
         {
-          "prompt": "Who gave her name to the sound the Interislander sails through to Picton?",
-          "answer": "Queen Charlotte / Queen Charlotte Sound"
+          "prompt": "The Interislander sails through a sound to reach Picton. Which queen was it named after?",
+          "answer": "Queen Charlotte"
         },
         {
-          "prompt": "Who gave her name to the loose trousers women wore under skirts in the 1850s?",
-          "answer": "Amelia Bloomer / Bloomer / bloomers"
+          "prompt": "In the 1850s, some women wore loose trousers under their skirts. Who were the trousers named after?",
+          "answer": "Amelia Bloomer"
         },
         {
-          "prompt": "Who gave his name to the system of raised dots read by touch?",
-          "answer": "Louis Braille / Braille"
+          "prompt": "Which Frenchman was the raised-dot reading system for blind people named after?",
+          "answer": "Louis Braille"
         },
         {
-          "prompt": "Which astronomer gave her name to NASA's wide-field infrared space telescope?",
-          "answer": "Nancy Grace Roman / Roman / Roman Space Telescope"
+          "prompt": "Which astronomer was NASA's wide-field infrared space telescope named after?",
+          "answer": "Nancy Grace Roman"
         }
       ]
     },
     "science": {
       "title": "Names in science",
       "difficulty": 3,
-      "hostIntro": "These names turn up on units, tests and even a mountain. Who did they honour?",
+      "hostIntro": "From a unit of sound absorption to a mountain, who was each named after? A surname is enough.",
       "questions": [
         {
-          "prompt": "Who is the sabin, a unit of sound absorption, named after?",
-          "answer": "Wallace Sabine / Sabine / Wallace Clement Sabine",
+          "prompt": "Which Harvard physicist was a unit of sound absorption named after?",
+          "answer": "Wallace Clement Sabine",
           "hostNotes": [
             "He pioneered architectural acoustics at Harvard in the 1890s.",
             "A square metre of open window absorbs one metric sabin.",
@@ -96,40 +96,36 @@
           ]
         },
         {
-          "prompt": "Which family gave its name to the unit of radioactivity abbreviated Ci?",
-          "answer": "Curie / Marie Curie / Pierre Curie / the Curies",
+          "prompt": "The symbol Ci stands for a unit of radioactivity. Which family was it named after?",
+          "answer": "Marie & Pierre Curie",
           "hostNotes": [
-            "The 1910 congress honoured Pierre. Marie was there.",
-            "Later accounts often credit them both.",
             "One curie is 37 billion decays per second."
           ]
         },
         {
-          "prompt": "Which telephone inventor gave his name to the bel and the decibel?",
-          "answer": "Alexander Graham Bell / Bell",
+          "prompt": "Sound levels are measured in dB. Who was this named after?",
+          "answer": "Alexander Graham Bell",
           "hostNotes": [
             "A decibel is a tenth of a bel."
           ]
         },
         {
-          "prompt": "Which American anaesthesiologist devised the ten-point score for newborns?",
-          "answer": "Virginia Apgar / Apgar",
+          "prompt": "Which god of the sky was a well known radioactive element named after? His buried fury thought to be the source of great power.",
+          "answer": "Uranos (Greek) / Uranus (Roman)",
           "hostNotes": [
-            "She introduced it in 1952.",
-            "Babies are usually checked one and five minutes after birth."
+            "Uranium was discovered in 1896."
           ]
         },
         {
-          "prompt": "Which crystallographer gave her name to the European Space Agency's ExoMars rover?",
-          "answer": "Rosalind Franklin / Franklin",
+          "prompt": "Which crystallographer was the European Space Agency's ExoMars rover named after? She helped reveal the structure of DNA.",
+          "answer": "Rosalind Franklin",
           "hostNotes": [
-            "Her team's Photo 51 helped reveal the structure of DNA.",
             "The rover is designed to drill beneath the surface of Mars."
           ]
         },
         {
           "prompt": "Which surveyor-general of India was the world's highest mountain named after?",
-          "answer": "George Everest / Everest",
+          "answer": "George Everest",
           "hostNotes": [
             "His successor proposed the name Mount Everest."
           ]

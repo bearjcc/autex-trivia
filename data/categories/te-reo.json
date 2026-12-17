@@ -27,8 +27,8 @@
           "answer": "stomach / belly"
         },
         {
-          "prompt": "hui",
-          "answer": "meeting / gathering"
+          "prompt": "whakapapa",
+          "answer": "genealogy"
         }
       ]
     },
@@ -38,8 +38,8 @@
       "hostIntro": "Here's the Maori name. Give me the English name for the same place.",
       "questions": [
         {
-          "prompt": "Aotearoa",
-          "answer": "New Zealand"
+          "prompt": "Te Ika-a-Māui",
+          "answer": "North Island"
         },
         {
           "prompt": "Te Whanganui-a-Tara",
@@ -49,16 +49,12 @@
           ]
         },
         {
-          "prompt": "Te Ika-a-Māui",
-          "answer": "North Island"
-        },
-        {
           "prompt": "Rakiura",
-          "answer": "Stewart Island / Rakiura"
+          "answer": "Stewart Island"
         },
         {
           "prompt": "Aoraki",
-          "answer": "Aoraki / Mount Cook"
+          "answer": "Mount Cook"
         },
         {
           "prompt": "Ōtepoti",

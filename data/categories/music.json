@@ -11,16 +11,16 @@
           "answer": "Lorde"
         },
         {
-          "prompt": "How Bizarre (1995)",
-          "answer": "OMC"
+          "prompt": "Somebody That I Used to Know (2011)",
+          "answer": "Gotye / Gotye feat. Kimbra"
         },
         {
           "prompt": "Crazy in Love (2003)",
           "answer": "Beyoncé"
         },
         {
-          "prompt": "Don't Dream It's Over (1986)",
-          "answer": "Crowded House"
+          "prompt": "Fire and Rain (1970)",
+          "answer": "James Taylor"
         },
         {
           "prompt": "Sway (1997)",
@@ -84,13 +84,6 @@
   },
   "spares": {
     "easy": [
-      {
-        "prompt": "Somebody That I Used to Know (2011)",
-        "answer": "Gotye / Gotye feat. Kimbra",
-        "hostNotes": [
-          "Kimbra is from New Zealand."
-        ]
-      },
       {
         "prompt": "Moonshine (2005)",
         "answer": "Savage",
